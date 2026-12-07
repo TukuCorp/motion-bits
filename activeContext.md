@@ -96,3 +96,11 @@ Shortlist approval · Helium login/handoff if X blocks · folklore choice · pai
 - [x] Code/docs only: ignore rendered media (`*.mp4/wav/mp3/png/jpg/gif/...`); renders stay local
 - [x] `git init -b main`, add, commit, push `main`
 - [x] Verify: remote `main` matches local HEAD; no tracked file >100 MB
+
+## 2026-12-08 — Local cleanup: productions intermediates (medium scope)
+**Goal:** Remove >100 MB / intermediate bulk from local folder, leaving key docs, code, and final videos.
+**Decisions (user, 2026-12-08):** medium scope (productions/ only; `source/` and `_mb/` untouched); keep `tuong-gioi.mp4` master (140 MiB) as exception; masters only (delete `-share`/`-720p` derivatives).
+- [x] Dry-run manifest: 216 files, 885.1 MiB in `productions/` — 4 derivative finals (126.2 MiB), 43 shot MP4s (412.7 MiB), 166 `frames/` stills (313.2 MiB), 3 `score.wav` (33.0 MiB); no tracked files, no masters in list
+- [x] Delete manifest files; prune now-empty `frames/` dirs
+- [x] Verify: 3 masters intact; `check/` proof stills + code/docs kept; `source/` (234.3 MiB) and `_mb/` (1487.0 MiB) untouched; git tree shows no tracked deletions
+- **Results (2026-12-08):** deleted 216 files / 885.1 MiB, pruned 43 empty `frames/` dirs. `productions/` now 198 files / 219.7 MiB; only files >10 MiB left are the 3 masters (`tuong-gioi.mp4` 140.1 MiB 60.15 s, `tuong-gioi-binhngo.mp4` 31.4 MiB 60.0 s, `tuong-gioi-haibatrung.mp4` 20.2 MiB 60.0 s — ffprobe-checked). Deleted intermediates are regenerable from kept code (`scene.js`/`index.html`/`make_score.py`); `-share`/`-720p` encodes remain published on YouTube.
