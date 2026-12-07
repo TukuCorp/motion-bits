@@ -1,0 +1,6 @@
+No speech detected.
+
+Method: faster-whisper model "small", CPU, compute_type int8, beam_size 5, vad_filter=True, on _mb/audio.wav (16 kHz mono extracted from source/source.mp4).
+Auto language detection on the VAD run returned "en" with probability 0.365 (low), and a forced-language="en" VAD run also returned 0 segments. Conclusion VERIFIED for this run: there is no intelligible narration/voice in the track to transcribe; the audio is music and/or sound effects throughout.
+A no-VAD run produced hallucinated non-speech text (Japanese-like repeated phrases with language probability 0.202); it was discarded as hallucination, not narration, and is not included here.
+Language of narration: NONE DETECTED (no narration).

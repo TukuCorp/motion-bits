@@ -1,0 +1,23 @@
+_mb/
+source/
+
+# Rendered media (code and docs only in Git; renders stay local)
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.tif
+*.tiff
+*.bmp
+*.psd
