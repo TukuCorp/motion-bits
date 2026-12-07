@@ -104,3 +104,11 @@ Shortlist approval · Helium login/handoff if X blocks · folklore choice · pai
 - [x] Delete manifest files; prune now-empty `frames/` dirs
 - [x] Verify: 3 masters intact; `check/` proof stills + code/docs kept; `source/` (234.3 MiB) and `_mb/` (1487.0 MiB) untouched; git tree shows no tracked deletions
 - **Results (2026-12-08):** deleted 216 files / 885.1 MiB, pruned 43 empty `frames/` dirs. `productions/` now 198 files / 219.7 MiB; only files >10 MiB left are the 3 masters (`tuong-gioi.mp4` 140.1 MiB 60.15 s, `tuong-gioi-binhngo.mp4` 31.4 MiB 60.0 s, `tuong-gioi-haibatrung.mp4` 20.2 MiB 60.0 s — ffprobe-checked). Deleted intermediates are regenerable from kept code (`scene.js`/`index.html`/`make_score.py`); `-share`/`-720p` encodes remain published on YouTube.
+
+## 2026-12-08 — Local cleanup: full clean source/ + _mb/
+**Goal:** Empty the two remaining bulk dirs (`source/` downloads, `_mb/` scratch/clones/venv); keep empty top-level dirs, all tracked code/docs, and final masters.
+**Decisions (user, 2026-12-08):** full clean of both. Note: installed skill copies (`.agents/`, `.claude/`, `.opencode/`) are tracked and unaffected; `_mb/src` clones can be re-cloned for future `install_skills.py` re-syncs, `_mb/venv` recreated.
+- [x] Inventory: `source/` 6 files / 234.3 MiB (3 MP4s + 3 `post.md`); `_mb/` clones (hyperframes/impeccable/papercraft/pixelcore/game-studios, incl. `.git`) + venv + lane scratch
+- [x] Delete all contents of `source/` and `_mb/`
+- [x] Verify: both empty; masters ffprobe-intact; git shows no tracked deletions
+- **Results (2026-12-08):** deleted `source/` 6 files / 234.3 MiB and `_mb/` 23,533 files / 2,165.8 MiB (incl. clone `.git` histories), zero errors; both dirs left empty in place. Masters re-checked by ffprobe (60.15 s / 60.0 s / 60.0 s, sizes unchanged). To regrow if needed: re-download source videos (URLs in `teardown/*.md` briefs), re-clone skill sources into `_mb/src/` for `install_skills.py`, recreate `_mb/venv`.
