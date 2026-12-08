@@ -1,0 +1,148 @@
+{
+  "root_rel_to_config": "../../..",
+  "panel": "panels/ink/b07.png",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 4.0,
+  "seed": 7,
+  "vignette": 0.16,
+  "parallax": {
+    "dx_px": 0.0,
+    "dy_px": 0.0
+  },
+  "camera": {
+    "zoom0": 1.06,
+    "zoom1": 1.16,
+    "center0": [
+      0.48,
+      0.5
+    ],
+    "center1": [
+      0.52,
+      0.49
+    ]
+  },
+  "layers": [
+    {
+      "name": "panel",
+      "depth": 0.5,
+      "feather_px": 0,
+      "inpaint_plate": false,
+      "polygons": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ]
+    }
+  ],
+  "eye_glows": [],
+  "mist_bands": [
+    {
+      "y": 0.82,
+      "height_px": 180,
+      "alpha": 0.1,
+      "depth": 0.8,
+      "drift_x_px": -80.0,
+      "drift_y_px": 0.0
+    }
+  ],
+  "particles": {
+    "count": 80
+  },
+  "plate_blur_sigma": 4.0,
+  "plate_dilate_px": 45,
+  "mask_priority_subtract": true,
+  "mask_subtract_dilate_px": 12,
+  "mist_layers": [
+    {
+      "y": 0.8,
+      "height_px": 170,
+      "alpha": 0.34,
+      "depth": 0.85,
+      "drift_x_px": -240.0,
+      "drift_y_px": -10.0,
+      "tint_bgr": [
+        198,
+        206,
+        212
+      ],
+      "seed": 71,
+      "puffs": 26
+    },
+    {
+      "y": 0.55,
+      "height_px": 150,
+      "alpha": 0.16,
+      "depth": 0.6,
+      "drift_x_px": 150.0,
+      "drift_y_px": 0.0,
+      "tint_bgr": [
+        210,
+        216,
+        222
+      ],
+      "seed": 72,
+      "puffs": 22
+    }
+  ],
+  "accent_glow": {
+    "depth": 0.5,
+    "feather_px": 12,
+    "color_bgr": [
+      150,
+      200,
+      85
+    ],
+    "peak_alpha": 0.16,
+    "start": 0.3,
+    "end": 0.8,
+    "polygons": [
+      [
+        [
+          0.168,
+          0.615
+        ],
+        [
+          0.2,
+          0.595
+        ],
+        [
+          0.235,
+          0.605
+        ],
+        [
+          0.245,
+          0.65
+        ],
+        [
+          0.23,
+          0.695
+        ],
+        [
+          0.185,
+          0.7
+        ],
+        [
+          0.168,
+          0.66
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+id	style	beat	time	name	panel	cam	fx	ref
+ink-b01	ink	b01	0–4s	Cold open: Sử Tướng	panels/ink/b01.png	Low push-in · shake on scream	Purple smoke dissolve, ink splatter	bn-015
+ink-b02	ink	b02	4–9s	Grandma’s tale	panels/ink/b02.png	Slow dolly through the net	Shadow-play figures move on the net	bn-016
+ink-b03	ink	b03	9–13s	Literature class	panels/ink/b03.png	Rack focus: classmates → Linh	Chalk dust, paper flutter	bn-005
+ink-b04	ink	b04	13–17s	Death-anniversary feast	panels/ink/b04.png	Static wide → tilt to beads	Incense smoke, teal glow on beads	bn-005
+ink-b05	ink	b05	17–21s	The fall	panels/ink/b05.png	Top-down spiral, 2× speed	Coin/joss-paper particle stream	bn-011
+ink-b06	ink	b06	21–25s	Turtle elders	panels/ink/b06.png	Crane up from Linh to elders	Mist layers drift, eyes ignite	bn-013
+ink-b07	ink	b07	25–29s	Gold-money mine	panels/ink/b07.png	Whip pan → chain snap	Chain whip motion-smear, dust	bn-007
+ink-b08	ink	b08	29–33s	Chú Cuội	panels/ink/b08.png	Side truck, parallax roots	Lantern flicker, moon lady fades in	bn-006
+ink-b09a	ink	b09a	33–37s	Thạch Sanh vs Chằn Tinh	panels/ink/b09a.png	Smash cut · leap freeze	Ink slash wipe / red speedlines	bn-015
+ink-b09b	ink	b09b	37–41s	Sơn Tinh vs Thủy Tinh	panels/ink/b09b.png	Split-screen push from both sides	Mountains rise vs wave crest	bn-002
+ink-b09c	ink	b09c	41–45s	Legends assemble	panels/ink/b09c.png	Pull-back reveal, phoenix sweep	Legends pop in one by one, 6-frame stagger	bn-016
+ink-b10	ink	b10	45–51s	Sealed Kim Quy	panels/ink/b10.png	Slow push into light circle	Talismans burn off, roots unwind	bn-006
+ink-b11	ink	b11	51–55s	Will she return?	panels/ink/b11.png	ECU hold · rack to reflection	Tear falls, reflection ripples	bn-005
+ink-b12	ink	b12	55–60s	Title	panels/ink/b12.png	Locked off	Brush-stroke title write-on	bn-017
+flat-b01	flat	b01	0–4s	Cold open: Sử Tướng	panels/flat/b01.png	Low push-in · shake on scream	Purple smoke dissolve, ink splatter	hbt-014
+flat-b02	flat	b02	4–9s	Grandma’s tale	panels/flat/b02.png	Slow dolly through the net	Shadow-play figures move on the net	hbt-004
+flat-b03	flat	b03	9–13s	Literature class	panels/flat/b03.png	Rack focus: classmates → Linh	Chalk dust, paper flutter	hbt-010
+flat-b04	flat	b04	13–17s	Death-anniversary feast	panels/flat/b04.png	Static wide → tilt to beads	Incense smoke, teal glow on beads	hbt-009
+flat-b05	flat	b05	17–21s	The fall	panels/flat/b05.png	Top-down spiral, 2× speed	Coin/joss-paper particle stream	hbt-018
+flat-b06	flat	b06	21–25s	Turtle elders	panels/flat/b06.png	Crane up from Linh to elders	Mist layers drift, eyes ignite	hbt-004
+flat-b07	flat	b07	25–29s	Gold-money mine	panels/flat/b07.png	Whip pan → chain snap	Chain whip motion-smear, dust	hbt-013
+flat-b08	flat	b08	29–33s	Chú Cuội	panels/flat/b08.png	Side truck, parallax roots	Lantern flicker, moon lady fades in	hbt-019
+flat-b09a	flat	b09a	33–37s	Thạch Sanh vs Chằn Tinh	panels/flat/b09a.png	Smash cut · leap freeze	Ink slash wipe / red speedlines	hbt-014
+flat-b09b	flat	b09b	37–41s	Sơn Tinh vs Thủy Tinh	panels/flat/b09b.png	Split-screen push from both sides	Mountains rise vs wave crest	hbt-002
+flat-b09c	flat	b09c	41–45s	Legends assemble	panels/flat/b09c.png	Pull-back reveal, phoenix sweep	Legends pop in one by one, 6-frame stagger	hbt-002
+flat-b10	flat	b10	45–51s	Sealed Kim Quy	panels/flat/b10.png	Slow push into light circle	Talismans burn off, roots unwind	hbt-004
+flat-b11	flat	b11	51–55s	Will she return?	panels/flat/b11.png	ECU hold · rack to reflection	Tear falls, reflection ripples	hbt-009
+flat-b12	flat	b12	55–60s	Title	panels/flat/b12.png	Locked off	Brush-stroke title write-on	hbt-019
+paper-b01	paper	b01	0–4s	Cold open: Sử Tướng	panels/paper/b01.png	Low push-in · shake on scream	Purple smoke dissolve, ink splatter	
+paper-b02	paper	b02	4–9s	Grandma’s tale	panels/paper/b02.png	Slow dolly through the net	Shadow-play figures move on the net	
+paper-b03	paper	b03	9–13s	Literature class	panels/paper/b03.png	Rack focus: classmates → Linh	Chalk dust, paper flutter	
+paper-b04	paper	b04	13–17s	Death-anniversary feast	panels/paper/b04.png	Static wide → tilt to beads	Incense smoke, teal glow on beads	
+paper-b05	paper	b05	17–21s	The fall	panels/paper/b05.png	Top-down spiral, 2× speed	Coin/joss-paper particle stream	
+paper-b06	paper	b06	21–25s	Turtle elders	panels/paper/b06.png	Crane up from Linh to elders	Mist layers drift, eyes ignite	
+paper-b07	paper	b07	25–29s	Gold-money mine	panels/paper/b07.png	Whip pan → chain snap	Chain whip motion-smear, dust	
+paper-b08	paper	b08	29–33s	Chú Cuội	panels/paper/b08.png	Side truck, parallax roots	Lantern flicker, moon lady fades in	
+paper-b09a	paper	b09a	33–37s	Thạch Sanh vs Chằn Tinh	panels/paper/b09a.png	Smash cut · leap freeze	Ink slash wipe / red speedlines	
+paper-b09b	paper	b09b	37–41s	Sơn Tinh vs Thủy Tinh	panels/paper/b09b.png	Split-screen push from both sides	Mountains rise vs wave crest	
+paper-b09c	paper	b09c	41–45s	Legends assemble	panels/paper/b09c.png	Pull-back reveal, phoenix sweep	Legends pop in one by one, 6-frame stagger	
+paper-b10	paper	b10	45–51s	Sealed Kim Quy	panels/paper/b10.png	Slow push into light circle	Talismans burn off, roots unwind	
+paper-b11	paper	b11	51–55s	Will she return?	panels/paper/b11.png	ECU hold · rack to reflection	Tear falls, reflection ripples	
+paper-b12	paper	b12	55–60s	Title	panels/paper/b12.png	Locked off	Brush-stroke title write-on	

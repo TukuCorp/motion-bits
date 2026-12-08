@@ -1,0 +1,109 @@
+{
+  "narrator": "trailer",
+  "slots": [
+    {
+      "id": "s1",
+      "beat": "b01",
+      "start": 0.4,
+      "end": 3.6,
+      "vi": "Khi một Sử Tướng gục ngã,\nai sẽ bước tiếp?",
+      "en": "When a chosen warrior falls in the dark,\nwho will answer the call?",
+      "alt_vi": [
+        "Một Sử Tướng đang tan biến.\nAi sẽ kế tiếp?",
+        "Trăng tím nuốt chửng Sử Tướng.\nAi sẽ đứng lên?"
+      ],
+      "cps": 12.81
+    },
+    {
+      "id": "s2",
+      "beat": "b02",
+      "start": 4.5,
+      "end": 8.6,
+      "vi": "Từ những đêm nghe bà kể cổ tích,\nmột số mệnh đã chọn Linh.",
+      "en": "Born in the glow of her grandmother’s tales,\na destiny was spoken over Linh.",
+      "alt_vi": [
+        "Trong lời cổ tích của bà,\nmột số mệnh đã gọi tên Linh.",
+        "Lớn lên cùng cổ tích bà kể,\nLinh mang trong mình số mệnh lạ."
+      ],
+      "cps": 13.9
+    },
+    {
+      "id": "s3",
+      "beat": "b04",
+      "start": 13.3,
+      "end": 16.3,
+      "vi": "Mười năm bà đi xa.\nNgày giỗ, Linh một mình.",
+      "en": "Ten years since she lost her grandmother.\nOn the anniversary, Linh stands alone.",
+      "alt_vi": [
+        "Mười năm vắng bà.\nĐêm giỗ, chỉ còn mình Linh.",
+        "Bà đã đi mười năm.\nĐêm giỗ, Linh lạc lõng."
+      ],
+      "cps": 14.0
+    },
+    {
+      "id": "s4",
+      "beat": "b05",
+      "start": 17.4,
+      "end": 20.8,
+      "vi": "Cô rơi vào thế giới sinh ra\ntừ tín lực Dương gian.",
+      "en": "She falls into a realm forged\nby human belief — by tín lực.",
+      "alt_vi": [
+        "Một cú rơi vào cõi huyền ảo\ndựng nên từ tín lực.",
+        "Cô rơi vào cõi trời dựng nên\ntừ tín lực Dương gian."
+      ],
+      "cps": 14.41
+    },
+    {
+      "id": "s5",
+      "beat": "b06",
+      "start": 21.3,
+      "end": 24.7,
+      "vi": "Tưởng Giới. Tộc Rùa.\nVà Linh — Sử Tướng được chọn.",
+      "en": "Tưởng Giới. The Turtle Clan.\nAnd Linh — the chosen Sử Tướng.",
+      "alt_vi": [
+        "Giữa Tưởng Giới, trước Tộc Rùa,\nLinh là Sử Tướng.",
+        "Tộc Rùa gọi tên cô giữa Tưởng Giới:\nSử Tướng."
+      ],
+      "cps": 14.41
+    },
+    {
+      "id": "s6",
+      "beat": "b08",
+      "start": 29.5,
+      "end": 32.7,
+      "vi": "Ở đây, cổ tích đều sống dậy:\nCuội, chị Hằng...",
+      "en": "Here, the fairy tales she grew up with\nare alive — Cuội, Lady Hằng…",
+      "alt_vi": [
+        "Cổ tích thuở nhỏ đều có thật:\nCuội, chị Hằng...",
+        "Chú Cuội, chị Hằng...\nCổ tích xưa đang sống."
+      ],
+      "cps": 14.06
+    },
+    {
+      "id": "s7",
+      "beat": "b10",
+      "start": 45.5,
+      "end": 50.5,
+      "vi": "Giải cứu Thần Kim Quy bị phong ấn\ntrong Cây Đa Lớn — đó là sứ mệnh.",
+      "en": "Her mission is clear:\nfree Thần Kim Quy, sealed within the Great Banyan.",
+      "alt_vi": [
+        "Sứ mệnh của Linh: giải cứu Thần Kim Quy\nđang bị phong ấn trong Cây Đa Lớn.",
+        "Thần Kim Quy bị phong ấn trong Cây Đa Lớn.\nSứ mệnh của Linh là giải cứu."
+      ],
+      "cps": 13.2
+    },
+    {
+      "id": "s8",
+      "beat": "b11",
+      "start": 51.5,
+      "end": 54.7,
+      "vi": "Trọn sứ mệnh mới về Dương thế.\nCô có trở về?",
+      "en": "Only if she succeeds can she go home.\nWill she ever return?",
+      "alt_vi": [
+        "Xong sứ mệnh mới về Dương thế.\nCô có trở về?",
+        "Phải xong sứ mệnh mới về được.\nCô có trở về?"
+      ],
+      "cps": 13.44
+    }
+  ]
+}

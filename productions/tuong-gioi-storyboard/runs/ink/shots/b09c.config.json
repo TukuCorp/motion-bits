@@ -1,0 +1,367 @@
+{
+  "root_rel_to_config": "../../..",
+  "panel": "panels/ink/b09c.png",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 4.0,
+  "seed": 9,
+  "vignette": 0.16,
+  "parallax": {
+    "dx_px": -12.0,
+    "dy_px": 10.0
+  },
+  "camera": {
+    "zoom0": 1.35,
+    "zoom1": 1.0,
+    "center0": [
+      0.505,
+      0.615
+    ],
+    "center1": [
+      0.5,
+      0.5
+    ]
+  },
+  "grade": {
+    "start": 0.0,
+    "end": 0.55,
+    "brightness_from": 0.94,
+    "brightness_to": 1.03,
+    "wash_color_bgr": [
+      185,
+      190,
+      193
+    ],
+    "wash_alpha_from": 0.14,
+    "wash_alpha_to": 0.02
+  },
+  "sprites": [
+    {
+      "mode": "puff",
+      "x": 0.44,
+      "y": 0.64,
+      "radius_px": 110,
+      "color_bgr": [
+        218,
+        222,
+        224
+      ],
+      "peak_alpha": 0.45,
+      "start": 0.1,
+      "end": 0.32,
+      "seed": 41,
+      "depth": 0.0
+    },
+    {
+      "mode": "puff",
+      "x": 0.605,
+      "y": 0.6,
+      "radius_px": 120,
+      "color_bgr": [
+        218,
+        222,
+        224
+      ],
+      "peak_alpha": 0.45,
+      "start": 0.15,
+      "end": 0.37,
+      "seed": 42,
+      "depth": 0.0
+    },
+    {
+      "mode": "puff",
+      "x": 0.325,
+      "y": 0.65,
+      "radius_px": 105,
+      "color_bgr": [
+        218,
+        222,
+        224
+      ],
+      "peak_alpha": 0.45,
+      "start": 0.2,
+      "end": 0.42,
+      "seed": 43,
+      "depth": 0.0
+    },
+    {
+      "mode": "puff",
+      "x": 0.72,
+      "y": 0.62,
+      "radius_px": 120,
+      "color_bgr": [
+        218,
+        222,
+        224
+      ],
+      "peak_alpha": 0.45,
+      "start": 0.25,
+      "end": 0.47,
+      "seed": 44,
+      "depth": 0.0
+    },
+    {
+      "mode": "puff",
+      "x": 0.225,
+      "y": 0.57,
+      "radius_px": 135,
+      "color_bgr": [
+        218,
+        222,
+        224
+      ],
+      "peak_alpha": 0.38,
+      "start": 0.3,
+      "end": 0.56,
+      "seed": 45,
+      "depth": 0.0
+    },
+    {
+      "mode": "puff",
+      "x": 0.865,
+      "y": 0.64,
+      "radius_px": 115,
+      "color_bgr": [
+        218,
+        222,
+        224
+      ],
+      "peak_alpha": 0.38,
+      "start": 0.35,
+      "end": 0.59,
+      "seed": 46,
+      "depth": 0.0
+    },
+    {
+      "mode": "puff",
+      "x": 0.51,
+      "y": 0.21,
+      "radius_px": 185,
+      "color_bgr": [
+        222,
+        226,
+        228
+      ],
+      "peak_alpha": 0.36,
+      "start": 0.4,
+      "end": 0.64,
+      "seed": 47,
+      "depth": 0.15
+    },
+    {
+      "mode": "puff",
+      "x": 0.3,
+      "y": 0.33,
+      "x1": 0.58,
+      "y1": 0.27,
+      "radius_px": 150,
+      "color_bgr": [
+        216,
+        221,
+        224
+      ],
+      "peak_alpha": 0.16,
+      "start": 0.35,
+      "end": 0.85,
+      "seed": 48,
+      "depth": 0.2
+    },
+    {
+      "mode": "ignite",
+      "x": 0.534,
+      "y": 0.748,
+      "radius_px": 34,
+      "color_bgr": [
+        150,
+        185,
+        85
+      ],
+      "base_alpha": 0.1,
+      "peak_alpha": 0.85,
+      "dim_alpha": 0.5,
+      "halo_scale": 2.0,
+      "halo_alpha": 0.22,
+      "start": 0.45,
+      "end": 0.75,
+      "depth": 0.0
+    },
+    {
+      "mode": "ignite",
+      "x": 0.439,
+      "y": 0.543,
+      "radius_px": 20,
+      "color_bgr": [
+        215,
+        219,
+        221
+      ],
+      "base_alpha": 0.08,
+      "peak_alpha": 0.65,
+      "dim_alpha": 0.2,
+      "halo_scale": 1.6,
+      "halo_alpha": 0.25,
+      "start": 0.1,
+      "end": 0.22,
+      "depth": 0.0
+    },
+    {
+      "mode": "ignite",
+      "x": 0.622,
+      "y": 0.353,
+      "radius_px": 30,
+      "color_bgr": [
+        210,
+        216,
+        220
+      ],
+      "base_alpha": 0.08,
+      "peak_alpha": 0.7,
+      "dim_alpha": 0.25,
+      "halo_scale": 1.6,
+      "halo_alpha": 0.25,
+      "start": 0.15,
+      "end": 0.27,
+      "depth": 0.0
+    },
+    {
+      "mode": "ignite",
+      "x": 0.378,
+      "y": 0.478,
+      "radius_px": 24,
+      "color_bgr": [
+        210,
+        216,
+        220
+      ],
+      "base_alpha": 0.08,
+      "peak_alpha": 0.7,
+      "dim_alpha": 0.25,
+      "halo_scale": 1.6,
+      "halo_alpha": 0.25,
+      "start": 0.2,
+      "end": 0.32,
+      "depth": 0.0
+    },
+    {
+      "mode": "ignite",
+      "x": 0.727,
+      "y": 0.583,
+      "radius_px": 19,
+      "color_bgr": [
+        205,
+        212,
+        216
+      ],
+      "base_alpha": 0.08,
+      "peak_alpha": 0.7,
+      "dim_alpha": 0.2,
+      "halo_scale": 1.6,
+      "halo_alpha": 0.25,
+      "start": 0.25,
+      "end": 0.37,
+      "depth": 0.0
+    },
+    {
+      "mode": "ignite",
+      "x": 0.912,
+      "y": 0.665,
+      "radius_px": 26,
+      "color_bgr": [
+        198,
+        208,
+        214
+      ],
+      "base_alpha": 0.08,
+      "peak_alpha": 0.65,
+      "dim_alpha": 0.2,
+      "halo_scale": 1.6,
+      "halo_alpha": 0.25,
+      "start": 0.35,
+      "end": 0.47,
+      "depth": 0.0
+    },
+    {
+      "mode": "ignite",
+      "x": 0.179,
+      "y": 0.451,
+      "radius_px": 18,
+      "color_bgr": [
+        165,
+        195,
+        90
+      ],
+      "base_alpha": 0.08,
+      "peak_alpha": 0.8,
+      "dim_alpha": 0.5,
+      "halo_scale": 2.2,
+      "halo_alpha": 0.4,
+      "start": 0.5,
+      "end": 0.78,
+      "depth": 0.0
+    },
+    {
+      "mode": "ignite",
+      "x": 0.537,
+      "y": 0.104,
+      "radius_px": 16,
+      "color_bgr": [
+        70,
+        95,
+        205
+      ],
+      "base_alpha": 0.05,
+      "peak_alpha": 0.65,
+      "halo_scale": 1.8,
+      "halo_alpha": 0.3,
+      "start": 0.55,
+      "end": 0.85,
+      "depth": 0.0
+    }
+  ],
+  "mist_bands": [
+    {
+      "y": 0.3,
+      "height_px": 170,
+      "alpha": 0.05,
+      "depth": 0.55,
+      "drift_x_px": -50.0,
+      "drift_y_px": 0.0
+    }
+  ],
+  "mist_layers": [
+    {
+      "y": 0.68,
+      "height_px": 160,
+      "alpha": 0.26,
+      "depth": 0.75,
+      "drift_x_px": 200.0,
+      "drift_y_px": -5.0,
+      "tint_bgr": [
+        196,
+        204,
+        210
+      ],
+      "seed": 51,
+      "puffs": 24
+    },
+    {
+      "y": 0.86,
+      "height_px": 170,
+      "alpha": 0.38,
+      "depth": 0.95,
+      "drift_x_px": -240.0,
+      "drift_y_px": 3.0,
+      "tint_bgr": [
+        194,
+        202,
+        208
+      ],
+      "seed": 52,
+      "puffs": 26
+    }
+  ],
+  "particles": {
+    "count": 60
+  }
+}

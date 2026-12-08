@@ -1,0 +1,139 @@
+{
+  "shots": [
+    {
+      "beat": "b01",
+      "tier": "B",
+      "score": 0.07352941176470588,
+      "threshold": 0.2,
+      "pass": false,
+      "cam_mean": 1.4128271472867218
+    },
+    {
+      "beat": "b02",
+      "tier": "A",
+      "score": 0.0803921568627451,
+      "threshold": 0.1,
+      "pass": false,
+      "cam_mean": 1.866368564215625
+    },
+    {
+      "beat": "b03",
+      "tier": "A+",
+      "score": 0.03823529411764706,
+      "threshold": 0.14,
+      "pass": false,
+      "cam_mean": 4.764761265821499
+    },
+    {
+      "beat": "b04",
+      "tier": "A",
+      "score": 0.032352941176470584,
+      "threshold": 0.1,
+      "pass": false,
+      "cam_mean": 2.46161132182272
+    },
+    {
+      "beat": "b05",
+      "tier": "B",
+      "score": 0.03529411764705882,
+      "threshold": 0.2,
+      "pass": false,
+      "cam_mean": 2.7468297732918923
+    },
+    {
+      "beat": "b06",
+      "tier": "A+",
+      "score": 0.06274509803921569,
+      "threshold": 0.14,
+      "pass": false,
+      "cam_mean": 3.204821626694103
+    },
+    {
+      "beat": "b07",
+      "tier": "B",
+      "score": 0.0,
+      "threshold": 0.2,
+      "pass": false,
+      "cam_mean": 2.792152747171489
+    },
+    {
+      "beat": "b08",
+      "tier": "A",
+      "score": 0.0392156862745098,
+      "threshold": 0.1,
+      "pass": false,
+      "cam_mean": 1.4102668134243928
+    },
+    {
+      "beat": "b09a",
+      "tier": "B",
+      "score": 0.0,
+      "threshold": 0.2,
+      "pass": false,
+      "cam_mean": 1.240666695045455
+    },
+    {
+      "beat": "b09b",
+      "tier": "B",
+      "score": 0.0,
+      "threshold": 0.2,
+      "pass": false,
+      "cam_mean": 0.868285771668106
+    },
+    {
+      "beat": "b09c",
+      "tier": "A",
+      "score": 0.01764705882352941,
+      "threshold": 0.1,
+      "pass": false,
+      "cam_mean": 1.877522548328706
+    },
+    {
+      "beat": "b10",
+      "tier": "A+",
+      "score": 0.00392156862745098,
+      "threshold": 0.14,
+      "pass": false,
+      "cam_mean": 1.1386541886069845
+    },
+    {
+      "beat": "b11",
+      "tier": "A",
+      "score": 0.08823529411764705,
+      "threshold": 0.1,
+      "pass": false,
+      "cam_mean": 1.0466787660545447
+    },
+    {
+      "beat": "b12",
+      "tier": "C",
+      "score": 0.0,
+      "threshold": 0.06,
+      "pass": false,
+      "cam_mean": 0.5058372357719412
+    }
+  ],
+  "diag": {
+    "v4_film": {
+      "n_rows": 435,
+      "raw_median": 0.03529411764705882,
+      "shot_score": 0.041176470588235294
+    },
+    "ref_showcase": {
+      "n_rows": 711,
+      "raw_median": 0.24871794871794872,
+      "shot_score": 0.25384615384615383
+    },
+    "b03": {
+      "n_rows": 29,
+      "raw_median": 0.03725490196078431,
+      "shot_score": 0.03823529411764706
+    },
+    "b07": {
+      "n_rows": 29,
+      "raw_median": 0.0,
+      "shot_score": 0.0
+    }
+  },
+  "passing": 0
+}

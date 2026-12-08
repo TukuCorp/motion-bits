@@ -112,3 +112,35 @@ Shortlist approval · Helium login/handoff if X blocks · folklore choice · pai
 - [x] Delete all contents of `source/` and `_mb/`
 - [x] Verify: both empty; masters ffprobe-intact; git shows no tracked deletions
 - **Results (2026-12-08):** deleted `source/` 6 files / 234.3 MiB and `_mb/` 23,533 files / 2,165.8 MiB (incl. clone `.git` histories), zero errors; both dirs left empty in place. Masters re-checked by ffprobe (60.15 s / 60.0 s / 60.0 s, sizes unchanged). To regrow if needed: re-download source videos (URLs in `teardown/*.md` briefs), re-clone skill sources into `_mb/src/` for `install_skills.py`, recreate `_mb/venv`.
+
+## 2026-12-08 — Tưởng Giới storyboard v4 (two styles, legends-assembly highlight)
+
+**Goal:** One HTML artifact, mostly pictures and few words: (1) a diagnosis of the 3 existing teasers, (2) a 60 s / ~12-beat teaser storyboard for the full Tưởng Giới story, drawn twice (Bình Ngô ink + Vinamation flat comic), with a **legends assembly** highlight (Kim Quy, Cuội, Hằng, Thạch Sanh, Sơn Tinh/Thủy Tinh, Phượng Hoàng), (3) a hill-climb brief for tonight's necro/tinsel run.
+**Decisions (user, 2026-12-08):** two parallel boards; 60 s ~12 beats; panels from local CPU diffusion plus agy-native Nano Banana (or Higgsfield, free tier only).
+- [x] Beat sheet (12 beats, story order, durations, shot/camera, which style motifs to borrow from which teardown frame)
+- [x] Style bibles: ink (BN) + flat (HBT), with palettes, line, type and motion grammar taken from the teardown frames
+- [x] Image route: check agy image generation + local CPU diffusion; pilot 3 panels per style; look-check
+- [ ] (10/28 done; agy image cap hit, resets ~20:30 ICT) Generate 2×12 panels (+ highlight inserts); look-check every panel
+- [x] Build the HTML artifact (diagnosis → beat strip → two boards → highlight → hill-climb brief); shot.py phone check; publish
+- [x] Hill-climb brief for the tinsel overnight run: Goal/Why/Constraints/Out of scope/Check, score rubric, turn/spend cap, output location
+- **Results (2026-12-08):** artifact https://claude.ai/artifact/19MG717BexvW5DvPb6Lk31 (source `productions/tuong-gioi-storyboard/site/`, prompts `beats.json`). agy image gen: 10 panels cost ~4% Gemini weekly (77→73%), then 429 cap on the image model (resets ~13:30 UTC). Phone screenshot checked.
+- [x] (2026-12-08) Score cue sheet added to artifact: intensity curve with 12 sync hits and 3 silences, 3 leitmotifs (À ơi lullaby / Thiên mệnh / Tín lực), instrument×beat grid (13 Vietnamese instruments + voice), ink vs flat arrangement per beat. Data in `beats.json` → `music`. Missing panels now auto-appear when dropped into `site/img/` (republish only).
+- [ ] (2026-12-08) Missing 18 panels: `gen_panels.py` waits until 13:35 UTC then generates via agy (user approved agy quota tonight); then prep.py + republish.
+- [ ] (2026-12-08) Necro tinsel lanes `sb-inst` (Vietnamese instruments) + `sb-voice` (hát ru, chant, SFX): free-licence audio (CC0/PD/CC-BY/Pixabay; no NC/ND) → `audio/sb-*.md`, files in `_mb/sb-audio/`. Verify licences, then hand to overnight score lane.
+- [x] (2026-12-08) sb-voice done: 20 files (CC0/CC-BY/PD; 4 licences spot-checked OK). Authentic hát ru NOT FOUND → đàn bầu carries lullaby; chants generic. Files are Freesound HQ previews (MP3).
+- [ ] (2026-12-08) Subtitles: trailer narrator, VI burned-in + EN .srt, 8 slots; `subtitles/run_subs.py` waits for panels DONE then agy writes `subs.json` + SRTs; page reads `subtitles/subs.json` on republish.
+- [x] (2026-12-08) sb-inst done: 18 files, 7 authentic VN instruments + substitutes; licences spot-checked. Lanes + watcher removed.
+- [x] (2026-12-08) Papercraft added as 3rd style (page + beats.json style.paper).
+- [ ] (2026-12-08) Panels one style at a time: ink → flat → paper (gen_panels.py, writes DONE-<style>.txt); subs wait for DONE-ink.txt. Overnight: finish thủy mặc teaser first, then comic, then paper.
+- [x] (2026-12-08) Night run book: `productions/tuong-gioi-storyboard/night/NIGHT-RUN.md` + `night/items-all.tsv` (42 shot items) + page section #runbook. Decisions: unlisted upload to @TH-jy9fj (tukumalu91) via browse/Helium; Sonnet cap 10% weekly, wake 20 min; fallback reuse & ship. User launches Sonnet.
+- [x] (2026-12-09) Night run (coop tg-night): ink teaser v4 uploaded unlisted https://youtu.be/GAbqeWOX4Ow — 60.000 s, -14.0 LUFS, 14/14 shots passed agy P3; details night/RESULT.md. tinsel-alpha-free deprecated mid-run → muse-ember-1.1-free. Comic (7/14 panels) and paper (0) left for morning.
+
+## 2026-12-09 — Ink teaser v5 motion overhaul (plan only)
+Plan: plans/2026-12-09-tg-ink-v5-motion-plan.html. Finding: Bình Ngô ref non-camera motion median 24.9% vs v4 3.5% (v4 = frozen panels + camera). Awaiting user go before PHASE-01.
+- [x] PHASE-01 motion gate — v5gate done 2026-12-09: tests ALL PASS (re-run by Claude), v4 0/14 shots pass, ref 25.4% passes; runs/ink/MOTION-v4.md
+- [~] PHASE-02 pilots (v5anim done 2026-12-09): b03 gate 0.269, b07 gate 0.273 (v4: 0.038 / 0.000); tests pass. agy judge FAILED them (2.0 / 1.8: pose-snapping with holds, chain continuity, girl/guards frozen in b07) → runs/ink/shots/JUDGE-pilots-v5.md. b06 plate trial not run (no plate yet).
+- [ ] agy image schedule (user runs it): every 5 h at 07:30 / 12:30 / 17:30 / 22:30 ICT → `cd productions/tuong-gioi-storyboard && python -X utf8 runs/tools/gen_poses.py`. Queue runs/tools/pose-queue.tsv (22 images; window 1 = b07_p4, b06/b10 plates, b01 ×3, b05 ×2). Stops on 429; rerun next window.
+- [ ] Next: fix pose-snapping before PHASE-03 (in-betweens + softer holds), then re-judge pilots
+- [ ] PHASE-02 build_anim.py (poses + local warps + ink-bleed) + pilots b03, b07; user approves strips
+- [ ] PHASE-03 horde 12 shots (4 muse-ember lanes, agy poses ≤45 images)
+- [ ] PHASE-04 assemble v5, final gate, user approves before upload

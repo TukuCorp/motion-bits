@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan: Tưởng Giới ink teaser v5: from slideshow to animation</title>
+<style>
+:root{--bg:#f8fafc;--card:#fff;--fg:#0f172a;--mut:#475569;--bd:#e2e8f0;--acc:#0f766e;--code:#f1f5f9;--warn:#b45309}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1120;--card:#111827;--fg:#e5e7eb;--mut:#94a3b8;--bd:#1f2937;--acc:#2dd4bf;--code:#1e293b;--warn:#fbbf24}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:920px;margin:0 auto;padding:24px 16px 48px}
+header{margin-bottom:18px}
+.meta{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+h1{margin:4px 0 6px;font-size:26px;line-height:1.2}
+.req{margin:0;color:var(--mut)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 12px}
+.stat b{display:block;font-size:20px;color:var(--acc)}
+.stat span{font-size:12px;color:var(--mut)}
+section,details.phase{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:16px 18px;margin-bottom:14px}
+h2{margin:0 0 10px;font-size:17px}
+h3{margin:14px 0 6px;font-size:14px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}
+p,ul,ol{margin:0 0 10px}
+ul,ol{padding-left:20px}
+li{margin:4px 0}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--code);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+pre{background:var(--code);padding:12px;border-radius:8px;overflow-x:auto;font:13px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace}
+pre code{background:none;padding:0}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--bd);vertical-align:top}
+th{font-size:12px;color:var(--mut);text-transform:uppercase}
+details.phase summary{cursor:pointer;font-weight:600;font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;list-style:none}
+details.phase summary::-webkit-details-marker{display:none}
+details.phase summary::before{content:"▸";color:var(--mut);transition:transform .15s}
+details.phase[open] summary::before{transform:rotate(90deg)}
+.badge{font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--code);color:var(--acc);margin-left:auto}
+.bind{color:var(--warn);font-weight:600}
+ul.tasks{list-style:none;padding-left:0}
+ul.tasks label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+ul.tasks input{margin-top:4px;accent-color:var(--acc)}
+ul.tasks input:checked+span{text-decoration:line-through;color:var(--mut)}
+@media print{body{background:#fff;color:#000}section,details.phase,.stat{break-inside:avoid;border-color:#ccc}}
+</style>
+</head>
+<body data-k="tg-ink-v5-motion-2026-12-09">
+<main>
+<header>
+  <div class="meta">Plan · 2026-12-09 · draft</div>
+  <h1>Tưởng Giới ink teaser v5: from slideshow to animation</h1>
+  <p class="req">Review the animation fidelity of the Bình Ngô Đại Chiến reference, then plan a visual overhaul of the thủy mặc teaser (v4), with OpenCode muse-ember horde lanes and agy for image generation where needed.</p>
+  <div class="stats">
+    <div class="stat"><b>4</b><span>Phases</span></div>
+    <div class="stat"><b>17</b><span>Tasks</span></div>
+    <div class="stat"><b>11</b><span>Files</span></div>
+    <div class="stat"><b>E2E</b><span>Top Test Level</span></div>
+  </div>
+</header>
+
+<section id="objective">
+  <h2>Objective &amp; Context</h2>
+  <p>v4 (<code>productions/tuong-gioi-storyboard/runs/ink/tuong-gioi-ink-v4.mp4</code>, unlisted at https://youtu.be/GAbqeWOX4Ow) reads as a slideshow: every shot is one frozen panel with a camera move and mist on top. v5 has to move the way the reference does: subjects, cloth, smoke and ink move, and the camera often holds still.</p>
+  <h3>Reference review (measured 2026-12-09)</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Measure</th><th>Bình Ngô ref (05:40–07:15)</th><th>v4 teaser (60 s)</th></tr></thead>
+    <tbody>
+      <tr><td>Non-camera moving pixels, median per 1/8 s step</td><td><b>24.9 %</b> (p75 45.4 %)</td><td><b>3.5 %</b> (p75 8.7 %), mostly mist overlays</td></tr>
+      <tr><td>Camera motion, mean px per step at 480 px wide</td><td>1.12, and ≈0 during character action</td><td>1.89, the only motion in most shots</td></tr>
+      <tr><td>Held stills</td><td>Yes: deliberate 4–8 s holds (e.g. +15–19 s, +56–64 s) placed between bursts</td><td>No holds; constant drift</td></tr>
+      <tr><td>Distinct frames (mpdecimate)</td><td>83 % (holds plus action on twos)</td><td>96 % (the camera never stops)</td></tr>
+    </tbody>
+  </table></div>
+  <p>What the reference does, from frame strips at 12 fps:</p>
+  <ul>
+    <li><b>Full-figure action</b> (cavalry charge): horses and riders really gallop, with motion blur, depth-of-field foreground and a near-static camera.</li>
+    <li><b>Hero cards</b> (teal-scarf general): the body stays still, but the scarf, hair and drifting ash move continuously. That's secondary motion on an intact figure.</li>
+    <li><b>Maps</b>: teal arrows loop and pulse, ink washes drift; little camera.</li>
+    <li><b>Ink-bleed morphs</b>: one composition bleeds into the next <i>inside</i> a shot instead of a hard cut.</li>
+  </ul>
+  <ul>
+    <li><b>Current:</b> 14 shots, each built by <code>productions/tuong-gioi-storyboard/runs/ink/tools/build_shot.py</code> from one panel <code>productions/tuong-gioi-storyboard/panels/ink/&lt;beat&gt;.png</code> as "intact panel + camera + overlay FX". The judge rubric (art · camera · FX · style · story) has no line for subject motion, so all 14 passed.</li>
+    <li><b>Desired:</b> <code>productions/tuong-gioi-storyboard/runs/ink/tuong-gioi-ink-v5.mp4</code>, 60.0 s. Every shot passes a measured motion gate, and the film's non-camera motion median is ≥ 15 %.</li>
+    <li><b>Surfaces:</b> <code>productions/tuong-gioi-storyboard/runs/</code> (tools, shots, SHOT-TEMPLATE.md), <code>productions/tuong-gioi-storyboard/panels/ink/</code>, <code>productions/tuong-gioi-storyboard/night/items-all.tsv</code>, <code>productions/tuong-gioi-storyboard/beats.json</code>.</li>
+    <li><b>Out of scope:</b> story or beat changes; flat-comic and papercraft versions; score rewrite (reuse <code>runs/score/score-ink.wav</code>); paid APIs; public upload.</li>
+  </ul>
+</section>
+
+<section id="env">
+  <h2>Environment &amp; Conventions</h2>
+  <ul>
+    <li><b>Stack:</b> Python 3 + OpenCV (<code>cv2</code>, numpy) for shot building; HyperFrames 0.10.23 (<code>productions/tuong-gioi-storyboard/runs/ink/package.json</code>) for the spine/assembly; ffmpeg 8; yt-dlp; Windows 11 + Git Bash, no NVIDIA GPU, ≈8 GB free RAM (one render at a time).</li>
+    <li><b>Setup / Build:</b> <code>cd productions/tuong-gioi-storyboard/runs/ink &amp;&amp; npm run check</code> then <code>npm run render</code>; single shot: <code>python -X utf8 runs/ink/tools/build_shot.py --config runs/ink/shots/b06.config.json --out runs/ink/shots/b06.mp4 --keyframes runs/ink/shots --keyframe-prefix b06</code> (run from <code>productions/tuong-gioi-storyboard/</code>).</li>
+    <li><b>Test:</b> <code>python -X utf8 runs/tools/test_motion_gate.py</code> (from <code>productions/tuong-gioi-storyboard/</code>), plain-assert script, no pytest dependency · checked: ASM-004.</li>
+    <li><b>Conventions:</b> UTF-8; code files ≤ 1000 lines; free/local only; <code>*.mp4</code> and <code>source/</code> are git-ignored (renders stay local); scratch in <code>runs/_tmp/</code>. Done = ffprobe duration plus keyframes someone has looked at.</li>
+    <li><b>Labour:</b> build lanes on OpenCode <code>opencode/muse-ember-1.1-free</code> (verified listed 2026-12-09; <code>opencode/tinsel-alpha-free</code> is deprecated). Image generation and visual judging on agy (Antigravity CLI, <code>agy -p "&lt;prompt&gt;" --dangerously-skip-permissions --print-timeout 300s</code>, as in <code>productions/tuong-gioi-storyboard/gen_panels.py</code>).</li>
+  </ul>
+</section>
+
+<section id="inputs">
+  <h2>Research, Assumptions &amp; Decisions</h2>
+  <ul>
+    <li><b>Research:</b> <code>teardown/binh-ngo/shots.md</code>: ref is 582 s, 2520×1080 (7:3), 23.976 fps; 104 detected shots, median 2.56 s; several "shots" are intra-shot ink-bleed morphs; mix −11.7 LUFS. The motion figures above come from the measurement in PHASE-01.</li>
+    <li><b>DEC-001:</b> Keep the INTACT PANEL RULE (<code>runs/SHOT-TEMPLATE.md</code>): no polygon cutouts. Motion now comes from (a) extra <b>pose drawings</b> of the same panel, (b) <b>local mesh warps</b> (cv2.remap displacement inside a feathered mask, so pixels bend but are never cut), (c) overlays, (d) ink-bleed transitions, (e) for wide shots only: <b>depth plates</b> = an agy-generated clean background plate (subjects removed, hidden area painted in) moved at a slower parallax than the full panel layered over it via a soft subject matte taken from the panel/plate difference.</li>
+    <li><b>Research (agy probe 2026-12-09, <code>_mb/nb3probe/</code>):</b> agy image edit changed only the requested object (b07 chain: 8 % of pixels changed, all on the chain); a clean background plate with subjects removed came back with no halos; an isolated character came back <i>redrawn</i> on a new 1024² canvas (not pixel-aligned, face drifts). agy does not expose the image model name. Outputs were 1344×756.</li>
+    <li><b>DEC-002:</b> Each beat gets a motion tier: <b>A</b> = secondary motion (warps + 0–2 extra poses), <b>A+</b> = A plus one 2–3-pose acting beat, <b>B</b> = action (3–5 poses on twos/threes + smear frames), <b>C</b> = title/reveal. Table in PHASE-02.</li>
+    <li><b>DEC-003:</b> The camera holds still (or nearly still) during subject action. Camera moves go in the gaps, as in the reference.</li>
+    <li><b>CON-001:</b> Claude orchestration ≤ 3 % of weekly quota: read lane reports and contact sheets only, never whole lane logs.</li>
+    <li><b>CON-002:</b> ≤ 4 parallel OpenCode lanes (RAM); ≤ 6 iterations per shot.</li>
+    <li><b>ASM-001 (updated 2026-12-09):</b> agy image quota is about 8–10 images per 5-hour window (exhausted after ~10 on 2026-12-09; reset ≈ 07:30 ICT). <span class="bind">BINDING DEFAULT:</span> the user runs <code>python -X utf8 runs/tools/gen_poses.py</code> (from <code>productions/tuong-gioi-storyboard/</code>) once per window at <b>07:30, 12:30, 17:30, 22:30 ICT</b>. It works through <code>runs/tools/pose-queue.tsv</code> (22 images in priority order, window column = planned batch), skips files that exist, and stops at the first 429 (exit 2). Tier-A beats b02, b04, b08, b09c use warps/overlays only (no poses).</li>
+    <li><b>ASM-002:</b> Image-to-video model (Veo or similar) — <span class="bind">BINDING DEFAULT:</span> not used. Ask agy once in PHASE-02 (TASK-02-02) whether it can return a 4 s clip from a panel with no spend beyond its existing quota; use it only if it returns a file and the user approves.</li>
+    <li><b>ASM-003:</b> Frame format — <span class="bind">BINDING DEFAULT:</span> keep 1920×1080, 30 fps (panels are 16:9; a 7:3 recrop would cut the art).</li>
+    <li><b>ASM-004:</b> pytest may not be installed — <span class="bind">BINDING DEFAULT:</span> tests are plain <code>assert</code> scripts that exit 0/1.</li>
+    <li><b>ASM-005:</b> Upload — <span class="bind">BINDING DEFAULT:</span> render locally only. Upload unlisted only after the user approves the v5 contact sheet.</li>
+  </ul>
+</section>
+<section id="spec">
+  <h2>Specification — motion gate</h2>
+  <ol>
+    <li>Sample the video at 8 fps and resize to 480 px wide, grayscale. Skip any pair whose mean abs diff is &gt; 40 (hard cut).</li>
+    <li>For each frame pair: Farneback flow <code>(0.5,3,15,3,5,1.2,0)</code>. Sample flow on a 16-px grid, then fit a similarity transform with <code>cv2.estimateAffinePartial2D(RANSAC, thr=1.0)</code> = camera.</li>
+    <li><code>cam</code> = mean displacement predicted by the fit; <code>moving</code> = fraction of grid points whose residual |flow − fit| &gt; 1.0 px.</li>
+    <li>Shot score = median <code>moving</code> over the shot, ignoring any run of ≤ 1.5 s where moving &lt; 1 % (intentional hold).</li>
+    <li>Pass thresholds: tier A ≥ 10 %, A+ ≥ 14 %, B ≥ 20 %, C ≥ 6 %. Film: median ≥ 15 %.</li>
+    <li>Mist overlays inflate <code>moving</code>. So the gate also runs on an <i>overlay-off</i> render (<code>--no-overlays</code>), which must reach ≥ 60 % of the threshold. That proves the panel itself moves.</li>
+  </ol>
+</section>
+
+<section id="summary">
+  <h2>Phase Summary</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Phase</th><th>Goal</th><th>Depends On</th><th>Outputs</th></tr></thead>
+    <tbody>
+      <tr><td>PHASE-01</td><td>Motion gate that fails v4 and passes the reference</td><td>None</td><td><code>runs/tools/motion_gate.py</code>, golden test</td></tr>
+      <tr><td>PHASE-02</td><td>Animation builder + two pilot shots (b03 tier A+, b07 tier B)</td><td>PHASE-01</td><td><code>build_anim.py</code>, pose frames, template v2</td></tr>
+      <tr><td>PHASE-03</td><td>Horde the other 12 shots</td><td>PHASE-02</td><td>14 gated shots</td></tr>
+      <tr><td>PHASE-04</td><td>Assemble v5 with ink-bleed transitions, final gate</td><td>PHASE-03</td><td><code>tuong-gioi-ink-v5.mp4</code>, contact sheet</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<details open class="phase" id="phase-01">
+  <summary><span>PHASE-01 — Motion gate</span><span class="badge">golden</span></summary>
+  <p>Build the measurement first, so "it moves" becomes a number that a judge can't wave through.</p>
+  <h3>Tasks</h3>
+  <ul class="tasks">
+    <li><label><input type="checkbox" data-t="TASK-01-01"><span><b>TASK-01-01:</b> Fetch the reference window: <code>yt-dlp -f "bv*[height&lt;=480][vcodec^=avc1]" -o source/binh-ngo/ref_full.mp4 https://www.youtube.com/watch?v=sMeWmUlzz74 &amp;&amp; ffmpeg -y -ss 340 -t 95 -i source/binh-ngo/ref_full.mp4 -c copy source/binh-ngo/ref_showcase.mp4</code> (repo root).</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-01-02"><span><b>TASK-01-02:</b> Write <code>runs/tools/test_motion_gate.py</code> with the golden cases below; run it and confirm it fails (module missing).</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-01-03"><span><b>TASK-01-03:</b> Implement <code>runs/tools/motion_gate.py</code> per the Specification; run the test until it passes.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-01-04"><span><b>TASK-01-04:</b> Run the gate on all 14 v4 shots; write the table to <code>runs/ink/MOTION-v4.md</code> (expect most to FAIL).</span></label></li>
+  </ul>
+  <h3>File Changes</h3>
+  <ul>
+    <li><code>productions/tuong-gioi-storyboard/runs/tools/motion_gate.py</code> (create): CLI + functions below; ≤ 200 lines.</li>
+    <li><code>productions/tuong-gioi-storyboard/runs/tools/test_motion_gate.py</code> (create): golden asserts.</li>
+    <li><code>productions/tuong-gioi-storyboard/runs/ink/MOTION-v4.md</code> (create): baseline table.</li>
+  </ul>
+  <h3>Function Signatures</h3>
+  <ul>
+    <li><code>measure(video: str, start: float = 0, dur: float | None = None) -&gt; list[tuple[float, float, float]]</code> — (t, cam_px, moving_frac) per 1/8 s step.</li>
+    <li><code>shot_score(rows: list[tuple[float,float,float]]) -&gt; float</code> — median moving fraction with short holds removed.</li>
+    <li><code>gate(video: str, tier: str) -&gt; dict</code> — <code>{"score": float, "threshold": float, "pass": bool, "cam_mean": float}</code>.</li>
+    <li>CLI: <code>python -X utf8 runs/tools/motion_gate.py &lt;video&gt; --tier A|A+|B|C [--json]</code> → exit 0 on pass, 1 on fail.</li>
+  </ul>
+  <h3>Test Specs</h3>
+  <ul>
+    <li><b>Level:</b> golden — real renders in, numbers checked against values measured on 2026-12-09.</li>
+    <li><code>gate("runs/ink/assets/shots/b03.mp4","A+")</code> → <code>pass == False</code>, score &lt; 0.08.</li>
+    <li><code>gate("runs/ink/assets/shots/b07.mp4","B")</code> → <code>pass == False</code>.</li>
+    <li><code>shot_score(measure("runs/ink/tuong-gioi-ink-v4.mp4"))</code> → 0.035 ± 0.01.</li>
+    <li><code>shot_score(measure("../../source/binh-ngo/ref_showcase.mp4"))</code> → 0.249 ± 0.03 (skip with a printed SKIP if the file is absent).</li>
+    <li>Edge: a 2 s static still encoded with ffmpeg <code>-loop 1</code> → score 0.0, cam_mean &lt; 0.05.</li>
+  </ul>
+  <h3>Exit Criteria</h3>
+  <ul class="tasks">
+    <li><label><input type="checkbox" data-t="EXIT-01-01"><span><code>python -X utf8 runs/tools/test_motion_gate.py</code> exits 0.</span></label></li>
+    <li><label><input type="checkbox" data-t="EXIT-01-02"><span><code>runs/ink/MOTION-v4.md</code> lists 14 shots with score, tier and pass/fail.</span></label></li>
+  </ul>
+</details>
+
+<details class="phase" id="phase-02">
+  <summary><span>PHASE-02 — Animation builder + pilots</span><span class="badge">golden</span></summary>
+  <p>Add pose-sequence, mesh-warp and ink-bleed abilities on top of the intact panel. Prove them on one acting beat (b03) and one action beat (b07) before any horde runs.</p>
+  <h3>Beat tiers (DEC-002)</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Beat</th><th>Name</th><th>Tier</th><th>Motion plan</th></tr></thead>
+    <tbody>
+<tr><td>b01</td><td>Cold open: Sử Tướng</td><td>B</td><td>sorcerer hand thrust: 3 poses on threes; smoke warp around hands; shake on the scream frame</td></tr>
+<tr><td>b02</td><td>Grandma’s tale</td><td>A</td><td>shadow-play silhouettes on the net: 4-pose cycle on overlay; net cloth sway warp; lamp flicker</td></tr>
+<tr><td>b03</td><td>Literature class</td><td>A+</td><td>Linh rises from desk: 3 poses; bag/hair sway warp; paper flutter particles; classmate head turn (2 poses)</td></tr>
+<tr><td>b04</td><td>Death-anniversary feast</td><td>A</td><td>incense smoke curl warp; teal bead glow pulse; frame-photo light flicker</td></tr>
+<tr><td>b05</td><td>The fall</td><td>B</td><td>fall: 4 poses (tumble) on twos + ink-bleed into water ripple</td></tr>
+<tr><td>b06</td><td>Turtle elders</td><td>A+</td><td>eye ignite glow; beard/mist sway warp; head lift (2 poses)</td></tr>
+<tr><td>b07</td><td>Gold-money mine</td><td>B</td><td>chain whip: 5 poses on twos + smear frames; cart wheel spoke rotation warp; dust burst</td></tr>
+<tr><td>b08</td><td>Chú Cuội</td><td>A</td><td>banyan leaf/root sway warp; breathing scale on Cuội region; lantern flicker</td></tr>
+<tr><td>b09a</td><td>Thạch Sanh vs Chằn Tinh</td><td>B</td><td>axe swing: 4 poses on twos; creature recoil (2 poses); impact ink splash</td></tr>
+<tr><td>b09b</td><td>Sơn Tinh vs Thủy Tinh</td><td>B</td><td>water wave displacement warp (loop); mountain rise (3 poses); spray particles</td></tr>
+<tr><td>b09c</td><td>Legends assemble</td><td>A</td><td>wind on cloth/hair per hero (warp, staggered phase 80 ms); staggered head turns (2 poses each)</td></tr>
+<tr><td>b10</td><td>Sealed Kim Quy</td><td>A+</td><td>turtle eye opens (3 poses); roots creep warp; seal pulse</td></tr>
+<tr><td>b11</td><td>Will she return?</td><td>A</td><td>blink (3 poses); tear drop sprite path; reflection shimmer warp</td></tr>
+<tr><td>b12</td><td>Title</td><td>C</td><td>ink-bleed reveal of landscape; title calligraphy stroke draw-on mask</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Tasks</h3>
+  <ul class="tasks">
+    <li><label><input type="checkbox" data-t="TASK-02-01"><span><b>TASK-02-01:</b> Pose drawings for b03 and b07 via agy image edit, one call per pose. Prompt: "Edit this exact image (attach <code>panels/ink/&lt;beat&gt;.png</code>). Keep the composition, camera, background, line weight, ink texture and every character identical; change only &lt;pose delta&gt;. Output at 2K (2048 px wide) if the tool allows; otherwise upscale with <code>ffmpeg -i in.png -vf scale=1920:1080:flags=lanczos out.png</code>. Save PNG to <code>panels/ink/poses/&lt;beat&gt;_p&lt;n&gt;.png</code>." Edit prompts name ONE object to change; never ask for an isolated character. Pose deltas are the motion-plan column. Run <code>runs/tools/pose_check.py</code> on each output.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-02-02"><span><b>TASK-02-02:</b> One probe (ASM-002): ask agy whether it can produce a 4 s image-to-video clip from <code>panels/ink/b07.png</code> at no extra spend. Record the answer in <code>runs/ink/shots/PILOT-v5.md</code>; do not use it without user approval.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-02-03"><span><b>TASK-02-03:</b> Write failing golden test <code>runs/tools/test_build_anim.py</code> (cases below) and confirm it fails.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-02-04"><span><b>TASK-02-04:</b> Implement <code>runs/ink/tools/build_anim.py</code>: reuse <code>build_shot.py</code> camera/overlay code by import (do not copy it); add <code>poses</code>, <code>warps</code>, <code>bleed</code> and <code>--no-overlays</code>.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-02-05"><span><b>TASK-02-05:</b> Render pilots <code>runs/ink/shots/b03.v5.mp4</code> and <code>b07.v5.mp4</code> plus 5 keyframes and a 12-fps strip each. Gate them, then have agy judge with the rubric plus a 6th line, <b>subject motion</b> (1–5, judged on the strip). Pass = gate pass and every rubric line ≥ 4.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-02-07"><span><b>TASK-02-07:</b> Depth-plate trial on b06 and b10: agy generates <code>panels/ink/plates/&lt;beat&gt;_bg.png</code> (subjects removed, hidden area filled, same framing). <code>build_anim.py</code> config <code>"plate": {"img": ..., "parallax": 0.4}</code> moves the plate slower than the panel; the panel is matted over it by <code>|panel − plate| &gt; 18</code>, dilated 6 px, feathered 12 px. Pass = no visible halo on a 200 % crop of the subject edge in 3 keyframes, plus the gate at tier A+. If it fails, drop plates and keep warps only.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-02-06"><span><b>TASK-02-06:</b> Write <code>runs/SHOT-TEMPLATE-v5.md</code> from the pilots: config schema, pose prompt, gate command, failure fixes found.</span></label></li>
+  </ul>
+  <h3>File Changes</h3>
+  <ul>
+    <li><code>productions/tuong-gioi-storyboard/runs/ink/tools/build_anim.py</code> (create, ≤ 600 lines). Leave <code>build_shot.py</code> unchanged except to expose its functions for import.</li>
+    <li><code>productions/tuong-gioi-storyboard/runs/tools/pose_check.py</code> (create): consistency check of pose vs. panel.</li>
+    <li><code>productions/tuong-gioi-storyboard/runs/tools/test_build_anim.py</code> (create).</li>
+    <li><code>productions/tuong-gioi-storyboard/runs/SHOT-TEMPLATE-v5.md</code> (create). Keep v4's template as-is for history.</li>
+    <li><code>productions/tuong-gioi-storyboard/panels/ink/poses/</code> (create, images).</li>
+  </ul>
+  <h3>Function Signatures</h3>
+  <ul>
+    <li>Config additions: <code>"poses": [{"img": "panels/ink/poses/b07_p1.png", "hold_frames": 2, "blend": "cut|smear|dissolve"}]</code>; <code>"warps": [{"mask": [[x,y],...], "feather": 0.02, "kind": "sway|wave|rotate|breathe", "amp_px": 6, "hz": 0.8, "pivot": [x,y], "phase": 0}]</code>; <code>"bleed": {"to": "panels/ink/b04.png", "start": 3.4, "dur": 0.6}</code>. Coordinates are normalized 0–1.</li>
+    <li><code>warp_field(shape: tuple[int,int], warp: dict, t: float) -&gt; tuple[np.ndarray, np.ndarray]</code> — remap maps for cv2.remap, identity outside the mask.</li>
+    <li><code>pose_frame(poses: list[dict], frame: int) -&gt; tuple[np.ndarray, np.ndarray | None, float]</code> — current pose, next pose, blend weight.</li>
+    <li><code>ink_bleed_mask(shape, t: float, seed: int) -&gt; np.ndarray</code> — 0–1 alpha grown from thresholded fractal noise plus blurred edge (ink-spread look).</li>
+    <li><code>pose_check(panel: str, pose: str) -&gt; dict</code> — <code>{"ssim_bg": float, "changed_frac": float, "ok": bool}</code>; ok when background SSIM ≥ 0.80 and 2 % ≤ changed_frac ≤ 35 %.</li>
+  </ul>
+  <h3>Test Specs</h3>
+  <ul>
+    <li><b>Level:</b> golden — real panels through the real builder.</li>
+    <li><code>warp_field((1080,1920), {"mask":[[0,0],[0.1,0],[0.1,0.1],[0,0.1]],"kind":"sway","amp_px":6,"hz":1,"pivot":[0.05,0.1]}, 0.25)</code> → identity (|Δ| &lt; 0.01 px) at pixel (1000,1500); |Δ| between 3 and 6.5 px at (50,96).</li>
+    <li>Build <code>b03.v5</code> with <code>"camera":{"zoom0":1.0,"zoom1":1.0}</code> → gate score ≥ 0.14 with camera mean &lt; 0.3 px (motion is not the camera).</li>
+    <li>Same config with <code>--no-overlays</code> → score ≥ 0.084 (60 % of A+).</li>
+    <li><code>pose_check("panels/ink/b07.png","panels/ink/b07.png")</code> → changed_frac 0.0, ok False (no pose change).</li>
+  </ul>
+  <h3>Exit Criteria</h3>
+  <ul class="tasks">
+    <li><label><input type="checkbox" data-t="EXIT-02-01"><span>Both pilots pass the gate and agy scores ≥ 4 on all 6 rubric lines; strips stored at <code>runs/ink/shots/b03.v5_strip.png</code> and <code>b07.v5_strip.png</code>.</span></label></li>
+    <li><label><input type="checkbox" data-t="EXIT-02-02"><span>A human has looked at both strips next to the reference strip <code>runs/ink/ref_strip.png</code> (cavalry window) and approved the pilots before PHASE-03.</span></label></li>
+  </ul>
+</details>
+
+<details class="phase" id="phase-03">
+  <summary><span>PHASE-03 — Shot horde (12 shots)</span><span class="badge">golden</span></summary>
+  <p>Run the template on the remaining beats in parallel lanes, gated per shot.</p>
+  <h3>Tasks</h3>
+  <ul class="tasks">
+    <li><label><input type="checkbox" data-t="TASK-03-01"><span><b>TASK-03-01:</b> Write <code>night/items-v5.tsv</code>: columns <code>id beat tier time panel motion_plan poses_needed ref</code> for the 12 non-pilot beats, from the tier table.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-03-02"><span><b>TASK-03-02:</b> Pose queue: one agy worker runs TASK-02-01 for all items in tier order B → A+ → A (≤ 45 images, ASM-001). It writes <code>panels/ink/poses/DONE-&lt;beat&gt;.txt</code> per beat; a lane starts a beat only once its DONE file exists, or immediately if poses_needed = 0.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-03-03"><span><b>TASK-03-03:</b> 4 build lanes on <code>opencode/muse-ember-1.1-free</code>, items sharded 3 per lane. Each lane follows <code>runs/SHOT-TEMPLATE-v5.md</code>, writes <code>runs/ink/shots/&lt;beat&gt;.v5.mp4</code>, keyframes, strip and <code>&lt;beat&gt;.v5.md</code> (config, gate JSON, self-score); append-only, skips done ids; ≤ 6 iterations. Stall limit = 3 × the pilot minutes.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-03-04"><span><b>TASK-03-04:</b> Judge: agy scores each strip on the 6-line rubric; any line &lt; 4 or a gate fail → one fix note (top 3 points) back to the lane. After 6 iterations keep the best version and mark it in <code>runs/ink/MOTION-v5.md</code>.</span></label></li>
+  </ul>
+  <h3>File Changes</h3>
+  <ul>
+    <li><code>productions/tuong-gioi-storyboard/night/items-v5.tsv</code> (create).</li>
+    <li><code>productions/tuong-gioi-storyboard/runs/ink/shots/&lt;beat&gt;.v5.config.json</code> / <code>.v5.md</code> (create, per beat). Leave v4 files untouched.</li>
+    <li><code>productions/tuong-gioi-storyboard/runs/ink/MOTION-v5.md</code> (create): gate + rubric table, 14 rows.</li>
+  </ul>
+  <h3>Function Signatures</h3>
+  <ul><li>None — no code interfaces change.</li></ul>
+  <h3>Test Specs</h3>
+  <ul>
+    <li><b>Level:</b> golden — each rendered shot through <code>motion_gate.py</code> at its tier.</li>
+    <li><code>python -X utf8 runs/tools/motion_gate.py runs/ink/shots/b09a.v5.mp4 --tier B</code> → exit 0.</li>
+    <li>Every tier-B shot: camera mean &lt; 1.0 px during its pose run (DEC-003).</li>
+  </ul>
+  <h3>Exit Criteria</h3>
+  <ul class="tasks">
+    <li><label><input type="checkbox" data-t="EXIT-03-01"><span><code>runs/ink/MOTION-v5.md</code> shows 14/14 gate pass, or names each fallback with its best score.</span></label></li>
+    <li><label><input type="checkbox" data-t="EXIT-03-02"><span>agy’s rubric lines are ≥ 4 for at least 12/14 shots.</span></label></li>
+  </ul>
+</details>
+
+<details class="phase" id="phase-04">
+  <summary><span>PHASE-04 — Assemble v5 + final gate</span><span class="badge">E2E</span></summary>
+  <p>Cut v5 with the reference's rhythm: bursts and holds, ink-bleed morphs between beats where the beats share a mood, hard cuts on action hits.</p>
+  <h3>Tasks</h3>
+  <ul class="tasks">
+    <li><label><input type="checkbox" data-t="TASK-04-01"><span><b>TASK-04-01:</b> In the HyperFrames project <code>runs/ink/</code>, swap each shot slot to its <code>.v5.mp4</code>. Add ink-bleed transitions (0.5–0.7 s, <code>ink_bleed_mask</code> rendered to a luma matte) at b02→b03, b04→b05, b08→b09a, b11→b12; keep the existing subtitles and <code>score-ink.wav</code>; render <code>tuong-gioi-ink-v5.mp4</code>.</span></label></li>
+    <li><label><input type="checkbox" data-t="TASK-04-02"><span><b>TASK-04-02:</b> Final checks (below); agy watches frames every 0.5 s for glitches (black frames, pose pops, warp tearing, subtitle legibility). One fix round, then stop and hand the contact sheet to the user (ASM-005).</span></label></li>
+  </ul>
+  <h3>File Changes</h3>
+  <ul>
+    <li><code>productions/tuong-gioi-storyboard/runs/ink/index.html</code> (modify): shot sources and transition layers only; leave subtitle and audio layers alone.</li>
+  </ul>
+  <h3>Function Signatures</h3>
+  <ul><li>None — no code interfaces change.</li></ul>
+  <h3>Test Specs</h3>
+  <ul>
+    <li><b>Level:</b> E2E — the real final render, nothing mocked.</li>
+    <li><code>ffprobe -v error -show_entries format=duration -of csv=p=0 runs/ink/tuong-gioi-ink-v5.mp4</code> → 60.0 ± 0.1.</li>
+    <li><code>python -X utf8 runs/tools/motion_gate.py runs/ink/tuong-gioi-ink-v5.mp4 --tier A --json</code> → score ≥ 0.15 (was 0.035 on v4).</li>
+    <li><code>ffmpeg -i runs/ink/tuong-gioi-ink-v5.mp4 -af ebur128 -f null - 2&gt;&amp;1 | tail -12</code> → integrated −14 ± 1 LUFS.</li>
+  </ul>
+  <h3>Exit Criteria</h3>
+  <ul class="tasks">
+    <li><label><input type="checkbox" data-t="EXIT-04-01"><span>v5 render exists; duration, motion score and loudness checks pass; <code>runs/ink/contact-v5.png</code> plus 4 strips (b03, b07, b09b, b10) have been looked at.</span></label></li>
+    <li><label><input type="checkbox" data-t="EXIT-04-02"><span>User approval recorded before any upload.</span></label></li>
+  </ul>
+</details>
+
+<section id="verify">
+  <h2>Verification &amp; Gotchas</h2>
+  <ul>
+    <li><b>TEST-001:</b> <code>cd productions/tuong-gioi-storyboard &amp;&amp; python -X utf8 runs/tools/test_motion_gate.py &amp;&amp; python -X utf8 runs/tools/test_build_anim.py</code> → both exit 0.</li>
+    <li><b>TEST-002:</b> <code>cd productions/tuong-gioi-storyboard &amp;&amp; python -X utf8 runs/tools/motion_gate.py runs/ink/tuong-gioi-ink-v5.mp4 --tier A</code> → exit 0, score ≥ 0.15.</li>
+    <li><b>Gotcha:</b> image-edit models drift identity and line weight between poses. Run <code>pose_check</code> on every pose and reject any whose background SSIM is &lt; 0.80. A pose pop is worse than no pose: fall back to warp-only.</li>
+    <li><b>Gotcha:</b> mist overlays fool the gate. The <code>--no-overlays</code> check is mandatory, not optional.</li>
+    <li><b>Gotcha:</b> do not use agy-isolated character cutouts as layers: they are redrawn, not lifted, so they misalign and the face drifts. Characters always come from full-panel edits.</li>
+    <li><b>Gotcha:</b> warps on faces read as melting. Keep warp masks on cloth, hair, smoke, water, foliage, chains and wheels; faces change only through pose drawings.</li>
+    <li><b>Gotcha:</b> <code>*.mp4</code> is git-ignored, so golden inputs live only on this machine. Re-render v4 shots from their configs if they are missing.</li>
+    <li><b>Next step:</b> Execute PHASE-01; verify exit criteria before PHASE-02.</li>
+  </ul>
+</section>
+</main>
+<script>
+(()=>{const k='plan:'+document.body.dataset.k,s=JSON.parse(localStorage.getItem(k)||'{}');document.querySelectorAll('input[data-t]').forEach(c=>{const id=c.dataset.t;if(id in s)c.checked=s[id];c.onchange=()=>{s[id]=c.checked;localStorage.setItem(k,JSON.stringify(s));};});})();
+</script>
+</body>
+</html>

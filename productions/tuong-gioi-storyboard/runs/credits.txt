@@ -1,0 +1,32 @@
+Tưởng Giới teaser — audio credits (CC-BY rows, verbatim from LICENSES.tsv)
+Source files: _mb/sb-audio/inst/LICENSES.tsv and _mb/sb-audio/voice/LICENSES.tsv
+
+Title (file): dan-bau_len-ngan_thanh-tung.ogg
+Author: Nguyen Thanh Tung
+Licence: CC BY 3.0 -- This file is licensed under the Creative Commons Attribution 3.0 Unported license.
+URL: https://commons.wikimedia.org/wiki/File:Len_ngan_-_Thanh_Tung.ogg
+
+Title (file): sao-truc_flute-night_kevp888-578505.mp3
+Author: kevp888 or Kevin Luce, and www.freesound.org
+Licence: Creative Commons Attribution 4.0 (CC BY 4.0) -- Attribution 4.0 You are free to share (to copy, distribute and transmit) and to remix (to adapt and modify) as long as you credit the author of the sound.
+URL: https://freesound.org/people/kevp888/sounds/578505/
+
+Title (file): trong-cai_asian-drums_kevp888-578508.mp3
+Author: kevp888 or Kevin Luce, and www.freesound.org
+Licence: Creative Commons Attribution 4.0 (CC BY 4.0) -- Attribution 4.0 You are free to share (to copy, distribute and transmit) and to remix (to adapt and modify) as long as you credit the author of the sound.
+URL: https://freesound.org/people/kevp888/sounds/578508/
+
+Title (file): cong-chieng_gong-pagoda_kevp888-578506.mp3
+Author: kevp888 or Kevin Luce, and www.freesound.org
+Licence: Creative Commons Attribution 4.0 (CC BY 4.0) -- Attribution 4.0 You are free to share (to copy, distribute and transmit) and to remix (to adapt and modify) as long as you credit the author of the sound.
+URL: https://freesound.org/people/kevp888/sounds/578506/
+
+Title (file): substitute-dan-nguyet_yueqin_xserra-320220.mp3
+Author: xserra
+Licence: Creative Commons Attribution 4.0 (CC BY 4.0) -- Attribution 4.0 You are free to share (to copy, distribute and transmit) and to remix (to adapt and modify) as long as you credit the author of the sound.
+URL: https://freesound.org/people/xserra/sounds/320220/
+
+Title (file): voice_byssanlull-hummed_drotzruhn_freesound-405202.mp3
+Author: byssanlull.wav by drotzruhn (CC BY 4.0), Freesound 405202
+Licence: Attribution 4.0 (CC BY 4.0)
+URL: https://freesound.org/people/drotzruhn/sounds/405202/

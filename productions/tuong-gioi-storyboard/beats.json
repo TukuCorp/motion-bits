@@ -1,0 +1,646 @@
+{
+  "style": {
+    "ink": "Vietnamese ink-wash (thuy mac) digital painting in the style of a modern Vietnamese animated war film: monochrome grey and black painterly brushwork, dry-brush texture, ink splatter, heavy drifting mist, strong value contrast, one teal accent (#2fbfa5) and occasional blood-red accent only, cinematic ultrawide 2.33:1 frame, dynamic pose, slight motion blur, film still, no text, no letters, deep rich blacks, rough dry-brush strokes, painterly not clean lineart",
+    "flat": "Vietnamese flat 2D motion-comic animation style: clean vector shapes, soft two-tone cel shading, warm palette of ochre, lacquer red, jade green and cream, expressive faces with real proportions (not chibi), Dong Son bronze-drum geometric patterns on clothing and borders, cinematic 16:9 frame, shallow depth of field, film still, no text, no letters",
+    "paper": "Handcrafted pop-up paper diorama photographed as a miniature tabletop set: layered cut cardstock, washi and rice paper with visible fibers, folds, score lines and glue tabs; characters are paper cut-out puppets with expressive hand-painted faces (clear eyes, eyebrows, mouths showing emotion) and readable poses; clean composition with ONE clear focal subject and an uncluttered background; warm practical lighting, candle and lantern glows, soft shadows between paper layers, macro lens with shallow depth of field, cinematic 16:9, no text, no letters"
+  },
+  "linh": "Linh, a 15-year-old Vietnamese girl with short black shoulder-length hair, white T-shirt, blue jeans, black flat shoes, a cloth shoulder bag holding a turtle shell",
+  "beats": [
+    {
+      "id": "b01",
+      "t": "0–4s",
+      "name": "Cold open: Sử Tướng",
+      "vi": "Sử Tướng bị tra hỏi",
+      "scene": "night, purple moon; a Taoist sorcerer in dark robes grips a young warrior's head as he screams, his body twisting and dissolving into purple smoke; ominous low angle",
+      "act": "hook",
+      "cam": "Low push-in · shake on scream",
+      "fx": "Purple smoke dissolve, ink splatter",
+      "ink": "bn-015",
+      "flat": "hbt-014"
+    },
+    {
+      "id": "b02",
+      "t": "4–9s",
+      "name": "Grandma’s tale",
+      "vi": "Bà kể cổ tích",
+      "scene": "inside a mosquito net at night, an old Vietnamese grandmother (over 80, thin, grey bun) tells a story to a 5-year-old girl with a bob haircut; on the mosquito net their lamp casts a shadow-play of a princess dropping goose feathers and a king with a crossbow",
+      "act": "duong",
+      "cam": "Slow dolly through the net",
+      "fx": "Shadow-play figures move on the net",
+      "ink": "bn-016",
+      "flat": "hbt-004"
+    },
+    {
+      "id": "b03",
+      "t": "9–13s",
+      "name": "Literature class",
+      "vi": "Tiết Văn 10D4",
+      "scene": "a Hanoi high-school classroom, Linh, a 15-year-old Vietnamese girl with short black shoulder-length hair, white T-shirt, blue jeans, black flat shoes, a cloth shoulder bag holding a turtle shell (without bag) stands up defiantly at her desk defending her essay, a smirking boy turns around, the teacher at the blackboard holds the essay",
+      "act": "duong",
+      "cam": "Rack focus: classmates → Linh",
+      "fx": "Chalk dust, paper flutter",
+      "ink": "bn-005",
+      "flat": "hbt-010"
+    },
+    {
+      "id": "b04",
+      "t": "13–17s",
+      "name": "Death-anniversary feast",
+      "vi": "Ngày giỗ bà",
+      "scene": "a family ancestor altar with incense smoke, grandmother's framed portrait, fruit and offerings; Linh, a 15-year-old Vietnamese girl with short black shoulder-length hair, white T-shirt, blue jeans, black flat shoes, a cloth shoulder bag holding a turtle shell (without bag) kneels alone at night clutching her grandmother's jade bead necklace, a broken offering plate on the floor",
+      "act": "duong",
+      "cam": "Static wide → tilt to beads",
+      "fx": "Incense smoke, teal glow on beads",
+      "ink": "bn-005",
+      "flat": "hbt-009"
+    },
+    {
+      "id": "b05",
+      "t": "17–21s",
+      "name": "The fall",
+      "vi": "Rơi vào Tưởng Giới",
+      "scene": "Linh, a 15-year-old Vietnamese girl with short black shoulder-length hair, white T-shirt, blue jeans, black flat shoes, a cloth shoulder bag holding a turtle shell falls head-first through a swirling vortex gate in the sky, swept by a torrent of gold coins, votive paper money and joss paper like a giant slide, vertigo top-down angle",
+      "act": "fall",
+      "cam": "Top-down spiral, 2× speed",
+      "fx": "Coin/joss-paper particle stream",
+      "ink": "bn-011",
+      "flat": "hbt-018"
+    },
+    {
+      "id": "b06",
+      "t": "21–25s",
+      "name": "Turtle elders",
+      "vi": "Tộc Rùa, Thanh Giang",
+      "scene": "tiny Linh, a 15-year-old Vietnamese girl with short black shoulder-length hair, white T-shirt, blue jeans, black flat shoes, a cloth shoulder bag holding a turtle shell stands on a misty riverbank while three colossal ancient turtle elders tower over her like hills, mossy carved shells, glowing eyes; the eldest lowers its head to hand her a small turtle shell; low angle, epic scale contrast",
+      "act": "world",
+      "cam": "Crane up from Linh to elders",
+      "fx": "Mist layers drift, eyes ignite",
+      "ink": "bn-013",
+      "flat": "hbt-004"
+    },
+    {
+      "id": "b07",
+      "t": "25–29s",
+      "name": "Gold-money mine",
+      "vi": "Mỏ Kim Tiền",
+      "scene": "moonlit mine road, a royal money cart with a covered cage is ambushed by masked bandits; an iron chain whips out of the cage; Linh, a 15-year-old Vietnamese girl with short black shoulder-length hair, white T-shirt, blue jeans, black flat shoes, a cloth shoulder bag holding a turtle shell ducks beside the wheel; bronze drum and watchtowers behind",
+      "act": "world",
+      "cam": "Whip pan → chain snap",
+      "fx": "Chain whip motion-smear, dust",
+      "ink": "bn-007",
+      "flat": "hbt-013"
+    },
+    {
+      "id": "b08",
+      "t": "29–33s",
+      "name": "Chú Cuội",
+      "vi": "Chú Cuội, gốc đa",
+      "scene": "under a huge banyan tree at night, Chú Cuội (rustic folk-tale man, axe on shoulder, conical hat on back) walks beside Linh, a 15-year-old Vietnamese girl with short black shoulder-length hair, white T-shirt, blue jeans, black flat shoes, a cloth shoulder bag holding a turtle shell holding a paper lantern; an enormous full moon behind with a faint graceful lady (Chị Hằng) silhouetted in it",
+      "act": "world",
+      "cam": "Side truck, parallax roots",
+      "fx": "Lantern flicker, moon lady fades in",
+      "ink": "bn-006",
+      "flat": "hbt-019"
+    },
+    {
+      "id": "b09a",
+      "t": "33–37s",
+      "name": "Thạch Sanh vs Chằn Tinh",
+      "vi": "Thạch Sanh – Chằn Tinh",
+      "scene": "the woodcutter hero Thạch Sanh, bare-chested with a loincloth and an axe, leaps at a giant many-armed python demon (Chằn Tinh) in a cave; the cunning merchant Lý Thông watches from the shadows behind a pillar",
+      "act": "hl",
+      "cam": "Smash cut · leap freeze",
+      "fx": "Ink slash wipe / red speedlines",
+      "ink": "bn-015",
+      "flat": "hbt-014"
+    },
+    {
+      "id": "b09b",
+      "t": "37–41s",
+      "name": "Sơn Tinh vs Thủy Tinh",
+      "vi": "Sơn Tinh – Thủy Tinh",
+      "scene": "split diagonal composition: the Mountain God Sơn Tinh raising mountain ranges with his arms on the left, the Water God Thủy Tinh riding a towering tidal wave with sea dragons on the right, clashing at the centre",
+      "act": "hl",
+      "cam": "Split-screen push from both sides",
+      "fx": "Mountains rise vs wave crest",
+      "ink": "bn-002",
+      "flat": "hbt-002"
+    },
+    {
+      "id": "b09c",
+      "t": "41–45s",
+      "name": "Legends assemble",
+      "vi": "Hội tụ huyền thoại",
+      "scene": "hero lineup: Linh, a 15-year-old Vietnamese girl with short black shoulder-length hair, white T-shirt, blue jeans, black flat shoes, a cloth shoulder bag holding a turtle shell stands small at the centre facing the viewer, behind her in a towering semicircle the Vietnamese legends — a giant golden-turtle god, Chú Cuội with axe, Chị Hằng the moon lady, Thạch Sanh with axe, Sơn Tinh, Thủy Tinh — and a phoenix (Phượng Hoàng) spreading wings above them all; epic poster composition",
+      "act": "hl",
+      "cam": "Pull-back reveal, phoenix sweep",
+      "fx": "Legends pop in one by one, 6-frame stagger",
+      "ink": "bn-016",
+      "flat": "hbt-002"
+    },
+    {
+      "id": "b10",
+      "t": "45–51s",
+      "name": "Sealed Kim Quy",
+      "vi": "Cây Đa Lớn – phong ấn",
+      "scene": "inside the roots of a colossal ancient banyan, a gigantic golden turtle god sleeps sealed in hanging aerial roots and glowing talismans; Linh, a 15-year-old Vietnamese girl with short black shoulder-length hair, white T-shirt, blue jeans, black flat shoes, a cloth shoulder bag holding a turtle shell raises her turtle shell which opens a circle of light in the roots",
+      "act": "end",
+      "cam": "Slow push into light circle",
+      "fx": "Talismans burn off, roots unwind",
+      "ink": "bn-006",
+      "flat": "hbt-004"
+    },
+    {
+      "id": "b11",
+      "t": "51–55s",
+      "name": "Will she return?",
+      "vi": "Đứa con trở về?",
+      "scene": "extreme close-up of Linh's eye with a single tear, reflected in it the silhouette of her grandmother waving and the family altar",
+      "act": "end",
+      "cam": "ECU hold · rack to reflection",
+      "fx": "Tear falls, reflection ripples",
+      "ink": "bn-005",
+      "flat": "hbt-009"
+    },
+    {
+      "id": "b12",
+      "t": "55–60s",
+      "name": "Title",
+      "vi": "Tựa phim",
+      "scene": "empty misty landscape with a banyan tree and a small turtle shell resting on a stone, wide negative space at top for a title card, quiet ending frame",
+      "act": "end",
+      "cam": "Locked off",
+      "fx": "Brush-stroke title write-on",
+      "ink": "bn-017",
+      "flat": "hbt-019"
+    }
+  ],
+  "panelPath": "panels/{style}/{id}.png",
+  "genVia": "agy -p \"Generate one image with your image generation tool and save it as PNG to <path>. Prompt: <style>. Scene: <scene>.\"",
+  "music": {
+    "curve": [
+      [
+        0,
+        0
+      ],
+      [
+        0.1,
+        7
+      ],
+      [
+        3.6,
+        8
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4.3,
+        2
+      ],
+      [
+        9,
+        2.5
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        15,
+        3.4
+      ],
+      [
+        16.4,
+        1
+      ],
+      [
+        17,
+        0.3
+      ],
+      [
+        17.4,
+        1
+      ],
+      [
+        20.8,
+        6.5
+      ],
+      [
+        21,
+        5
+      ],
+      [
+        25,
+        6
+      ],
+      [
+        29,
+        6.5
+      ],
+      [
+        29.4,
+        4
+      ],
+      [
+        33,
+        4.5
+      ],
+      [
+        33.3,
+        8
+      ],
+      [
+        37,
+        8.5
+      ],
+      [
+        41,
+        9
+      ],
+      [
+        44.8,
+        10
+      ],
+      [
+        45,
+        0.5
+      ],
+      [
+        45.4,
+        5
+      ],
+      [
+        48,
+        6
+      ],
+      [
+        51,
+        4
+      ],
+      [
+        52,
+        2
+      ],
+      [
+        55,
+        2
+      ],
+      [
+        55.5,
+        6
+      ],
+      [
+        57,
+        3
+      ],
+      [
+        60,
+        0
+      ]
+    ],
+    "silences": [
+      [
+        4,
+        4.3,
+        "cut to black"
+      ],
+      [
+        16.5,
+        17.2,
+        "act break"
+      ],
+      [
+        44.9,
+        45.3,
+        "breath before seal"
+      ]
+    ],
+    "hits": [
+      [
+        0.1,
+        "Trống cái + kèn bầu cry"
+      ],
+      [
+        3.6,
+        "Chant “Hự!”"
+      ],
+      [
+        13,
+        "Chuông chùa"
+      ],
+      [
+        15.2,
+        "Plate shatter"
+      ],
+      [
+        21,
+        "Drop: coins land"
+      ],
+      [
+        24,
+        "Chiêng swell"
+      ],
+      [
+        27.4,
+        "Chain crack"
+      ],
+      [
+        34,
+        "Chant “Hò!”"
+      ],
+      [
+        39,
+        "Gong ×2"
+      ],
+      [
+        44.8,
+        "Choir peak"
+      ],
+      [
+        48,
+        "Chiêng strike"
+      ],
+      [
+        55.5,
+        "Trống đồng boom"
+      ]
+    ],
+    "motifs": [
+      {
+        "k": "A",
+        "name": "À ơi · lullaby",
+        "color": "#d6a243",
+        "who": "Bà → Linh",
+        "notes": "D · F · G · A · G · F · D",
+        "mode": "Điệu Nam (gentle, sad) → Điệu Bắc (bright) at the peak",
+        "where": "b02 hum · b08 đàn nguyệt · b09c full anthem · b11 last phrase"
+      },
+      {
+        "k": "B",
+        "name": "Thiên mệnh · destiny",
+        "color": "#2fbfa5",
+        "who": "Kim Quy · the turtle shell",
+        "notes": "A · C · D … D · C · A (rising 4th)",
+        "mode": "Ngũ cung, slow, open fifths",
+        "where": "b06 sáo · b10 đàn bầu · b12 tail"
+      },
+      {
+        "k": "C",
+        "name": "Tín lực · the money world",
+        "color": "#e05a47",
+        "who": "Mỏ Kim Tiền, joss paper",
+        "notes": "Ostinato on one note + sênh tiền",
+        "mode": "Hơi Oán colour, rhythmic",
+        "where": "b05 riser · b07 ambush"
+      }
+    ],
+    "inst": [
+      [
+        "Đàn bầu",
+        "monochord, pitch bends: Bà's voice"
+      ],
+      [
+        "Sáo trúc",
+        "bamboo flute: mist, wind, destiny"
+      ],
+      [
+        "Đàn tranh",
+        "16-string zither: water, glissandi"
+      ],
+      [
+        "Đàn nguyệt",
+        "moon lute: Cuội & Hằng"
+      ],
+      [
+        "Đàn nhị",
+        "2-string fiddle: grief, tension"
+      ],
+      [
+        "Trống đồng",
+        "bronze drum: ancestors, epic pulse"
+      ],
+      [
+        "Trống cái / chầu",
+        "big drums: action"
+      ],
+      [
+        "Cồng chiêng",
+        "Central Highlands gongs: the gods"
+      ],
+      [
+        "Kèn bầu",
+        "oboe: war cry, bandits"
+      ],
+      [
+        "Sênh tiền",
+        "coin clappers: the money world"
+      ],
+      [
+        "T’rưng",
+        "bamboo xylophone: magic sparkle"
+      ],
+      [
+        "Mõ · phách · chuông",
+        "woodblock, clapper, temple bell"
+      ],
+      [
+        "Voice",
+        "Bà's hát ru hum + wordless chèo-style chant"
+      ]
+    ],
+    "beats": {
+      "b01": {
+        "bpm": "free",
+        "mood": "Dread",
+        "motif": "—",
+        "cue": "Low drone, kèn bầu cry, chant hit, hard cut to silence",
+        "ink": "Drone + kèn bầu + one trống hit",
+        "flat": "Same, adds a low string swell",
+        "w": {
+          "4": 2,
+          "6": 3,
+          "8": 3,
+          "12": 2
+        }
+      },
+      "b02": {
+        "bpm": "60 rubato",
+        "mood": "Tender",
+        "motif": "A",
+        "cue": "Bà hums “À ơi…”; đàn bầu answers each phrase",
+        "ink": "Đàn bầu + breathy sáo",
+        "flat": "Đàn bầu + soft đàn tranh arpeggio",
+        "w": {
+          "0": 3,
+          "1": 1,
+          "2": 1,
+          "12": 3
+        }
+      },
+      "b03": {
+        "bpm": "84",
+        "mood": "Defiant",
+        "motif": "A frag.",
+        "cue": "Phách ticks like a clock; tranh plucks quicken as Linh stands",
+        "ink": "Phách + muted tranh",
+        "flat": "Tranh + nguyệt rhythm, light pad",
+        "w": {
+          "2": 2,
+          "3": 1,
+          "11": 2
+        }
+      },
+      "b04": {
+        "bpm": "56",
+        "mood": "Grief",
+        "motif": "A minor",
+        "cue": "Temple bell, đàn nhị line; plate shatters; music drains to silence",
+        "ink": "Bell + nhị solo",
+        "flat": "Bell + nhị over warm pad",
+        "w": {
+          "0": 1,
+          "4": 3,
+          "11": 3
+        }
+      },
+      "b05": {
+        "bpm": "rising",
+        "mood": "Vertigo",
+        "motif": "C",
+        "cue": "Reverse whoosh, sênh tiền rattles accelerate, riser → drop",
+        "ink": "Wind noise + sênh tiền + sub riser",
+        "flat": "Sênh tiền + t’rưng runs + riser",
+        "w": {
+          "5": 1,
+          "9": 3,
+          "10": 2
+        }
+      },
+      "b06": {
+        "bpm": "72",
+        "mood": "Awe",
+        "motif": "B",
+        "cue": "Trống đồng pulse; sáo plays destiny; chiêng swells as shell is handed over",
+        "ink": "Low drum + sáo + chiêng",
+        "flat": "Drum + sáo + tranh + pad",
+        "w": {
+          "1": 3,
+          "2": 1,
+          "5": 3,
+          "7": 2
+        }
+      },
+      "b07": {
+        "bpm": "100",
+        "mood": "Danger",
+        "motif": "C",
+        "cue": "Syncopated trống chầu, kèn bầu, mõ; chain crack on cut",
+        "ink": "Dry drums + kèn bầu only",
+        "flat": "Full drum kit-style ensemble + kèn",
+        "w": {
+          "6": 3,
+          "8": 3,
+          "9": 1,
+          "11": 2
+        }
+      },
+      "b08": {
+        "bpm": "66",
+        "mood": "Wonder",
+        "motif": "A bright",
+        "cue": "Đàn nguyệt plays lullaby in Bắc mode; t’rưng sparkles when Hằng appears",
+        "ink": "Nguyệt + high sáo",
+        "flat": "Nguyệt + t’rưng + tranh",
+        "w": {
+          "0": 1,
+          "1": 1,
+          "3": 3,
+          "10": 2
+        }
+      },
+      "b09a": {
+        "bpm": "120",
+        "mood": "Fury",
+        "motif": "B frag.",
+        "cue": "Drums drive; kèn bầu; chant “Hò!” on the leap",
+        "ink": "Taiko-weight drums + chant",
+        "flat": "Drums + kèn + brass-like pad",
+        "w": {
+          "5": 2,
+          "6": 3,
+          "8": 2,
+          "12": 2
+        }
+      },
+      "b09b": {
+        "bpm": "120",
+        "mood": "Clash",
+        "motif": "B",
+        "cue": "Chiêng ostinato vs tranh glissando waves; panned L (mountain) / R (water)",
+        "ink": "Gongs L, tranh R, sub drums",
+        "flat": "Gongs + tranh + strings",
+        "w": {
+          "2": 3,
+          "5": 2,
+          "6": 2,
+          "7": 3
+        }
+      },
+      "b09c": {
+        "bpm": "120 → hold",
+        "mood": "Glory",
+        "motif": "A anthem",
+        "cue": "Lullaby becomes the anthem: choir + full ensemble; sáo soars with the phoenix",
+        "ink": "Choir + drums + bầu lead",
+        "flat": "Choir + full ensemble, every instrument",
+        "w": {
+          "0": 3,
+          "1": 3,
+          "2": 2,
+          "5": 3,
+          "7": 3,
+          "12": 3
+        }
+      },
+      "b10": {
+        "bpm": "60",
+        "mood": "Sacred",
+        "motif": "B",
+        "cue": "Đàn bầu destiny over drone; one chiêng strike as light opens",
+        "ink": "Bầu + drone + chiêng",
+        "flat": "Bầu + pad + chiêng + t’rưng",
+        "w": {
+          "0": 3,
+          "7": 2,
+          "10": 1
+        }
+      },
+      "b11": {
+        "bpm": "free",
+        "mood": "Longing",
+        "motif": "A end",
+        "cue": "Bà's hum, last phrase; đàn bầu bends and doesn't resolve",
+        "ink": "Voice + bầu, dry",
+        "flat": "Voice + bầu + faint tranh",
+        "w": {
+          "0": 3,
+          "12": 3
+        }
+      },
+      "b12": {
+        "bpm": "—",
+        "mood": "Resolve",
+        "motif": "B tail",
+        "cue": "Trống đồng boom on title, chiêng ring-out, fade",
+        "ink": "One boom + gong tail",
+        "flat": "Boom + gong + soft chord",
+        "w": {
+          "5": 3,
+          "7": 2
+        }
+      }
+    }
+  }
+}

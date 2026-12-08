@@ -1,0 +1,4 @@
+id	label	url	date	minutes	renders	scores	notes
+ink-b04	VERIFIED	runs/ink/shots/b04.mp4	2026-12-08T23:40:41+07:00	18	2	5/4/4/5/5	intact-panel tilt wide to beads; incense mist layers drift; teal bead glow ramp; r1 mist smudge on hair and hair-dome clip fixed in r2
+ink-b05	VERIFIED	runs/ink/shots/b05.mp4	2026-12-08T23:49:42+07:00	9	3	4/4/4/4/5	intact-panel; builder lacks rotation so helper shot_helper.py spiral mode adds -12deg rotation+push and coin/paper stream; r1 corner streaks and Linh exiting frame fixed in r2
+ink-b07	VERIFIED	runs/ink/shots/b07.mp4	2026-12-08T23:57:15+07:00	7	2	5/4/4/5/5	intact-panel; builder easing cannot whip so helper shot_helper.py whip mode adds fast pan with overshoot, motion smear and snap jitter; dust mist layers drift

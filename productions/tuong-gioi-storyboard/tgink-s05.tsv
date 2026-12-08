@@ -1,0 +1,2 @@
+id	label	url	date	minutes	renders	scores	notes
+ink-b11	VERIFIED	runs/ink/shots/b11.mp4	2026-12-08T23:40:56+07:00	20	2	4/4/4/5/5	Intact-panel method per amendment; crop-cover removed letterbox bars; ECU hold rack to reflection (focus-pull soft-to-sharp), tear fall highlight, iris ripples, mist; helper render_intact.py used (builder lacks moving tear/ripple/focus features); no cutouts or inpaint
