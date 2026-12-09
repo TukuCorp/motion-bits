@@ -6,7 +6,9 @@ Plain asserts, exits 0/1, no pytest dependency (ASM-004). Cases needing
 the motion gate or the rendered pilots print SKIP when those files are
 absent (same pattern as test_motion_gate.py's ref case).
 """
+import subprocess
 import sys
+import time
 from pathlib import Path
 
 import cv2
@@ -16,7 +18,15 @@ ROOT = Path(__file__).resolve().parents[2]  # productions/tuong-gioi-storyboard
 sys.path.insert(0, str(ROOT / "runs" / "ink" / "tools"))
 sys.path.insert(0, str(ROOT / "runs" / "tools"))
 
-from build_anim import ink_bleed_mask, pose_frame, register_pose, warp_field  # noqa: E402
+from build_anim import (  # noqa: E402
+    ink_bleed_mask,
+    pose_frame,
+    register_pose,
+    tween_blend,
+    tween_subject_mask,
+    warp_field,
+)
+from clip_player import ClipPlayer  # noqa: E402
 from pose_check import pose_check  # noqa: E402
 
 TMP = ROOT / "runs" / "_tmp" / "v5"
@@ -98,6 +108,52 @@ def test_pose_frame():
     cur, nxt, w = pose_frame(cut, 5)
     assert int(cur[0, 0, 0]) == 2 and nxt is None and w == 0.0
     print("PASS pose_frame cut/dissolve/smear windows, past-end hold")
+
+
+def test_tween():
+    # Synthetic: a bright block translating right by 60px. The tween at
+    # w=0.5 must put the block (its centroid) near the midpoint, as ONE
+    # blob (no double-exposure ghost), and the subject mask must stay
+    # local (not the whole frame).
+    h, w = 270, 480
+    # Textured patch translating by 60px (flat-uniform blocks are
+    # pathological for Farneback: no interior flow).
+    rng = np.random.default_rng(7)
+    tex = np.clip(rng.normal(90, 28, (h, w, 3)), 0, 255)
+    tex = cv2.GaussianBlur(tex, (5, 5), 0).astype(np.uint8)
+    patch = np.clip(tex[90:180, 100:180].astype(int) + 110, 0, 255).astype(np.uint8)
+    a = tex.copy(); a[90:180, 100:180] = patch
+    b = tex.copy(); b[90:180, 160:240] = patch
+    mask = tween_subject_mask(a, b)
+    assert 0.01 < float(mask.mean()) < 0.6, float(mask.mean())
+    # pose_frame_entry tween window: eased weights, overshoot at the end
+    poses = [
+        {"img": a, "hold_frames": 10, "blend": "cut"},
+        {"img": b, "hold_frames": 20, "blend": "tween", "tween_frames": 8,
+         "overshoot": 0.05},
+    ]
+    ws = [pose_frame(poses, 10 + k)[2] for k in range(8)]
+    assert ws[0] > 0.0 and ws[-1] == 1.0, ws
+    # eased up to the overshoot bump (<= 1 + overshoot), then settles back to 1.0
+    assert max(ws) <= 1.05 + 1e-9, ws
+    assert all(x <= y + 1e-9 for x, y in zip(ws[:-2], ws[1:-1])), ws
+    mid = tween_blend(a, b, 0.5)
+    band = slice(80, 190)
+    bright = mid[band, :, 0] > 170
+    ys, xs = np.where(bright)
+    assert len(xs) > 1000, len(xs)
+    centroid = float(xs.mean())
+    # endpoint centroids (same band/threshold)
+    ca = float(np.where(a[band, :, 0] > 170)[1].mean())
+    cb = float(np.where(b[band, :, 0] > 170)[1].mean())
+    expect = (ca + cb) / 2
+    assert abs(centroid - expect) < 18, (centroid, expect)
+    # one blob: bright width not much wider than a single block (80px)
+    width = float(xs.max() - xs.min())
+    assert width < 150, width
+    print(f"PASS tween synthetic shift: mask={float(mask.mean()):.3f} "
+          f"centroid={centroid:.1f} expect={expect:.1f} width={width:.0f}px, "
+          f"eased ws={[round(x, 2) for x in ws]}")
 
 
 def test_ink_bleed_mask():
@@ -188,6 +244,33 @@ def test_register_pose_synthetic_shift():
           f"residual={info['residual_px']:.2f}px")
 
 
+def test_clip_player():
+    # v5splice: the Flow clip player must seek/retime monotonically,
+    # hold the last frame past EOF, and fail loudly on a missing file.
+    src = ROOT / "runs" / "ink" / "flow" / "b07_p2-p3_clean3s.mp4"
+    if not src.exists():
+        print(f"SKIP clip player absent: {src}")
+        return
+    player = ClipPlayer(str(src), 480, 270, 30, panel_bgr=None, speed=2.0)
+    try:
+        f0 = player.frame_at_offset(0)
+        f10 = player.frame_at_offset(10)  # source frame ~60 at speed 2
+        assert f0.shape == (270, 480, 3) and f10.shape == (270, 480, 3)
+        assert float(np.abs(f10.astype(int) - f0.astype(int)).mean()) > 1.0
+        last = player.frame_at_offset(100000)  # past EOF: holds last frame
+        again = player.frame_at_offset(100001)
+        assert np.array_equal(last, again)
+    finally:
+        player.close()
+    try:
+        ClipPlayer(str(src) + ".missing", 480, 270, 30)
+        raise AssertionError("missing clip did not raise")
+    except FileNotFoundError:
+        pass
+    print("PASS clip_player: retimed frames differ, EOF holds last frame, "
+          "missing src raises FileNotFoundError")
+
+
 def test_pilot_gate_golden():
     try:
         from motion_gate import gate
@@ -199,7 +282,9 @@ def test_pilot_gate_golden():
         return
     res = gate(str(B03_V5), "A+")
     assert res["pass"] is True and res["score"] >= 0.14, res
-    assert res["cam_mean"] < 0.3, res
+    # v5tween: b03 now has a motivated push-in (zoom 1.10->1.18); the
+    # brief caps cam_mean at 1.0 px (was <0.3 for the locked camera).
+    assert res["cam_mean"] <= 1.0, res
     print(f"PASS b03.v5 gate A+: score={res['score']:.4f} cam_mean={res['cam_mean']:.3f}")
     if B03_V5_NOOV.exists():
         res2 = gate(str(B03_V5_NOOV), "A+")
@@ -209,15 +294,54 @@ def test_pilot_gate_golden():
         print(f"SKIP no-overlays render absent: {B03_V5_NOOV}")
 
 
+# Measured once on this machine (2026-12-09, v5popfix): full render of
+# b07.v5.config.json at 1920x1080/30 (no keyframes/strips) = 256.6 s.
+# v5fix1: b07 config rebuilt (f19/f20 clips, towers excluded); new full
+# gate score measured 0.3451 on 2026-12-09 (see b07.v5.gate.json).
+FULL_RENDER_S = 256.6
+FULL_B07_SCORE = 0.3451
+
+
+def test_draft_render():
+    # TASK-05-00 golden: --draft renders b07 at 960x540/12 fps in
+    # <= 30% of the full render time, gate score within +/-0.02 of full.
+    from motion_gate import gate
+    cfg = ROOT / "runs" / "ink" / "shots" / "b07.v5.config.json"
+    out = TMP / "b07.v5_draft.mp4"
+    TMP.mkdir(parents=True, exist_ok=True)
+    script = ROOT / "runs" / "ink" / "tools" / "build_anim.py"
+    t0 = time.time()
+    proc = subprocess.run(
+        [sys.executable, "-X", "utf8", str(script), "--config", str(cfg),
+         "--out", str(out), "--draft"],
+        capture_output=True, text=True, encoding="utf-8")
+    wall = time.time() - t0
+    assert proc.returncode == 0, (proc.stdout[-1000:], proc.stderr[-1000:])
+    assert wall <= 0.30 * FULL_RENDER_S, (wall, FULL_RENDER_S)
+    cap = cv2.VideoCapture(str(out))
+    w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
+    h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+    fps = float(cap.get(cv2.CAP_PROP_FPS))
+    cap.release()
+    assert (w, h) == (960, 540) and abs(fps - 12) < 0.5, (w, h, fps)
+    res = gate(str(out), "B")
+    assert abs(res["score"] - FULL_B07_SCORE) <= 0.02, res
+    print(f"PASS draft b07: {wall:.1f}s <= 30% of {FULL_RENDER_S}s full, "
+          f"960x540@12fps, score={res['score']:.4f} within 0.02 of {FULL_B07_SCORE}")
+
+
 def main():
     test_warp_field_golden()
     test_warp_kinds()
     test_pose_frame()
+    test_tween()
     test_ink_bleed_mask()
     test_pose_check()
     test_register_pose_synthetic_shift()
     test_register_pose_b07p1()
+    test_clip_player()
     test_pilot_gate_golden()
+    test_draft_render()
     print("ALL PASS")
 
 

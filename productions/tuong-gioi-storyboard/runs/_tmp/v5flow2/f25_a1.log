@@ -1,0 +1,71 @@
+{"tab":1960417869,"url":"https://flow.google.com/u/1/","title":"Google Flow - AI Creative Studio for Video, Images & Custom Tools","lent":false,"lastUsed":"2026-12-09T09:35:51.746Z","busy":true,"browser":"helium","window":1960417143}
+
+[flow] tab=1960417869 url=https://flow.google.com/u/1/
+[flow] step=balance tab=1960417869
+tab: 1960417869
+
+{"step":"balance","balance":994,"closed":true,"openedVia":"header avatar","snippet":"o\ntukumalu91@gmail.com\nPRO\nSwitch account\nmovie_filter_auto\n994 Google Flow credits\nResets on 23 Dec at 20:06\nUpgrade\nperson\nCreate avatar\nM","url":"https://flow.google.com/u/1/","title":"Google Flow – AI creative studio for video, images and custom tools"}
+
+Console:
+no Account details button (TimeoutError: No element matches selector "internal:role=button[name=\"Account details\"i] >> nth=0" (waited 6000 ms)); clicking header avatar
+
+[flow] balance before: 994
+[flow] step=prepare tab=1960417869
+tab: 1960417869
+
+{"step":"prepare","uploaded":true,"ingredientCount":2,"url":"https://flow.google.com/u/1/project/5c9d892f-10f0-4979-96d9-2b52953c2edb","title":"Google Flow – Dec 09 - 16:36","snippet":"Skip to main content\nhome\nDec 09 - 16:36\nmore_vert\nsearch\nfilter_list\nadd\nhelp\nsettings_2\nmore_vert\ndashboard\nAll media\nimage\nImages\naccessibility_new\nCharacters\nmovie\nScenes\ndrive_folder_upload\nUploads\nfolder\nLibrary\nadd\napps_spark_2\nTools\nadd\ndelete\nBin\nleft_panel_close\nCollapse\nspark\nUntitled session\nforum\nsettings_2\nright_panel_close\nMake ONE video with Omni 1.2 Flash, 4 seconds, 360p, 16:9, Frames to Video: first frame flow_f25_start.png, last frame flow_f25_end.png (4 credits). Son Tinh raises both arms higher as the great rock peak beside him begins rising upward. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.\nWhat do you want to create?\n\n\n\n\nadd\nstop\n\nGoogle Flow can make mistakes, so double-check it"}
+
+Page: moved from https://flow.google.com/u/1/ to https://flow.google.com/u/1/project/5c9d892f-10f0-4979-96d9-2b52953c2edb
+
+Console:
+new project clicked: true
+add ingredients via: role
+attach flow_f25_start.png attempt 0: ingredients 0 -> 1
+attach flow_f25_end.png attempt 0: ingredients 1 -> 2
+
+[flow] prepared: uploaded=True ingredients=2
+[flow] step=confirm tab=1960417869
+tab: 1960417869
+
+{"step":"confirm","clickedRadio":"Approve","via":"ref:e58","confirmation":"ni 1.2 Flash, I'll generate 1 video at 4 seconds and 360p in 16:9 by interpolating between your start and end frames.\n\nWould you like me to kick off this 1 video generation, costing 4 credits?\n\ncheck\nApprove\ncheck\nAlways approve in project\nclose\nReject\nWhat do you want to create?\n\n\n\n\nadd\nstop\n\nGoogle Flow can make mistakes, so double-check it","url":"https://flow.google.com/u/1/project/5c9d892f-10f0-4979-96d9-2b52953c2edb","title":"Google Flow – Dec 09 - 16:36","snippet":"Skip to main content\nhome\nDec 09 - 16:36\nmore_vert\nsearch\nfilter_list\nadd\nhelp\nsettings_2\nmore_vert\ndashboard\nAll media\nimage\nImages\nvideocam\nVideos\naccessibility_new\nCharacters\nmovie\nScenes\ndrive_folder_upload\nUploads\nfolder\nLibrary\nadd\napps_spark_2\nTools\nadd\ndelete\nBin\nleft_panel_close\nCollapse\nplay_circle\nSon Tinh raises both arms higher as the great rock peak beside him begins rising upward. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.\nkeyboard_return\nspark\nSon Tinh Rising Rock Peak\nforum\nsettings_2\nright_panel_close\nMake ONE video with Omni 1.2 Flash, 4 seconds, 360p, 16:9, Frames to Video: first frame flow_f25_start.png, last frame flow_f25_end.png (4 credits). Son Tinh raises both arms higher as the great rock peak be"}
+
+[flow] confirmation text: ni 1.2 Flash, I'll generate 1 video at 4 seconds and 360p in 16:9 by interpolating between your start and end frames.
+
+Would you like me to kick off this 1 video generation, costing 4 credits?
+
+check
+Approve
+check
+Always approve in project
+close
+Reject
+What do you want to create?
+
+
+
+
+add
+stop
+
+Google Flow can make mistakes, so double-check it
+[flow] clicked radio: Approve
+[flow] step=download tab=1960417869
+tab: 1960417869
+
+{"step":"download","downloadLabel":"720p Upscaled","url":"https://flow.google.com/u/1/project/5c9d892f-10f0-4979-96d9-2b52953c2edb/edit/16e8b93e-7df8-4c8f-a105-72d0e934ce71","title":"Google Flow – Dec 09 - 16:36","snippet":"Skip to main content\narrow_back\nSon Tinh raises rock peak\n360P\nfavorite\nshare\ndownload\ndelete\nhistory\nHide history\nmore_vert\nDone\nadd_photo_alternate\nvolume_up\nCurrent time:\n00:00:00\nskip_previous\nplay_arrow\nskip_next\nTotal duration:\n00:04:00\nfullscreen\nrepeat\nadd\nadd\nSon Tinh raises both arms higher as the great rock peak beside him begins rising upward. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.\nkeyboard_return\nkeyboard_arrow_down\n00\n01\n02\n03\n04\n05\n06\n07\n08\n09\n10\n11\nadd\ncontent_cut\nzoom_out\nzoom_in\nDescribe how to edit this video…\n\n\n\n\nadd\npen_magic\nOmni 1.2 Flash\narrow_forward\n\nGoogle Flow can make mistakes, so double-check it\n\nUpscaling your video. This may take several minutes. Refrain from starting multiple upscaling "}
+
+Page: moved from https://flow.google.com/u/1/project/5c9d892f-10f0-4979-96d9-2b52953c2edb to https://flow.google.com/u/1/project/5c9d892f-10f0-4979-96d9-2b52953c2edb/edit/16e8b93e-7df8-4c8f-a105-72d0e934ce71; 2 navigations
+
+[flow] download clicked: 720p Upscaled
+[flow] moved C:\Users\tukum\Downloads\Son_Tinh_raises_rock_peak_1d368b43_720p.mp4 -> C:\Users\tukum\Downloads\motion-bits\productions\tuong-gioi-storyboard\runs\ink\flow\f25_t1.mp4 probe={"programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "width": 1280, "height": 720, "r_frame_rate": "24/1"}, {"codec_name": "aac", "r_frame_rate": "0/0"}], "format": {"duration": "3.920000", "size": "1144581", "bit_rate": "2335879"}}
+[flow] step=balance tab=1960417869
+tab: 1960417869
+
+{"step":"balance","balance":990,"closed":true,"openedVia":"Account details button","snippet":"o\ntukumalu91@gmail.com\nPRO\nSwitch account\nmovie_filter_auto\n990 Google Flow credits\nResets on 23 Dec at 20:06\nUpgrade\nperson\nCreate avatar\nM","url":"https://flow.google.com/u/1/project/5c9d892f-10f0-4979-96d9-2b52953c2edb","title":"Google Flow – Dec 09 - 16:36"}
+
+Page: moved from https://flow.google.com/u/1/project/5c9d892f-10f0-4979-96d9-2b52953c2edb/edit/16e8b93e-7df8-4c8f-a105-72d0e934ce71 to https://flow.google.com/u/1/project/5c9d892f-10f0-4979-96d9-2b52953c2edb
+
+[flow] balance after: 990
+[flow] TSV updated: f25 status=done credits=4 out=runs/ink/flow/f25_t1.mp4
+[flow] tab closed (rc=0)
+[flow] balance before=994 after=990

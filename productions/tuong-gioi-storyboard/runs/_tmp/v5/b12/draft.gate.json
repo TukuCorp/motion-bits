@@ -1,0 +1,31 @@
+{
+  "rc": 0,
+  "gate": {
+    "video": "runs/_tmp/v5/b12/draft.mp4",
+    "tier": "C",
+    "score": 0.15490196078431373,
+    "threshold": 0.06,
+    "pass": true,
+    "cam_mean": 0.3170462752240496,
+    "pop_score": 1.6261089788573646,
+    "pop_max": 3.200486111111111,
+    "pop_median": 1.9681867283950618,
+    "pop_union_score": 1.6386664932658153,
+    "pop_union_max": 4.923583212240362,
+    "pop_union_median": 3.004627990182311,
+    "pop_local_score": 1.5116572195704057,
+    "pop_local_max": 14.075208333333334,
+    "pop_local_median": 9.311111111111112,
+    "pop_local_block": [
+      2,
+      0
+    ],
+    "pop_local_argmax_step": 30,
+    "pop_local_active_steps": 31,
+    "pop_local_active_run": 6,
+    "pop_local_pass": true,
+    "pop_threshold": 2.0,
+    "pop_local_threshold": 2.0,
+    "pop_pass": true
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "version": "v5c",
+  "notes": "Emotional/character: character beats slowed to 0.8-0.9x and held (b02 tale, b03 rise-then-point, b04 grief, b08 wonder, b11 blink f30 slowed + tear hold), long 0.7-0.8s ink bleeds on mood joins, subtitles as v4. Action beats still read but at lowered speed so faces/poses carry.",
+  "music_cue": "assets/score-ink.wav full track, unchanged (beat slot times from beats.json preserved)",
+  "shots": [
+    {
+      "beat": "b01",
+      "src": "runs/ink/shots/b01.mp4",
+      "in": 0,
+      "out": 3.6,
+      "speed": 0.9,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true,
+      "lower_bar_note": "DEC-011: v5 shot fails pop at a visible switch; fallback"
+    },
+    {
+      "beat": "b02",
+      "src": "runs/ink/shots/b02.v5.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 0.8,
+      "transition": "ink_bleed",
+      "transition_dur": 0.7,
+      "subtitle": true
+    },
+    {
+      "beat": "b03",
+      "src": "runs/ink/shots/b03.v5lb.mp4",
+      "in": 0,
+      "out": 1.6,
+      "speed": 0.8,
+      "transition": "ink_bleed",
+      "transition_dur": 0.8,
+      "subtitle": true,
+      "lower_bar_note": "DEC-011: pre-fix1 b03 (gate pass, judge ghost-arm note)"
+    },
+    {
+      "beat": "b03",
+      "src": "runs/ink/shots/b03.v5lb.mp4",
+      "in": 1.6,
+      "out": 4,
+      "speed": 1.2,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true,
+      "lower_bar_note": "DEC-011: pre-fix1 b03 (gate pass, judge ghost-arm note)"
+    },
+    {
+      "beat": "b04",
+      "src": "runs/ink/shots/b04.v5.mp4",
+      "in": 0,
+      "out": 2,
+      "speed": 0.8,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b04",
+      "src": "runs/ink/shots/b04.v5.mp4",
+      "in": 2,
+      "out": 3.5,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b05",
+      "src": "runs/ink/shots/b05.v5.mp4",
+      "in": 0,
+      "out": 3.4,
+      "speed": 0.85,
+      "transition": "ink_bleed",
+      "transition_dur": 0.7,
+      "subtitle": true
+    },
+    {
+      "beat": "b06",
+      "src": "runs/ink/shots/b06.v5.mp4",
+      "in": 0,
+      "out": 1.6,
+      "speed": 0.8,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b06",
+      "src": "runs/ink/shots/b06.v5.mp4",
+      "in": 1.6,
+      "out": 4,
+      "speed": 1.2,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b07",
+      "src": "runs/ink/shots/b07.v5.mp4",
+      "in": 0,
+      "out": 3.6,
+      "speed": 0.9,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b08",
+      "src": "runs/ink/shots/b08.v5.mp4",
+      "in": 0,
+      "out": 2.4,
+      "speed": 0.8,
+      "transition": "ink_bleed",
+      "transition_dur": 0.8,
+      "subtitle": true
+    },
+    {
+      "beat": "b08",
+      "src": "runs/ink/shots/b08.v5.mp4",
+      "in": 2.4,
+      "out": 3.4,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09a",
+      "src": "runs/ink/shots/b09a.v5.mp4",
+      "in": 0,
+      "out": 3.4,
+      "speed": 0.85,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09b",
+      "src": "runs/ink/flow/f26_t1.mp4",
+      "in": 0,
+      "out": 1.92,
+      "speed": 0.8,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09b",
+      "src": "runs/ink/shots/b09b.v5.mp4",
+      "in": 0.8,
+      "out": 2.08,
+      "speed": 0.8,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09c",
+      "src": "runs/ink/shots/b09c.v5.mp4",
+      "in": 0,
+      "out": 3.2,
+      "speed": 0.8,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b10",
+      "src": "runs/ink/shots/b10.v5.mp4",
+      "in": 0,
+      "out": 3.2,
+      "speed": 0.8,
+      "transition": "fade_black",
+      "transition_dur": 0.4,
+      "subtitle": true
+    },
+    {
+      "beat": "b10",
+      "src": "runs/ink/shots/b10.v5.mp4",
+      "in": 3.2,
+      "out": 4.8,
+      "speed": 0.8,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b11",
+      "src": "runs/ink/flow/f30_t1.mp4",
+      "in": 0,
+      "out": 1.6,
+      "speed": 0.8,
+      "transition": "ink_bleed",
+      "transition_dur": 0.8,
+      "subtitle": true
+    },
+    {
+      "beat": "b11",
+      "src": "runs/ink/shots/b11.v5.mp4",
+      "in": 0.4,
+      "out": 2,
+      "speed": 0.8,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b12",
+      "src": "runs/ink/shots/b12.v5.mp4",
+      "in": 0,
+      "out": 3.2,
+      "speed": 0.8,
+      "transition": "ink_bleed",
+      "transition_dur": 0.8,
+      "subtitle": false
+    },
+    {
+      "beat": "b12",
+      "src": "runs/ink/shots/b12.v5.mp4",
+      "in": 1.6,
+      "out": 2.4,
+      "speed": 0.8,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": false
+    }
+  ]
+}

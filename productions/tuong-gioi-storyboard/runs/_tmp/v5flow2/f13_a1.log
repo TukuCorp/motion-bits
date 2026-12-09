@@ -1,0 +1,73 @@
+{"tab":1960417838,"url":"https://flow.google.com/u/1/","title":"Google Flow - AI Creative Studio for Video, Images & Custom Tools","lent":false,"lastUsed":"2026-12-09T09:19:05.311Z","busy":true,"browser":"helium","window":1960417143}
+
+[flow] tab=1960417838 url=https://flow.google.com/u/1/
+[flow] step=balance tab=1960417838
+tab: 1960417838
+
+{"step":"balance","balance":1018,"closed":true,"openedVia":"header avatar","snippet":"o\ntukumalu91@gmail.com\nPRO\nSwitch account\nmovie_filter_auto\n1,018 Google Flow credits\nResets on 23 Dec at 20:06\nUpgrade\nperson\nCreate avatar","url":"https://flow.google.com/u/1/","title":"Google Flow – AI creative studio for video, images and custom tools"}
+
+Console:
+no Account details button (TimeoutError: No element matches selector "internal:role=button[name=\"Account details\"i] >> nth=0" (waited 6000 ms)); clicking header avatar
+
+[flow] balance before: 1018
+[flow] step=prepare tab=1960417838
+tab: 1960417838
+
+{"step":"prepare","uploaded":true,"ingredientCount":2,"url":"https://flow.google.com/u/1/project/dcd3d0f6-d87b-4a53-b419-738d0cfcf82f","title":"Google Flow – Dec 09 - 16:19","snippet":"Skip to main content\nhome\nDec 09 - 16:19\nmore_vert\nsearch\nfilter_list\nadd\nhelp\nsettings_2\nmore_vert\ndashboard\nAll media\nimage\nImages\naccessibility_new\nCharacters\nmovie\nScenes\ndrive_folder_upload\nUploads\nfolder\nLibrary\nadd\napps_spark_2\nTools\nadd\ndelete\nBin\nleft_panel_close\nCollapse\nspark\nUntitled session\nforum\nsettings_2\nright_panel_close\nMake ONE video with Omni 1.2 Flash, 4 seconds, 360p, 16:9, Frames to Video: first frame flow_f13_start.png, last frame flow_f13_end.png (4 credits). Linh tumbles backward and turns upside down in mid-air, knees tucking and hair streaming upward. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.\nWhat do you want to create?\n\n\n\n\nadd\nstop\n\nGoogle Flow can make mistakes, so double-check it"}
+
+Page: moved from https://flow.google.com/u/1/ to https://flow.google.com/u/1/project/dcd3d0f6-d87b-4a53-b419-738d0cfcf82f
+
+Console:
+new project clicked: true
+role click failed for Add ingredients to the prompt box: Error: Can't reach button "Add ingredients to the prompt box": <div tabindex="0" _ngcontent-ng-c2572691630="" cdkvirtualscrollingelement="" class="cdk-virtual-scrollable page-container">…</div> from <
+ref click failed for Add ingredients to the prompt box: Error: Can't reach button "Add ingredients to the prompt box": <div tabindex="0" _ngcontent-ng-c2572691630="" cdkvirtualscrollingelement="" class="cdk-virtual-scrollable page-container">…</div> from <
+add ingredients via: evaluate
+attach flow_f13_start.png attempt 0: ingredients 0 -> 1
+attach flow_f13_end.png attempt 0: ingredients 1 -> 2
+
+[flow] prepared: uploaded=True ingredients=2
+[flow] step=confirm tab=1960417838
+tab: 1960417838
+
+{"step":"confirm","clickedRadio":"Approve","via":"ref:e63","confirmation":"rate 1 video using your default model Omni 1.2 Flash (4s, 360p, 16:9) interpolating between your two attached frames.\n\nWould you like me to kick off this 1 video generation, costing 4 credits?\n\ncheck\nApprove\ncheck\nAlways approve in project\nclose\nReject\nWhat do you want to create?\n\n\n\n\nadd\nstop\n\nGoogle Flow can make mistakes, so double-check it","url":"https://flow.google.com/u/1/project/dcd3d0f6-d87b-4a53-b419-738d0cfcf82f","title":"Google Flow – Dec 09 - 16:19","snippet":"Skip to main content\nhome\nDec 09 - 16:19\nmore_vert\nsearch\nfilter_list\nadd\nhelp\nsettings_2\nmore_vert\ndashboard\nAll media\nimage\nImages\nvideocam\nVideos\naccessibility_new\nCharacters\nmovie\nScenes\ndrive_folder_upload\nUploads\nfolder\nLibrary\nadd\napps_spark_2\nTools\nadd\ndelete\nBin\nleft_panel_close\nCollapse\nplay_circle\nLinh tumbles backward and turns upside down in mid-air, knees tucking and hair streaming upward. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.\nkeyboard_return\nspark\nLinh's Ink Wash Midair Tumble\nforum\nsettings_2\nright_panel_close\nMake ONE video with Omni 1.2 Flash, 4 seconds, 360p, 16:9, Frames to Video: first frame flow_f13_start.png, last frame flow_f13_end.png (4 credits). Linh tumbles backward and turns upside down in"}
+
+[flow] confirmation text: rate 1 video using your default model Omni 1.2 Flash (4s, 360p, 16:9) interpolating between your two attached frames.
+
+Would you like me to kick off this 1 video generation, costing 4 credits?
+
+check
+Approve
+check
+Always approve in project
+close
+Reject
+What do you want to create?
+
+
+
+
+add
+stop
+
+Google Flow can make mistakes, so double-check it
+[flow] clicked radio: Approve
+[flow] step=download tab=1960417838
+tab: 1960417838
+
+{"step":"download","downloadLabel":"720p Upscaled","url":"https://flow.google.com/u/1/project/dcd3d0f6-d87b-4a53-b419-738d0cfcf82f/edit/9605935c-99a0-47dd-af26-0f0a27a66f24","title":"Google Flow – Dec 09 - 16:19","snippet":"Skip to main content\narrow_back\nPerson tumbling backward in air\n360P\nfavorite\nshare\ndownload\ndelete\nhistory\nHide history\nmore_vert\nDone\nadd_photo_alternate\nvolume_up\nCurrent time:\n00:00:00\nskip_previous\nplay_arrow\nskip_next\nTotal duration:\n00:04:00\nfullscreen\nrepeat\nadd\nadd\nLinh tumbles backward and turns upside down in mid-air, knees tucking and hair streaming upward. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.\nkeyboard_return\nkeyboard_arrow_down\n00\n01\n02\n03\n04\n05\n06\n07\n08\n09\n10\n11\nadd\ncontent_cut\nzoom_out\nzoom_in\nDescribe how to edit this video…\n\n\n\n\nadd\npen_magic\nOmni 1.2 Flash\narrow_forward\n\nGoogle Flow can make mistakes, so double-check it\n\nUpscaling your video. This may take several minutes. Refrain from starting multi"}
+
+Page: moved from https://flow.google.com/u/1/project/dcd3d0f6-d87b-4a53-b419-738d0cfcf82f to https://flow.google.com/u/1/project/dcd3d0f6-d87b-4a53-b419-738d0cfcf82f/edit/9605935c-99a0-47dd-af26-0f0a27a66f24; 2 navigations
+
+[flow] download clicked: 720p Upscaled
+[flow] moved C:\Users\tukum\Downloads\Person_tumbling_backward_in_air_12349c1f_720p.mp4 -> C:\Users\tukum\Downloads\motion-bits\productions\tuong-gioi-storyboard\runs\ink\flow\f13_t1.mp4 probe={"programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "width": 1280, "height": 720, "r_frame_rate": "24/1"}, {"codec_name": "aac", "r_frame_rate": "0/0"}], "format": {"duration": "3.920000", "size": "2591341", "bit_rate": "5288451"}}
+[flow] step=balance tab=1960417838
+tab: 1960417838
+
+{"step":"balance","balance":1014,"closed":true,"openedVia":"Account details button","snippet":"o\ntukumalu91@gmail.com\nPRO\nSwitch account\nmovie_filter_auto\n1,014 Google Flow credits\nResets on 23 Dec at 20:06\nUpgrade\nperson\nCreate avatar","url":"https://flow.google.com/u/1/project/dcd3d0f6-d87b-4a53-b419-738d0cfcf82f","title":"Google Flow – Dec 09 - 16:19"}
+
+Page: moved from https://flow.google.com/u/1/project/dcd3d0f6-d87b-4a53-b419-738d0cfcf82f/edit/9605935c-99a0-47dd-af26-0f0a27a66f24 to https://flow.google.com/u/1/project/dcd3d0f6-d87b-4a53-b419-738d0cfcf82f
+
+[flow] balance after: 1014
+[flow] TSV updated: f13 status=done credits=4 out=runs/ink/flow/f13_t1.mp4
+[flow] tab closed (rc=0)
+[flow] balance before=1018 after=1014

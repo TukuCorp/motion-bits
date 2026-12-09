@@ -156,12 +156,14 @@ def main():
         -webkit-text-stroke: 1.5px rgba(0,0,0,0.85);
       }
       #cut-black { position: absolute; inset: 0; background: #000; }
-      #title-card { position: absolute; inset: 0; background: transparent; display: flex;
-        flex-direction: column; align-items: center; justify-content: flex-start; padding-top: 13%; }
-      #title-main { color: #14181a; font-size: 150px; line-height: 1.1;
-        text-shadow: 0 2px 18px rgba(240,238,230,0.85), 0 0 46px rgba(240,238,230,0.55); }
-      #title-sub { color: #0b6e5c; font-size: 46px; letter-spacing: 0.38em; margin-top: 16px; font-family: sans-serif;
-        font-weight: 700; text-shadow: 0 1px 10px rgba(240,238,230,0.9); }
+      #title-card { position: absolute; inset: 0; background: transparent; }
+      #title-block { position: absolute; left: 8.5%; top: 24%; width: 70%; }
+      #title-rule { width: 112px; height: 3px; background: #0f6f5d; margin-bottom: 26px; }
+      #title-main { width: max-content; color: #101314; font-size: 132px; line-height: 1.04; letter-spacing: 0.01em;
+        text-shadow: 0 1px 26px rgba(244,242,235,0.9), 0 0 56px rgba(244,242,235,0.6); }
+      #title-sub { width: max-content; color: #0b6857; font-size: 46px; letter-spacing: 0.34em; margin-top: 22px;
+        font-family: "Segoe UI", "Noto Sans", sans-serif; font-weight: 600;
+        text-shadow: 0 1px 12px rgba(244,242,235,0.85); }
     </style>
   </head>
   <body>
@@ -172,8 +174,11 @@ __SLOTS__
 __SUBS__
       </div>
       <div id="title-card" class="clip" data-start="55" data-duration="5" data-track-index="2">
-        <div id="title-main">TƯỞNG GIỚI</div>
-        <div id="title-sub">ĐỨA CON TRỞ VỀ</div>
+        <div id="title-block">
+          <div id="title-rule"></div>
+          <div id="title-main">TƯỞNG GIỚI</div>
+          <div id="title-sub">ĐỨA CON TRỞ VỀ</div>
+        </div>
       </div>
 __AUDIO__
     </div>
@@ -181,10 +186,9 @@ __AUDIO__
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
 __TWEENS__
-      tl.fromTo("#title-main", { opacity: 0, filter: "blur(8px)", y: 14 }, { opacity: 1, filter: "blur(0px)", y: 0, duration: 1.3, ease: "power3.out" }, 55.15);
-      tl.fromTo("#title-sub", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.9, ease: "power2.out" }, 56.0);
-      tl.to("#title-main", { opacity: 0, duration: 0.4, ease: "power2.in" }, 59.45);
-      tl.to("#title-sub", { opacity: 0, duration: 0.4, ease: "power2.in" }, 59.45);
+      tl.fromTo("#title-rule", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.55, ease: "power2.out", transformOrigin: "0% 50%" }, 55.0);
+      tl.fromTo("#title-main", { clipPath: "inset(0% 100% 0% 0%)", filter: "blur(3px)" }, { clipPath: "inset(0% 0% 0% 0%)", filter: "blur(0px)", duration: 1.35, ease: "power2.inOut" }, 55.05);
+      tl.fromTo("#title-sub", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 1.05, ease: "power2.inOut" }, 55.45);
       window.__timelines["main"] = tl;
       tl.seek(0);
     </script>

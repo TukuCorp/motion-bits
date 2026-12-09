@@ -1,0 +1,30 @@
+{
+  "video": "runs\\ink\\flow\\f13_t1.mp4",
+  "tier": "B",
+  "score": 0.23921568627450981,
+  "threshold": 0.2,
+  "pass": false,
+  "cam_mean": 0.023361430997894058,
+  "pop_score": 1.4056047295109375,
+  "pop_max": 8.205987654320987,
+  "pop_median": 5.838047839506173,
+  "pop_union_score": 1.3803492454050845,
+  "pop_union_max": 9.28428505189571,
+  "pop_union_median": 6.726040589221386,
+  "pop_local_score": 3.5646339749894618,
+  "pop_local_max": 3.5646339749894618,
+  "pop_local_median": 0.5351271603203597,
+  "pop_local_block": [
+    0,
+    1
+  ],
+  "pop_local_argmax_step": 63,
+  "pop_local_active_steps": 5,
+  "pop_local_active_run": 4,
+  "pop_local_pass": false,
+  "pop_threshold": 2.0,
+  "pop_local_threshold": 2.0,
+  "pop_pass": true
+}
+
+STDERR:

@@ -1,0 +1,356 @@
+{
+  "root_rel_to_config": "../../..",
+  "panel": "panels/ink/b09b.png",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 4.0,
+  "seed": 10,
+  "vignette": 0.16,
+  "parallax": {
+    "dx_px": 0.0,
+    "dy_px": 0.0
+  },
+  "camera": {
+    "zoom0": 1.06,
+    "zoom1": 1.13,
+    "center0": [
+      0.5,
+      0.48
+    ],
+    "center1": [
+      0.51,
+      0.47
+    ]
+  },
+  "strip_1s_center": 60,
+  "intact_panel": true,
+  "panel_depth": 0.0,
+  "mist_bands": [
+    {
+      "y": 0.56,
+      "height_px": 220,
+      "alpha": 0.12,
+      "depth": 0.8,
+      "drift_x_px": 30.0,
+      "drift_y_px": -120.0
+    },
+    {
+      "y": 0.74,
+      "height_px": 180,
+      "alpha": 0.09,
+      "depth": 0.85,
+      "drift_x_px": -50.0,
+      "drift_y_px": -20.0
+    }
+  ],
+  "mist_layers": [
+    {
+      "y": 0.62,
+      "height_px": 165,
+      "alpha": 0.22,
+      "depth": 0.75,
+      "drift_x_px": 260.0,
+      "drift_y_px": -10.0,
+      "tint_bgr": [
+        202,
+        208,
+        214
+      ],
+      "seed": 61,
+      "puffs": 26
+    },
+    {
+      "y": 0.72,
+      "height_px": 160,
+      "alpha": 0.26,
+      "depth": 1.0,
+      "drift_x_px": -280.0,
+      "drift_y_px": 6.0,
+      "tint_bgr": [
+        208,
+        214,
+        220
+      ],
+      "seed": 67,
+      "puffs": 26
+    }
+  ],
+  "particles": {
+    "count": 80
+  },
+  "eye_glows": [
+    {
+      "x": 0.819,
+      "y": 0.119,
+      "radius_px": 22,
+      "depth": 0.5,
+      "color_bgr": [
+        165,
+        191,
+        47
+      ],
+      "core_color_bgr": [
+        225,
+        250,
+        155
+      ],
+      "base_alpha": 0.07,
+      "peak_alpha": 0.95,
+      "dim_alpha": 0.5,
+      "halo_scale": 2.1,
+      "halo_alpha": 0.42,
+      "ignite_start": 0.26,
+      "ignite_end": 0.6
+    },
+    {
+      "x": 0.889,
+      "y": 0.33,
+      "radius_px": 22,
+      "depth": 0.5,
+      "color_bgr": [
+        165,
+        191,
+        47
+      ],
+      "core_color_bgr": [
+        225,
+        250,
+        155
+      ],
+      "base_alpha": 0.07,
+      "peak_alpha": 0.95,
+      "dim_alpha": 0.5,
+      "halo_scale": 2.1,
+      "halo_alpha": 0.42,
+      "ignite_start": 0.44,
+      "ignite_end": 0.78
+    }
+  ],
+  "accent_glow": {
+    "depth": 0.5,
+    "feather_px": 20,
+    "color_bgr": [
+      150,
+      185,
+      60
+    ],
+    "peak_alpha": 0.14,
+    "start": 0.28,
+    "end": 0.85,
+    "polygons": [
+      [
+        [
+          0.632,
+          0.52
+        ],
+        [
+          0.652,
+          0.47
+        ],
+        [
+          0.68,
+          0.445
+        ],
+        [
+          0.712,
+          0.442
+        ],
+        [
+          0.745,
+          0.47
+        ],
+        [
+          0.772,
+          0.53
+        ],
+        [
+          0.78,
+          0.62
+        ],
+        [
+          0.775,
+          0.72
+        ],
+        [
+          0.755,
+          0.8
+        ],
+        [
+          0.72,
+          0.845
+        ],
+        [
+          0.685,
+          0.835
+        ],
+        [
+          0.66,
+          0.78
+        ],
+        [
+          0.645,
+          0.7
+        ],
+        [
+          0.636,
+          0.61
+        ]
+      ]
+    ]
+  },
+  "panel_hold_frames": 6,
+  "poses": [
+    {
+      "img": "panels/ink/poses/b09b_p1.png",
+      "hold_frames": 78,
+      "blend": "tween",
+      "tween_frames": 18,
+      "overshoot": 0.02
+    },
+    {
+      "img": "panels/ink/poses/b09b_p2.png",
+      "hold_frames": 100,
+      "blend": "cut"
+    }
+  ],
+  "clips": [
+    {
+      "src": "runs/ink/flow/f26_t1.mp4",
+      "start": 1.2,
+      "dur": 1.6,
+      "speed": 2.2,
+      "src_start": 0.4,
+      "fade_in_frames": 10,
+      "fade_out_frames": 10
+    }
+  ],
+  "warps": [
+    {
+      "mask": [
+        [
+          0.57,
+          0.42
+        ],
+        [
+          0.96,
+          0.44
+        ],
+        [
+          1.0,
+          0.96
+        ],
+        [
+          0.6,
+          0.96
+        ]
+      ],
+      "exclude": [
+        [
+          [
+            0.7,
+            0.18
+          ],
+          [
+            0.79,
+            0.18
+          ],
+          [
+            0.79,
+            0.32
+          ],
+          [
+            0.7,
+            0.32
+          ]
+        ]
+      ],
+      "kind": "wave",
+      "amp_px": 13,
+      "hz": 1.1,
+      "waves": 2.0,
+      "pivot": [
+        0.78,
+        0.44
+      ],
+      "feather": 0.02
+    },
+    {
+      "mask": [
+        [
+          0.04,
+          0.04
+        ],
+        [
+          0.46,
+          0.04
+        ],
+        [
+          0.46,
+          0.28
+        ],
+        [
+          0.04,
+          0.28
+        ]
+      ],
+      "exclude": [
+        [
+          [
+            0.23,
+            0.42
+          ],
+          [
+            0.3,
+            0.42
+          ],
+          [
+            0.3,
+            0.52
+          ],
+          [
+            0.23,
+            0.52
+          ]
+        ]
+      ],
+      "kind": "sway",
+      "amp_px": 8,
+      "hz": 0.9,
+      "pivot": [
+        0.25,
+        0.04
+      ],
+      "feather": 0.015
+    },
+    {
+      "mask": [
+        [
+          0.0,
+          0.82
+        ],
+        [
+          1.0,
+          0.82
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "kind": "wave",
+      "amp_px": 8,
+      "hz": 0.9,
+      "waves": 2.0,
+      "pivot": [
+        0.5,
+        0.82
+      ],
+      "feather": 0.03
+    }
+  ]
+}

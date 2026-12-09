@@ -1,0 +1,30 @@
+{
+  "video": "runs\\ink\\flow\\f25_t1.mp4",
+  "tier": "B",
+  "score": 0.01764705882352941,
+  "threshold": 0.2,
+  "pass": false,
+  "cam_mean": 0.003415827886071645,
+  "pop_score": 3.6280787037037037,
+  "pop_max": 3.6280787037037037,
+  "pop_median": 0.419483024691358,
+  "pop_union_score": 4.070783862070329,
+  "pop_union_max": 4.070783862070329,
+  "pop_union_median": 0.5100293614623392,
+  "pop_local_score": 4.134282567652612,
+  "pop_local_max": 4.134282567652612,
+  "pop_local_median": 0.20500314663310257,
+  "pop_local_block": [
+    2,
+    0
+  ],
+  "pop_local_argmax_step": 63,
+  "pop_local_active_steps": 1,
+  "pop_local_active_run": 1,
+  "pop_local_pass": false,
+  "pop_threshold": 2.0,
+  "pop_local_threshold": 2.0,
+  "pop_pass": false
+}
+
+STDERR:

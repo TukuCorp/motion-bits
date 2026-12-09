@@ -14,7 +14,8 @@ from `build_shot.py` — `poly_mask`, `feather`, `mist_band`,
 `ease_in_out`; the frame loop is re-implemented around them because
 `build_shot.build` is monolithic and poses/warps must enter pre-camera).
 Tests: `python -X utf8 runs/tools/test_build_anim.py` (plain asserts).
-Gate: `runs/tools/motion_gate.py` (thresholds A 0.10, A+ 0.14, B 0.20, C 0.06).
+Gate: `runs/tools/motion_gate.py` (thresholds A 0.10, A+ 0.14, B 0.20, C 0.06)
+**plus the pop check** (below): motion + no-overlays + pop must all pass.
 
 ## Pose check (do this first, per pose)
 
@@ -65,20 +66,40 @@ width 1920, height 1080, fps 30, duration from beats.json. Add:
 - `"panel_hold_frames"`: frames the base panel shows before pose 1
   (default 30 when poses exist).
 - `"poses"`: `[{"img": "panels/ink/poses/b07_p1.png", "hold_frames": 22,
-  "blend": "smear|cut|dissolve", "blend_frames": 6}]`. The blend describes
-  the transition INTO that pose: cut = instant switch, dissolve =
-  crossfade (default 10 frames), smear = 3-frame blurred crossfade
-  (default; use for fast limbs/chains). Holds should sum (+ panel hold)
+  "blend": "tween|smear|cut|dissolve", "tween_frames": 16,
+  "overshoot": 0.04, "smear_trail": false}]`. The blend describes
+  the transition INTO that pose. Holds should sum (+ panel hold)
   to duration*fps; past the end the last pose holds.
-  **Blend rule (fix round, b03 evidence): character pose changes use
-  cut, or a 2-frame smear when a limb moves very fast. Dissolves
-  double-expose heads/limbs (two Linh heads in one strip frame) —
-  keep dissolve only for slow FX morphs (bleed/ambient), never for a
-  character changing pose.** Holds of 15–35 frames; shift hold
-  boundaries so keyframe fractions (8/30/50/70/92%) do not land inside
-  smear windows (b07 fix: transitions at 14/38/62 vs keys at
-  10/36/60/83/109).
-- `"warps"`: `[{"mask": [[x,y],...], "kind": "sway|wave|rotate|breathe",
+  **Tween rule (v5tween): character pose changes use `tween` —
+  smoothed-Farneback flow morph inside the changed-subject mask
+  (diff>32, opened/closed, large components only, dilated+feathered;
+  plain crossfade outside the mask keeps the background crisp).
+  Sequential single-source warps (prev pose warped toward next below
+  the midpoint, next warped back above it) with a narrow 0.46–0.54
+  blend band at the switch: a hard switch steps an occluded limb in
+  one frame (pop 2.43 measured on b03's pointing arm), the band
+  splits it over two frames at the cost of one faint double-exposure
+  frame at w=0.5. Blending both warps across the whole transition
+  ghosts double heads/torsos (proto2); unsmoothed DIS melts faces
+  (proto5); forward splatting cannot paint occluded limbs neither
+  flow tracks (proto8). `tween_frames` default 8 (code), 11–22 in
+  practice; shot-level default `"tween_frames"` in cfg applies when a
+  pose omits it. `"smear_trail": true` adds directional motion blur
+  inside the mask peaking mid-tween (b07 chain tip on its fastest
+  tween). Dissolves remain only for slow FX morphs, never poses.**
+  **Timing rule (v5tween): ease slow-in/slow-out on every transition
+  (`ease_in_out`); pure holds after a tween 6–14 frames max
+  (hold_frames includes the tween window); `"overshoot"` 0.02–0.05
+  on fast moves adds a 2–3 px settle past the target over the last
+  quarter of the tween, back to exact pose at its end; secondary
+  warps run continuously through holds so no frame is ever frozen.
+  Repeat pose entries (same img again) to fill the shot with motion
+  instead of long holds — b03 points twice, b07 whips twice.**
+  Shift hold/tween boundaries so strip samples and keyframe fractions
+  (8/30/50/70/92%) do not land on the transition midpoint ghost frame
+  (b03 point tween 18f puts its midpoint at frame 44, samples at
+  32/43/54 miss it).
+- `"warps"`: `[{"mask": [[x,y],...], "kind": "sway|wave|rotate|breathe|spin_ellipse",
   "amp_px": 10, "hz": 1.0, "pivot": [x,y], "phase": 0, "feather": 0.02,
   "exclude": [[[x,y],...]]}]` (normalized coords). Masks go on cloth,
   hair, smoke, water, foliage, tarps, chains, wheels — NEVER faces;
@@ -99,34 +120,59 @@ width 1920, height 1080, fps 30, duration from beats.json. Add:
   panel depth 1.0 (default when a plate is present). Check subject
   edges at 200% in 3 keyframes for halos before trusting it.
 
-Camera during pose runs: zoom change <= ~0.04 over the shot, centre
-near-fixed and inside the clamp `0.5/zoom <= centre <= 1 − 0.5/zoom`.
-Parallax 0 with overlays drifting is fine (b03 pilot: static zoom 1.15).
+**Camera rule (v5tween): a slow motivated push replaces the locked
+frame — b03 zoom 1.10→1.18 toward the Linh/teacher line (centre
+0.47→0.52), b07 low push 1.06→1.14 — but the camera stays secondary:
+gate `cam_mean <= 1.0` px (b03 measures 0.93, near the cap; a wider
+push fails it). Impact hits use `"camera_shake": [{"at_frame": N,
+"frames": 4, "amp_px": 2.0, "dx": 1.0, "dy": 0.6}]` — a smooth
+sine-bump jolt in one direction and back. Alternating-sign offsets
+blow the pop gate (steps of 20–25 gray measured at 7 px amp; keep
+amp_px ≤ 2). Centre must stay inside the clamp
+`0.5/zoom <= centre <= 1 − 0.5/zoom`.**
 
 ## Render + strip
 
 ```
 python -X utf8 runs/ink/tools/build_anim.py --config runs/ink/shots/<beat>.v5.config.json \
     --out runs/ink/shots/<beat>.v5.mp4 --keyframes runs/ink/shots \
-    --keyframe-prefix <beat>.v5 --strip runs/ink/shots/<beat>.v5_strip.png
+    --keyframe-prefix <beat>.v5 --strip runs/ink/shots/<beat>.v5_strip_full.png \
+    --strip-1s runs/ink/shots/<beat>.v5_strip_1s.png
 ```
 
 One render at a time (check no other ffmpeg render is running). Writes
-the mp4 (4.0 s, 1920×1080, 30 fps), 5 keyframes at 8/30/50/70/92%, and a
-4×3 strip (12 frames evenly spaced, 480×270 thumbs). Look at the strip
-and every keyframe before claiming anything.
+the mp4 (4.0 s, 1920×1080, 30 fps), 5 keyframes at 8/30/50/70/92%, and
+**two** 4×3 strips: `_strip_full` (12 frames evenly over the shot) and
+`_strip_1s` (12 frames at 12 fps over the 1 s around the main
+transition, centre from `"strip_1s_center"` in cfg). Look at both
+strips, every keyframe, and mid-transition crops (faces, hands,
+wheels) before claiming anything — thumbs hide melt and swirl.
 
-## Gate (both renders, mandatory)
+## Gate (both renders + pop, mandatory)
 
 ```
-python -X utf8 runs/tools/motion_gate.py runs/ink/shots/<beat>.v5.mp4 --tier <A|A+|B|C> --json
+python -X utf8 runs/tools/motion_gate.py runs/ink/shots/<beat>.v5.mp4 --tier <A|A+|B|C> --pop --json
 python -X utf8 runs/ink/tools/build_anim.py --config ... --out runs/ink/shots/<beat>.v5_noov.mp4 --no-overlays
-python -X utf8 runs/tools/motion_gate.py runs/ink/shots/<beat>.v5_noov.mp4 --tier <tier> --json
+python -X utf8 runs/tools/motion_gate.py runs/ink/shots/<beat>.v5_noov.mp4 --tier <tier> --pop --json
+python -X utf8 runs/tools/motion_gate.py runs/ink/shots/<beat>.v5.mp4 --pop-only --json
 ```
 
 Pass = normal score >= tier threshold AND --no-overlays score >= 60% of
-threshold (proves the panel itself moves, not just mist). Iterate
-<= 6 renders per shot; keep the best and say so honestly if it fails.
+threshold (proves the panel itself moves, not just mist) AND
+`pop_score <= POP_THRESHOLD` on the normal render.
+
+**Pop gate (v5tween): `pop_score(video)` = largest single-step mean
+abs gray diff at full 30 fps (480 px wide, steps > 40 ignored as hard
+cuts) / median step diff, denominator floored at 1.0 gray level.
+Constant tuned once on the r1 evidence: raw ratios were b03 5.49,
+b07 2.74 (continuous warps inflate the median, so the brief's initial
+6 would never fire), still 49.6 of pure codec noise at near-zero
+median; threshold is now 2.0 — both r1 pilots fail it, a still passes
+(0.07), and a tweened transition must keep its peak step within 2×
+the shot's normal step. Golden tests in `test_motion_gate.py` run
+against the saved r1 copies in `runs/_tmp/v5/`.** Iterate
+<= 6 renders per shot (count normal + no-overlays together); keep the
+best and say so honestly if it fails.
 
 ## Failure fixes found on the pilots
 
@@ -157,6 +203,27 @@ threshold (proves the panel itself moves, not just mist). Iterate
   through the ground contact patch. Generate ellipse mask points
   programmatically (24-gon), pivot at the hub.
 - Mist overlays fool the gate: always gate the --no-overlays render.
+- Pop spikes diagnose by argmax step (`runs/_tmp/v5/pop_argmax.py`):
+  b07's spike sat exactly on the impact-shake frames (alternating
+  offsets step the whole frame); a sine-bump jolt at amp 2 px passes.
+  b03's spike sat on the tween source switch (occluded pointing arm);
+  the 0.46–0.54 blend band splits it (2.43 → 1.74).
+- Tween flow choice is per-pair visible only in crops: DIS melted
+  b03's pointing face and ghosted the background boy; smoothed
+  Farneback (sigma 6 at 960 px, scaled) is clean on rise/point/chain.
+  Blending both warps across a transition ghosts whole torsos;
+  forward splatting cannot paint limbs neither flow tracks.
+- Wheel spokes: circular rotation inside an elliptical wheel mask
+  vortex-smears at large angles and orbits the pusher's hand into the
+  wheel. Use kind `spin_ellipse` (rotation in ellipse-normalized
+  coords), oscillating ±12° at 0.5 Hz on an inner-disc mask (0.62×
+  rim ellipse) with `"harden": true` (kills feather tails that drag
+  faces/legs) and an exclude over the pusher's side of the disc.
+  Spokes still kink slightly at the exclude seam — acceptable at
+  strip scale, noted honestly.
+- RIFE (rife-ncnn-vulkan) was dropped before downloading: every
+  Windows release asset is 279–411 MB, over the 200 MB cap. The
+  flow-morph tween above is the shipped method.
 
 ## Self-score (per shot, in <beat>.v5.md)
 

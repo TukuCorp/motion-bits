@@ -1,0 +1,19 @@
+# v5 Shot Judge Log
+
+| beat | motion_reads | continuity | on_model | ink_style | story | gate | verdict | frames | fix |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| b03 | 3 | 2 | 4 | 5 | 3 | pass | FAIL | strip_full f8, f12; strip_1s f6-f7 | Drop b03_p3 (end on pointing b03_p2) and add an intermediate arm-raise pose or replace tween 3 (b03_p1->b03_p1b) to remove the ghost pointing arm in f8 and snap-back/boy face pop in f12; smooth panel->b03_p1a pop in strip_1s f6-f7. |
+| b07-old | 3 | 2 | 3 | 5 | 3 | pass | FAIL | strip_full f3, f6, f7-f12; strip_1s f1-f12 | Drop Flow clip b07_p2-p3_clean3s.mp4 (1.37-3.80 s) and use an in-house tween of one chain anchored inside the cart (fixing the f3 vanish, f6 sky-ring chain, f7-f11 double chain, and f12 cut stub); exclude the right watchtower from the cart-roof wave warp. |
+| b02-old | 2 | 3 | 5 | 5 | 3 | pass | FAIL | strip_full f1-f11; strip_1s f1-f12 | Start the shadow-play motion earlier (first 1-2 s instead of f10-f12), add subtle gesture motion to Grandma's hands and lamp flicker, and replace the f9-f11 arm crossfade with an intermediate pose or Flow clip so the princess's arm doesn't ghost-double. |
+| b04 | 4 | 4 | 5 | 5 | 5 | pass | PASS | — | None (optional polish: mask Grandmother's portrait frame out of the incense smoke warp). |
+| b06-old | 3 | 4 | 5 | 5 | 4 | pass | FAIL | strip_full f1-f11; strip_1s f1-f12 | Animate the eldest turtle lowering its head/neck from the start (f1-f9) and begin Linh's reach/tiptoe earlier (or use a Flow clip for the head-lower + handoff) so f1-f9 don't read as a frozen still with eye-glow overlays. |
+| b08-old | 3 | 3 | 5 | 5 | 3 | pass | FAIL | strip_full f1-f12; k4-k5 (moon rim warp) | Exclude the moon disc from the hanging-root wave warp so the moon's circular rim doesn't dent (k4-k5), and add a walking-step pose pair or Flow clip for Chú Cuội and Linh so they actually step forward instead of freezing mid-stride. |
+| b10 | 4 | 4 | 5 | 5 | 4 | pass | PASS | — | None. |
+| b12 | 4 | 4 | 5 | 5 | 5 | pass | PASS | — | None. |
+| b05 | 4 | 2 | 4 | 5 | 5 | pass | FAIL | strip_full f8, f11; strip_1s f12; k5 | Replace the large-displacement pose tweens into/out of the tucked pose (f8, f11/k5) with a Flow clip or closer intermediate poses so Linh doesn't ghost-double into two bodies, and tighten the vortex spin mask away from the top frame border. |
+| b07 | 3 | 2 | 2 | 5 | 3 | pass | FAIL | strip_full f3, f7-f8, f11-f12; strip_1s f7-f12; k3, k5 | Exclude Linh's head/face (and bandits) from the tween/clip blend so her face never smears blank in k3/k5, fix the f3 chain vanish (check b07_p1), and pull the cart-roof wave warp mask further right/down so the right watchtower stays straight. |
+| b09b | 2 | 2 | 2 | 4 | 3 | pass | FAIL | strip_full f5-f7; strip_1s f2-f6; k3 | Drop the broken k3/mid-shot clip or pose (which melts both gods' faces and pops in background mountains at f6-f7), and instead animate Sơn Tinh lifting the boulders + the tidal wave/dragons surging inward from f1-f12 with face-preserving Flow or layered parallax. |
+| b09c | 3 | 2 | 3 | 5 | 4 | pass | FAIL | strip_full f3, f6-f7; strip_1s f3-f5; k1-k3 | Mask the phoenix wing animation to the upper phoenix region only (keeping crisp panel faces/bodies untouched below so k1-k3 don't degrade or snap at f6-f7), and replace the f3 wing crossfade with an intermediate mid-flap pose or Flow clip so the wings don't ghost-double. |
+| b02 | 4 | 4 | 5 | 5 | 4 | pass | PASS | — | None. |
+| b06 | 4 | 4 | 5 | 5 | 5 | pass | PASS | — | None. |
+| b08 | 4 | 3 | 4 | 5 | 5 | pass | FAIL | strip_full f9-f10; k4 | End the walk clip on a frame whose leg stride matches the panel (or run the walk clip cleanly to the end of the 4.0 s shot instead of crossfading back to the static panel at f9-f10) so Linh never gets a ghost third leg in k4. |

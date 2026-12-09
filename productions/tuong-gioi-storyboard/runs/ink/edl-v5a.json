@@ -1,0 +1,150 @@
+{
+  "version": "v5a",
+  "notes": "Restrained ink: one full-span v5 shot per beat at natural speed, mood-shared ink-bleed morphs (b02->b03, b04->b05, b08->b09a, b11->b12 per PHASE-04), fade_black only on the score silences, subtitles as v4. The reference edit: bursts of subject motion inside unhurried slots.",
+  "music_cue": "assets/score-ink.wav full track, unchanged (beat slot times from beats.json preserved)",
+  "shots": [
+    {
+      "beat": "b01",
+      "src": "runs/ink/shots/b01.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true,
+      "lower_bar_note": "DEC-011: v5 shot fails pop at a visible switch; fallback"
+    },
+    {
+      "beat": "b02",
+      "src": "runs/ink/shots/b02.v5.mp4",
+      "in": 0,
+      "out": 5,
+      "speed": 1,
+      "transition": "fade_black",
+      "transition_dur": 0.3,
+      "subtitle": true
+    },
+    {
+      "beat": "b03",
+      "src": "runs/ink/shots/b03.v5lb.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "ink_bleed",
+      "transition_dur": 0.6,
+      "subtitle": true,
+      "lower_bar_note": "DEC-011: pre-fix1 b03 (gate pass, judge ghost-arm note)"
+    },
+    {
+      "beat": "b04",
+      "src": "runs/ink/shots/b04.v5.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b05",
+      "src": "runs/ink/shots/b05.v5.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "ink_bleed",
+      "transition_dur": 0.6,
+      "subtitle": true
+    },
+    {
+      "beat": "b06",
+      "src": "runs/ink/shots/b06.v5.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b07",
+      "src": "runs/ink/shots/b07.v5.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b08",
+      "src": "runs/ink/shots/b08.v5.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09a",
+      "src": "runs/ink/shots/b09a.v5.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "ink_bleed",
+      "transition_dur": 0.6,
+      "subtitle": true
+    },
+    {
+      "beat": "b09b",
+      "src": "runs/ink/shots/b09b.v5.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09c",
+      "src": "runs/ink/shots/b09c.v5.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b10",
+      "src": "runs/ink/shots/b10.v5.mp4",
+      "in": 0,
+      "out": 6,
+      "speed": 1,
+      "transition": "fade_black",
+      "transition_dur": 0.4,
+      "subtitle": true
+    },
+    {
+      "beat": "b11",
+      "src": "runs/ink/flow/f30_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true,
+      "lower_bar_note": "DEC-011: v5 shot fails pop at a visible switch; fallback"
+    },
+    {
+      "beat": "b12",
+      "src": "runs/ink/shots/b12.v5.mp4",
+      "in": 0,
+      "out": 5,
+      "speed": 1,
+      "transition": "ink_bleed",
+      "transition_dur": 0.7,
+      "subtitle": true
+    }
+  ]
+}

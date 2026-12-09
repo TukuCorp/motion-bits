@@ -13,23 +13,43 @@ cloth, hair, smoke, water, foliage, chains and wheels — never faces
 
 Config additions over build_shot.py (all coordinates normalized 0-1):
   "poses": [{"img": "panels/ink/poses/b07_p1.png", "hold_frames": 12,
-             "blend": "cut|smear|dissolve", "blend_frames": 8}]
+             "blend": "cut|smear|dissolve|tween", "blend_frames": 8,
+             "tween_frames": 8, "overshoot": 0.04, "smear_trail": false}]
       Sequence after the base panel, which holds for "panel_hold_frames"
       (default 30 when poses exist, else the whole shot). A pose's blend
       describes the transition INTO it from the previous pose: cut =
       instant, dissolve = crossfade over blend_frames (default 10),
-      smear = 3-frame blurred crossfade (default). Past the last hold
-      the final pose is held. BLEND RULE (fix round): character pose
-      changes use cut (or a 2-frame smear for fast limbs) — dissolves
-      double-expose limbs/faces; keep dissolve only for slow FX
-      morphs (bleed/ambient), never for pose changes of a character.
+      smear = 3-frame blurred crossfade (default), tween = optical-flow
+      morph over tween_frames (default 8; per-shot default "tween_frames").
+      Past the last hold the final pose is held.
+      TWEEN RULE (v5tween): pose changes use tween — smoothed Farneback flow,
+      the previous pose warped toward the next for w<0.5 and the next
+      warped back for w>=0.5 (sequential single-source warps inside the
+      changed-region subject mask: diff>32, opened/closed, large
+      components only, dilated+feathered; outside the mask a plain
+      crossfade keeps the crisply registered background). Blending both
+      warps across the whole transition ghosts double heads (measured
+      on b03 panel->p1, runs/_tmp/v5/tween_proto2_crop.png); the source
+      switch at w=0.5 uses a narrow 0.42-0.58 blend band — a hard
+      switch steps an occluded limb (pointing arm) in one frame
+      (pop 2.43 measured), the band splits it over two frames at the
+      cost of one faint double-exposure frame. Ease is
+      slow-in/slow-out (ease_in_out) with an optional "overshoot"
+      (0-0.06 of the flow, applied over the last quarter then back to
+      the target: a 2-3 px settle on fast moves). "smear_trail": true
+      adds directional motion blur inside the mask, peaking mid-tween
+      (b07 chain tip). Pure holds after a tween should be 6-14 frames;
+      secondary warps keep running through them.
+      BLEND RULE (fix round): dissolves double-expose limbs/faces; keep
+      dissolve only for slow FX morphs (bleed/ambient), never for pose
+      changes of a character.
       REGISTRATION RULE: every pose is aligned to the panel before use
       (register_pose: ORB + RANSAC homography on the unchanged region,
       warpPerspective onto the panel grid, residual logged). Opt out
       with "register_poses": false (shot) or "register": false (pose)
       only with a stated reason.
   "warps": [{"mask": [[x,y],...], "feather": 0.02, "kind":
-             "sway|wave|rotate|breathe", "amp_px": 6, "hz": 0.8,
+             "sway|wave|rotate|breathe|spin_ellipse", "amp_px": 6, "hz": 0.8,
              "pivot": [x,y], "phase": 0 (radians), "axis": "x|y",
              "waves": 2, "amp_deg": 6, "spin_deg_per_sec": 0,
              "exclude": [[[x,y],...], ...]}]
@@ -43,14 +63,34 @@ Config additions over build_shot.py (all coordinates normalized 0-1):
   "bleed": {"to": "panels/ink/b04.png", "start": 3.4, "dur": 0.6, "seed": 5}
       From start seconds, ink_bleed_mask grows the "to" panel over the
       shot; after start+dur the shot stays on the "to" panel.
+  "clips": [{"src": "runs/ink/flow/b07_p2-p3_clean3s.mp4", "start": 1.6,
+             "dur": 1.2, "speed": 1.9, "src_start": 0.0,
+             "fade_in_frames": 2, "fade_out_frames": 2}]
+      A video segment (e.g. a Flow clip) played in place of the pose
+      panel for [start, start+dur) shot seconds, retimed at "speed"
+      source-seconds per shot-second from "src_start". The first clip
+      frame is registered to the panel once (one global homography for
+      all frames). The clip frame enters before plate/warps/camera/
+      overlays like a pose; the first/last fade frames smear-blend to
+      the underlying pose before and the pose at the end frame after.
   "plate": {"img": "panels/ink/plates/b06_bg.png", "parallax": 0.4,
             "threshold": 18, "dilate_px": 6, "feather_px": 12}
       Subject matte = |panel - plate| > threshold, dilated, feathered
       (recomputed per pose image). The plate shifts by
       parallax * (panel parallax shift); see build() for the shift model.
 
+"camera_shake": [{"at_frame": 78, "frames": 4, "amp_px": 4, "dx": 1.0,
+                    "dy": 0.6}]
+    Smooth sine-bump jolt added to the camera affine for a few frames
+    (impact hit when a chain/strike lands). Alternating-sign offsets
+    blow the pop gate; keep amp_px small (<=4) and cam_mean <= 1.0.
+
 --no-overlays drops mist bands/layers, particles, eye/accent glows
 (the panel itself must still move — that is what the motion gate checks).
+--draft (TASK-05-00): 960x540 at 12 fps, cfg px/frame values scaled to match, no keyframes/strips.
+--strip writes 12 frames evenly over the shot; --strip-1s writes 12
+frames at 12 fps (every 2.5 source frames) over the 1 s window around
+"strip_1s_center" (cfg, frame number; default mid-shot).
 
 Usage (from productions/tuong-gioi-storyboard/):
   python -X utf8 runs/ink/tools/build_anim.py --config runs/ink/shots/b03.v5.config.json \
@@ -80,10 +120,15 @@ from build_shot import (  # noqa: E402
     radial_sprite,
     smoothstep,
 )
+from anim_outputs import load_big as _load_big, resolve as _resolve  # noqa: E402
+from anim_outputs import plan_outputs, write_keyframe, write_strip  # noqa: E402
+from anim_outputs import plate_matte as _plate_matte, shift as _shift  # noqa: E402
+from clip_player import ClipPlayer  # noqa: E402
 
 _GRID_CACHE = {}
 _ALPHA_CACHE = {}
 _BLEED_CACHE = {}
+_TWEEN_CACHE = {}
 
 
 def _grids(shape):
@@ -104,6 +149,11 @@ def _warp_alpha(shape, warp):
            tuple(tuple(tuple(p) for p in poly) for poly in warp.get("exclude", [])))
     if key not in _ALPHA_CACHE:
         alpha = feather(poly_mask((h, w), [warp["mask"]]), int(feather_px))
+        if warp.get("harden"):
+            # Kill feather tails outside the polygon (they drag nearby
+            # non-subject pixels — measured: face/leg ghosts inside the
+            # b07 wheel spin mask).
+            alpha = np.clip((alpha - 0.30) / 0.70, 0.0, 1.0)
         for poly in warp.get("exclude", []):
             ex = feather(poly_mask((h, w), [poly]), int(feather_px))
             alpha = alpha * (1.0 - ex)
@@ -198,6 +248,30 @@ def warp_field(shape: tuple[int, int], warp: dict, t: float) -> tuple[np.ndarray
         sy = cy - sin_t * dx + cos_t * dy
         mapx[y0:y1, x0:x1] = xs * (1.0 - a) + sx * a
         mapy[y0:y1, x0:x1] = ys * (1.0 - a) + sy * a
+    elif kind == "spin_ellipse":
+        # Rotation in ellipse-normalized coords (u=(x-cx)/rx, v=(y-cy)/ry
+        # from the mask radii): spokes of an elliptical (perspective)
+        # wheel sweep inside the ellipse outline instead of orbiting
+        # circularly and vortex-smearing (measured on b07 wheel:
+        # circular rotate at 90deg/s made a swirl; normalized
+        # oscillation +-12deg is clean). Rim outside the mask is untouched.
+        cx, cy = _pivot_px(warp, shape)
+        pts = np.array(warp["mask"], dtype=float)
+        rx = max(1.0, float(np.abs(pts[:, 0] * w - cx).max()))
+        ry = max(1.0, float(np.abs(pts[:, 1] * h - cy).max()))
+        theta = 0.0
+        if warp.get("amp_deg") is not None:
+            theta = float(np.deg2rad(float(warp["amp_deg"]))) * float(np.sin(ph))
+        if warp.get("spin_deg_per_sec"):
+            theta += float(np.deg2rad(float(warp["spin_deg_per_sec"]))) * float(t)
+        cos_t, sin_t = float(np.cos(theta)), float(np.sin(theta))
+        u = (xs - cx) / rx
+        v = (ys - cy) / ry
+        # source sample = rotate normalized coords by -theta, unscale
+        su = cos_t * u + sin_t * v
+        sv = -sin_t * u + cos_t * v
+        mapx[y0:y1, x0:x1] = xs * (1.0 - a) + (cx + su * rx) * a
+        mapy[y0:y1, x0:x1] = ys * (1.0 - a) + (cy + sv * ry) * a
     else:
         raise ValueError(f"unknown warp kind {kind!r}")
     return mapx, mapy
@@ -222,6 +296,14 @@ def _blend_frames(entry):
     return {"cut": 0, "smear": 3, "dissolve": 10}.get(entry.get("blend", "cut"), 0)
 
 
+def _tween_frames(entry):
+    if entry.get("tween_frames") is not None:
+        return max(1, int(entry["tween_frames"]))
+    if entry.get("blend_frames") is not None:
+        return max(1, int(entry["blend_frames"]))
+    return 8
+
+
 def pose_frame_entry(poses: list[dict], frame: int):
     """(current entry, next entry or None, blend weight) at a frame.
 
@@ -237,6 +319,17 @@ def pose_frame_entry(poses: list[dict], frame: int):
         hold = max(0, int(entry.get("hold_frames", 0)))
         if frame < start + hold:
             offset = frame - start
+            if i > 0 and entry.get("blend", "cut") == "tween":
+                n = _tween_frames(entry)
+                if offset < n:
+                    u = (offset + 1) / n
+                    w = ease_in_out(u)
+                    over = float(entry.get("overshoot", 0.0))
+                    if over:
+                        bp = min(1.0, max(0.0, (u - 0.75) / 0.25))
+                        w += over * float(np.sin(np.pi * bp))
+                    return poses[i - 1], entry, float(w)
+                return entry, None, 0.0
             b = _blend_frames(entry)
             if i > 0 and entry.get("blend", "cut") != "cut" and b > 0 and offset < b:
                 w = smoothstep(0, b, offset)
@@ -250,6 +343,133 @@ def pose_frame(poses: list[dict], frame: int) -> tuple[np.ndarray, np.ndarray | 
     """(current pose, next pose or None, blend weight) at a frame."""
     cur, nxt, w = pose_frame_entry(poses, frame)
     return _pose_array(cur), (_pose_array(nxt) if nxt is not None else None), w
+
+
+def tween_subject_mask(a_bgr, b_bgr):
+    """Changed-subject mask for a pose pair: max-channel diff > 32,
+    opened/closed, only large components kept (ink redraw texture is
+    speckled everywhere at diff>18, which would mask the whole frame —
+    measured on b03 panel->p1), then dilated and feathered. Kernel and
+    area sizes scale with width (prototyped at 960 px wide)."""
+    h, w = a_bgr.shape[:2]
+    s = max(1.0, w / 960.0)
+    diff = np.abs(a_bgr.astype(int) - b_bgr.astype(int)).max(axis=2)
+    m = (diff > 32).astype(np.uint8) * 255
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN,
+                         np.ones((max(1, int(round(5 * s))),) * 2, np.uint8))
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE,
+                         np.ones((max(1, int(round(15 * s))),) * 2, np.uint8))
+    n, lab, stats, _ = cv2.connectedComponentsWithStats(m, 8)
+    keep = np.zeros_like(m)
+    min_area = 600 * s * s
+    for i in range(1, n):
+        if stats[i, cv2.CC_STAT_AREA] >= min_area:
+            keep[lab == i] = 255
+    dk = max(1, int(round(41 * s)))
+    if dk % 2 == 0:
+        dk += 1
+    dil = cv2.dilate(keep, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (dk, dk)))
+    return feather(dil, max(1, int(round(18 * s))))
+
+
+def _tween_flow(a_bgr, b_bgr):
+    """Farneback flow, Gaussian-smoothed (sigma 6 at 960 px wide,
+    scaled). DIS flow measured worse on the b03 pointing transition:
+    unsmoothed DIS melted Linh's face and ghosted the background boy
+    (runs/_tmp/v5/check_b03_switch2.png, proto5_dis_smooth.png);
+    smoothed Farneback keeps faces intact on all three tested pairs
+    (panel->p1 rise, p1->p2 point, b07 p2->p3 chain: proto5_far_smooth,
+    proto6_b03rise, proto6_b07chain)."""
+    ga = cv2.cvtColor(a_bgr, cv2.COLOR_BGR2GRAY)
+    gb = cv2.cvtColor(b_bgr, cv2.COLOR_BGR2GRAY)
+    flow = cv2.calcOpticalFlowFarneback(ga, gb, None, 0.5, 4, 21, 5, 7, 1.5, 0)
+    sigma = 6.0 * a_bgr.shape[1] / 960.0
+    return cv2.GaussianBlur(flow, (0, 0), sigma)
+
+
+def _tween_pair(a_bgr, b_bgr):
+    """Cached (flow_ab, subject mask) for a pose pair. Both sequential
+    warps sample with flow_ab evaluated at the output pixel:
+    A_warp(p) = A(p - w*F(p)) and B_warp(p) = B(p + (1-w)*F(p)). Using
+    the backward flow F_ba for B_warp is wrong at intermediate pixels
+    (it is defined in B's coordinates) — measured on a synthetic shift:
+    B-centroid lands at the B endpoint instead of the midpoint."""
+    key = (id(a_bgr), id(b_bgr))
+    if key not in _TWEEN_CACHE:
+        _TWEEN_CACHE[key] = (_tween_flow(a_bgr, b_bgr),
+                             tween_subject_mask(a_bgr, b_bgr))
+    return _TWEEN_CACHE[key]
+
+
+def _motion_blur_kernel(flow_ab, mask, half=7):
+    """Line kernel along the mask-weighted mean flow direction."""
+    mag = np.linalg.norm(flow_ab, axis=2) * mask
+    if mag.sum() <= 0:
+        return None
+    dx = float((flow_ab[:, :, 0] * mag).sum() / mag.sum())
+    dy = float((flow_ab[:, :, 1] * mag).sum() / mag.sum())
+    norm = max(1e-6, float(np.hypot(dx, dy)))
+    dx, dy = dx / norm, dy / norm
+    size = half * 2 + 1
+    kern = np.zeros((size, size), dtype=np.float32)
+    for k in range(-half, half + 1):
+        x = int(round(half + k * dx))
+        y = int(round(half + k * dy))
+        if 0 <= x < size and 0 <= y < size:
+            kern[y, x] += 1.0
+    total = kern.sum()
+    return kern / total if total > 0 else None
+
+
+def tween_blend(a_bgr, b_bgr, w, smear_trail=False):
+    """One in-between frame at weight w (0 = a, 1 = b; may overshoot
+    slightly past 0/1 from pose_frame_entry's settle bump).
+
+    Sequential single-source flow warp inside the subject mask (a warped
+    toward b below the midpoint, b warped back above it, hard switch at
+    w=0.5); plain crossfade outside the mask so the registered
+    background stays crisp.
+    """
+    fab, mask = _tween_pair(a_bgr, b_bgr)
+    h, ww = a_bgr.shape[:2]
+    xx, yy = _grids((h, ww))
+    wc = float(min(1.0, max(0.0, w)))
+
+    def warp_a(weight):
+        return cv2.remap(a_bgr, xx - weight * fab[:, :, 0],
+                         yy - weight * fab[:, :, 1], cv2.INTER_LINEAR,
+                         borderMode=cv2.BORDER_REPLICATE)
+
+    def warp_b(weight):
+        return cv2.remap(b_bgr, xx + (1.0 - weight) * fab[:, :, 0],
+                         yy + (1.0 - weight) * fab[:, :, 1], cv2.INTER_LINEAR,
+                         borderMode=cv2.BORDER_REPLICATE)
+
+    # Narrow blend band at the source switch: a hard switch steps the
+    # occluded limb (e.g. b03 pointing arm, which neither flow's A->B
+    # warp paints) in one frame — measured 12.2 gray mean diff at the
+    # switch vs ~5 median, pop 2.43. The 0.42-0.58 band splits that
+    # step over two frames at the cost of one faint double-exposure
+    # frame at w=0.5 (measured on b03 p1->p2, proto7_band.png).
+    if w < 0.42:
+        warped = warp_a(w)
+    elif w > 0.58:
+        warped = warp_b(w)
+    else:
+        alpha = smoothstep(0.42, 0.58, float(w))
+        warped = np.clip(warp_a(w).astype(np.float32) * (1.0 - alpha) +
+                         warp_b(w).astype(np.float32) * alpha, 0, 255)
+    base = a_bgr.astype(np.float32) * (1.0 - wc) + b_bgr.astype(np.float32) * wc
+    m = mask[:, :, None]
+    out = base * (1.0 - m) + warped.astype(np.float32) * m
+    if smear_trail:
+        kern = _motion_blur_kernel(fab, mask)
+        strength = float(np.sin(np.pi * wc))
+        if kern is not None and strength > 0.05:
+            blurred = cv2.filter2D(out, -1, kern)
+            a = (mask * strength)[:, :, None]
+            out = blurred.astype(np.float32) * a + out * (1.0 - a)
+    return np.clip(out, 0, 255).astype(np.uint8)
 
 
 def ink_bleed_mask(shape, t: float, seed: int = 0) -> np.ndarray:
@@ -276,20 +496,6 @@ def ink_bleed_mask(shape, t: float, seed: int = 0) -> np.ndarray:
     a = a * a * (3.0 - 2.0 * a)
     a = cv2.GaussianBlur(a, (0, 0), 6)
     return np.clip(a, 0.0, 1.0).astype(np.float32)
-
-
-def _resolve(root, path):
-    return path if os.path.isabs(path) else os.path.join(root, path)
-
-
-def _load_big(root, path, w, h):
-    p = _resolve(root, path)
-    im = cv2.imread(p, cv2.IMREAD_COLOR)
-    if im is None:
-        raise SystemExit("image not found: " + p)
-    if im.shape[:2] != (h, w):
-        im = cv2.resize(im, (w, h), interpolation=cv2.INTER_LANCZOS4)
-    return im
 
 
 def registration_bg_mask(panel_bgr, pose_bgr):
@@ -397,27 +603,45 @@ def register_pose(panel_bgr, pose_bgr, label=""):
           f"bg_mad {info['mad_before']:.3f}->{info['mad_after']:.3f}", flush=True)
     return aligned, info
 
-
-def _plate_matte(subject_bgr, plate_bgr, pcfg):
-    thr = int(pcfg.get("threshold", 18))
-    diff = np.abs(subject_bgr.astype(int) - plate_bgr.astype(int)).max(axis=2)
-    m = (diff > thr).astype(np.uint8) * 255
-    dil = int(pcfg.get("dilate_px", 6))
-    if dil > 0:
-        k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (dil * 2 + 1, dil * 2 + 1))
-        m = cv2.dilate(m, k)
-    return feather(m, int(pcfg.get("feather_px", 12)))
+_FRAME_KEYS = {"hold_frames", "tween_frames", "blend_frames", "panel_hold_frames",
+               "fade_in_frames", "fade_out_frames", "at_frame", "frames", "strip_1s_center"}
+_MIN1_FRAME_KEYS = {"tween_frames", "blend_frames", "fade_in_frames", "fade_out_frames", "frames"}
+_MOTION_PX_KEYS = {"amp_px", "dx_px", "dy_px", "drift_x_px", "drift_y_px"}
 
 
-def _shift(img, dx, dy, w, h):
-    if not dx and not dy:
-        return img
-    m = np.float32([[1, 0, dx], [0, 1, dy]])
-    return cv2.warpAffine(img, m, (w, h), flags=cv2.INTER_LINEAR,
-                          borderMode=cv2.BORDER_REPLICATE)
+def _draft_cfg(node, sx, sy, sf, mf=1.0):
+    """Deep-copy a config scaled for --draft: every *_px value by the
+    frame-size ratio, every frame-count value by the fps ratio, so the
+    shot's timing and relative motion match the full render. Motion
+    displacements (amp/drift/parallax/camera range) also scale by mf,
+    the ratio of the gate's sample interval at full fps to its sample
+    interval at 12 fps (round(30/8)/30 divided by round(12/8)/12 = 0.8),
+    so per-sample flow — what the gate measures — matches."""
+    if isinstance(node, dict):
+        out = {}
+        for k, v in node.items():
+            if isinstance(v, (int, float)) and not isinstance(v, bool):
+                if k.endswith("_px"):
+                    v = v * (sy if k.endswith("_y_px") or k == "dy_px" else sx)
+                    if k in _MOTION_PX_KEYS:
+                        v = v * mf
+                elif k in _FRAME_KEYS:
+                    v = int(round(v * sf))
+                    if k in _MIN1_FRAME_KEYS and node[k] > 0:
+                        v = max(1, v)
+            if k == "camera" and isinstance(v, dict) and "zoom0" in v:
+                v = dict(v)
+                v["zoom1"] = v["zoom0"] + (v["zoom1"] - v["zoom0"]) * mf
+                v["center1"] = [v["center0"][i] + (v["center1"][i] - v["center0"][i]) * mf for i in (0, 1)]
+            out[k] = _draft_cfg(v, sx, sy, sf, mf) if isinstance(v, (dict, list)) else v
+        return out
+    if isinstance(node, list):
+        return [_draft_cfg(v, sx, sy, sf, mf) for v in node]
+    return node
 
 
-def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False, strip_path=None):
+def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False,
+          strip_path=None, strip_1s_path=None, strip_1s_center=None, draft=False):
     with open(cfg_path, encoding="utf-8") as f:
         cfg = json.load(f)
     sb_root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(cfg_path)),
@@ -425,6 +649,14 @@ def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False, 
     W = int(cfg.get("width", 1920))
     H = int(cfg.get("height", 1080))
     fps = int(cfg.get("fps", 30))
+    if draft:  # TASK-05-00: 960x540 at 12 fps, no keyframes/strips
+        mf = (max(1, round(fps / 8)) / fps) / (max(1, round(12 / 8)) / 12)
+        sx, sy, sf = 960 / W, 540 / H, 12 / fps
+        W, H, fps = 960, 540, 12
+        cfg = _draft_cfg(cfg, sx, sy, sf, mf)
+        keyframe_dir, strip_path, strip_1s_path = None, None, None
+    else:
+        sx = sy = mf = 1.0
     dur = float(cfg["duration"])
     n_frames = int(round(dur * fps))
     panel_big = _load_big(sb_root, cfg["panel"], W, H)
@@ -439,6 +671,9 @@ def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False, 
             "hold_frames": panel_hold, "blend": "cut"}]
     for p in pose_cfgs:
         entry = dict(p)
+        if (entry.get("blend") == "tween" and entry.get("tween_frames") is None
+                and entry.get("blend_frames") is None and cfg.get("tween_frames")):
+            entry["tween_frames"] = int(cfg["tween_frames"])
         arr = _load_big(sb_root, p["img"], W, H)
         # Register every pose to the panel grid before use (image edits
         # can come back slightly re-framed; that reads as a pop). Opt
@@ -466,6 +701,24 @@ def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False, 
 
     bleed_cfg = cfg.get("bleed")
     bleed_img = _load_big(sb_root, bleed_cfg["to"], W, H) if bleed_cfg else None
+
+    # --- video clips spliced in place of the pose panel --------------------
+    clips = []  # (start_frame, dur_frames, ClipPlayer, cfg entry)
+    for cc in cfg.get("clips", []) or []:
+        player = ClipPlayer(_resolve(sb_root, cc["src"]), W, H, fps,
+                            panel_bgr=panel_big,
+                            src_start=float(cc.get("src_start", 0.0)),
+                            speed=float(cc.get("speed", 1.0)))
+        clips.append((int(round(float(cc["start"]) * fps)),
+                      int(round(float(cc["dur"]) * fps)), player, cc))
+    clip_next_cache = {}
+
+    def pose_img_at(frame_no):
+        """Clear (unblended) pose image at a frame, for clip fade-outs."""
+        if frame_no not in clip_next_cache:
+            cur_e, nxt_e, _bw = pose_frame_entry(seq, min(frame_no, n_frames - 1))
+            clip_next_cache[frame_no] = _pose_array(cur_e)
+        return clip_next_cache[frame_no]
 
     # --- overlays (skipped entirely under --no-overlays) ---------------------
     rng = np.random.default_rng(int(cfg.get("seed", 6)))
@@ -503,9 +756,9 @@ def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False, 
             for _ in range(int(pcfg.get("count", 0))):
                 particles.append((float(prng.uniform(0.03, 0.97)),
                                   float(prng.uniform(0.35, 0.85)),
-                                  float(prng.uniform(1.0, 3.2)),
-                                  float(prng.uniform(-14, 20)),
-                                  float(prng.uniform(-26, -6))))
+                                  float(prng.uniform(1.0, 3.2)) * sx,
+                                  float(prng.uniform(-14, 20)) * sx * mf,
+                                  float(prng.uniform(-26, -6)) * sy * mf))
 
     grain_rng = np.random.default_rng(11)
     grain = (0.965 + grain_rng.random((H, W, 1)).astype(np.float32) * 0.06)
@@ -526,10 +779,15 @@ def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False, 
     plate_factor = float(plate_cfg.get("parallax", 0.4)) if plate_cfg else 0.0
     warps = cfg.get("warps", []) or []
 
-    key_fracs = [0.08, 0.30, 0.50, 0.70, 0.92]
-    key_frames = {int(round(f * (n_frames - 1))) for f in key_fracs}
-    strip_frames = {int(round(i * (n_frames - 1) / 11.0)) for i in range(12)}
-    key_out, strip_out = [], []
+    shakes = cfg.get("camera_shake", []) or []
+    if isinstance(shakes, dict):
+        shakes = [shakes]
+
+    if strip_1s_center is None:
+        strip_1s_center = cfg.get("strip_1s_center", n_frames // 2)
+    key_frames, strip_frames, strip_1s_frames = plan_outputs(
+        n_frames, fps, strip_1s_center)
+    key_out, strip_out, strip_1s_out = [], [], []
     if keyframe_dir:
         os.makedirs(keyframe_dir, exist_ok=True)
     os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
@@ -551,7 +809,10 @@ def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False, 
             img = cur.copy()
         else:
             nxt = _pose_array(nxt_e)
-            if nxt_e.get("blend", "cut") == "smear":
+            if nxt_e.get("blend", "cut") == "tween":
+                img = tween_blend(cur, nxt, bw,
+                                  smear_trail=bool(nxt_e.get("smear_trail")))
+            elif nxt_e.get("blend", "cut") == "smear":
                 a_blur = cv2.GaussianBlur(cur, (0, 0), 3)
                 b_blur = cv2.GaussianBlur(nxt, (0, 0), 3)
                 img = (a_blur.astype(np.float32) * (1.0 - bw) +
@@ -560,6 +821,32 @@ def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False, 
                 img = (cur.astype(np.float32) * (1.0 - bw) +
                        nxt.astype(np.float32) * bw)
             img = np.clip(img, 0, 255).astype(np.uint8)
+
+        # video clips: replace the pose panel inside the clip span
+        # (smear-blend the fade frames at both edges)
+        for c_start, c_dur, player, ccfg in clips:
+            if c_start <= frame < c_start + c_dur:
+                cf = player.frame_at_offset(frame - c_start)
+                fade_in = int(ccfg.get("fade_in_frames", 2))
+                fade_out = int(ccfg.get("fade_out_frames", 2))
+                k_in = frame - c_start
+                k_out = (c_start + c_dur - 1) - frame
+                # Plain crossfade, no blur (sharp<->blurred spikes step diffs).
+                if fade_in > 0 and k_in < fade_in:
+                    a = (k_in + 1) / (fade_in + 1)
+                    img = np.clip(
+                        img.astype(np.float32) * (1.0 - a)
+                        + cf.astype(np.float32) * a,
+                        0, 255).astype(np.uint8)
+                elif fade_out > 0 and k_out < fade_out:
+                    a = (fade_out - k_out) / (fade_out + 1)
+                    nxt_img = pose_img_at(c_start + c_dur)
+                    img = np.clip(
+                        cf.astype(np.float32) * (1.0 - a)
+                        + nxt_img.astype(np.float32) * a,
+                        0, 255).astype(np.uint8)
+                else:
+                    img = cf
 
         # depth plate: subject matte over the slower plate
         panel_dx = float(par["dx_px"]) * panel_depth * p
@@ -645,34 +932,44 @@ def build(cfg_path, out_path, keyframe_dir, keyframe_prefix, no_overlays=False, 
         cy_n = float(cam["center0"][1]) + (float(cam["center1"][1]) - float(cam["center0"][1])) * p
         m = np.float32([[zoom, 0, W / 2 - zoom * cx_n * W],
                         [0, zoom, H / 2 - zoom * cy_n * H]])
+        for sh in shakes:
+            at = int(sh.get("at_frame", 0))
+            dur_f = max(1, int(sh.get("frames", 4)))
+            if at <= frame < at + dur_f:
+                # Smooth jolt: sine bump in one direction and back.
+                # Alternating-sign offsets step the whole frame by
+                # >10px/frame and blow the pop gate (measured: steps
+                # 20-25 gray at the shake frames on b07 r1).
+                k = frame - at
+                amp = float(sh.get("amp_px", 4)) * float(
+                    np.sin(np.pi * (k + 1) / (dur_f + 1)))
+                m[0, 2] += np.float32(amp * float(sh.get("dx", 1.0)))
+                m[1, 2] += np.float32(amp * float(sh.get("dy", 0.6)))
         frame_bgr = cv2.warpAffine(comp_u8, m, (W, H), flags=cv2.INTER_LINEAR,
                                    borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0))
         frame_bgr = np.clip(frame_bgr.astype(np.float32) * grain * vig, 0, 255).astype(np.uint8)
         if frame in key_frames and keyframe_dir:
             idx = sorted(key_frames).index(frame) + 1
-            kp = os.path.join(keyframe_dir, "%s_k%d.png" % (keyframe_prefix, idx))
-            cv2.imwrite(kp, frame_bgr)
-            key_out.append(kp)
-        if frame in strip_frames:
+            key_out.append(write_keyframe(frame_bgr, keyframe_dir,
+                                          keyframe_prefix, idx))
+        if frame in strip_frames and strip_path:
             strip_out.append((frame, cv2.resize(frame_bgr, (480, 270),
                                                 interpolation=cv2.INTER_AREA)))
+        if frame in strip_1s_frames and strip_1s_path:
+            strip_1s_out.append((frame, cv2.resize(frame_bgr, (480, 270),
+                                                   interpolation=cv2.INTER_AREA)))
         proc.stdin.write(frame_bgr.tobytes())
         if frame % 30 == 0:
             print("frame %d/%d" % (frame + 1, n_frames), flush=True)
     proc.stdin.close()
     rc = proc.wait()
+    for _s, _d, player, _c in clips:
+        player.close()
     if rc != 0:
         raise SystemExit("ffmpeg encode failed rc=%d" % rc)
 
-    strip_out.sort(key=lambda kv: kv[0])
-    if strip_path and len(strip_out) == 12:
-        canvas = np.zeros((810, 1920, 3), dtype=np.uint8)
-        for i, (_, thumb) in enumerate(strip_out):
-            r, c = divmod(i, 4)
-            canvas[r * 270:(r + 1) * 270, c * 480:(c + 1) * 480] = thumb
-        os.makedirs(os.path.dirname(os.path.abspath(strip_path)), exist_ok=True)
-        cv2.imwrite(strip_path, canvas)
-        print("strip", strip_path)
+    write_strip(strip_out, strip_path)
+    write_strip(strip_1s_out, strip_1s_path)
     return key_out
 
 
@@ -683,11 +980,17 @@ def main():
     ap.add_argument("--keyframes", default="")
     ap.add_argument("--keyframe-prefix", default="shot")
     ap.add_argument("--strip", default="")
+    ap.add_argument("--strip-1s", default="")
+    ap.add_argument("--strip-1s-center", type=int, default=None)
     ap.add_argument("--no-overlays", action="store_true")
+    ap.add_argument("--draft", action="store_true",
+                    help="960x540 at 12 fps, skip keyframes/strips (tuning)")
     args = ap.parse_args()
     keys = build(args.config, args.out, args.keyframes or None,
                  args.keyframe_prefix, no_overlays=args.no_overlays,
-                 strip_path=args.strip or None)
+                 strip_path=args.strip or None,
+                 strip_1s_path=args.strip_1s or None,
+                 strip_1s_center=args.strip_1s_center, draft=args.draft)
     print("wrote", args.out)
     for k in keys:
         print("keyframe", k)

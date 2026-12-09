@@ -5,6 +5,7 @@ Short animated videos, small games and visual designs, made by agents with free/
 ## Stack
 - **Scenes:** `papercraft` skill (pop-up paper diorama, three.js; `capture.py` renders stills/MP4) and `pixelcore` (pixel-art films and games).
 - **Video:** HyperFrames (`npx hyperframes`, local render). Skills: `hyperframes`, `hyperframes-cli`, `reverse-any-video`, `style-sampling`, `media-use`.
+- **Style skills (added 2026-12-09):** `huashu-art-motion` (ink and 36 art styles, film gate), `anidoodle` (32 hand-drawn code styles), `line-art-animation` (SVG ink figures).
 - **Design:** `impeccable` and the emilkowalski skills (`animate`, `choreograph`, `review-animations`, ...).
 - **Games:** `games/studio/` is the Claude-Code-Game-Studios template. Open the agent in that folder; its own CLAUDE.md, hooks and skills apply there.
 - **CLIs already on PATH:** ffmpeg 8, yt-dlp, Node 24, browse (Helium), hex.

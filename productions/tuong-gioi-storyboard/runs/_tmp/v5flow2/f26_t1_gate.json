@@ -1,0 +1,30 @@
+{
+  "video": "runs\\ink\\flow\\f26_t1.mp4",
+  "tier": "B",
+  "score": 0.06862745098039216,
+  "threshold": 0.2,
+  "pass": false,
+  "cam_mean": 0.026123425290972318,
+  "pop_score": 3.9618827160493826,
+  "pop_max": 3.9618827160493826,
+  "pop_median": 0.824645061728395,
+  "pop_union_score": 4.301564916750068,
+  "pop_union_max": 4.301564916750068,
+  "pop_union_median": 0.9342916932035301,
+  "pop_local_score": 4.2706187593364255,
+  "pop_local_max": 4.2706187593364255,
+  "pop_local_median": 0.220929318342637,
+  "pop_local_block": [
+    2,
+    0
+  ],
+  "pop_local_argmax_step": 63,
+  "pop_local_active_steps": 1,
+  "pop_local_active_run": 1,
+  "pop_local_pass": false,
+  "pop_threshold": 2.0,
+  "pop_local_threshold": 2.0,
+  "pop_pass": false
+}
+
+STDERR:

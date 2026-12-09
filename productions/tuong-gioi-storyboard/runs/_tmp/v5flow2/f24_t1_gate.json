@@ -1,0 +1,30 @@
+{
+  "video": "runs\\ink\\flow\\f24_t1.mp4",
+  "tier": "B",
+  "score": 0.054901960784313725,
+  "threshold": 0.2,
+  "pass": false,
+  "cam_mean": 0.012861191177446937,
+  "pop_score": 4.135601851851852,
+  "pop_max": 4.135601851851852,
+  "pop_median": 0.8514506172839507,
+  "pop_union_score": 4.736483126776684,
+  "pop_union_max": 5.9462098369923675,
+  "pop_union_median": 1.2554061057194008,
+  "pop_local_score": 2.4286613512379356,
+  "pop_local_max": 2.4286613512379356,
+  "pop_local_median": 0.15558120016785565,
+  "pop_local_block": [
+    1,
+    2
+  ],
+  "pop_local_argmax_step": 63,
+  "pop_local_active_steps": 1,
+  "pop_local_active_run": 1,
+  "pop_local_pass": false,
+  "pop_threshold": 2.0,
+  "pop_local_threshold": 2.0,
+  "pop_pass": false
+}
+
+STDERR:

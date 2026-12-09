@@ -1,0 +1,30 @@
+{
+  "video": "runs\\ink\\flow\\f30_t1.mp4",
+  "tier": "B",
+  "score": 0.0803921568627451,
+  "threshold": 0.2,
+  "pass": false,
+  "cam_mean": 0.03823684687139356,
+  "pop_score": 1.7023417656945554,
+  "pop_max": 2.4461574074074073,
+  "pop_median": 1.4369367283950618,
+  "pop_union_score": 1.492589943051558,
+  "pop_union_max": 6.9067639775837355,
+  "pop_union_median": 4.627368695425518,
+  "pop_local_score": 1.9045662821930793,
+  "pop_local_max": 2.5625,
+  "pop_local_median": 1.345450680272109,
+  "pop_local_block": [
+    2,
+    1
+  ],
+  "pop_local_argmax_step": 63,
+  "pop_local_active_steps": 14,
+  "pop_local_active_run": 11,
+  "pop_local_pass": true,
+  "pop_threshold": 2.0,
+  "pop_local_threshold": 2.0,
+  "pop_pass": true
+}
+
+STDERR:

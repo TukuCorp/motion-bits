@@ -1,0 +1,307 @@
+{
+  "root_rel_to_config": "../../..",
+  "panel": "panels/ink/b01.png",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 4.0,
+  "seed": 1,
+  "vignette": 0.16,
+  "parallax": {
+    "dx_px": 0.0,
+    "dy_px": 0.0
+  },
+  "camera": {
+    "zoom0": 1.07,
+    "zoom1": 1.14,
+    "center0": [
+      0.5,
+      0.5
+    ],
+    "center1": [
+      0.53,
+      0.46
+    ]
+  },
+  "strip_1s_center": 50,
+  "intact_panel": true,
+  "panel_depth": 0.0,
+  "mist_bands": [
+    {
+      "y": 0.84,
+      "height_px": 200,
+      "alpha": 0.1,
+      "depth": 0.9,
+      "drift_x_px": -60.0,
+      "drift_y_px": 0.0
+    }
+  ],
+  "mist_layers": [
+    {
+      "y": 0.78,
+      "height_px": 170,
+      "alpha": 0.3,
+      "depth": 0.8,
+      "drift_x_px": 220.0,
+      "drift_y_px": -6.0,
+      "tint_bgr": [
+        185,
+        150,
+        195
+      ],
+      "seed": 11,
+      "puffs": 25
+    },
+    {
+      "y": 0.62,
+      "height_px": 150,
+      "alpha": 0.2,
+      "depth": 0.55,
+      "drift_x_px": -180.0,
+      "drift_y_px": 4.0,
+      "tint_bgr": [
+        195,
+        165,
+        205
+      ],
+      "seed": 17,
+      "puffs": 24
+    }
+  ],
+  "particles": {
+    "count": 80
+  },
+  "eye_glows": [],
+  "accent_glow": {
+    "depth": 0.62,
+    "feather_px": 18,
+    "color_bgr": [
+      185,
+      115,
+      185
+    ],
+    "peak_alpha": 0.15,
+    "start": 0.25,
+    "end": 0.85,
+    "polygons": [
+      [
+        [
+          0.56,
+          0.58
+        ],
+        [
+          0.7,
+          0.56
+        ],
+        [
+          0.79,
+          0.66
+        ],
+        [
+          0.79,
+          0.82
+        ],
+        [
+          0.7,
+          0.94
+        ],
+        [
+          0.58,
+          0.92
+        ],
+        [
+          0.53,
+          0.76
+        ]
+      ]
+    ]
+  },
+  "panel_hold_frames": 42,
+  "poses": [
+    {
+      "img": "panels/ink/poses/b01_p1.png",
+      "hold_frames": 18,
+      "blend": "cut"
+    },
+    {
+      "img": "panels/ink/poses/b01_p2.png",
+      "hold_frames": 70,
+      "blend": "cut"
+    }
+  ],
+  "clips": [
+    {
+      "src": "runs/ink/flow/f01t2_t2.mp4",
+      "start": 0.2,
+      "dur": 1.2,
+      "speed": 2.0,
+      "src_start": 0.0,
+      "fade_in_frames": 18,
+      "fade_out_frames": 20
+    },
+    {
+      "src": "runs/ink/flow/f02_t1.mp4",
+      "start": 1.4,
+      "dur": 0.6,
+      "speed": 2.0,
+      "src_start": 0.0,
+      "fade_in_frames": 14,
+      "fade_out_frames": 16
+    },
+    {
+      "src": "runs/ink/flow/f02_t1.mp4",
+      "start": 2.0,
+      "dur": 0.7,
+      "speed": 0.96,
+      "src_start": 3.25,
+      "fade_in_frames": 16,
+      "fade_out_frames": 12
+    }
+  ],
+  "warps": [
+    {
+      "mask": [
+        [
+          0.1,
+          0.42
+        ],
+        [
+          0.42,
+          0.42
+        ],
+        [
+          0.48,
+          0.95
+        ],
+        [
+          0.16,
+          0.97
+        ]
+      ],
+      "exclude": [
+        [
+          [
+            0.45,
+            0.08
+          ],
+          [
+            0.56,
+            0.08
+          ],
+          [
+            0.57,
+            0.22
+          ],
+          [
+            0.45,
+            0.22
+          ]
+        ],
+        [
+          [
+            0.58,
+            0.28
+          ],
+          [
+            0.7,
+            0.28
+          ],
+          [
+            0.7,
+            0.44
+          ],
+          [
+            0.58,
+            0.44
+          ]
+        ]
+      ],
+      "kind": "sway",
+      "amp_px": 12,
+      "hz": 1.1,
+      "pivot": [
+        0.28,
+        0.42
+      ],
+      "feather": 0.015
+    },
+    {
+      "mask": [
+        [
+          0.62,
+          0.44
+        ],
+        [
+          0.94,
+          0.44
+        ],
+        [
+          0.94,
+          0.88
+        ],
+        [
+          0.66,
+          0.88
+        ]
+      ],
+      "exclude": [
+        [
+          [
+            0.58,
+            0.28
+          ],
+          [
+            0.7,
+            0.28
+          ],
+          [
+            0.7,
+            0.44
+          ],
+          [
+            0.58,
+            0.44
+          ]
+        ]
+      ],
+      "kind": "wave",
+      "amp_px": 11,
+      "hz": 1.2,
+      "waves": 2.0,
+      "pivot": [
+        0.78,
+        0.44
+      ],
+      "feather": 0.015
+    },
+    {
+      "mask": [
+        [
+          0.0,
+          0.78
+        ],
+        [
+          1.0,
+          0.78
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "kind": "wave",
+      "amp_px": 8,
+      "hz": 0.9,
+      "waves": 2.0,
+      "pivot": [
+        0.5,
+        0.78
+      ],
+      "feather": 0.03
+    }
+  ]
+}

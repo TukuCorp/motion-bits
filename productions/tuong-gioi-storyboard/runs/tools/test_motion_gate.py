@@ -12,7 +12,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]  # productions/tuong-gioi-storyboard
 sys.path.insert(0, str(ROOT / "runs" / "tools"))
 
-from motion_gate import gate, measure, shot_score  # noqa: E402
+from motion_gate import (  # noqa: E402
+    POP_LOCAL_THRESHOLD,
+    POP_THRESHOLD,
+    gate,
+    measure,
+    pop_details,
+    pop_score,
+    shot_score,
+)
 
 B03 = ROOT / "runs" / "ink" / "assets" / "shots" / "b03.mp4"
 B07 = ROOT / "runs" / "ink" / "assets" / "shots" / "b07.mp4"
@@ -20,6 +28,12 @@ V4 = ROOT / "runs" / "ink" / "tuong-gioi-ink-v4.mp4"
 REF = ROOT.parent.parent / "source" / "binh-ngo" / "ref_showcase.mp4"
 STILL = ROOT / "runs" / "_tmp" / "v5" / "still.mp4"
 PANEL_B03 = ROOT / "panels" / "ink" / "b03.png"
+B03_R1 = ROOT / "runs" / "_tmp" / "v5" / "b03.v5_r1.mp4"
+B07_R1 = ROOT / "runs" / "_tmp" / "v5" / "b07.v5_r1.mp4"
+B03_R2 = ROOT / "runs" / "_tmp" / "v5" / "b03.v5_r2.mp4"
+B03_V5 = ROOT / "runs" / "ink" / "shots" / "b03.v5.mp4"
+B03_JUDGED = ROOT / "runs" / "_tmp" / "v5" / "b03.v5_judged.mp4"
+B07_V5 = ROOT / "runs" / "ink" / "shots" / "b07.v5.mp4"
 
 
 def approx(value, expected, tol):
@@ -113,12 +127,98 @@ def test_cli():
     print("PASS CLI --tier C --json on still: exit 1, JSON parses, pass=false")
 
 
+def test_pop_gate():
+    # v5tween golden (red first): the r1 pilots snap between held poses,
+    # so pop_score must exceed the threshold on both copies; a still
+    # must pass. Copies live in runs/_tmp/v5 (git-ignored, local only).
+    ensure_still()
+    for name, path in (("b03.r1", B03_R1), ("b07.r1", B07_R1)):
+        if not path.exists():
+            print(f"SKIP pop golden {name} absent: {path}")
+            continue
+        p = pop_score(str(path))
+        assert p > POP_THRESHOLD, (name, p)
+        print(f"PASS pop {name} FAILS as expected: pop={p:.3f} > {POP_THRESHOLD}")
+    p_still = pop_score(str(STILL))
+    assert p_still <= POP_THRESHOLD, p_still
+    print(f"PASS pop still passes: pop={p_still:.3f} <= {POP_THRESHOLD}")
+    # CLI --pop alone: still exits 0, r1 exits 1.
+    script = ROOT / "runs" / "tools" / "motion_gate.py"
+    for path, want in ((STILL, 0), (B03_R1, 1)):
+        if not path.exists():
+            continue
+        proc = subprocess.run(
+            [sys.executable, "-X", "utf8", str(script), str(path),
+             "--pop-only", "--json"],
+            capture_output=True, text=True, encoding="utf-8",
+        )
+        assert proc.returncode == want, (path, proc.returncode, proc.stdout)
+        payload = json.loads(proc.stdout)
+        assert payload["pop_pass"] is (want == 0), payload
+    print("PASS CLI --pop-only: still exit 0, b03.r1 exit 1, JSON parses")
+    # Combined gate: r1 motion passes but pop fails -> overall fail.
+    if B03_R1.exists():
+        res = gate(str(B03_R1), "A+", check_pop=True)
+        assert res["score"] >= res["threshold"], res
+        assert res["pop_pass"] is False and res["pass"] is False, res
+        print(f"PASS gate --pop combined: motion {res['score']:.4f} passes "
+              f"but pop {res['pop_score']:.3f} fails overall")
+
+
+def test_pop_local_gate():
+    # v5splice golden (TASK-02-09, red first): the round-2 pilot passed
+    # the global pop check (1.74 <= 2.0) but the reviewer saw a 1-frame
+    # lean->stand snap, because the snap is local and the whole-frame
+    # mean dilutes it. The region-local check must FAIL the saved r2
+    # copy (runs/_tmp/v5/b03.v5_r2.mp4, copied from the round-2 render
+    # before re-rendering) and pass a static still.
+    ensure_still()
+    if not B03_R2.exists():
+        print(f"SKIP pop_local golden r2 absent: {B03_R2}")
+        return
+    det = pop_details(str(B03_R2))
+    assert det["pop_local_pass"] is False, det
+    assert det["pop_local_score"] > POP_LOCAL_THRESHOLD, det
+    print(f"PASS pop_local b03.r2 FAILS as expected: "
+          f"pop_local={det['pop_local_score']:.3f} > {POP_LOCAL_THRESHOLD} "
+          f"(global pop={det['pop_score']:.3f}, block={det.get('pop_local_block')}, "
+          f"argmax_step={det.get('pop_local_argmax_step')})")
+    det_still = pop_details(str(STILL))
+    assert det_still["pop_local_pass"] is True, det_still
+    print(f"PASS pop_local still passes: pop_local={det_still['pop_local_score']:.3f}")
+    # v5popfix golden (red first): b07.v5's chain whips sustainedly
+    # (~20 frames) through the quiet top-right block, so the active-span
+    # rule must PASS it. The r2 snap above must still FAIL under the
+    # same rule. The b03 golden is pinned to the frozen pre-fix1 copy
+    # (runs/_tmp/v5/b03.v5_judged.mp4, pop_local 1.739 under this rule):
+    # goldens test the detector on fixed inputs and must not be flipped
+    # to match whatever the current shot render scores.
+    for name, path, expect_pass in (("b07.v5", B07_V5, True),
+                                    ("b03.v5_judged", B03_JUDGED, True)):
+        if not path.exists():
+            print(f"SKIP pop_local golden {name} absent: {path}")
+            continue
+        det_v5 = pop_details(str(path))
+        assert det_v5["pop_local_pass"] is expect_pass, det_v5
+        print(f"PASS pop_local {name} {'passes' if expect_pass else 'FAILS as expected'}: "
+              f"pop_local={det_v5['pop_local_score']:.3f} "
+              f"block={det_v5.get('pop_local_block')} "
+              f"argmax_step={det_v5.get('pop_local_argmax_step')}")
+    # Combined gate: r2 motion passes but pop_local fails -> overall fail.
+    res = gate(str(B03_R2), "A+", check_pop=True)
+    assert res["pop_local_pass"] is False and res["pass"] is False, res
+    print(f"PASS gate --pop combined (local): motion {res['score']:.4f} "
+          f"pop_local {res['pop_local_score']:.3f} fails overall")
+
+
 def main():
     test_shot_score_hold_removal()
     test_still_edge()
     test_v4_shots_fail()
     test_v4_film_golden()
     test_ref_golden()
+    test_pop_gate()
+    test_pop_local_gate()
     test_cli()
     print("ALL PASS")
 

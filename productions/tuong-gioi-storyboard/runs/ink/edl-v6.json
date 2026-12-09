@@ -1,0 +1,167 @@
+{
+  "version": "v6",
+  "notes": "Flow-first teaser v6 (brief v5-brief-v6flow.md, DEC-012): base runs/ink/edl-v5ab.json with weak beats replaced by new Omni 1.2 Flash takes (personal account), zero displacement warps, transitions cut/fade only (no ink_bleed). New: b01 v601a (720p recovery of f01t2 failed twice on its work project, new take), b02 v602a, b04 v604a, b06 v606a (beats f35_t1 pose-start 640x360 on strip comparison), b08 v608a (f36 project URL unrecoverable from logs, new take), b09a v609a (beats f24_t1), b09b v609b (beats f26_t1), b10 v610a+v610b two clips cut together (no frozen hold). b03 = ab_b03_cuts.mp4 hard-cut drawn poses panel->p1a->p1->p1b->p2 with slow push-ins (plain ffmpeg, no warp, no crossfade). b09c = f27_t1 trimmed to clean spans (0-1.35s + 2.55-3.92s, smear span skipped) at speed 0.68. Reused unchanged: b05 f12_t1, b07 ab01_t1, b11 f30_t1, b12 ab03_t1. Audio replaced after assembly with runs/score/score-ink.wav (music swapped later).",
+  "music_cue": "runs/score/score-ink.wav full track replaced post-assembly (beat slot times from beats.json preserved)",
+  "shots": [
+    {
+      "beat": "b01",
+      "src": "runs/ink/flow/v601a_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b02",
+      "src": "runs/ink/flow/v602a_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.784,
+      "transition": "fade_black",
+      "transition_dur": 0.3,
+      "subtitle": true
+    },
+    {
+      "beat": "b03",
+      "src": "runs/ink/flow/ab_b03_cuts.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b04",
+      "src": "runs/ink/flow/v604a_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b05",
+      "src": "runs/ink/flow/f12_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b06",
+      "src": "runs/ink/flow/v606a_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b07",
+      "src": "runs/ink/flow/ab01_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b08",
+      "src": "runs/ink/flow/v608a_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09a",
+      "src": "runs/ink/flow/v609a_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09b",
+      "src": "runs/ink/flow/v609b_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09c",
+      "src": "runs/ink/flow/f27_t1.mp4",
+      "in": 0,
+      "out": 1.35,
+      "speed": 0.68,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b09c",
+      "src": "runs/ink/flow/f27_t1.mp4",
+      "in": 2.55,
+      "out": 3.92,
+      "speed": 0.68,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b10",
+      "src": "runs/ink/flow/v610a_t1.mp4",
+      "in": 0,
+      "out": 2.94,
+      "speed": 0.98,
+      "transition": "fade_black",
+      "transition_dur": 0.4,
+      "subtitle": true
+    },
+    {
+      "beat": "b10",
+      "src": "runs/ink/flow/v610b_t1.mp4",
+      "in": 0,
+      "out": 2.94,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b11",
+      "src": "runs/ink/flow/f30_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.98,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    },
+    {
+      "beat": "b12",
+      "src": "runs/ink/flow/ab03_t1.mp4",
+      "in": 0,
+      "out": 3.92,
+      "speed": 0.784,
+      "transition": "cut",
+      "transition_dur": 0,
+      "subtitle": true
+    }
+  ]
+}

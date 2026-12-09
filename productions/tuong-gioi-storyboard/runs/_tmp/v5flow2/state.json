@@ -1,0 +1,465 @@
+{
+  "initial_balance": 1018,
+  "last_balance": 986,
+  "stopped": null,
+  "ids": {
+    "f13": {
+      "orig_prompt": "Linh tumbles backward and turns upside down in mid-air, knees tucking and hair streaming upward. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.",
+      "run": {},
+      "attempts": [
+        {
+          "n": 1,
+          "outcome": "done",
+          "log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f13_a1.log",
+          "bal_before": 1018,
+          "bal_after": 1014
+        }
+      ],
+      "last_log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f13_a1.log",
+      "dims_initial": [
+        1280,
+        720
+      ],
+      "out": "runs/ink/flow/f13_t1.mp4",
+      "credits_tsv": "4",
+      "dims_final": [
+        1280,
+        720
+      ],
+      "strip": "runs\\ink\\flow\\f13_t1_strip.png",
+      "strip_rc": 0,
+      "gate_rc": 1,
+      "gate": {
+        "video": "runs\\ink\\flow\\f13_t1.mp4",
+        "tier": "B",
+        "score": 0.23921568627450981,
+        "threshold": 0.2,
+        "pass": false,
+        "cam_mean": 0.023361430997894058,
+        "pop_score": 1.4056047295109375,
+        "pop_max": 8.205987654320987,
+        "pop_median": 5.838047839506173,
+        "pop_union_score": 1.3803492454050845,
+        "pop_union_max": 9.28428505189571,
+        "pop_union_median": 6.726040589221386,
+        "pop_local_score": 3.5646339749894618,
+        "pop_local_max": 3.5646339749894618,
+        "pop_local_median": 0.5351271603203597,
+        "pop_local_block": [
+          0,
+          1
+        ],
+        "pop_local_argmax_step": 63,
+        "pop_local_active_steps": 5,
+        "pop_local_active_run": 4,
+        "pop_local_pass": false,
+        "pop_threshold": 2.0,
+        "pop_local_threshold": 2.0,
+        "pop_pass": true
+      },
+      "status": "done",
+      "run_outcome": "done"
+    },
+    "f14": {
+      "orig_prompt": "Linh completes her tumble head-first with arms stretching down toward the stream of coins below. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.",
+      "run": {},
+      "attempts": [
+        {
+          "n": 1,
+          "outcome": "done",
+          "log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f14_a1.log",
+          "bal_before": 1014,
+          "bal_after": 1010
+        }
+      ],
+      "last_log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f14_a1.log",
+      "dims_initial": [
+        1280,
+        720
+      ],
+      "out": "runs/ink/flow/f14_t1.mp4",
+      "credits_tsv": "4",
+      "dims_final": [
+        1280,
+        720
+      ],
+      "strip": "runs\\ink\\flow\\f14_t1_strip.png",
+      "strip_rc": 0,
+      "gate_rc": 1,
+      "gate": {
+        "video": "runs\\ink\\flow\\f14_t1.mp4",
+        "tier": "B",
+        "score": 0.22156862745098038,
+        "threshold": 0.2,
+        "pass": false,
+        "cam_mean": 0.02051818128249159,
+        "pop_score": 1.2442634156041061,
+        "pop_max": 7.725378086419753,
+        "pop_median": 6.208796296296296,
+        "pop_union_score": 1.2447593733387536,
+        "pop_union_max": 9.787116443745083,
+        "pop_union_median": 7.8626573564122735,
+        "pop_local_score": 3.6007989347536618,
+        "pop_local_max": 3.6007989347536618,
+        "pop_local_median": 0.19201065246338217,
+        "pop_local_block": [
+          2,
+          0
+        ],
+        "pop_local_argmax_step": 63,
+        "pop_local_active_steps": 1,
+        "pop_local_active_run": 1,
+        "pop_local_pass": false,
+        "pop_threshold": 2.0,
+        "pop_local_threshold": 2.0,
+        "pop_pass": true
+      },
+      "status": "done",
+      "run_outcome": "done"
+    },
+    "f24": {
+      "orig_prompt": "Thach Sanh swings the axe down diagonally from behind his head toward the serpent demon. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.",
+      "run": {},
+      "attempts": [
+        {
+          "n": 1,
+          "outcome": "done",
+          "log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f24_a1.log",
+          "bal_before": 1010,
+          "bal_after": 1006
+        }
+      ],
+      "last_log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f24_a1.log",
+      "dims_initial": [
+        640,
+        360
+      ],
+      "out": "runs/ink/flow/f24_t1.mp4",
+      "credits_tsv": "4",
+      "recovery720": "640x360 first; recovery720 succeeded -> 1280x720 (360 backup f24_t1_360backup.mp4)",
+      "dims_final": [
+        1280,
+        720
+      ],
+      "strip": "runs\\ink\\flow\\f24_t1_strip.png",
+      "strip_rc": 0,
+      "gate_rc": 1,
+      "gate": {
+        "video": "runs\\ink\\flow\\f24_t1.mp4",
+        "tier": "B",
+        "score": 0.054901960784313725,
+        "threshold": 0.2,
+        "pass": false,
+        "cam_mean": 0.012861191177446937,
+        "pop_score": 4.135601851851852,
+        "pop_max": 4.135601851851852,
+        "pop_median": 0.8514506172839507,
+        "pop_union_score": 4.736483126776684,
+        "pop_union_max": 5.9462098369923675,
+        "pop_union_median": 1.2554061057194008,
+        "pop_local_score": 2.4286613512379356,
+        "pop_local_max": 2.4286613512379356,
+        "pop_local_median": 0.15558120016785565,
+        "pop_local_block": [
+          1,
+          2
+        ],
+        "pop_local_argmax_step": 63,
+        "pop_local_active_steps": 1,
+        "pop_local_active_run": 1,
+        "pop_local_pass": false,
+        "pop_threshold": 2.0,
+        "pop_local_threshold": 2.0,
+        "pop_pass": false
+      },
+      "status": "done",
+      "run_outcome": "done"
+    },
+    "f26": {
+      "orig_prompt": "The mountain peak rises higher above the waves while the curling wave crashes against its base. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.",
+      "run": {},
+      "attempts": [
+        {
+          "n": 1,
+          "outcome": "done",
+          "log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f26_a1.log",
+          "bal_before": 1006,
+          "bal_after": 1002
+        }
+      ],
+      "last_log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f26_a1.log",
+      "dims_initial": [
+        1280,
+        720
+      ],
+      "out": "runs/ink/flow/f26_t1.mp4",
+      "credits_tsv": "4",
+      "dims_final": [
+        1280,
+        720
+      ],
+      "strip": "runs\\ink\\flow\\f26_t1_strip.png",
+      "strip_rc": 0,
+      "gate_rc": 1,
+      "gate": {
+        "video": "runs\\ink\\flow\\f26_t1.mp4",
+        "tier": "B",
+        "score": 0.06862745098039216,
+        "threshold": 0.2,
+        "pass": false,
+        "cam_mean": 0.026123425290972318,
+        "pop_score": 3.9618827160493826,
+        "pop_max": 3.9618827160493826,
+        "pop_median": 0.824645061728395,
+        "pop_union_score": 4.301564916750068,
+        "pop_union_max": 4.301564916750068,
+        "pop_union_median": 0.9342916932035301,
+        "pop_local_score": 4.2706187593364255,
+        "pop_local_max": 4.2706187593364255,
+        "pop_local_median": 0.220929318342637,
+        "pop_local_block": [
+          2,
+          0
+        ],
+        "pop_local_argmax_step": 63,
+        "pop_local_active_steps": 1,
+        "pop_local_active_run": 1,
+        "pop_local_pass": false,
+        "pop_threshold": 2.0,
+        "pop_local_threshold": 2.0,
+        "pop_pass": false
+      },
+      "status": "done",
+      "run_outcome": "done"
+    },
+    "f27": {
+      "orig_prompt": "The phoenix above the heroes beats its spread wings downward once, wingtips sweeping lower. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.",
+      "run": {},
+      "attempts": [
+        {
+          "n": 1,
+          "outcome": "done",
+          "log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f27_a1.log",
+          "bal_before": 1002,
+          "bal_after": 998
+        }
+      ],
+      "last_log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f27_a1.log",
+      "dims_initial": [
+        640,
+        360
+      ],
+      "out": "runs/ink/flow/f27_t1.mp4",
+      "credits_tsv": "4",
+      "recovery720": "640x360 first; recovery720 succeeded -> 1280x720 (360 backup f27_t1_360backup.mp4)",
+      "dims_final": [
+        1280,
+        720
+      ],
+      "strip": "runs\\ink\\flow\\f27_t1_strip.png",
+      "strip_rc": 0,
+      "gate_rc": 1,
+      "gate": {
+        "video": "runs\\ink\\flow\\f27_t1.mp4",
+        "tier": "B",
+        "score": 0.08823529411764705,
+        "threshold": 0.2,
+        "pass": false,
+        "cam_mean": 0.022271544388712112,
+        "pop_score": 1.9371082270300517,
+        "pop_max": 6.464336419753087,
+        "pop_median": 3.3371064814814817,
+        "pop_union_score": 1.8857828761802111,
+        "pop_union_max": 8.761259064156343,
+        "pop_union_median": 4.6459532403342765,
+        "pop_local_score": 13.5789322066449,
+        "pop_local_max": 13.5789322066449,
+        "pop_local_median": 0.4733051661225274,
+        "pop_local_block": [
+          0,
+          1
+        ],
+        "pop_local_argmax_step": 32,
+        "pop_local_active_steps": 4,
+        "pop_local_active_run": 4,
+        "pop_local_pass": false,
+        "pop_threshold": 2.0,
+        "pop_local_threshold": 2.0,
+        "pop_pass": true
+      },
+      "status": "done",
+      "run_outcome": "done"
+    },
+    "f02": {
+      "orig_prompt": "The sorcerer thrusts his open hand forward toward the young man, dark smoke bursting outward from his palm toward the young man's face. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.",
+      "run": {},
+      "attempts": [
+        {
+          "n": 1,
+          "outcome": "done",
+          "log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f02_a1.log",
+          "bal_before": 998,
+          "bal_after": 994
+        }
+      ],
+      "last_log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f02_a1.log",
+      "dims_initial": [
+        1280,
+        720
+      ],
+      "out": "runs/ink/flow/f02_t1.mp4",
+      "credits_tsv": "4",
+      "dims_final": [
+        1280,
+        720
+      ],
+      "strip": "runs\\ink\\flow\\f02_t1_strip.png",
+      "strip_rc": 0,
+      "gate_rc": 1,
+      "gate": {
+        "video": "runs\\ink\\flow\\f02_t1.mp4",
+        "tier": "B",
+        "score": 0.08235294117647059,
+        "threshold": 0.2,
+        "pass": false,
+        "cam_mean": 0.0430105008136157,
+        "pop_score": 1.9178462392450735,
+        "pop_max": 3.092438271604938,
+        "pop_median": 1.6124537037037037,
+        "pop_union_score": 1.8930272363757683,
+        "pop_union_max": 4.698694253756421,
+        "pop_union_median": 2.4821059958715375,
+        "pop_local_score": 2.2485112230874944,
+        "pop_local_max": 2.2485112230874944,
+        "pop_local_median": 0.7623683005038937,
+        "pop_local_block": [
+          1,
+          2
+        ],
+        "pop_local_argmax_step": 63,
+        "pop_local_active_steps": 13,
+        "pop_local_active_run": 5,
+        "pop_local_pass": false,
+        "pop_threshold": 2.0,
+        "pop_local_threshold": 2.0,
+        "pop_pass": true
+      },
+      "status": "done",
+      "run_outcome": "done"
+    },
+    "f25": {
+      "orig_prompt": "Son Tinh raises both arms higher as the great rock peak beside him begins rising upward. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.",
+      "run": {},
+      "attempts": [
+        {
+          "n": 1,
+          "outcome": "done",
+          "log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f25_a1.log",
+          "bal_before": 994,
+          "bal_after": 990
+        }
+      ],
+      "last_log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f25_a1.log",
+      "dims_initial": [
+        1280,
+        720
+      ],
+      "out": "runs/ink/flow/f25_t1.mp4",
+      "credits_tsv": "4",
+      "dims_final": [
+        1280,
+        720
+      ],
+      "strip": "runs\\ink\\flow\\f25_t1_strip.png",
+      "strip_rc": 0,
+      "gate_rc": 1,
+      "gate": {
+        "video": "runs\\ink\\flow\\f25_t1.mp4",
+        "tier": "B",
+        "score": 0.01764705882352941,
+        "threshold": 0.2,
+        "pass": false,
+        "cam_mean": 0.003415827886071645,
+        "pop_score": 3.6280787037037037,
+        "pop_max": 3.6280787037037037,
+        "pop_median": 0.419483024691358,
+        "pop_union_score": 4.070783862070329,
+        "pop_union_max": 4.070783862070329,
+        "pop_union_median": 0.5100293614623392,
+        "pop_local_score": 4.134282567652612,
+        "pop_local_max": 4.134282567652612,
+        "pop_local_median": 0.20500314663310257,
+        "pop_local_block": [
+          2,
+          0
+        ],
+        "pop_local_argmax_step": 63,
+        "pop_local_active_steps": 1,
+        "pop_local_active_run": 1,
+        "pop_local_pass": false,
+        "pop_threshold": 2.0,
+        "pop_local_threshold": 2.0,
+        "pop_pass": false
+      },
+      "status": "done",
+      "run_outcome": "done"
+    },
+    "f30": {
+      "orig_prompt": "Linh's eye blinks shut, the upper lid lowering over the eye while the teal tear stays on the lower lid. Locked camera unless stated. No new objects, no impact effects, keep the exact black-and-white ink-wash style.",
+      "run": {},
+      "attempts": [
+        {
+          "n": 1,
+          "outcome": "done",
+          "log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f30_a1.log",
+          "bal_before": 990,
+          "bal_after": 986
+        }
+      ],
+      "last_log": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\runs\\_tmp\\v5flow2\\f30_a1.log",
+      "dims_initial": [
+        1280,
+        720
+      ],
+      "out": "runs/ink/flow/f30_t1.mp4",
+      "credits_tsv": "4",
+      "dims_final": [
+        1280,
+        720
+      ],
+      "strip": "runs\\ink\\flow\\f30_t1_strip.png",
+      "strip_rc": 0,
+      "gate_rc": 1,
+      "gate": {
+        "video": "runs\\ink\\flow\\f30_t1.mp4",
+        "tier": "B",
+        "score": 0.0803921568627451,
+        "threshold": 0.2,
+        "pass": false,
+        "cam_mean": 0.03823684687139356,
+        "pop_score": 1.7023417656945554,
+        "pop_max": 2.4461574074074073,
+        "pop_median": 1.4369367283950618,
+        "pop_union_score": 1.492589943051558,
+        "pop_union_max": 6.9067639775837355,
+        "pop_union_median": 4.627368695425518,
+        "pop_local_score": 1.9045662821930793,
+        "pop_local_max": 2.5625,
+        "pop_local_median": 1.345450680272109,
+        "pop_local_block": [
+          2,
+          1
+        ],
+        "pop_local_argmax_step": 63,
+        "pop_local_active_steps": 14,
+        "pop_local_active_run": 11,
+        "pop_local_pass": true,
+        "pop_threshold": 2.0,
+        "pop_local_threshold": 2.0,
+        "pop_pass": true
+      },
+      "status": "done",
+      "run_outcome": "done"
+    }
+  }
+}

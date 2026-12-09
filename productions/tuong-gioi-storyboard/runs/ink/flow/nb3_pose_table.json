@@ -1,0 +1,268 @@
+[
+  {
+    "id": "f02",
+    "beat": "b01",
+    "end_png": "panels/ink/poses/b01_p2.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9834750294685364,
+    "changed_frac": 0.04516223049903101,
+    "ok": true
+  },
+  {
+    "id": "f04",
+    "beat": "b02",
+    "end_png": "panels/ink/poses/b02_p2.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9715302586555481,
+    "changed_frac": 0.02620726592781008,
+    "ok": true
+  },
+  {
+    "id": "f10",
+    "beat": "b03",
+    "end_png": "panels/ink/poses/b03_p4.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9765449166297913,
+    "changed_frac": 0.030559214510658916,
+    "ok": true
+  },
+  {
+    "id": "f13",
+    "beat": "b05",
+    "end_png": "panels/ink/poses/b05_p2.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9827550053596497,
+    "changed_frac": 0.1453034156976744,
+    "ok": true
+  },
+  {
+    "id": "f14",
+    "beat": "b05",
+    "end_png": "panels/ink/poses/b05_p3.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9763816595077515,
+    "changed_frac": 0.14698306534641473,
+    "ok": true
+  },
+  {
+    "id": "f16",
+    "beat": "b06",
+    "end_png": "panels/ink/poses/b06_p2.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9880156517028809,
+    "changed_frac": 0.041830373364825583,
+    "ok": true
+  },
+  {
+    "id": "f24",
+    "beat": "b09a",
+    "end_png": "panels/ink/poses/b09a_p2.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9801053404808044,
+    "changed_frac": 0.06880412730135659,
+    "ok": true
+  },
+  {
+    "id": "f26",
+    "beat": "b09b",
+    "end_png": "panels/ink/poses/b09b_p2.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9800567030906677,
+    "changed_frac": 0.25595684199370156,
+    "ok": true
+  },
+  {
+    "id": "f27",
+    "beat": "b09c",
+    "end_png": "panels/ink/poses/b09c_p1.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.986957848072052,
+    "changed_frac": 0.10349291424418605,
+    "ok": true
+  },
+  {
+    "id": "f28",
+    "beat": "b10",
+    "end_png": "panels/ink/poses/b10_p1.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.987797737121582,
+    "changed_frac": 0.02157711058624031,
+    "ok": true
+  },
+  {
+    "id": "f29",
+    "beat": "b10",
+    "end_png": "panels/ink/poses/b10_p2.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9867777824401855,
+    "changed_frac": 0.025885530220445735,
+    "ok": true
+  },
+  {
+    "id": "f30",
+    "beat": "b11",
+    "end_png": "panels/ink/poses/b11_p1.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9877204298973083,
+    "changed_frac": 0.12324937923934108,
+    "ok": true
+  },
+  {
+    "id": "f31",
+    "beat": "b11",
+    "end_png": "panels/ink/poses/b11_p2.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.988874614238739,
+    "changed_frac": 0.02642207182655039,
+    "ok": true
+  },
+  {
+    "id": "f32",
+    "beat": "b12",
+    "end_png": "panels/ink/poses/b12_p1.png",
+    "status": "queued",
+    "panel_shape": [
+      768,
+      1376,
+      3
+    ],
+    "end_shape": [
+      768,
+      1376,
+      3
+    ],
+    "ssim_bg": 0.9842979907989502,
+    "changed_frac": 0.021475858466569766,
+    "ok": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "video": "runs\\ink\\flow\\f27_t1.mp4",
+  "tier": "B",
+  "score": 0.08823529411764705,
+  "threshold": 0.2,
+  "pass": false,
+  "cam_mean": 0.022271544388712112,
+  "pop_score": 1.9371082270300517,
+  "pop_max": 6.464336419753087,
+  "pop_median": 3.3371064814814817,
+  "pop_union_score": 1.8857828761802111,
+  "pop_union_max": 8.761259064156343,
+  "pop_union_median": 4.6459532403342765,
+  "pop_local_score": 13.5789322066449,
+  "pop_local_max": 13.5789322066449,
+  "pop_local_median": 0.4733051661225274,
+  "pop_local_block": [
+    0,
+    1
+  ],
+  "pop_local_argmax_step": 32,
+  "pop_local_active_steps": 4,
+  "pop_local_active_run": 4,
+  "pop_local_pass": false,
+  "pop_threshold": 2.0,
+  "pop_local_threshold": 2.0,
+  "pop_pass": true
+}
+
+STDERR:
