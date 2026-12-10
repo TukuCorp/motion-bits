@@ -1,0 +1,50 @@
+{
+  "video": "C:/Users/tukum/Downloads/motion-bits/productions/tuong-gioi-storyboard/v8/prod/tuong-gioi-v8-silent.mp4",
+  "pass": true,
+  "ffprobe": {
+    "duration": 60.0,
+    "video_streams": 1,
+    "audio_streams": 1,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "expected_dur": 60.0,
+    "dur_ok": true,
+    "res_ok": true,
+    "streams_ok": true
+  },
+  "audio": {
+    "mode": "silent_slot",
+    "integrated_lufs": -70.0,
+    "true_peak_dbtp": null,
+    "pass": true
+  },
+  "black_freeze": {
+    "black_runs_gt_045s": [],
+    "freeze_runs_gt_2s": [],
+    "pass": true
+  },
+  "motion_roi": {
+    "segments": 11,
+    "active_area_frac": 0.9982,
+    "roi_mean_diff": 5.095,
+    "blank_run_s": 0.125,
+    "pass": true
+  },
+  "artifacts": [
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s01.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s02.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s03.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s04.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s05.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s06.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s07.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s08.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s09a.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s09b.png",
+    "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\qa\\keyframes\\s10.png",
+    "C:/Users/tukum/Downloads/motion-bits/productions/tuong-gioi-storyboard/v8/prod/qa/v8_identity_sheet.png",
+    "C:/Users/tukum/Downloads/motion-bits/productions/tuong-gioi-storyboard/v8/prod/qa/v8_phone_preview.png",
+    "C:/Users/tukum/Downloads/motion-bits/productions/tuong-gioi-storyboard/v8/prod/qa/v8_strip_3fps.png"
+  ]
+}

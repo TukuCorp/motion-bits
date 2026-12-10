@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="1600" height="900" fill="#f3efe6"/>
+<defs>
+  <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#bdb6a8" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#bdb6a8" stop-opacity="0.45"/>
+  </linearGradient>
+</defs>
+
+<!-- room back wall and floor -->
+<rect x="40" y="50" width="1520" height="700" fill="#bdb6a8" fill-opacity="0.16" stroke="#1a1a1a" stroke-width="2.5"/>
+<path d="M40 750 L1560 750" stroke="#1a1a1a" stroke-width="4.5" fill="none"/>
+<path d="M90 790 L1510 790 M180 830 L1420 830" stroke="#1a1a1a" stroke-width="1.2" fill="none" opacity="0.55"/>
+<path d="M240 752 L220 842 M640 752 L620 842 M1080 752 L1060 842" stroke="#1a1a1a" stroke-width="1.2" fill="none" opacity="0.4"/>
+
+<!-- shadow-play screen on the right net wall -->
+<g>
+  <rect x="905" y="105" width="605" height="625" fill="#f3efe6" stroke="#1a1a1a" stroke-width="4.5"/>
+  <rect x="925" y="125" width="565" height="585" fill="#bdb6a8" fill-opacity="0.42" stroke="#1a1a1a" stroke-width="1.2"/>
+  <path d="M985 125 L985 710 M1085 125 L1085 710 M1185 125 L1185 710 M1285 125 L1285 710 M1385 125 L1385 710" stroke="#1a1a1a" stroke-width="1.2" fill="none" opacity="0.35"/>
+  <!-- My Chau silhouette, upper left of screen, dropping feathers -->
+  <g fill="#1a1a1a">
+    <circle cx="1046" cy="206" r="26"/>
+    <circle cx="1074" cy="190" r="13"/>
+    <path d="M1024 184 Q1046 160 1074 182 Q1086 198 1080 224 Q1068 210 1056 216 Q1040 208 1032 214 Q1024 202 1024 184 Z"/>
+    <path d="M1032 228 Q1014 310 1022 410 L996 580 L1144 584 L1114 410 Q1120 310 1088 238 Q1060 218 1032 228 Z"/>
+    <path d="M996 580 L948 616 L1010 626 L1040 598 Z M1144 584 L1190 618 L1134 628 L1106 600 Z"/>
+  </g>
+  <path d="M1032 252 Q994 308 962 368 L944 350 Q974 284 1014 238 Z" fill="#1a1a1a"/>
+  <path d="M1086 262 Q1124 298 1144 334 L1126 348 Q1102 314 1078 288 Z" fill="#1a1a1a"/>
+  <path d="M962 368 L944 350 M1028 232 Q1022 262 1028 292" stroke="#f3efe6" stroke-width="2.5" fill="none"/>
+  <circle cx="1090" cy="188" r="4" fill="#f3efe6"/>
+  <path d="M1038 214 Q1050 208 1062 214" stroke="#f3efe6" stroke-width="1.2" fill="none"/>
+  <!-- An Duong Vuong aiming crossbow, lower right -->
+  <g fill="#1a1a1a">
+    <circle cx="1382" cy="470" r="26"/>
+    <path d="M1358 448 Q1382 424 1408 448 L1412 478 Q1396 466 1384 472 Q1370 464 1358 474 Z"/>
+    <path d="M1356 454 Q1382 430 1408 454 L1406 468 Q1382 454 1358 468 Z"/>
+    <path d="M1362 494 Q1338 560 1344 640 L1332 700 L1402 700 L1410 640 Q1426 560 1412 500 Q1386 482 1362 494 Z"/>
+    <path d="M1350 516 Q1310 534 1282 538 L1284 560 Q1316 558 1348 546 Z"/>
+    <path d="M1410 520 Q1444 540 1456 574 L1432 586 Q1416 556 1402 540 Z"/>
+  </g>
+  <!-- crossbow pointing left -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1196 540 L1342 548" stroke-width="4.5" fill="none"/>
+    <path d="M1196 468 Q1160 540 1196 612" stroke-width="4.5" fill="none"/>
+    <path d="M1196 468 L1252 538 L1196 612" stroke-width="1.2" fill="none"/>
+    <path d="M1108 540 L1196 540" stroke-width="2.5" fill="none"/>
+    <path d="M1090 529 L1110 540 L1090 551" stroke-width="2.5" fill="none"/>
+    <path d="M1282 538 L1284 560" stroke-width="2.5" fill="none"/>
+  </g>
+  <!-- white goose feathers falling from My Chau hand -->
+  <g fill="#f3efe6" stroke="#1a1a1a" stroke-width="2.5" stroke-linejoin="round" transform="translate(28 0)">
+    <path d="M926 392 Q906 424 916 452 Q940 440 946 408 Q942 386 926 392 Z"/>
+    <path d="M976 442 Q956 474 966 502 Q990 490 996 458 Q992 436 976 442 Z"/>
+    <path d="M908 498 Q890 528 900 554 Q922 544 928 516 Q924 494 908 498 Z"/>
+    <path d="M1022 512 Q1004 542 1014 568 Q1036 558 1042 530 Q1038 508 1022 512 Z"/>
+    <path d="M952 566 Q936 594 944 618 Q964 608 970 582 Q966 562 952 566 Z"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-width="1.2" fill="none" transform="translate(28 0)">
+    <path d="M933 398 Q933 426 924 446"/>
+    <path d="M983 448 Q983 476 974 496"/>
+    <path d="M915 504 Q915 530 908 548"/>
+  </g>
+</g>
+
+<!-- oil lamp glow between figures and screen -->
+<g>
+  <circle cx="712" cy="582" r="105" fill="#bdb6a8" fill-opacity="0.38"/>
+  <circle cx="712" cy="582" r="55" fill="#bdb6a8" fill-opacity="0.42"/>
+  <path d="M712 500 L712 540 M660 516 L682 548 M764 516 L742 548" stroke="#1a1a1a" stroke-width="1.2" fill="none" opacity="0.6"/>
+</g>
+
+<!-- sleeping mat -->
+<path d="M150 740 Q420 700 760 738 L790 800 Q440 832 170 798 Z" fill="#bdb6a8" fill-opacity="0.55" stroke="#1a1a1a" stroke-width="2.5"/>
+<path d="M220 756 Q440 730 720 754 M230 780 Q440 758 710 778" stroke="#1a1a1a" stroke-width="1.2" fill="none" opacity="0.6"/>
+<rect x="178" y="690" width="120" height="34" rx="14" fill="#f3efe6" stroke="#1a1a1a" stroke-width="2.5"/>
+<path d="M196 707 L282 707" stroke="#1a1a1a" stroke-width="1.2"/>
+
+<!-- grandmother: thin, grey bun, seated in profile facing right -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- dress and hunched body -->
+  <path d="M272 486 Q226 540 222 636 L208 726 Q300 752 392 728 L384 632 Q396 552 336 496 Q306 472 272 486 Z" fill="#bdb6a8" stroke-width="4.5"/>
+  <path d="M262 560 Q250 640 258 716 M322 540 Q340 620 330 712" stroke-width="1.2" fill="none" opacity="0.7"/>
+  <path d="M232 690 Q300 716 378 694" stroke-width="2.5" fill="none"/>
+  <!-- folded legs under dress hem -->
+  <path d="M214 726 L392 728 L404 754 Q300 770 204 754 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <!-- head in profile -->
+  <circle cx="256" cy="408" r="27" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M278 378 Q322 386 326 428 Q328 462 312 482 Q292 498 272 486 Q256 470 258 438 Q260 402 278 378 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M262 402 Q266 372 300 366 Q332 362 340 392 Q334 376 318 380 Q322 404 314 420 Q306 394 292 388 Q272 386 262 402 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M322 432 Q338 440 330 454" fill="none" stroke-width="2.5"/>
+  <path d="M300 424 Q312 420 320 426" fill="none" stroke-width="2.5"/>
+  <circle cx="310" cy="442" r="3" fill="#1a1a1a" stroke="none"/>
+  <path d="M302 470 Q316 476 326 468" fill="none" stroke-width="2.5"/>
+  <path d="M292 484 Q306 490 318 484" fill="none" stroke-width="1.2"/>
+  <!-- long sleeve arm extending toward Linh -->
+  <path d="M330 520 Q392 540 430 584 L414 606 Q372 572 318 554 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M428 584 Q452 574 458 592 Q450 612 422 608 Q414 596 428 584 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M436 588 L452 590 M432 598 L448 600" stroke-width="1.2" fill="none"/>
+</g>
+
+<!-- Linh, 5 years old: bob haircut, cross-legged, raising a hand in promise -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- crossed legs -->
+  <path d="M470 712 Q540 682 628 706 L646 744 Q556 772 462 748 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M486 724 Q556 742 630 726" stroke="#f3efe6" stroke-width="2.5" fill="none"/>
+  <ellipse cx="466" cy="744" rx="22" ry="10" fill="#1a1a1a" stroke-width="2.5"/>
+  <ellipse cx="642" cy="742" rx="22" ry="10" fill="#1a1a1a" stroke-width="2.5"/>
+  <!-- white shirt -->
+  <path d="M506 560 Q550 544 596 560 L620 606 L592 620 L588 706 L512 706 L508 618 L480 606 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M522 600 Q550 612 580 600 M514 660 Q550 668 584 660" stroke-width="1.2" fill="none" opacity="0.65"/>
+  <!-- left arm resting on knee -->
+  <path d="M508 580 Q474 620 478 670 L504 678 Q510 634 526 604 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M478 668 Q470 690 492 696 Q510 692 504 674" fill="#f3efe6" stroke-width="2.5"/>
+  <!-- raised right arm clear of her hair, small hand open in promise -->
+  <path d="M588 568 Q650 522 668 472 L642 456 Q620 508 572 546 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M640 458 Q634 424 654 410 Q672 402 684 418 Q692 442 680 464 Q658 476 640 458 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M652 416 L650 442 M666 412 L664 440 M678 420 L672 444" stroke-width="1.2" fill="none"/>
+  <!-- neck and head turned up to the right -->
+  <rect x="540" y="532" width="22" height="26" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M502 486 C496 436 548 420 584 438 C612 452 620 486 608 520 C598 550 574 564 552 556 C524 546 506 522 502 486 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <!-- chin-length bob, parted slightly left -->
+  <path d="M494 486 C486 416 562 392 606 424 C632 444 634 496 626 534 L606 546 Q600 512 604 486 L592 472 Q580 488 560 478 Q540 468 528 486 Q520 516 524 542 L504 550 C496 528 496 506 494 486 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M518 436 Q536 456 562 448 M590 438 Q602 462 598 492 M520 452 Q514 482 518 512" stroke="#f3efe6" stroke-width="1.2" fill="none"/>
+  <!-- face looking up-right -->
+  <path d="M552 488 Q564 482 576 488 M584 500 Q596 494 606 500" stroke-width="1.2" fill="none"/>
+  <circle cx="566" cy="502" r="4" fill="#1a1a1a" stroke="none"/>
+  <circle cx="598" cy="514" r="4" fill="#1a1a1a" stroke="none"/>
+  <path d="M588 522 Q594 530 590 538" stroke-width="1.2" fill="none"/>
+  <path d="M574 546 Q586 552 598 544" stroke-width="2.5" fill="none"/>
+  <circle cx="540" cy="526" r="8" fill="#bdb6a8" fill-opacity="0.5" stroke="none"/>
+</g>
+
+<!-- oil lamp on the mat -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M690 730 L748 730 L738 702 L700 702 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M704 702 L706 642 Q712 624 724 630 Q734 636 734 652 L732 702" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M719 668 Q706 648 719 624 Q732 648 719 668 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M719 656 Q714 644 719 634 Q724 644 719 656 Z" fill="#f3efe6" stroke-width="1.2"/>
+  <path d="M690 738 Q719 728 748 738" stroke-width="1.2" fill="none"/>
+</g>
+
+<!-- translucent mosquito-net drapes in the foreground -->
+<g fill="none" stroke="#1a1a1a" stroke-linecap="round">
+  <path d="M60 70 Q360 180 700 90 Q1050 10 1560 90 L1560 850" stroke-width="1.2" opacity="0.4"/>
+  <path d="M64 60 Q130 300 100 620 Q84 760 56 860 L96 860 Q124 760 140 620 Q170 300 104 60 Z" fill="#bdb6a8" opacity="0.3" stroke="none"/>
+  <path d="M84 60 Q150 300 120 620 Q104 760 76 860" stroke-width="1.2" opacity="0.5"/>
+  <path d="M758 60 Q738 320 828 560 Q878 700 858 850 L902 850 Q922 700 872 560 Q782 320 802 60 Z" fill="#bdb6a8" opacity="0.28" stroke="none"/>
+  <path d="M780 60 Q760 320 850 560 Q900 700 880 850" stroke-width="1.2" opacity="0.5"/>
+  <path d="M1520 70 Q1460 340 1500 640 Q1520 760 1510 850 L1550 850 Q1560 760 1540 640 Q1500 340 1560 70 Z" fill="#bdb6a8" opacity="0.3" stroke="none"/>
+  <path d="M1540 70 Q1480 340 1520 640 Q1540 760 1530 850" stroke-width="1.2" opacity="0.5"/>
+  <path d="M60 120 Q500 210 940 120 Q1260 60 1560 130" stroke-width="1.2" opacity="0.45"/>
+  <path d="M1060 100 Q1020 360 1080 620" stroke-width="1.2" opacity="0.3"/>
+</g>
+</svg>

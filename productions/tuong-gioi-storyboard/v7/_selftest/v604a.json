@@ -1,0 +1,36 @@
+{
+  "video": "productions/tuong-gioi-storyboard/runs/ink/flow/v604a_t1.mp4",
+  "pass": false,
+  "ffprobe": {
+    "duration": 3.92,
+    "video_streams": 1,
+    "audio_streams": 1,
+    "width": 1280,
+    "height": 720,
+    "fps": "24/1",
+    "expected_dur": null,
+    "dur_ok": true,
+    "streams_ok": true
+  },
+  "audio": {
+    "integrated_lufs": -42.7,
+    "true_peak_dbtp": -19.1,
+    "pass": false
+  },
+  "black_freeze": {
+    "black_runs_gt_045s": [],
+    "freeze_runs_gt_2s": [],
+    "pass": true
+  },
+  "motion_roi": {
+    "segments": 1,
+    "active_area_frac": 0.7334,
+    "roi_mean_diff": 8.191,
+    "blank_run_s": 0.0,
+    "pass": true
+  },
+  "artifacts": [
+    "productions/tuong-gioi-storyboard/v7/_selftest/v604a_sheet.png",
+    "productions/tuong-gioi-storyboard/v7/_selftest/v604a_phone.png"
+  ]
+}

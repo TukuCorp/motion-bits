@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#f3efe6"/>
+  <defs>
+    <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2fbfa5" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#2fbfa5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2fbfa5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bdb6a8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#bdb6a8" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M180 520 Q800 460 1420 520 L1420 800 Q800 750 180 800 Z" fill="#bdb6a8" fill-opacity="0.18" stroke="none"/>
+
+  <!-- ===== GROUND root mound ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 848 Q300 818 700 836 Q1100 822 1600 848 L1600 900 L0 900 Z" fill="#bdb6a8" fill-opacity="0.45" stroke-width="4.5"/>
+    <path d="M120 862 q80 -14 160 -4 M420 868 q90 -12 180 -2 M900 864 q90 -12 180 -2 M1250 868 q80 -10 160 -2" fill="none" stroke-width="1.2" opacity="0.8"/>
+  </g>
+
+  <!-- ===== BANYAN roots framing both edges + hanging strands ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 0 L185 0 Q200 120 184 240 Q206 330 186 450 Q208 560 188 680 Q206 790 190 900 L0 900 Z" fill="#bdb6a8" fill-opacity="0.55" stroke-width="4.5"/>
+    <path d="M1600 0 L1422 0 Q1406 130 1422 250 Q1402 350 1422 470 Q1404 580 1420 700 Q1408 800 1418 900 L1600 900 Z" fill="#bdb6a8" fill-opacity="0.55" stroke-width="4.5"/>
+    <path d="M250 0 Q287 300 281 600 Q279 760 293 900 L259 900 Q245 600 251 300 Q254 120 240 0 Z" fill="#bdb6a8" fill-opacity="0.5" stroke-width="3.5"/>
+    <path d="M1392 0 Q1372 200 1382 420 Q1388 260 1400 0 Z" fill="#bdb6a8" fill-opacity="0.45" stroke-width="3"/>
+    <path d="M55 120 Q70 300 58 520 M110 150 Q122 350 112 600 M70 650 Q82 760 74 860 M1445 140 Q1458 340 1448 560 M1505 170 Q1515 380 1506 620 M1460 680 Q1472 790 1462 880" fill="none" stroke-width="2.5"/>
+    <ellipse cx="92" cy="330" rx="16" ry="26" fill="none" stroke-width="2"/>
+    <ellipse cx="1480" cy="360" rx="15" ry="24" fill="none" stroke-width="2"/>
+    <!-- hanging strands -->
+    <path d="M322 0 Q340 120 332 232 Q330 252 340 238 Q352 120 348 0 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="3"/>
+    <path d="M518 0 Q532 90 526 182 Q524 200 534 188 Q544 90 540 0 Z" fill="#bdb6a8" fill-opacity="0.55" stroke-width="3"/>
+    <path d="M1048 0 Q1062 130 1054 262 Q1052 282 1062 268 Q1072 130 1068 0 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="3"/>
+    <path d="M1248 0 Q1260 100 1254 212 Q1252 230 1262 218 Q1270 100 1266 0 Z" fill="#bdb6a8" fill-opacity="0.55" stroke-width="3"/>
+  </g>
+  <!-- leaves on strands + corners -->
+  <g fill="#bdb6a8" fill-opacity="0.65" stroke="#1a1a1a" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M332 200 q30 -18 52 -6 q-16 24 -52 6 Z"/>
+    <path d="M338 228 q26 14 48 4 q-14 20 -48 -4 Z"/>
+    <path d="M530 150 q28 -16 48 -4 q-14 22 -48 4 Z"/>
+    <path d="M1058 230 q30 -18 52 -6 q-16 24 -52 6 Z"/>
+    <path d="M1064 258 q26 14 48 4 q-14 20 -48 -4 Z"/>
+    <path d="M1258 185 q28 -16 48 -4 q-14 22 -48 4 Z"/>
+    <path d="M210 60 q36 -20 64 -6 q-20 28 -64 6 Z"/>
+    <path d="M1350 55 q36 -20 64 -6 q-20 28 -64 6 Z"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-linecap="round" fill="none" stroke-width="1.2">
+    <path d="M340 202 q22 -6 38 -2 M1070 234 q20 -6 36 -2"/>
+  </g>
+  <!-- fallen leaves on ground -->
+  <g fill="#bdb6a8" fill-opacity="0.7" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round">
+    <path d="M235 862 q24 -12 42 -2 q-12 18 -42 2 Z"/>
+    <path d="M880 866 q24 -12 42 -2 q-12 18 -42 2 Z"/>
+    <path d="M1150 870 q24 -12 42 -2 q-12 18 -42 2 Z"/>
+    <path d="M315 880 q20 -10 36 -2 q-10 15 -36 2 Z"/>
+  </g>
+
+  <!-- ===== BA's faint house + ghost inside upper ring ===== -->
+  <g stroke="#bdb6a8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M748 152 L822 104 L896 152 M764 152 L764 218 M880 152 L880 218 M764 218 L880 218" stroke-width="2.5" opacity="0.85"/>
+    <path d="M800 218 L800 182 L844 182 L844 218" stroke-width="2" opacity="0.7"/>
+  </g>
+  <g stroke="#bdb6a8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M840 184 Q862 166 874 148 Q880 138 890 144 Q897 154 885 168 Q868 184 850 198 Z" fill="#bdb6a8" fill-opacity="0.4" stroke-width="3"/>
+    <path d="M890 146 l10 -12 M896 152 l14 -8 M898 160 l14 -2" fill="none" stroke-width="2.5"/>
+    <path d="M800 188 Q788 210 784 228 Q796 234 804 220 Q808 204 806 192 Z" fill="#bdb6a8" fill-opacity="0.4" stroke-width="3"/>
+    <path d="M802 176 Q822 168 842 176 L850 232 Q822 242 794 232 Z" fill="#bdb6a8" fill-opacity="0.38" stroke-width="3.5"/>
+    <circle cx="822" cy="152" r="23" fill="#bdb6a8" fill-opacity="0.42" stroke-width="3.5"/>
+    <circle cx="840" cy="134" r="10" fill="#bdb6a8" fill-opacity="0.42" stroke-width="3"/>
+    <path d="M806 154 q7 -6 14 0 M826 154 q7 -6 14 0" fill="none" stroke-width="2.5"/>
+    <path d="M822 156 q3 8 -2 12" fill="none" stroke-width="2"/>
+    <path d="M812 172 q10 8 20 0" fill="none" stroke-width="2.5"/>
+  </g>
+
+  <!-- ===== THAN KIM QUY colossal head + neck, right ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <!-- neck -->
+    <path d="M1202 630 Q1262 782 1292 900 L1600 900 L1600 638 Q1500 702 1380 690 Q1282 680 1202 630 Z" fill="#bdb6a8" fill-opacity="0.5" stroke-width="4.5"/>
+    <path d="M1280 720 Q1400 756 1520 730 M1305 795 Q1415 828 1530 805" fill="none" stroke-width="2.5"/>
+    <!-- head dome profile facing left -->
+    <path d="M950 525 Q962 438 1005 398 Q1046 366 1118 350 Q1252 332 1374 396 Q1466 448 1472 542 Q1468 636 1408 672 Q1310 696 1190 688 Q1085 678 1022 632 Q972 588 950 525 Z" fill="#bdb6a8" fill-opacity="0.52" stroke-width="4.5"/>
+    <!-- scute plates on dome -->
+    <path d="M1015 430 Q1180 382 1352 420 M1102 395 Q1112 440 1102 482 M1248 392 Q1262 440 1252 486 M1382 418 Q1398 462 1392 506 M1060 600 Q1200 632 1340 612" fill="none" stroke-width="2.5"/>
+    <path d="M1180 368 q30 22 62 22 M1300 380 q28 18 58 16" fill="none" stroke-width="1.2"/>
+    <!-- beak mouth line + lower beak -->
+    <path d="M958 528 Q1010 562 1082 578" fill="none" stroke-width="4"/>
+    <path d="M972 562 Q1022 592 1082 598" fill="none" stroke-width="3"/>
+    <path d="M1000 510 Q1012 514 1008 526" fill="none" stroke-width="2.5"/>
+    <!-- WIDE AWAKENING EYE with teal iris -->
+    <path d="M1032 472 Q1090 428 1152 466 Q1148 522 1094 534 Q1042 526 1032 472 Z" fill="#f3efe6" stroke-width="4.5"/>
+    <circle cx="1094" cy="489" r="28" fill="#2fbfa5" stroke="#1a1a1a" stroke-width="3"/>
+    <circle cx="1094" cy="491" r="13" fill="#1a1a1a"/>
+    <circle cx="1085" cy="479" r="5" fill="#f3efe6"/>
+    <path d="M1028 464 Q1092 436 1158 460" fill="none" stroke-width="5"/>
+    <path d="M1048 436 Q1092 420 1138 434 M1062 414 Q1094 402 1126 412" fill="none" stroke-width="2"/>
+    <path d="M1042 542 Q1092 556 1142 540" fill="none" stroke-width="2"/>
+  </g>
+
+  <!-- talismans hanging from dome (groups rotated) -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" fill="#f3efe6" stroke-width="2.5">
+    <g transform="rotate(7 1062 382)"><rect x="1048" y="352" width="28" height="62"/><path d="M1058 368 q8 10 0 20 q8 8 0 18" fill="none" stroke-width="1.4"/></g>
+    <g transform="rotate(-5 1162 398)"><rect x="1148" y="368" width="28" height="62"/><path d="M1158 384 q8 10 0 20 q8 8 0 18" fill="none" stroke-width="1.4"/></g>
+    <g transform="rotate(10 1262 448)"><rect x="1248" y="398" width="28" height="100"/><path d="M1258 416 q8 10 0 22 q8 10 0 24" fill="none" stroke-width="1.4"/><path d="M1248 498 l28 0 l-5 -14 l-18 0 Z" fill="#1a1a1a" stroke="none"/></g>
+    <g transform="rotate(-8 1362 458)"><rect x="1348" y="412" width="28" height="92"/><path d="M1358 430 q8 10 0 22 q8 10 0 22" fill="none" stroke-width="1.4"/></g>
+    <g transform="rotate(14 1442 496)"><rect x="1428" y="452" width="28" height="88"/><path d="M1438 470 q8 10 0 22 q8 10 0 20" fill="none" stroke-width="1.4"/></g>
+    <!-- neck wrap strips -->
+    <g transform="rotate(-18 1320 715)"><rect x="1306" y="700" width="28" height="84"/><path d="M1316 718 q8 10 0 20 q8 10 0 20" fill="none" stroke-width="1.4"/></g>
+    <g transform="rotate(6 1422 730)"><rect x="1408" y="716" width="28" height="84"/><path d="M1418 734 q8 10 0 20 q8 10 0 20" fill="none" stroke-width="1.4"/></g>
+  </g>
+  <!-- burning talisman at ring contact (left of head) + flames + ash -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-14 982 450)"><rect x="968" y="408" width="28" height="84" fill="#f3efe6" stroke-width="2.5"/><path d="M978 426 q8 10 0 22 q8 10 0 20" fill="none" stroke-width="1.4"/><path d="M968 492 l28 0 l-6 -16 l-16 0 Z" fill="#1a1a1a" stroke="none"/></g>
+    <path d="M948 498 q-8 -18 -2 -30 q9 12 7 26 q7 -8 10 -3 q3 12 -6 20 q-7 5 -9 -13 Z" fill="#1a1a1a" stroke-width="2"/>
+    <g fill="#1a1a1a"><circle cx="930" cy="470" r="3"/><circle cx="915" cy="520" r="2.5"/><circle cx="945" cy="570" r="3"/><circle cx="920" cy="615" r="2.5"/><circle cx="955" cy="655" r="2.5"/><circle cx="905" cy="560" r="2"/><circle cx="1200" cy="545" r="2.5"/><circle cx="1305" cy="555" r="2"/></g>
+    <path d="M935 495 l14 -8 M925 545 l14 -6 M948 590 l12 -8" fill="none" stroke-width="2"/>
+  </g>
+
+  <!-- ===== LINH large center-left ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs planted on mound -->
+    <path d="M492 702 Q464 766 458 816 Q456 838 474 842 Q496 844 510 812 Q526 764 528 716 Z" fill="#1a1a1a" stroke-width="4"/>
+    <path d="M452 820 q-20 10 -22 24 q22 6 40 -6 Z" fill="#1a1a1a" stroke-width="3"/>
+    <path d="M602 706 Q634 768 650 814 Q656 836 638 844 Q616 846 602 814 Q588 766 586 720 Z" fill="#1a1a1a" stroke-width="4"/>
+    <path d="M652 824 q22 8 26 22 q-20 8 -40 -2 Z" fill="#1a1a1a" stroke-width="3"/>
+    <path d="M468 818 l26 6 M636 822 l-24 6" fill="none" stroke="#f3efe6" stroke-width="2.5"/>
+    <!-- arms raised bent (behind torso) -->
+    <path d="M482 542 Q404 512 388 468 Q382 442 404 436 Q430 432 448 462 Q476 504 498 528 Q506 550 482 542 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M402 444 Q475 335 540 253 Q560 237 574 253 Q582 273 556 287 Q488 345 440 462 Q412 470 402 444 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M668 548 Q748 512 772 468 Q782 442 760 434 Q734 430 714 460 Q686 504 664 528 Q656 552 668 548 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M756 442 Q682 335 648 253 Q630 237 616 253 Q608 273 634 287 Q702 345 730 462 Q756 470 756 442 Z" fill="#f3efe6" stroke-width="4"/>
+    <!-- torso white tee -->
+    <path d="M472 548 Q565 522 676 552 Q700 630 676 712 Q650 740 565 742 Q490 740 466 708 Q448 622 472 548 Z" fill="#f3efe6" stroke-width="4.5"/>
+    <path d="M490 642 Q565 662 660 646 M520 742 Q565 754 620 744" fill="none" stroke-width="1.2"/>
+    <!-- sleeve caps -->
+    <path d="M460 530 Q426 558 436 594 Q462 612 490 594 Q502 560 460 530 Z" fill="#f3efe6" stroke-width="3.5"/>
+    <path d="M688 540 Q722 568 712 602 Q686 620 658 602 Q646 568 688 540 Z" fill="#f3efe6" stroke-width="3.5"/>
+    <!-- jeans waistband -->
+    <path d="M488 716 Q565 734 654 718 L662 752 Q565 770 480 750 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <!-- strap + bag at right hip -->
+    <path d="M482 552 L642 726" fill="none" stroke-width="7"/>
+    <path d="M640 716 Q682 706 694 744 Q690 784 654 792 Q624 762 640 716 Z" fill="#bdb6a8" stroke-width="3.5"/>
+    <path d="M646 730 q22 -8 30 8" fill="none" stroke-width="1.6"/>
+    <!-- neck + face -->
+    <path d="M542 498 L592 498 L596 552 L538 552 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M565 312 Q656 318 662 410 Q660 498 602 528 Q566 544 530 528 Q474 498 470 410 Q474 318 565 312 Z" fill="#f3efe6" stroke-width="4.5"/>
+    <!-- bob cap over top/back/sides, hairline curve -->
+    <path d="M462 435 Q452 298 565 288 Q688 294 692 425 Q694 495 668 530 L654 462 Q650 410 628 392 Q580 366 530 378 Q492 388 482 432 Q478 482 498 532 Q466 505 462 435 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M535 376 Q520 340 502 322 M498 420 Q488 460 494 500 M640 400 Q652 450 646 500" fill="none" stroke="#f3efe6" stroke-width="1.6"/>
+    <path d="M532 378 Q545 362 562 368" fill="none" stroke="#f3efe6" stroke-width="2"/>
+    <!-- expressive face looking right-up -->
+    <path d="M500 406 Q525 392 550 402" fill="none" stroke-width="3.5"/>
+    <path d="M590 402 Q615 390 640 400" fill="none" stroke-width="3.5"/>
+    <path d="M505 431 Q525 415 548 429 Q540 449 520 449 Q508 445 505 431 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M590 429 Q615 411 642 427 Q636 451 612 453 Q596 447 590 429 Z" fill="#f3efe6" stroke-width="3"/>
+    <circle cx="533" cy="434" r="9" fill="#1a1a1a"/><circle cx="536" cy="430" r="3" fill="#f3efe6"/>
+    <circle cx="623" cy="434" r="10" fill="#1a1a1a"/><circle cx="626" cy="430" r="3.5" fill="#f3efe6"/>
+    <path d="M505 429 Q526 416 548 428 M590 427 Q616 412 642 426" fill="none" stroke-width="4.5"/>
+    <path d="M572 450 Q579 472 570 484 Q564 492 555 489" fill="none" stroke-width="2.5"/>
+    <path d="M552 508 Q562 500 572 508 Q582 500 592 508" fill="none" stroke-width="3"/>
+    <path d="M558 520 Q572 526 586 520" fill="none" stroke-width="2"/>
+    <!-- delicate tear on right cheek -->
+    <path d="M626 470 Q638 488 634 502 Q630 513 621 511 Q612 507 614 494 Q616 482 626 470 Z" fill="#bdb6a8" fill-opacity="0.5" stroke-width="2"/>
+    <circle cx="624" cy="496" r="2.5" fill="#f3efe6"/>
+    <!-- SHELL raised high + glow (hands after) -->
+    <circle cx="622" cy="190" r="155" fill="url(#tealGlow)"/>
+    <ellipse cx="622" cy="190" rx="96" ry="68" fill="#2fbfa5" fill-opacity="0.3" stroke-width="4.5"/>
+    <path d="M532 202 Q622 144 712 202 Q622 234 532 202 Z" fill="#f3efe6" fill-opacity="0.5" stroke-width="3.5"/>
+    <polygon points="598,174 646,174 660,198 644,222 601,222 586,198" fill="none" stroke="#2fbfa5" stroke-width="3"/>
+    <path d="M598 174 L560 154 M646 174 L684 154 M660 198 L702 202 M586 198 L544 202 M601 222 L578 248 M644 222 L666 248" fill="none" stroke-width="2"/>
+    <!-- hands gripping shell bottom -->
+    <path d="M548 240 q22 -16 40 -4 q6 20 -12 30 q-24 4 -28 -26 Z" fill="#f3efe6" stroke-width="3.5"/>
+    <path d="M656 240 q22 -16 40 -4 q6 20 -12 30 q-24 4 -28 -26 Z" fill="#f3efe6" stroke-width="3.5"/>
+    <path d="M562 244 l-2 16 M576 248 l0 16 M668 244 l-2 16 M682 248 l0 16" fill="none" stroke-width="2"/>
+  </g>
+
+  <!-- ===== EXPANDING TEAL RING from shell ===== -->
+  <circle cx="622" cy="245" r="335" fill="none" stroke="#2fbfa5" stroke-width="24" stroke-opacity="0.16"/>
+  <circle cx="622" cy="245" r="335" fill="none" stroke="#2fbfa5" stroke-width="10"/>
+  <circle cx="622" cy="245" r="370" fill="none" stroke="#2fbfa5" stroke-width="4" stroke-opacity="0.55"/>
+</svg>

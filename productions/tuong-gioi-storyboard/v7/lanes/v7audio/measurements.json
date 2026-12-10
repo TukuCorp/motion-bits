@@ -1,0 +1,46 @@
+{
+  "score-v7-pilot.wav": {
+    "duration_s": 22.0,
+    "stream": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "48000",
+      "channels": 2
+    },
+    "input_i": -13.99,
+    "input_tp": -1.95,
+    "input_lra": 7.6
+  },
+  "ab-1.wav": {
+    "duration_s": 22.0,
+    "stream": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "48000",
+      "channels": 2
+    },
+    "input_i": -13.99,
+    "input_tp": -1.95,
+    "input_lra": 7.6
+  },
+  "ab-2.wav": {
+    "duration_s": 22.0,
+    "stream": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "48000",
+      "channels": 2
+    },
+    "input_i": -14.16,
+    "input_tp": -2.0,
+    "input_lra": 4.6
+  },
+  "score-v6-22s.wav": {
+    "duration_s": 22.0,
+    "stream": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "48000",
+      "channels": 2
+    },
+    "input_i": -14.16,
+    "input_tp": -2.0,
+    "input_lra": 4.6
+  }
+}

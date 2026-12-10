@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="1600" height="900" fill="#f3efe6"/>
+<defs>
+  <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2fbfa5" stop-opacity="0.55"/>
+    <stop offset="55%" stop-color="#2fbfa5" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#2fbfa5" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#bdb6a8" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#bdb6a8" stop-opacity="0.45"/>
+  </linearGradient>
+</defs>
+
+<!-- distant sky wash and pale disc -->
+<circle cx="238" cy="176" r="74" fill="#bdb6a8" fill-opacity="0.38"/>
+<circle cx="238" cy="176" r="74" fill="none" stroke="#1a1a1a" stroke-width="1.2" opacity="0.5"/>
+
+<!-- two background Turtle Elders looming in mist -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <g opacity="0.62">
+    <path d="M40 620 Q60 360 330 320 Q560 290 640 500 Q670 580 620 620 Z" fill="#bdb6a8" fill-opacity="0.55" stroke-width="2.5"/>
+    <path d="M120 520 Q240 430 400 460 Q520 486 560 560" fill="none" stroke-width="1.2" opacity="0.7"/>
+    <path d="M220 392 Q260 470 240 560 M380 380 Q400 470 380 556 M500 420 Q520 490 500 560" fill="none" stroke-width="1.2" opacity="0.6"/>
+    <path d="M96 620 Q150 560 230 556 Q250 600 230 634 L110 634 Z" fill="#bdb6a8" fill-opacity="0.55" stroke-width="2.5"/>
+    <circle cx="196" cy="580" r="5" fill="#1a1a1a" stroke="none" opacity="0.7"/>
+  </g>
+  <g opacity="0.55">
+    <path d="M1120 640 Q1140 380 1380 340 Q1560 320 1590 470 L1590 640 Z" fill="#bdb6a8" fill-opacity="0.5" stroke-width="2.5"/>
+    <path d="M1200 530 Q1330 450 1480 480 Q1540 496 1560 540" fill="none" stroke-width="1.2" opacity="0.7"/>
+    <path d="M1290 400 Q1310 480 1290 570 M1440 400 Q1460 480 1440 566" fill="none" stroke-width="1.2" opacity="0.6"/>
+    <path d="M1470 640 Q1500 580 1560 584 Q1580 620 1560 652 L1480 652 Z" fill="#bdb6a8" fill-opacity="0.5" stroke-width="2.5"/>
+    <path d="M1160 240 Q1290 64 1472 80 Q1582 94 1596 200 L1596 270 L1160 270 Z" fill="#bdb6a8" fill-opacity="0.45" stroke-width="2.5"/>
+    <path d="M1240 190 Q1360 110 1490 140" fill="none" stroke-width="1.2" opacity="0.7"/>
+  </g>
+</g>
+<rect x="0" y="470" width="1600" height="230" fill="url(#mistGrad)"/>
+
+<!-- colossal mossy Turtle Elder, center and right, lowering its head to Linh -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- front flippers as pillars into the water -->
+  <path d="M880 560 L860 760 Q920 786 980 762 L990 580 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="4.5"/>
+  <path d="M1280 580 L1270 756 Q1336 782 1400 756 L1390 570 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="4.5"/>
+  <path d="M876 700 L972 700 M1284 696 L1388 696" stroke-width="1.2" fill="none" opacity="0.7"/>
+  <path d="M866 762 Q920 744 978 760 M1276 758 Q1334 740 1396 756" stroke-width="2.5" fill="none"/>
+  <!-- hill-like shell dome -->
+  <path d="M700 600 Q720 260 1020 170 Q1290 100 1480 250 Q1600 350 1590 600 Q1400 660 1150 648 Q900 660 700 600 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M700 600 Q720 260 1020 170 Q1290 100 1480 250 Q1600 350 1590 600 Q1400 660 1150 648 Q900 660 700 600 Z" fill="#bdb6a8" fill-opacity="0.22" stroke="none"/>
+  <!-- shell plate carvings -->
+  <path d="M830 560 Q850 340 1020 260 Q1130 210 1240 260 Q1390 330 1440 560" fill="none" stroke-width="2.5"/>
+  <path d="M780 470 Q1020 400 1260 470 Q1420 510 1490 560" fill="none" stroke-width="2.5"/>
+  <path d="M940 285 Q925 385 945 475 M1140 255 Q1140 385 1150 475 M1320 330 Q1335 405 1325 485" fill="none" stroke-width="1.2" opacity="0.75"/>
+  <path d="M860 330 L960 290 L1010 350 L940 400 L850 380 Z M1120 290 L1240 300 L1260 380 L1150 400 L1100 340 Z M1030 440 L1150 420 L1190 490 L1080 530 L1010 490 Z" fill="none" stroke-width="1.2" opacity="0.8"/>
+  <!-- moss tufts along the crest -->
+  <path d="M850 248 Q842 214 876 208 Q886 182 916 194 Q940 172 966 198 Q996 182 1012 212 Q1042 202 1054 234" fill="#bdb6a8" fill-opacity="0.5" stroke-width="2.5"/>
+  <path d="M1180 232 Q1174 204 1204 200 Q1220 180 1244 196 Q1270 188 1282 216" fill="#bdb6a8" fill-opacity="0.5" stroke-width="2.5"/>
+  <path d="M880 230 L876 258 M950 214 L948 242 M1020 228 L1018 254 M1220 214 L1218 240" stroke-width="1.2" fill="none" opacity="0.8"/>
+  <path d="M760 470 Q740 430 780 420 Q790 390 824 404 M1450 420 Q1440 380 1480 376 Q1496 350 1524 370" fill="#bdb6a8" fill-opacity="0.6" stroke-width="2.5"/>
+  <circle cx="920" cy="330" r="7" fill="#bdb6a8" stroke="none"/>
+  <circle cx="1200" cy="330" r="6" fill="#bdb6a8" stroke="none"/>
+  <circle cx="1090" cy="470" r="8" fill="#bdb6a8" stroke="none" opacity="0.8"/>
+  <!-- massive lowering neck and head, facing down-left toward Linh -->
+  <path d="M880 380 Q760 360 660 410 Q590 450 585 510 Q590 560 640 585 Q720 620 800 600 Q870 580 880 500 Q885 440 880 380 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M880 380 Q760 360 660 410 Q590 450 585 510 Q590 560 640 585 Q720 620 800 600 Q870 580 880 500 Q885 440 880 380 Z" fill="#bdb6a8" fill-opacity="0.18" stroke="none"/>
+  <path d="M770 410 Q750 490 770 575 M835 415 Q818 495 840 570" stroke-width="1.2" fill="none" opacity="0.7"/>
+  <path d="M645 455 Q730 432 815 462" stroke-width="1.2" fill="none" opacity="0.6"/>
+  <!-- elder face: heavy brow, teal eye glint, blunt beak lowered toward the shell -->
+  <path d="M628 492 Q660 468 702 480" stroke-width="4.5" fill="none"/>
+  <path d="M620 510 Q666 492 712 506" stroke-width="1.2" fill="none" opacity="0.8"/>
+  <circle cx="668" cy="508" r="13" fill="#1a1a1a" stroke-width="2.5"/>
+  <circle cx="672" cy="504" r="6" fill="#2fbfa5" stroke="none"/>
+  <circle cx="610" cy="532" r="4" fill="#1a1a1a" stroke="none"/>
+  <path d="M598 556 Q640 584 702 588 Q742 590 764 574" stroke-width="2.5" fill="none"/>
+  <path d="M610 570 Q652 596 714 598" stroke-width="1.2" fill="none"/>
+  <path d="M764 574 Q736 560 718 532" stroke-width="2.5" fill="none"/>
+  <path d="M658 448 Q668 428 694 426 M712 440 Q724 422 750 424" stroke-width="1.2" fill="none" opacity="0.8"/>
+</g>
+
+<!-- water and misty riverbank -->
+<path d="M0 700 L1600 700 L1600 900 L0 900 Z" fill="#bdb6a8" fill-opacity="0.28"/>
+<path d="M0 700 Q400 676 820 698 Q1220 720 1600 696 L1600 900 L0 900 Z" fill="#bdb6a8" fill-opacity="0.3"/>
+<path d="M60 770 Q240 750 420 770 M180 820 Q420 798 660 822 M980 786 Q1200 762 1420 788 M1040 838 Q1260 814 1480 840" stroke="#1a1a1a" stroke-width="1.2" fill="none" opacity="0.6"/>
+<path d="M820 760 Q900 744 980 762 M1180 724 Q1260 710 1340 726" stroke="#f3efe6" stroke-width="2.5" fill="none"/>
+<rect x="0" y="620" width="1600" height="150" fill="url(#mistGrad)"/>
+<path d="M0 742 Q500 716 1000 740 Q1300 754 1600 738 L1600 770 Q1100 792 560 772 Q240 760 0 776 Z" fill="#f3efe6" fill-opacity="0.55"/>
+
+<!-- rocks and reeds on the bank -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 812 Q220 768 330 800 Q360 840 300 858 L150 856 Q110 840 120 812 Z" fill="#bdb6a8" fill-opacity="0.65" stroke-width="4.5"/>
+  <path d="M170 812 Q230 790 290 808 M210 798 L216 836 M262 800 L266 834" stroke-width="1.2" fill="none" opacity="0.7"/>
+  <path d="M1320 826 Q1410 792 1500 818 Q1524 850 1460 864 L1340 860 Q1310 846 1320 826 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="2.5"/>
+  <g fill="none" stroke-width="2.5">
+    <path d="M70 820 Q60 750 84 700 M96 826 Q104 754 132 712 M120 828 Q140 762 172 724"/>
+    <path d="M1480 830 Q1472 764 1494 718 M1508 834 Q1524 772 1550 736"/>
+  </g>
+  <g fill="none" stroke-width="1.2">
+    <path d="M84 700 Q72 676 58 664 M132 712 Q134 684 148 668 M1494 718 Q1484 694 1468 682"/>
+  </g>
+</g>
+
+<!-- teal glow where the shell is being placed -->
+<circle cx="508" cy="576" r="118" fill="url(#tealGlow)"/>
+
+<!-- Linh, small scale: on tiptoe on the rock, both hands up, EMPTY bag on hip -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- dark jeans, legs together, on tiptoe -->
+  <path d="M286 668 L340 668 L352 782 L326 782 L313 718 L300 782 L274 782 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M282 682 L344 682 M280 758 L302 758 M324 758 L346 758" stroke="#f3efe6" stroke-width="1.2" fill="none"/>
+  <path d="M272 782 L300 782 L300 800 Q286 806 272 798 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M326 782 L354 782 L354 798 Q340 806 326 800 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <!-- white T-shirt -->
+  <path d="M282 572 Q313 560 344 572 L362 612 L338 622 L336 676 L290 676 L288 622 L264 612 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M290 630 Q313 640 336 630" stroke-width="1.2" fill="none" opacity="0.65"/>
+  <!-- both arms reaching up to the right toward the shell -->
+  <path d="M344 584 Q392 572 428 540 L414 520 Q378 548 340 562 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M350 610 Q398 606 434 582 L424 560 Q392 576 356 582 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M414 520 Q432 506 446 518 Q452 536 434 546 Q418 540 414 520 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M424 560 Q442 550 454 562 Q456 580 438 586 Q424 578 424 560 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M426 522 L442 532 M428 568 L446 572" stroke-width="1.2" fill="none"/>
+  <!-- empty crossbody bag: strap left shoulder to right hip, no teal inside -->
+  <path d="M288 574 L352 668" stroke="#bdb6a8" stroke-width="4.5" fill="none"/>
+  <path d="M288 574 L352 668" stroke-width="1.2" fill="none"/>
+  <path d="M336 656 Q372 650 378 680 Q376 710 348 714 Q330 698 332 672 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M342 670 Q356 662 370 670" stroke-width="1.2" fill="none"/>
+  <path d="M342 692 Q356 700 370 692" stroke-width="1.2" fill="none" opacity="0.7"/>
+  <!-- neck and upturned head -->
+  <rect x="304" y="552" width="18" height="20" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M284 520 C280 484 310 462 334 470 C358 478 368 504 360 532 C352 558 330 572 312 564 C296 557 286 542 284 520 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <!-- chin-length bob parted slightly left -->
+  <path d="M276 522 C272 472 312 446 344 458 C368 468 376 498 370 534 L366 562 Q350 568 342 552 Q338 530 344 508 L336 498 Q328 512 312 506 Q298 500 292 514 Q288 534 294 554 L280 560 C276 546 277 534 276 522 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M292 478 Q306 494 326 490 M356 488 Q362 512 358 534" stroke="#f3efe6" stroke-width="1.2" fill="none"/>
+  <!-- face looking up to the right -->
+  <circle cx="322" cy="522" r="3" fill="#1a1a1a" stroke="none"/>
+  <circle cx="346" cy="526" r="3" fill="#1a1a1a" stroke="none"/>
+  <path d="M314 510 Q322 506 330 510 M338 512 Q346 508 354 512" stroke-width="1.2" fill="none"/>
+  <path d="M330 546 Q338 550 346 544" stroke-width="1.2" fill="none"/>
+</g>
+
+<!-- carved turtle shell being placed into Linh's hands -->
+<g transform="translate(508 576) scale(1.55)">
+  <circle cx="0" cy="0" r="56" fill="url(#tealGlow)"/>
+  <ellipse cx="0" cy="2" rx="34" ry="25" fill="#2fbfa5" fill-opacity="0.28" stroke="#1a1a1a" stroke-width="2.5"/>
+  <path d="M-32 4 Q0 -26 32 4 Q0 16 -32 4 Z" fill="#f3efe6" fill-opacity="0.55" stroke="#1a1a1a" stroke-width="2.5"/>
+  <polygon points="-10,-8 10,-8 16,2 10,12 -10,12 -16,2" fill="none" stroke="#2fbfa5" stroke-width="1.2"/>
+  <path d="M-10,-8 L-22,-14 M10,-8 L22,-14 M16,2 L31,3 M-16,2 L-31,3 M-10,12 L-18,20 M10,12 L18,20" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+</g>
+<path d="M470 540 Q508 512 548 542" stroke="#2fbfa5" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.8"/>
+<path d="M452 600 Q508 632 564 600" stroke="#2fbfa5" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.6"/>
+</svg>

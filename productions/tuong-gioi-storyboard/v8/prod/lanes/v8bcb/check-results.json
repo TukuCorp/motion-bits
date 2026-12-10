@@ -1,0 +1,17 @@
+{
+  "0-13 B-open": {
+    "corr_new_cand2": 0.993,
+    "corr_oldB": 0.003,
+    "corr_oldC": 0.003
+  },
+  "24-45 C-full": {
+    "corr_new_cand2": 0.945,
+    "corr_oldB": 0.005,
+    "corr_oldC": -0.01
+  },
+  "53-60 B-return": {
+    "corr_new_cand2": 0.91,
+    "corr_oldB": -0.001,
+    "corr_oldC": 0.011
+  }
+}

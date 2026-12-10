@@ -1,0 +1,6 @@
+tab: 1960418053
+
+{"step":"balance","balance":900,"closed":true,"openedVia":"header avatar","snippet":"o\ntukumalu91@gmail.com\nPRO\nSwitch account\nmovie_filter_auto\n900 Google Flow credits\nResets on 23 Dec at 20:06\nUpgrade\nperson\nCreate avatar\nM","url":"https://flow.google.com/u/1/","title":"Google Flow – AI creative studio for video, images and custom tools"}
+
+Console:
+no Account details button (TimeoutError: No element matches selector "internal:role=button[name=\"Account details\"i] >> nth=0" (waited 6000 ms)); clicking header avatar

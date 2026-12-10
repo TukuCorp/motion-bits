@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#f3efe6"/>
+  <defs>
+    <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2fbfa5" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#2fbfa5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2fbfa5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bdb6a8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#bdb6a8" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M40 255 Q420 335 820 290 Q1220 335 1560 265 L1560 430 Q1100 365 700 410 Q300 370 40 440 Z" fill="#bdb6a8" fill-opacity="0.16" stroke="none"/>
+
+  <!-- ===== MOUNTAINS left (foot apexes 165,655 and 500,630; spear 715,575) ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 900 L0 715 L70 670 L118 702 L165 655 L232 698 L312 652 L382 692 L500 630 L572 688 L650 648 L692 702 L712 748 L772 822 L714 900 Z" fill="#bdb6a8" fill-opacity="0.42" stroke-width="4.5"/>
+    <path d="M165 655 L232 698 L312 652 L382 692 L500 630 L572 688 L650 648 L692 702 Z" fill="#1a1a1a" fill-opacity="0.14" stroke="none"/>
+    <path d="M92 682 l12 34 M255 668 l10 30 M410 664 l12 28 M610 662 l10 28 M685 685 l8 28" fill="none" stroke-width="2.5"/>
+  </g>
+
+  <!-- ===== WAVE right + dragon crest (tip 1022,488, dragon head below hand) ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1022 488 Q1182 332 1336 216 Q1476 142 1600 196 L1600 900 L1182 900 Q1122 772 1114 642 Q1110 550 1022 488 Z" fill="#bdb6a8" fill-opacity="0.52" stroke-width="4.5"/>
+    <path d="M1108 352 L1142 282 L1174 346" fill="none" stroke-width="3.5"/>
+    <path d="M1128 452 Q1258 350 1404 316 Q1504 300 1564 348" fill="none" stroke-width="2.5"/>
+    <path d="M1184 582 Q1244 702 1264 868 M1334 622 Q1384 742 1394 888 M1474 642 Q1514 762 1519 898" fill="none" stroke-width="1.2" opacity="0.85"/>
+    <path d="M1162 486 Q1242 436 1332 431 M1152 556 Q1222 516 1302 516" fill="none" stroke="#f3efe6" stroke-width="5" opacity="0.9"/>
+    <!-- foam mound under robe hem -->
+    <path d="M1228 702 Q1302 682 1376 700 Q1404 722 1368 740 Q1300 754 1248 734 Q1218 720 1228 702 Z" fill="#f3efe6" fill-opacity="0.65" stroke-width="3.5"/>
+    <path d="M1252 718 q26 -10 52 -2 M1312 722 q24 -8 46 0" fill="none" stroke-width="1.6"/>
+    <!-- dragon head -->
+    <path d="M1036 458 Q986 462 960 496 Q948 526 972 550 Q1002 572 1044 560 L1060 524 Q1054 482 1036 458 Z" fill="#bdb6a8" fill-opacity="0.75" stroke-width="4"/>
+    <path d="M1036 460 Q1076 436 1116 426 Q1092 460 1058 474 Z" fill="#bdb6a8" fill-opacity="0.75" stroke-width="3"/>
+    <path d="M1004 492 Q1032 480 1060 490" fill="none" stroke-width="4"/>
+    <path d="M1028 494 Q1044 488 1058 496 Q1050 508 1034 508 Q1024 506 1028 494 Z" fill="#f3efe6" stroke-width="2.2"/>
+    <circle cx="1042" cy="499" r="4.5" fill="#1a1a1a"/>
+    <circle cx="976" cy="510" r="4" fill="#1a1a1a"/>
+    <path d="M966 532 Q992 548 1022 544 L1016 560 Q986 566 970 550 Z" fill="#1a1a1a" stroke-width="2"/>
+    <path d="M990 548 L998 570 L1008 550" fill="#f3efe6" stroke-width="2"/>
+    <path d="M962 522 Q930 540 914 524 Q905 508 920 500 M974 538 Q950 562 930 554" fill="none" stroke-width="3.5"/>
+  </g>
+  <g fill="#f3efe6" stroke="#1a1a1a" stroke-width="2">
+    <circle cx="905" cy="460" r="8"/><circle cx="875" cy="500" r="6"/><circle cx="920" cy="545" r="9"/>
+    <circle cx="950" cy="590" r="7"/><circle cx="1085" cy="585" r="8"/><circle cx="1100" cy="655" r="7"/>
+    <circle cx="885" cy="590" r="5"/>
+  </g>
+
+  <!-- ===== RIDGE ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M548 816 Q790 766 1092 796 L1115 838 L1045 862 L985 842 L920 864 L850 844 L780 862 L705 842 L635 858 L570 840 Z" fill="#bdb6a8" fill-opacity="0.55" stroke-width="4.5"/>
+    <path d="M682 792 l-16 34 l26 12 l-12 38 M822 780 l10 38 l-24 18 l16 34 M962 788 l-12 36 l26 14" fill="none" stroke-width="2.5"/>
+    <path d="M640 878 l26 -14 l20 16 l-18 20 l-28 -12 Z M950 874 l24 -12 l18 15 l-16 18 l-26 -11 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="3"/>
+  </g>
+
+  <!-- ===== SON TINH profile striding right, lifting crag forward ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <!-- far arm behind torso -->
+    <path d="M338 312 Q388 272 428 252 Q448 244 454 264 Q456 284 432 296 Q388 320 362 338 Q340 340 338 312 Z" fill="#f3efe6" stroke-width="3.5"/>
+    <path d="M434 258 Q458 206 474 168 Q484 150 498 160 Q508 176 494 202 Q474 240 458 264 Q444 274 434 258 Z" fill="#f3efe6" stroke-width="3.5"/>
+    <!-- back leg trailing to apex 165,655 -->
+    <path d="M268 522 Q210 578 182 632 Q172 652 188 662 Q210 666 230 634 Q258 590 284 552 Q292 532 268 522 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M162 652 q-22 6 -26 22 q22 8 42 -4 Z" fill="#f3efe6" stroke-width="3"/>
+    <!-- front leg bent to apex 500,630 -->
+    <path d="M342 522 Q428 562 472 600 Q490 616 478 634 Q462 650 424 628 Q380 602 338 566 Q324 542 342 522 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M478 622 q24 -2 36 12 q-16 14 -38 8 Z" fill="#f3efe6" stroke-width="3"/>
+    <!-- torso profile leaning right -->
+    <path d="M348 302 Q398 322 410 392 Q416 462 388 528 Q340 552 292 534 Q268 478 282 404 Q296 338 348 302 Z" fill="#f3efe6" stroke-width="4.5"/>
+    <path d="M356 368 Q396 378 408 404 M340 452 Q372 466 398 452 M332 342 Q362 420 348 512 M352 398 l44 22 M342 448 l40 20" fill="none" stroke-width="2.5"/>
+    <!-- rock slab skirt -->
+    <path d="M282 504 L392 518 L378 600 L340 580 L322 614 L292 574 L258 598 L252 552 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="4"/>
+    <path d="M304 526 l10 36 M342 532 l4 38" fill="none" stroke-width="1.2"/>
+    <!-- near arm bent forward-up -->
+    <path d="M358 318 Q408 292 452 278 Q474 272 480 292 Q482 314 458 326 Q412 348 386 354 Q360 350 358 318 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M458 284 Q488 240 514 196 Q526 178 542 190 Q554 206 536 230 Q510 264 492 290 Q474 302 458 284 Z" fill="#f3efe6" stroke-width="4"/>
+    <!-- neck head profile facing right -->
+    <path d="M340 268 L378 272 L382 310 L336 306 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M358 172 Q396 168 402 208 Q424 226 428 244 Q430 256 412 258 Q416 272 404 280 Q398 298 380 302 Q340 306 326 268 Q318 218 358 172 Z" fill="#f3efe6" stroke-width="4"/>
+    <!-- rock crest spikes on skull top-back -->
+    <path d="M336 204 Q368 184 404 202 L402 218 Q368 202 338 220 Z" fill="#bdb6a8" fill-opacity="0.8" stroke-width="3"/>
+    <!-- beard flowing from chin -->
+    <path d="M382 290 Q378 322 394 346 Q408 328 414 300 Q404 286 382 290 Z" fill="#bdb6a8" fill-opacity="0.65" stroke-width="3"/>
+    <path d="M392 306 q2 18 8 30" fill="none" stroke-width="1.2"/>
+    <path d="M364 212 Q384 204 404 214" fill="none" stroke-width="4.5"/>
+    <path d="M372 228 Q390 220 404 228 Q396 240 380 240 Q368 238 372 228 Z" fill="#f3efe6" stroke-width="2.5"/>
+    <circle cx="396" cy="232" r="4.5" fill="#1a1a1a"/>
+    <path d="M396 264 Q408 272 420 264" fill="none" stroke-width="2.5"/>
+    <path d="M403 267 l0 9 M412 267 l0 9" fill="none" stroke-width="1.4"/>
+    <!-- lifted crag forward-above -->
+    <path d="M414 178 L446 104 L480 152 L518 66 L552 140 L586 88 L618 152 L652 118 L662 176 L622 190 L584 168 L542 190 L500 170 L460 190 L430 170 Z" fill="#bdb6a8" fill-opacity="0.68" stroke-width="4.5"/>
+    <path d="M478 160 l16 -34 M552 156 l-10 -36 M612 164 l14 -28" fill="none" stroke-width="1.2"/>
+    <!-- near hand gripping bottom edge -->
+    <path d="M516 178 q16 -14 30 -2 q4 16 -10 24 q-18 2 -20 -22 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M524 182 l-2 14 M536 184 l0 14" fill="none" stroke-width="2"/>
+    <path d="M474 172 q14 -12 28 -2 q4 14 -10 22 q-16 2 -18 -20 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M482 176 l-2 12 M494 178 l0 12" fill="none" stroke-width="2"/>
+  </g>
+
+  <!-- ===== THUY TINH profile facing left on ledge ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <!-- robe tail into wave right -->
+    <path d="M1372 640 Q1450 690 1518 752 Q1532 768 1514 780 Q1470 782 1410 730 Q1372 692 1366 660 Z" fill="#bdb6a8" fill-opacity="0.55" stroke-width="3.5"/>
+    <!-- far arm + trident behind torso -->
+    <path d="M1328 362 Q1392 338 1424 322 Q1442 312 1450 330 Q1452 352 1424 364 Q1380 384 1348 392 Q1324 386 1328 362 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="3.5"/>
+    <path d="M1462 340 L1458 172" fill="none" stroke-width="8"/>
+    <path d="M1458 184 Q1428 158 1418 126 M1458 184 L1458 112 M1458 184 Q1488 158 1498 126" fill="none" stroke-width="5"/>
+    <path d="M1458 112 l-8 20 l16 0 Z M1418 126 l-14 -6 l10 18 Z M1498 126 l14 -6 l-10 18 Z" fill="#1a1a1a" stroke-width="2"/>
+    <path d="M1424 252 Q1432 210 1436 182 Q1438 162 1452 166 Q1464 174 1458 202 Q1452 240 1448 264 Q1436 276 1424 252 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="3.5"/>
+    <!-- robe torso profile long to ledge -->
+    <path d="M1272 322 Q1328 336 1344 420 Q1358 540 1378 668 Q1378 692 1352 698 L1282 698 Q1258 692 1256 664 Q1248 540 1242 440 Q1244 362 1272 322 Z" fill="#bdb6a8" fill-opacity="0.42" stroke-width="4.5"/>
+    <path d="M1268 340 L1296 396 L1322 344" fill="#f3efe6" stroke-width="3"/>
+    <path d="M1262 470 Q1300 490 1340 472 M1272 560 Q1305 578 1342 560" fill="none" stroke-width="2.5"/>
+    <path d="M1286 500 Q1292 590 1288 690 M1322 495 Q1332 585 1328 690" fill="none" stroke-width="1.8"/>
+    <!-- feet on ledge -->
+    <path d="M1258 694 q24 -4 36 8 q-14 12 -36 6 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M1330 694 q24 -4 36 8 q-14 12 -36 6 Z" fill="#f3efe6" stroke-width="3"/>
+    <!-- thrust arm near, bent forward-down-left -->
+    <path d="M1278 358 Q1200 392 1150 420 Q1132 432 1142 450 Q1156 464 1184 450 Q1230 428 1264 402 Q1278 378 1278 358 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M1150 418 Q1095 406 1058 408 Q1038 410 1040 426 Q1046 442 1076 440 Q1122 436 1152 428 Q1162 420 1150 418 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M1030 404 q16 -10 28 0 q4 16 -10 24 q-18 2 -18 -24 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M1032 408 q-20 -14 -34 -30 M1028 422 q-22 -8 -38 -22 M1034 434 q-18 2 -26 16" fill="none" stroke-width="3.5"/>
+    <circle cx="1462" cy="212" r="14" fill="#f3efe6" stroke-width="3"/>
+    <!-- neck head profile left, crown curls, beard -->
+    <path d="M1262 282 L1300 286 L1302 322 L1258 320 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M1292 176 Q1258 180 1252 218 Q1232 234 1224 252 Q1220 264 1238 266 Q1232 280 1242 288 Q1248 304 1266 306 Q1302 310 1314 272 Q1322 220 1292 176 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M1246 298 Q1215 330 1188 372 Q1208 374 1196 396 Q1224 392 1232 410 Q1252 372 1262 326 Q1258 304 1246 298 Z" fill="#bdb6a8" fill-opacity="0.6" stroke-width="3"/>
+    <path d="M1232 322 q-14 22 -26 40 M1248 330 q-8 24 -16 42" fill="none" stroke-width="1.2"/>
+    <path d="M1262 182 Q1276 138 1308 148 Q1294 166 1312 162 Q1332 132 1360 150 Q1348 172 1368 170 Q1378 146 1400 162 Q1376 192 1322 194 Q1280 196 1262 182 Z" fill="#bdb6a8" fill-opacity="0.7" stroke-width="3.5"/>
+    <circle cx="1284" cy="154" r="6" fill="#f3efe6" stroke-width="2.5"/>
+    <circle cx="1350" cy="160" r="5" fill="#f3efe6" stroke-width="2.5"/>
+    <path d="M1246 222 Q1266 214 1286 222" fill="none" stroke-width="4.5"/>
+    <path d="M1250 238 Q1266 230 1282 238 Q1274 250 1258 250 Q1246 248 1250 238 Z" fill="#f3efe6" stroke-width="2.5"/>
+    <circle cx="1258" cy="242" r="4.5" fill="#1a1a1a"/>
+    <path d="M1240 282 Q1252 276 1264 282 L1260 294 Q1250 298 1242 292 Z" fill="#f3efe6" stroke-width="2.5"/>
+  </g>
+
+  <!-- clash spray only (droplets above) -->
+
+  <!-- ===== LINH leaning sprint right, face under bob ===== -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M692 554 Q880 530 980 624 Q1014 728 956 818 Q824 848 716 816 Q656 722 666 630 Q670 586 692 554 Z" fill="#bdb6a8" fill-opacity="0.28" stroke="none"/>
+    <path d="M576 642 L692 652 M562 694 L684 706 M572 746 L682 758" fill="none" stroke-width="2.5" opacity="0.85"/>
+    <!-- trailing leg: thigh back-down, shin kicked up-left -->
+    <path d="M812 730 Q760 752 728 754 Q710 752 714 736 Q730 720 770 718 Q805 720 812 730 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M728 742 Q700 736 682 724 Q668 714 676 702 Q690 694 708 710 Q728 728 736 738 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M682 708 q-22 -2 -30 10 q16 12 34 4 Z" fill="#1a1a1a" stroke-width="3"/>
+    <!-- front leg: thigh down-forward, foot on ridge top ~800 -->
+    <path d="M830 740 Q880 756 912 780 Q926 792 916 806 Q900 818 872 796 Q842 772 824 754 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M912 788 q26 2 34 16 q-16 14 -38 6 Z" fill="#1a1a1a" stroke-width="3"/>
+    <path d="M926 802 l18 4 M728 740 l18 2" fill="none" stroke="#f3efe6" stroke-width="2.2"/>
+    <!-- arms forward bent -->
+    <path d="M864 660 Q920 666 958 686 Q972 696 962 710 Q950 724 922 716 Q880 702 858 690 Q852 672 864 660 Z" fill="#f3efe6" stroke-width="3.5"/>
+    <path d="M856 704 Q910 714 946 730 Q960 740 950 752 Q938 764 912 754 Q872 740 850 730 Q844 714 856 704 Z" fill="#f3efe6" stroke-width="3.5"/>
+    <!-- torso leaned forward -->
+    <path d="M852 630 Q896 622 914 656 Q922 704 894 746 Q850 770 808 752 Q782 712 800 664 Q816 634 852 630 Z" fill="#f3efe6" stroke-width="4.5"/>
+    <path d="M802 702 Q846 716 890 704" fill="none" stroke-width="1.2"/>
+    <path d="M888 638 L812 742" fill="none" stroke-width="6"/>
+    <path d="M796 734 Q832 724 842 754 Q838 784 808 788 Q786 764 796 734 Z" fill="#bdb6a8" stroke-width="3.5"/>
+    <circle cx="968" cy="702" r="13" fill="#f3efe6" stroke-width="3"/>
+    <circle cx="956" cy="744" r="12" fill="#f3efe6" stroke-width="3"/>
+    <!-- face oval first, then bob cap over top/back -->
+    <path d="M840 552 Q810 544 786 558 M834 580 Q806 576 788 588" fill="none" stroke-width="3"/>
+    <path d="M890 576 Q936 560 960 592 Q972 620 952 640 Q920 654 896 636 Q878 610 890 576 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M846 614 Q834 552 888 542 Q936 536 954 576 Q956 592 946 594 Q940 576 920 570 Q886 562 866 586 Q854 602 858 626 Q848 628 846 614 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <circle cx="938" cy="602" r="4" fill="#1a1a1a"/>
+    <path d="M928 592 Q940 586 952 592" fill="none" stroke-width="2.5"/>
+    <path d="M960 606 Q968 612 962 620" fill="none" stroke-width="2.5"/>
+    <path d="M934 626 Q946 632 958 626" fill="none" stroke-width="2"/>
+    <!-- shell + beam -->
+    <circle cx="1020" cy="722" r="64" fill="url(#tealGlow)"/>
+    <path d="M1062 702 L1178 616" fill="none" stroke="#2fbfa5" stroke-width="24" stroke-opacity="0.22"/>
+    <path d="M1062 702 L1178 616" fill="none" stroke="#2fbfa5" stroke-width="9"/>
+    <ellipse cx="1020" cy="722" rx="46" ry="32" fill="#2fbfa5" fill-opacity="0.32" stroke-width="4"/>
+    <path d="M978 728 Q1020 695 1062 728 Q1020 746 978 728 Z" fill="#f3efe6" fill-opacity="0.5" stroke-width="3"/>
+    <polygon points="1007,714 1033,714 1041,728 1031,741 1010,741 1000,728" fill="none" stroke="#2fbfa5" stroke-width="2.5"/>
+    <path d="M1007 714 L989 702 M1033 714 L1051 702 M1041 728 L1059 730 M1000 728 L982 730 M1010 741 L998 754 M1031 741 L1043 754" fill="none" stroke-width="1.6"/>
+  </g>
+  <ellipse cx="838" cy="820" rx="140" ry="11" fill="#1a1a1a" fill-opacity="0.15"/>
+</svg>

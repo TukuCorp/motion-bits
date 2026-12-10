@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tưởng Giới – Đứa Con Trở Về · Phác thảo cốt truyện v8</title>
+<meta name="claude:search" content="Story-first 60-second teaser storyboard (v8) for the Vietnamese fantasy novel Tưởng Giới – Đứa Con Trở Về: 10 causally linked beats with ink-line SVG sketches showing Linh in every scene, returning turtle-shell token arc, and radial 想界 comic/movie-poster finale.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3efe6;--ink:#1a1a1a;--mute:#5d5a54;--line:#d8d1c3;--teal:#1f8f7c;--teal-hi:#2fbfa5;--card:#fbf8f2;--chip:#ede7da;--plate-shadow:0 2px 10px rgba(26,26,26,.06)}
+[data-theme=dark]{--paper:#141413;--ink:#ece8df;--mute:#a19c92;--line:#34322e;--teal:#4fd1b9;--teal-hi:#2fbfa5;--card:#1c1b19;--chip:#262420;--plate-shadow:0 4px 18px rgba(0,0,0,.45)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#141413;--ink:#ece8df;--mute:#a19c92;--line:#34322e;--teal:#4fd1b9;--teal-hi:#2fbfa5;--card:#1c1b19;--chip:#262420;--plate-shadow:0 4px 18px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:15.5px/1.6 "Noto Sans",system-ui,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 18px 80px}
+a{color:var(--teal)}
+header.hero{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--teal);margin:0 0 8px}
+header.hero h1{font:700 clamp(30px,6vw,52px)/1.08 "Noto Serif",Georgia,serif;margin:0 0 10px;letter-spacing:-.01em}
+header.hero p.lead{color:var(--mute);max-width:66ch;margin:0 0 16px;font-size:16px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border-radius:999px;font-size:13.5px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn.pri{background:var(--teal);border-color:var(--teal);color:#fff}
+[data-theme=dark] .btn.pri{color:#0d1412}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.pri{color:#0d1412}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:20px 0 18px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+.tile b{display:block;font:700 24px/1.15 "Noto Serif",Georgia,serif;color:var(--teal)}
+.tile span{color:var(--mute);font-size:12.5px}
+section{padding-top:34px}
+h2{font:700 25px/1.2 "Noto Serif",Georgia,serif;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+
+/* Spine strip + token path */
+.tbar{display:flex;gap:3px;height:10px;border-radius:999px;overflow:hidden;margin:0 0 14px;background:var(--chip)}
+.tbar i{display:block;height:100%;background:var(--mute);opacity:.45}
+.tbar i.tok{background:var(--teal-hi);opacity:.85}
+.tbar i.peak{background:var(--teal-hi);opacity:1}
+.spine{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.thumb{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:border-color .15s}
+.thumb:hover{border-color:var(--teal)}
+.thumb .imgw{background:#f3efe6;border-bottom:1px solid var(--line);aspect-ratio:16/9;overflow:hidden}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.thumb .meta{padding:7px 9px 8px;display:flex;flex-direction:column;gap:2px}
+.thumb .top{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--mute);font-weight:700}
+.thumb .ttl{font-size:12.5px;font-weight:700;line-height:1.25}
+.thumb .tokpill{font-size:10.5px;color:var(--teal);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Beat board */
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.beat{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:16px}
+.beat-hd{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.num{width:34px;height:34px;border-radius:8px;background:var(--chip);border:1px solid var(--line);display:grid;place-items:center;font:700 14px/1 "Noto Serif",Georgia,serif;color:var(--teal);flex:none}
+.beat-hd h3{margin:0;font:700 17px/1.25 "Noto Serif",Georgia,serif}
+.beat-hd small{display:block;font-size:12px;color:var(--mute)}
+.scale{margin-left:auto;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--mute);white-space:nowrap}
+.plate{margin:0;padding:10px;background:var(--chip);border-bottom:1px solid var(--line)}
+.plate img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#f3efe6;border:1px solid var(--line);border-radius:6px;box-shadow:var(--plate-shadow)}
+.beat-bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:9px;flex:1}
+.cap{margin:0;font-size:14.5px;line-height:1.55;font-weight:600}
+.link{margin:0;font-size:13px;line-height:1.45;color:var(--mute);padding:7px 10px;background:var(--chip);border-left:3px solid var(--teal-hi);border-radius:0 6px 6px 0}
+.link b{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
+.tag{font-size:11.5px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.tag.linh{border-color:var(--teal-hi);color:var(--teal);font-weight:600}
+
+/* Poster finale */
+.poster-box{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:16px}
+.poster-hd{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.poster-hd h3{margin:0;font:700 21px/1.2 "Noto Serif",Georgia,serif}
+.poster-hd small{display:block;font-size:12.5px;color:var(--mute)}
+.poster-plate{margin:0;padding:14px;background:var(--chip);border-bottom:1px solid var(--line)}
+.poster-plate img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#f3efe6;border:1px solid var(--line);border-radius:8px;box-shadow:var(--plate-shadow)}
+.poster-bd{padding:14px 16px 18px;display:flex;flex-direction:column;gap:12px}
+.layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.layer{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px}
+.layer b{display:block;color:var(--teal);font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}
+
+footer{color:var(--mute);font-size:12.5px;margin-top:48px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+/* Poem subtitle options */
+.cap.is-verse{font-family:"Noto Serif",Georgia,serif;font-weight:700;line-height:1.5;padding-left:10px;border-left:3px solid var(--teal-hi)}
+.seg-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 18px}
+.segbar{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;background:var(--chip);border:1px solid var(--line);border-radius:12px;max-width:100%}
+.segbar button{appearance:none;border:0;background:transparent;color:var(--ink);font:600 13px/1.25 "Noto Sans",system-ui,sans-serif;padding:9px 13px;border-radius:8px;cursor:pointer;transition:background .15s,color .15s;min-height:38px}
+.segbar button:hover{background:var(--card)}
+.segbar button[aria-pressed="true"]{background:var(--teal);color:#fff}
+[data-theme=dark] .segbar button[aria-pressed="true"]{color:#0d1412}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .segbar button[aria-pressed="true"]{color:#0d1412}}
+.seg-status{font-size:13px;color:var(--mute);margin:0}
+.seg-status a{font-weight:600;text-decoration:none}
+.poem-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.poem-card{background:var(--card);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.poem-card.is-active{border-color:var(--teal-hi);box-shadow:0 0 0 1px var(--teal-hi)}
+.poem-hd{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--chip)}
+.poem-badge{width:30px;height:30px;border-radius:8px;background:var(--teal);color:#fff;display:grid;place-items:center;font:700 14px/1 "Noto Serif",Georgia,serif;flex:none}
+[data-theme=dark] .poem-badge{color:#0d1412}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .poem-badge{color:#0d1412}}
+.poem-hd h3{margin:0;font:700 16px/1.2 "Noto Serif",Georgia,serif}
+.poem-hd small{display:block;font-size:11.5px;color:var(--mute);margin-top:2px}
+.poem-list{list-style:none;margin:0;padding:12px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.poem-list li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;align-items:start;font-size:13.5px;line-height:1.5;padding-bottom:9px;border-bottom:1px dashed var(--line)}
+.poem-list li:last-child{border-bottom:0;padding-bottom:0}
+.poem-bnum{display:inline-grid;place-items:center;width:26px;height:22px;border-radius:6px;background:var(--chip);border:1px solid var(--line);font:700 11px/1 "Noto Sans",system-ui,sans-serif;color:var(--teal);text-decoration:none;margin-top:2px}
+.poem-bnum:hover{border-color:var(--teal)}
+.poem-lines{font-family:"Noto Serif",Georgia,serif;font-weight:600;min-width:0;overflow-wrap:break-word}
+.poem-subtag{display:inline-block;font:600 10.5px/1.2 "Noto Sans",system-ui,sans-serif;color:var(--mute);background:var(--chip);padding:1px 5px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.poem-note{margin:0;padding:11px 14px;border-top:1px solid var(--line);background:var(--chip);font-size:12px;line-height:1.5;color:var(--mute)}
+.poem-note b{color:var(--ink)}
+.final-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 6px;padding:13px 16px;background:var(--card);border:1px solid var(--teal-hi);border-left:4px solid var(--teal);border-radius:10px}
+.final-meta{display:flex;flex-direction:column;gap:3px;min-width:0}
+.final-meta strong{font-size:14.5px;color:var(--ink)}
+.final-meta span{font-size:12.5px;color:var(--mute);overflow-wrap:anywhere}
+.chosen-pill{display:inline-block;padding:2px 8px;border-radius:999px;background:rgba(31,143,124,.15);color:var(--teal);font-size:11.5px;font-weight:700;margin-left:6px;vertical-align:1px}
+details.considered{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 14px}
+details.considered>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;color:var(--ink);font-size:14px;font-weight:700;padding:12px 2px}
+details.considered>summary::-webkit-details-marker{display:none}
+details.considered>summary::before{content:"▸";color:var(--teal);transition:transform .15s;flex:none}
+details.considered[open]>summary::before{transform:rotate(90deg)}
+.cons-body{padding:4px 0 16px;border-top:1px solid var(--line)}
+.cons-sub{margin:12px 0 10px;font-size:13.5px;font-weight:700;color:var(--ink)}
+.poem-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.music-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:8px 0 4px}
+.mlink{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);text-decoration:none;color:var(--ink);font-size:13px}
+.mlink:hover{border-color:var(--teal)}
+.mlink b{color:var(--teal);font-size:13.5px}
+.mlink span{color:var(--mute);font-size:12px}
+
+@media (max-width:860px){
+  .poem-grid,.poem-grid-2{grid-template-columns:1fr}
+}
+@media (max-width:780px){
+  .board{grid-template-columns:1fr}
+  .spine{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:480px){
+  .wrap{padding:20px 14px 64px}
+  .tile b{font-size:21px}
+  .plate,.poster-plate{padding:8px}
+  .beat-hd{flex-wrap:wrap}
+  .scale{margin-left:0}
+  .segbar{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  .segbar button{padding:9px 8px;font-size:12.5px;min-height:44px;text-align:center}
+}
+
+/* Archived old storyboard (closed by default) */
+details.archive{margin-top:42px;border-top:1px solid var(--line);padding-top:14px}
+details.archive>summary,details.arch-sec>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;color:var(--mute);font-size:14px;font-weight:600;padding:10px 4px;border-top:1px solid var(--line)}
+details.archive>summary{border-top:0;font-size:15px}
+details.archive>summary::-webkit-details-marker,details.arch-sec>summary::-webkit-details-marker{display:none}
+details.archive>summary::before,details.arch-sec>summary::before{content:"▸";color:var(--mute);transition:transform .15s;flex:none}
+details.archive[open]>summary::before,details.arch-sec[open]>summary::before{transform:rotate(90deg)}
+.arch-note{margin:4px 0 14px;font-size:13.5px;color:var(--mute);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--mute);border-radius:0 8px 8px 0;padding:10px 14px}
+.arch-body{padding:12px 0 18px;font-size:13.5px}
+.arch-body img{display:block;max-width:100%}
+.arch-body .wrap{max-width:100%;padding:0}
+.arch-body h2{display:none}
+.arch-body .sub{color:var(--mute);margin:0 0 14px;font-size:13px}
+.arch-body .diags,.arch-body .bible,.arch-body .motifs,.arch-body .arr2,.arch-body .policy,.arch-body .brief,.arch-body .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.arch-body .diag,.arch-body .bib,.arch-body .beat,.arch-body .motif,.arch-body .arr2 div,.arch-body .policy div,.arch-body .brief div,.arch-body .curvebox,.arch-body .ph2,.arch-body .nstep,.arch-body .subc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}
+.arch-body .diag img{border-radius:6px;margin-bottom:8px;aspect-ratio:16/8;object-fit:cover;width:100%}
+.arch-body .bar{display:grid;grid-template-columns:82px 1fr 30px;gap:6px;align-items:center;font-size:12px;color:var(--mute);margin:3px 0}
+.arch-body .bar b{height:6px;background:var(--chip);border-radius:9px;overflow:hidden}.arch-body .bar i{display:block;height:100%;background:linear-gradient(90deg,#e05a47,#d6a243)}.arch-body .bar em{font-style:normal;color:var(--ink)}
+.arch-body .root{border-left:3px solid #e05a47;background:var(--card);padding:10px 14px;border-radius:0 8px 8px 0;margin-top:12px;font-size:13px}
+.arch-body .tl{display:flex;height:38px;border-radius:8px;overflow:hidden;gap:2px}
+.arch-body .seg{display:grid;place-items:center;color:#0d0f12;font-weight:700;text-decoration:none;font-size:11px;min-width:0}
+.arch-body .ticks{display:flex;justify-content:space-between;color:var(--mute);font-size:11px;margin-top:4px}
+.arch-body .legend{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;font-size:12px;color:var(--mute)}.arch-body .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.arch-body .board{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.arch-body .beat{padding:0;overflow:hidden}.arch-body .beat header{display:flex;gap:8px;align-items:center;padding:8px 10px}.arch-body .beat header em{font-style:normal;font-weight:800;color:#0d0f12;border-radius:6px;width:30px;height:30px;display:grid;place-items:center;flex:none;font-size:12px}.arch-body .beat h3{margin:0;font-size:15px}.arch-body .beat small{color:var(--mute)}
+.arch-body .pair{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#000}.arch-body .pair figure,.arch-body .pair>div{margin:0;aspect-ratio:16/9;overflow:hidden;position:relative}.arch-body .pair img{width:100%;height:100%;object-fit:cover}
+.arch-body .ph{position:absolute;inset:0;display:flex;flex-direction:column;gap:4px;padding:8px;background:var(--chip);font-size:10px;color:var(--mute);overflow:hidden}.arch-body .ph b{color:var(--ink)}
+.arch-body dl{display:grid;grid-template-columns:20px 1fr;gap:2px 6px;margin:8px 10px;font-size:12px}.arch-body dd{margin:0;color:var(--mute)}
+.arch-body .refs{display:flex;gap:4px;align-items:center;padding:0 10px 10px}.arch-body .refs span{font-size:10px;color:var(--mute);text-transform:uppercase}.arch-body .refs img{height:34px;border-radius:4px}
+.arch-body .hlgrid{display:grid;gap:12px}.arch-body .hlgrid figure{margin:0}.arch-body .hlgrid figcaption{color:var(--mute);font-size:12px;margin-top:4px}
+.arch-body .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-radius:6px;overflow:hidden}.arch-body .strip img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.arch-body .sw{display:flex;gap:4px;margin:8px 0}.arch-body .sw i{flex:1;height:22px;border-radius:4px}
+.arch-body .rules{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;font-size:12.5px}.arch-body .rules b{color:var(--mute)}
+.arch-body .tiles2,.arch-body .order,.arch-body .flow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.arch-body .tiles2 div,.arch-body .flow div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:12px}
+.arch-body .sbar{position:relative;height:36px;background:var(--card);border-radius:8px;border:1px solid var(--line)}.arch-body .slot{position:absolute;top:5px;bottom:5px;background:var(--teal);color:#fff;border-radius:5px;display:grid;place-items:center;font-weight:700;font-size:11px;text-decoration:none}.arch-body .nohl{position:absolute;top:0;bottom:0;background:var(--chip);color:var(--mute);font-size:10px;display:grid;place-items:center;overflow:hidden}
+.arch-body .spv,.arch-body .subs,.arch-body .phs,.arch-body .night,.arch-body .found{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:10px 0}
+.arch-body .fr,.arch-body .sth{position:relative;border-radius:8px;overflow:hidden}.arch-body .fr img,.arch-body .sth img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.arch-body .fr figcaption,.arch-body .sth .cap{position:absolute;left:6px;right:6px;bottom:6px;text-align:center;font-size:12px;color:#fff;text-shadow:0 1px 4px #000}
+.arch-body .curve{width:100%;height:auto;display:block;background:#161a1f;border-radius:6px}.arch-body .curve .bl{fill:#9aa4b2;font-size:11px}.arch-body .curve .hl2{fill:#e8e6e1;font-size:10px;text-anchor:middle}
+.arch-body .mx{display:grid;gap:3px;align-items:center;font-size:11px;overflow-x:auto;padding-bottom:6px}.arch-body .mx i{display:block;border-radius:50%;margin:auto;background:var(--chip)}.arch-body .mx .d0{width:4px;height:4px}.arch-body .mx .d1{width:8px;height:8px;background:#2fbfa5}.arch-body .mx .d2{width:13px;height:13px;background:#d6a243}.arch-body .mx .d3{width:18px;height:18px;background:#e05a47}
+.arch-body .sw2{overflow-x:auto;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px}.arch-body .swin{position:relative;min-width:640px;padding-bottom:20px}.arch-body .swh,.arch-body .swr{display:grid;grid-template-columns:110px 1fr;gap:8px;min-width:640px}.arch-body .hrs,.arch-body .trk{position:relative;height:26px}.arch-body .hrs b{position:absolute;font-size:10px;color:var(--mute)}.arch-body .trk{background:var(--chip);border-radius:5px}.arch-body .rb{position:absolute;top:2px;bottom:2px;border-radius:4px;font-size:10px;font-weight:700;display:flex;align-items:center;padding:0 5px;white-space:nowrap;overflow:hidden;color:#0d0f12;background:#2fbfa5}.arch-body .gl{position:absolute;left:118px;right:0;top:20px;bottom:0;pointer-events:none}.arch-body .gl div{position:absolute;top:0;bottom:0;border-left:1px dashed #e05a47}.arch-body .gl em{position:absolute;bottom:-2px;left:3px;font-size:9px;color:var(--mute);font-style:normal}
+.arch-body table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:8px}.arch-body th,.arch-body td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
+.arch-body .cmd{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:12px;white-space:pre-wrap;overflow-x:auto}
+.arch-body .found span{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:6px;padding:6px 8px;font-size:12px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <p class="eyebrow">Phác thảo cốt truyện &amp; bản hoàn thiện v8 · Teaser 60 giây · Chiếc Mai Rùa Dẫn Lối</p>
+  <h1>Tưởng Giới – Đứa Con Trở Về</h1>
+  <p class="lead">Một dây nhân quả liền mạch theo chân Linh: từ lời hứa tuổi thơ trong màn chống muỗi và đêm giỗ vỡ lễ, qua Xứ Thanh Giang nhận mai rùa bản đồ, băng qua Mỏ Kim Tiền cùng các huyền thoại Việt để mở ấn Thần Kim Quy—liệu đứa con có kịp trở về?</p>
+  <div class="final-bar">
+    <div class="final-meta">
+      <strong>Bản phim hoàn thiện v8 (Public · 1440p · 60.0 s · −14.0 LUFS)</strong>
+      <span>Đã chọn: phụ đề A lục bát, nhạc B→C→B mới · <a href="https://youtu.be/1oqUfLw-eis">https://youtu.be/1oqUfLw-eis</a></span>
+    </div>
+    <a class="btn pri" href="https://youtu.be/1oqUfLw-eis">Xem bản hoàn thiện v8 (YouTube Public)</a>
+  </div>
+  <div class="actions">
+    <a class="btn" href="#poster">Xem áp-phích kết 想界</a>
+    <a class="btn" href="#board">Đọc 10 nhịp truyện</a>
+    <a class="btn" href="#poems">Phụ đề A · Lục bát (đã chọn)</a>
+    <a class="btn" href="https://claude.ai/artifact/J8xDX4wNbbMN6SGNNzAytF">Quy trình dựng phim v8</a>
+  </div>
+  <div class="tiles">
+    <div class="tile"><b>60 s</b><span>10 nhịp theo tiết tấu thủy mặc</span></div>
+    <div class="tile"><b>10 / 10</b><span>cảnh đều thấy Linh rõ mặt</span></div>
+    <div class="tile"><b>1 vật tín</b><span>chuỗi hạt bà → mai rùa #2fbfa5</span></div>
+    <div class="tile"><b>想界</b><span>áp-phích tỏa tâm thay dàn hàng</span></div>
+  </div>
+</header>
+
+<section id="spine">
+  <h2>Trục câu chuyện &amp; đường đi chiếc mai rùa</h2>
+  <p class="sub">Mười nhịp nối tiếp nhân quả trong đúng 60 giây. Chạm vào từng khung để nhảy tới cảnh tương ứng.</p>
+  <div class="tbar" aria-hidden="true">
+    <i style="flex:6"></i><i class="tok" style="flex:7"></i><i class="tok" style="flex:7"></i><i class="tok" style="flex:4"></i><i class="tok" style="flex:5"></i><i class="tok" style="flex:6"></i><i class="tok" style="flex:5"></i><i class="tok" style="flex:5"></i><i class="peak" style="flex:8"></i><i class="peak" style="flex:7"></i>
+  </div>
+  <div class="spine">
+    <a class="thumb" href="#b01"><div class="imgw"><img src="sketches/b01.svg" alt="b01 Lời hứa trong màn" width="1600" height="900"></div><div class="meta"><span class="top"><span>01</span><span>0–6s</span></span><span class="ttl">Lời hứa trong màn</span><span class="tokpill">Chưa có ánh xanh</span></div></a>
+    <a class="thumb" href="#b02"><div class="imgw"><img src="sketches/b02.svg" alt="b02 Đêm giỗ vỡ lễ" width="1600" height="900"></div><div class="meta"><span class="top"><span>02</span><span>6–13s</span></span><span class="ttl">Đêm giỗ vỡ lễ</span><span class="tokpill">● Chuỗi hạt sáng xanh</span></div></a>
+    <a class="thumb" href="#b03"><div class="imgw"><img src="sketches/b03.svg" alt="b03 Tộc Rùa xứ Thanh Giang" width="1600" height="900"></div><div class="meta"><span class="top"><span>03</span><span>13–20s</span></span><span class="ttl">Tộc Rùa Thanh Giang</span><span class="tokpill">● Nhận mai rùa bản đồ</span></div></a>
+    <a class="thumb" href="#b04"><div class="imgw"><img src="sketches/b04.svg" alt="b04 Thác vàng mã Tam Giới" width="1600" height="900"></div><div class="meta"><span class="top"><span>04</span><span>20–24s</span></span><span class="ttl">Thác vàng mã Tam Giới</span><span class="tokpill">● Mai rùa trong túi</span></div></a>
+    <a class="thumb" href="#b05"><div class="imgw"><img src="sketches/b05.svg" alt="b05 Phục kích Mỏ Kim Tiền" width="1600" height="900"></div><div class="meta"><span class="top"><span>05</span><span>24–29s</span></span><span class="ttl">Phục kích Mỏ Kim Tiền</span><span class="tokpill">● Ôm túi chạy đông nam</span></div></a>
+    <a class="thumb" href="#b06"><div class="imgw"><img src="sketches/b06.svg" alt="b06 Đèn lồng Chú Cuội" width="1600" height="900"></div><div class="meta"><span class="top"><span>06</span><span>29–35s</span></span><span class="ttl">Đèn lồng Chú Cuội</span><span class="tokpill">● Đồng hành tới Làng Đa</span></div></a>
+    <a class="thumb" href="#b07"><div class="imgw"><img src="sketches/b07.svg" alt="b07 Ải hang Chằn Tinh" width="1600" height="900"></div><div class="meta"><span class="top"><span>07</span><span>35–40s</span></span><span class="ttl">Ải hang Chằn Tinh</span><span class="tokpill">● Luồn qua cửa hang</span></div></a>
+    <a class="thumb" href="#b08"><div class="imgw"><img src="sketches/b08.svg" alt="b08 Sơn – Thủy chia cõi" width="1600" height="900"></div><div class="meta"><span class="top"><span>08</span><span>40–45s</span></span><span class="ttl">Sơn – Thủy chia cõi</span><span class="tokpill">● Tia mai rùa rẽ bão</span></div></a>
+    <a class="thumb" href="#b09"><div class="imgw"><img src="sketches/b09.svg" alt="b09 Mở ấn Cây Đa Lớn" width="1600" height="900"></div><div class="meta"><span class="top"><span>09</span><span>45–53s</span></span><span class="ttl">Mở ấn Cây Đa Lớn</span><span class="tokpill">● Phá bùa, mắt Kim Quy</span></div></a>
+    <a class="thumb" href="#poster"><div class="imgw"><img src="sketches/b10.svg" alt="b10 Áp-phích 想界" width="1600" height="900"></div><div class="meta"><span class="top"><span>10</span><span>53–60s</span></span><span class="ttl">Áp-phích 想界</span><span class="tokpill">● Trục sáng kết phim</span></div></a>
+  </div>
+</section>
+
+<section id="board">
+  <h2>Bảng phân cảnh (01 – 09)</h2>
+  <p class="sub">Chỉ cần đọc nhan đề và dòng chữ đậm dưới mỗi bức phác thảo, toàn bộ cốt truyện hiện lên liền mạch từ đầu tới cuối.</p>
+  <div class="board">
+
+    <article class="beat" id="b01">
+      <div class="beat-hd"><span class="num">01</span><div><h3>Lời hứa trong màn</h3><small>0–6s · 6s · The Bedtime Promise</small></div><span class="scale">Linh: vừa (5t)</span></div>
+      <figure class="plate"><img src="sketches/b01.svg" alt="Phác thảo b01: Lời hứa trong màn" loading="lazy" width="1600" height="900"></figure>
+      <div class="beat-bd">
+        <p class="cap is-verse" data-prose="Đêm nghe bà kể chuyện Mỵ Châu, cô bé Linh năm tuổi thề rằng nếu bước vào cổ tích, em sẽ cứu công chúa.">Màn khuya bà kể Mỵ Châu,<br>Bé Linh năm tuổi hẹn câu cứu nàng.</p>
+        <p class="link"><b>Mở đầu:</b> Lời hứa tuổi thơ trong màn chống muỗi gieo niềm tin mãnh liệt của Linh vào thế giới cổ tích và sợi dây gắn bó với bà nội.</p>
+        <div class="tags"><span class="tag linh">Linh 5 tuổi · chưa có mai rùa</span><span class="tag">An Dương Vương (bóng màn)</span><span class="tag">Mỵ Châu (bóng màn)</span></div>
+      </div>
+    </article>
+
+    <article class="beat" id="b02">
+      <div class="beat-hd"><span class="num">02</span><div><h3>Đêm giỗ vỡ lễ</h3><small>6–13s · 7s · The Broken Offering</small></div><span class="scale">Linh: lớn</span></div>
+      <figure class="plate"><img src="sketches/b02.svg" alt="Phác thảo b02: Đêm giỗ vỡ lễ" loading="lazy" width="1600" height="900"></figure>
+      <div class="beat-bd">
+        <p class="cap is-verse" data-prose="Mười năm sau, đĩa lễ vỡ dưới chân bàn thờ bà; Linh ôm chuỗi hạt ngọc ánh xanh chạy thẳng ra bờ hồ đêm.">Mười năm đêm giỗ khói nhang,<br>Đĩa rơi vỡ lễ, ôm tràng ngọc xanh.</p>
+        <p class="link"><b>Từ 01 → 02:</b> Mười năm sau lời hứa tuổi thơ, bà nội đã khuất; sơ suất làm vỡ đĩa lễ đêm giỗ khiến Linh đau lòng chạy đi và đánh thức ánh xanh trên chuỗi hạt bà để lại.</p>
+        <div class="tags"><span class="tag linh">Linh 15 tuổi · chuỗi hạt ngọc sáng xanh</span><span class="tag">Lông ngỗng Mỵ Châu (khói hương)</span><span class="tag">Ánh ngọc Thần Kim Quy</span></div>
+      </div>
+    </article>
+
+    <article class="beat" id="b03">
+      <div class="beat-hd"><span class="num">03</span><div><h3>Tộc Rùa xứ Thanh Giang</h3><small>13–20s · 7s · Mandate of Thanh Giang</small></div><span class="scale">Linh: nhỏ</span></div>
+      <figure class="plate"><img src="sketches/b03.svg" alt="Phác thảo b03: Tộc Rùa xứ Thanh Giang" loading="lazy" width="1600" height="900"></figure>
+      <div class="beat-bd">
+        <p class="cap is-verse" data-prose="Rơi xuống mặt hồ, Linh lạc vào Thanh Giang nơi các cụ Tộc Rùa trao mai rùa bản đồ—cô phải cứu Thần Kim Quy mới được về nhà.">Thanh Giang Rùa gửi mai lành,<br>Cứu Kim Quy thoát, mở nhanh đường về.</p>
+        <p class="link"><b>Từ 02 → 03:</b> Bỏ chạy khỏi bàn thờ, Linh rơi xuống hồ sau nhà và trôi thẳng vào Xứ Thanh Giang, nơi Tộc Rùa đáp lời chuỗi hạt bằng chiếc mai rùa thiên mệnh.</p>
+        <div class="tags"><span class="tag linh">Linh · vươn tay nhận mai rùa</span><span class="tag">Ba cụ Tộc Rùa xứ Thanh Giang</span></div>
+      </div>
+    </article>
+
+    <article class="beat" id="b04">
+      <div class="beat-hd"><span class="num">04</span><div><h3>Thác vàng mã Tam Giới</h3><small>20–24s · 4s · The Tín Lực Fall</small></div><span class="scale">Linh: nhỏ</span></div>
+      <figure class="plate"><img src="sketches/b04.svg" alt="Phác thảo b04: Thác vàng mã Tam Giới" loading="lazy" width="1600" height="900"></figure>
+      <div class="beat-bd">
+        <p class="cap is-verse" data-prose="Đeo mai rùa bên hông, Linh theo dấu bản đồ bước qua Cổng Tam Giới, bị thác vàng mã cuốn xuống dưới cánh Phượng Hoàng.">Cổng Tam Giới mở bốn bề,<br>Thác vàng mã cuốn, trăng kề Phượng bay.</p>
+        <p class="link"><b>Từ 03 → 04:</b> Lần theo dấu ba đồng tiền vàng khắc trên chiếc mai rùa vừa nhận, Linh bước qua Cổng Tam Giới và bị dòng tín lực cuốn thẳng về Mỏ Kim Tiền.</p>
+        <div class="tags"><span class="tag linh">Linh · ghì túi đeo chéo có mai rùa</span><span class="tag">Phượng Hoàng (vút ngang trăng)</span></div>
+      </div>
+    </article>
+
+    <article class="beat" id="b05">
+      <div class="beat-hd"><span class="num">05</span><div><h3>Phục kích Mỏ Kim Tiền</h3><small>24–29s · 5s · Mine Road Ambush</small></div><span class="scale">Linh: vừa</span></div>
+      <figure class="plate"><img src="sketches/b05.svg" alt="Phác thảo b05: Phục kích Mỏ Kim Tiền" loading="lazy" width="1600" height="900"></figure>
+      <div class="beat-bd">
+        <p class="cap is-verse" data-prose="Đáp trúng núi tiền của Thục Vương, Linh nép bên bánh xe tiền khi xích sắt từ cũi tù quật lùi băng cướp, mở đường cho cô chạy vào rừng.">Kim Tiền phục kích vây dày,<br>Xích tù quật cướp, mở ngay lối rừng.</p>
+        <p class="link"><b>Từ 04 → 05:</b> Thác vàng mã đổ Linh thẳng xuống con đường đêm Mỏ Kim Tiền; thoát khỏi trận phục kích xe tiền triều đình giúp cô rẽ vào rừng đông nam theo chỉ dẫn mai rùa.</p>
+        <div class="tags"><span class="tag linh">Linh · nép sát bánh xe, ôm túi mai rùa</span><span class="tag">Lính Thục Vương &amp; trống đồng</span><span class="tag">Tù nhân xích sắt</span></div>
+      </div>
+    </article>
+
+    <article class="beat" id="b06">
+      <div class="beat-hd"><span class="num">06</span><div><h3>Đèn lồng Chú Cuội</h3><small>29–35s · 6s · Lantern Under the Giant Moon</small></div><span class="scale">Linh: vừa</span></div>
+      <figure class="plate"><img src="sketches/b06.svg" alt="Phác thảo b06: Đèn lồng Chú Cuội" loading="lazy" width="1600" height="900"></figure>
+      <div class="beat-bd">
+        <p class="cap is-verse" data-prose="Giữa rừng đa đêm, Chú Cuội giơ đèn đón Linh và chỉ lối tới Làng Đa dưới vầng trăng khổng lồ in bóng Chị Hằng.">Đèn lồng Cuội đón vui mừng,<br>Bóng Hằng soi lối, sáng bừng Làng Đa.</p>
+        <p class="link"><b>Từ 05 → 06:</b> Chạy thoát về hướng đông nam khỏi Mỏ Kim Tiền, Linh bước vào rừng đa đêm nơi Chú Cuội trở thành bạn đồng hành và dẫn lối về Cây Đa Lớn.</p>
+        <div class="tags"><span class="tag linh">Linh · bước song song, cầm đèn</span><span class="tag">Chú Cuội</span><span class="tag">Chị Hằng (trên trăng lớn)</span></div>
+      </div>
+    </article>
+
+    <article class="beat" id="b07">
+      <div class="beat-hd"><span class="num">07</span><div><h3>Ải hang Chằn Tinh</h3><small>35–40s · 5s · The Demon's Pass</small></div><span class="scale">Linh: nhỏ</span></div>
+      <figure class="plate"><img src="sketches/b07.svg" alt="Phác thảo b07: Ải hang Chằn Tinh" loading="lazy" width="1600" height="900"></figure>
+      <div class="beat-bd">
+        <p class="cap is-verse" data-prose="Lối tắt vào Làng Đa bị hang yêu chặn ngang: Thạch Sanh vung rìu đánh Chằn Tinh dưới mắt Lý Thông, còn Linh ôm mai rùa luồn sát vách hang vượt qua.">Chằn Tinh chặn lối hang ma,<br>Thạch Sanh rìu chém, Linh ra giữa trời.</p>
+        <p class="link"><b>Từ 06 → 07:</b> Lối tắt Chú Cuội chỉ xuyên thẳng qua cửa hang đèo núi bảo vệ Làng Đa, cuốn Linh vào giữa trận tử chiến của Thạch Sanh, Chằn Tinh và Lý Thông.</p>
+        <div class="tags"><span class="tag linh">Linh · luồn sát vách đá tiền cảnh</span><span class="tag">Thạch Sanh</span><span class="tag">Chằn Tinh</span><span class="tag">Lý Thông</span></div>
+      </div>
+    </article>
+
+    <article class="beat" id="b08">
+      <div class="beat-hd"><span class="num">08</span><div><h3>Sơn – Thủy chia cõi</h3><small>40–45s · 5s · Mountain Against Flood</small></div><span class="scale">Linh: nhỏ</span></div>
+      <figure class="plate"><img src="sketches/b08.svg" alt="Phác thảo b08: Sơn – Thủy chia cõi" loading="lazy" width="1600" height="900"></figure>
+      <div class="beat-bd">
+        <p class="cap is-verse" data-prose="Ra khỏi hang, cõi Tưởng Giới rung chuyển vì Kim Quy bị giam—Linh lao trên dải đá nứt giữa núi Sơn Tinh dựng và sóng Thủy Tinh gầm.">Sơn Tinh dựng núi cao vời,<br>Thủy Tinh cuộn sóng biển khơi dâng tràn.</p>
+        <p class="link"><b>Từ 07 → 08:</b> Vượt qua hang yêu, Linh chứng kiến cả Tưởng Giới rạn vỡ khi Thần Kim Quy mất tự do: đại chiến Sơn Tinh – Thủy Tinh xé nát chặng cuối tới Cây Đa Lớn.</p>
+        <div class="tags"><span class="tag linh">Linh · giơ mai rùa rẽ bão chạy giữa</span><span class="tag">Sơn Tinh</span><span class="tag">Thủy Tinh</span></div>
+      </div>
+    </article>
+
+    <article class="beat" id="b09">
+      <div class="beat-hd"><span class="num">09</span><div><h3>Mở ấn Cây Đa Lớn</h3><small>45–53s · 8s · Unsealing Kim Quy</small></div><span class="scale">Linh: lớn</span></div>
+      <figure class="plate"><img src="sketches/b09.svg" alt="Phác thảo b09: Mở ấn Cây Đa Lớn" loading="lazy" width="1600" height="900"></figure>
+      <div class="beat-bd">
+        <p class="cap is-verse" data-prose="Tới gốc Cây Đa Lớn, Linh giơ cao mai rùa thiêu rụi bùa phong ấn đánh thức Thần Kim Quy, giọt lệ trên má soi bóng bà—liệu đứa con có kịp trở về?">Cây Đa mai đốt bùa tàn,<br>Thần Kim Quy thức, ánh lan khói mờ.<br>Lệ rơi soi bóng bà chờ,<br>Liệu con có kịp giấc mơ vẹn tròn?</p>
+        <p class="link"><b>Từ 08 → 09:</b> Vượt trận đại chiến đưa Linh tới đích cuối cùng trên bản đồ mai rùa—Cây Đa Lớn—nơi vòng sáng phá giải phong ấn và đặt ra câu hỏi liệu cô có kịp trở về Dương gian.</p>
+        <div class="tags"><span class="tag linh">Linh · giơ cao mai rùa, một giọt lệ</span><span class="tag">Thần Kim Quy (mở mắt xanh)</span><span class="tag">Bóng ký ức Bà nội</span></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="poster">
+  <h2>Áp-phích kết phim (Nhịp 10 · 53–60s)</h2>
+  <p class="sub">Thay hoàn toàn cảnh dàn hàng ngang kiểu cũ bằng bố cục áp-phích điện ảnh nhiều tầng chiều sâu xoay quanh đại tự thư pháp Hán Nôm <strong>想界</strong> ở chính giữa khung.</p>
+  <article class="poster-box" id="b10">
+    <div class="poster-hd">
+      <span class="num">10</span>
+      <div><h3>Áp-phích 想界 — Tưởng Giới: Đứa Con Trở Về</h3><small>53–60s · 7s · Poster Finale (Linh + 7 cụm huyền thoại tỏa tâm)</small></div>
+      <span class="scale">Linh: lớn (tâm tiền cảnh)</span>
+    </div>
+    <figure class="poster-plate"><img src="sketches/b10.svg" alt="Áp-phích kết phim Tưởng Giới – Đứa Con Trở Về với đại tự 想界 ở chính giữa" width="1600" height="900"></figure>
+    <div class="poster-bd">
+      <p class="cap is-verse" data-prose="Ánh xanh ngọc bùng mở thành bức áp-phích thủy mặc 想界 — Tưởng Giới: Đứa Con Trở Về, đặt Linh ở tâm giữa vòng xoáy huyền thoại Việt.">Ngọc xanh bừng sáng nước non,<br>Huyền thiêng Tưởng Giới, đứa con trở về.</p>
+      <p class="link"><b>Từ 09 → 10:</b> Khoảnh khắc Thần Kim Quy mở mắt bung toàn bộ thế giới Tưởng Giới và nỗi khắc khoải trở về của Linh thành bức áp-phích điện ảnh kết teaser.</p>
+      <div class="layers">
+        <div class="layer"><b>Tâm &amp; Trục sáng</b>Đại tự <strong>想界</strong> (nét bút Ma Shan Zheng chuyển path SVG) + <em>Tưởng Giới – Đứa Con Trở Về</em> giữa khoảng giấy sáng; Linh bước ra tiền cảnh dưới nâng mai rùa nối trục ánh xanh <code>#2fbfa5</code>.</div>
+        <div class="layer"><b>Vòm trời trên</b>Phượng Hoàng sải cánh ôm đỉnh khung; vầng trăng lớn in bóng Chị Hằng ngay phía sau đại tự.</div>
+        <div class="layer"><b>Hai góc thiên địa</b>Sơn Tinh nâng núi góc trái trên đối chọi Thủy Tinh cưỡi sóng rồng góc phải trên—đẩy động lực hội tụ về tâm chữ.</div>
+        <div class="layer"><b>Hai cánh hành trình</b>Chú Cuội bám rễ đa giơ đèn giữa-trái, Thạch Sanh đánh Chằn Tinh góc trái dưới; Thần Kim Quy mở mắt xanh giữa-phải và dải vàng mã cùng lông ngỗng Mỵ Châu quấn góc phải dưới.</div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section id="poems">
+  <h2>Lời thơ phụ đề · Phương án A Lục bát <span class="chosen-pill">Đã chọn</span></h2>
+  <p class="sub">Toàn bộ phụ đề 60 giây trong bản hoàn thiện dùng <strong>phương án A (Lục bát liên hoàn)</strong> kết hợp nhạc <strong>B→C→B sáng tác mới</strong>. Vẫn có thể bấm thử các phương án khác để xem trước trực tiếp trên cả 10 thẻ cảnh phía trên.</p>
+  <div class="seg-wrap">
+    <div class="segbar" role="group" aria-label="Chọn phương án phụ đề cho các thẻ cảnh">
+      <button type="button" data-mode="A" aria-pressed="true">A · Lục bát (đã chọn)</button>
+      <button type="button" data-mode="B" aria-pressed="false">B · Song thất lục bát</button>
+      <button type="button" data-mode="C" aria-pressed="false">C · Ngũ ngôn kể tích</button>
+      <button type="button" data-mode="prose" aria-pressed="false">Văn xuôi gốc</button>
+    </div>
+    <p class="seg-status" id="poem-status">Đang hiện trên 10 thẻ cảnh: <strong>A · Lục bát (đã chọn)</strong> · <a href="#board">Xem trên thẻ cảnh ↑</a></p>
+  </div>
+
+  <article class="poem-card is-active" data-poem="A">
+    <div class="poem-hd">
+      <span class="poem-badge">A</span>
+      <div><h3>Lục bát liên hoàn (6–8) · Đã chọn cho bản hoàn thiện</h3><small>11 cặp · 22 câu nối vần xuyên suốt · 2 dòng/cảnh</small></div>
+    </div>
+    <ol class="poem-list">
+      <li><a class="poem-bnum" href="#b01">01</a><span class="poem-lines">Màn khuya bà kể Mỵ Châu,<br>Bé Linh năm tuổi hẹn câu cứu nàng.</span></li>
+      <li><a class="poem-bnum" href="#b02">02</a><span class="poem-lines">Mười năm đêm giỗ khói nhang,<br>Đĩa rơi vỡ lễ, ôm tràng ngọc xanh.</span></li>
+      <li><a class="poem-bnum" href="#b03">03</a><span class="poem-lines">Thanh Giang Rùa gửi mai lành,<br>Cứu Kim Quy thoát, mở nhanh đường về.</span></li>
+      <li><a class="poem-bnum" href="#b04">04</a><span class="poem-lines">Cổng Tam Giới mở bốn bề,<br>Thác vàng mã cuốn, trăng kề Phượng bay.</span></li>
+      <li><a class="poem-bnum" href="#b05">05</a><span class="poem-lines">Kim Tiền phục kích vây dày,<br>Xích tù quật cướp, mở ngay lối rừng.</span></li>
+      <li><a class="poem-bnum" href="#b06">06</a><span class="poem-lines">Đèn lồng Cuội đón vui mừng,<br>Bóng Hằng soi lối, sáng bừng Làng Đa.</span></li>
+      <li><a class="poem-bnum" href="#b07">07</a><span class="poem-lines">Chằn Tinh chặn lối hang ma,<br>Thạch Sanh rìu chém, Linh ra giữa trời.</span></li>
+      <li><a class="poem-bnum" href="#b08">08</a><span class="poem-lines">Sơn Tinh dựng núi cao vời,<br>Thủy Tinh cuộn sóng biển khơi dâng tràn.</span></li>
+      <li><a class="poem-bnum" href="#b09">09</a><span class="poem-lines"><span class="poem-subtag">09a</span>Cây Đa mai đốt bùa tàn,<br>Thần Kim Quy thức, ánh lan khói mờ.<br><span class="poem-subtag">09b</span>Lệ rơi soi bóng bà chờ,<br>Liệu con có kịp giấc mơ vẹn tròn?</span></li>
+      <li><a class="poem-bnum" href="#b10">10</a><span class="poem-lines">Ngọc xanh bừng sáng nước non,<br>Huyền thiêng Tưởng Giới, đứa con trở về.</span></li>
+    </ol>
+    <p class="poem-note"><b>Thi luật &amp; vần:</b> Chính thể 6–8 (nhị tứ lục phân minh <code>B-T-B / B-T-B-B</code>, tiếng 6 và 8 câu bát khác thanh ngang/huyền). Vần chính liên hoàn 100%: <em>Châu–câu–nàng → nhang–tràng–xanh → lành–nhanh–về → bề–kề–bay → dày–ngay–rừng → mừng–bừng–Đa → ma–ra–trời → vời–khơi–tràn → tàn–lan–mờ → chờ–mơ–tròn → non–con–về</em>.</p>
+  </article>
+
+  <details class="considered">
+    <summary>Phương án đã cân nhắc (thơ B/C &amp; các bản nhạc Unlisted A/B/C)</summary>
+    <div class="cons-body">
+      <p class="cons-sub">Các bản nhạc thử nghiệm (YouTube Unlisted · thay bằng 1 bản B→C→B sáng tác mới)</p>
+      <div class="music-links">
+        <a class="mlink" href="https://youtu.be/Dyo7GeQvSpk"><b>Nhạc A · Ru (êm)</b><span>Unlisted · 60 s · đàn bầu, sáo trúc, chuông chùa</span></a>
+        <a class="mlink" href="https://youtu.be/xfdWr9dwdNE"><b>Nhạc B · Hành trình (vừa)</b><span>Unlisted · 60 s · đàn tranh, trống cơm, sáo trúc</span></a>
+        <a class="mlink" href="https://youtu.be/PPL7hhPZxmI"><b>Nhạc C · Sử thi (mạnh)</b><span>Unlisted · 60 s · trống đồng, hợp xướng không lời, cồng chiêng</span></a>
+        <a class="mlink" href="https://youtu.be/bqzRDrjZFTU"><b>Bản dựng câm (Silent cut)</b><span>Unlisted · 60 s · bản dựng hình trước khi lồng nhạc</span></a>
+      </div>
+
+      <p class="cons-sub">Hai phương án thơ phụ đề khác (B · Song thất lục bát &amp; C · Ngũ ngôn kể tích)</p>
+      <div class="poem-grid-2">
+        <article class="poem-card" data-poem="B">
+          <div class="poem-hd">
+            <span class="poem-badge">B</span>
+            <div><h3>Song thất lục bát (7–7–6–8)</h3><small>10 khổ ngâm khúc liên vận · chia 2+2 dòng/nhịp</small></div>
+          </div>
+          <ol class="poem-list">
+            <li><a class="poem-bnum" href="#b01">01</a><span class="poem-lines">Nghe bà kể chuyện xưa đêm tối,<br>Bóng trên màn gợi nỗi Mỵ Châu.<br>Bé Linh năm tuổi gật đầu,<br>Vào miền cổ tích hẹn câu cứu nàng.</span></li>
+            <li><a class="poem-bnum" href="#b02">02</a><span class="poem-lines">Mười năm giỗ, trước nhang đĩa vỡ,<br>Chuỗi ngọc bà rực rỡ ánh xanh.<br>Ôm tràng ngọc chạy thật nhanh,<br>Hướng ra bến nước, đêm thanh mặt hồ.</span></li>
+            <li><a class="poem-bnum" href="#b03">03</a><span class="poem-lines">Rơi đáy nước, sóng xô lạc bến,<br>Dòng Thanh Giang dẫn đến Rùa trời.<br>Cụ trao mai cổ dặn lời,<br>Cứu Kim Quy thoát, về nơi quê nhà.</span></li>
+            <li><a class="poem-bnum" href="#b04">04</a><span class="poem-lines">Theo mai cổ, bước ra ngưỡng mới,<br>Vào không trung Tam Giới gió gào.<br>Thác vàng mã cuốn rơi nhào,<br>Phượng Hoàng sải cánh trăng cao dặm trường.</span></li>
+            <li><a class="poem-bnum" href="#b05">05</a><span class="poem-lines">Núi tiền chất, Thục Vương vây phục,<br>Mỏ Kim Tiền xe ngục vang rền.<br>Nép sau bánh gỗ kề bên,<br>Xích tù quật cướp, chạy lên phía rừng.</span></li>
+            <li><a class="poem-bnum" href="#b06">06</a><span class="poem-lines">Rừng đa vắng, ánh bừng sao tỏ,<br>Chú Cuội nâng đèn nhỏ dưới trăng.<br>Bóng tiên thấp thoáng Chị Hằng,<br>Làng Đa dẫn lối, sương giăng cuối đèo.</span></li>
+            <li><a class="poem-bnum" href="#b07">07</a><span class="poem-lines">Ải hang hiểm, nhũ treo lối chắn,<br>Chàng Thạch Sanh chém rắn Chằn Tinh.<br>Lý Thông sau cột lặng rình,<br>Luồn ven vách đá, bóng Linh thoát vòng.</span></li>
+            <li><a class="poem-bnum" href="#b08">08</a><span class="poem-lines">Cõi Tưởng Giới rung lòng đất rạn,<br>Núi Sơn Tinh dựng vạn tầng mây.<br>Thủy Tinh sóng dữ dâng đầy,<br>Linh lao đá nứt, hướng cây Đa già.</span></li>
+            <li><a class="poem-bnum" href="#b09">09</a><span class="poem-lines"><span class="poem-subtag">09a</span>Dâng mai đốt Cây Đa bùa khóa,<br>Thần Kim Quy thức lóa ánh ngời.<br><span class="poem-subtag">09b</span>Bóng bà trong lệ khẽ rơi,<br>Liệu con có kịp vượt khơi trở về?</span></li>
+            <li><a class="poem-bnum" href="#b10">10</a><span class="poem-lines">Ánh ngọc tỏa sơn khê mực nước,<br>Ngàn huyền linh xoay trước núi non.<br>Giữa tâm, Linh đứng vẹn tròn,<br>Bừng lên Tưởng Giới, đứa con trở về.</span></li>
+          </ol>
+          <p class="poem-note"><b>Thi luật &amp; vần:</b> Đủ luật ngâm khúc cổ điển: vần trắc <code>T1_7↔T2_5</code> (<em>tối–nỗi, vỡ–rỡ, bến–đến, mới–Giới, phục–ngục, tỏ–nhỏ, chắn–rắn, rạn–vạn, khóa–lóa, nước–trước</em>), vần bằng <code>T2_7↔L6↔B6</code> và liên vận <code>B8→T1_5</code> nối đủ cả 10 khổ.</p>
+        </article>
+
+        <article class="poem-card" data-poem="C">
+          <div class="poem-hd">
+            <span class="poem-badge">C</span>
+            <div><h3>Ngũ ngôn kể tích (5–5–5–5)</h3><small>10 khổ 4 câu · 18–28 ký tự/dòng · tối ưu điện thoại</small></div>
+          </div>
+          <ol class="poem-list">
+            <li><a class="poem-bnum" href="#b01">01</a><span class="poem-lines">Trong màn nghe bà kể,<br>Chuyện công chúa Mỵ Châu.<br>Bé Linh tròn năm tuổi,<br>Thề cứu nàng, nguyện cầu.</span></li>
+            <li><a class="poem-bnum" href="#b02">02</a><span class="poem-lines">Mười năm, đĩa lễ vỡ,<br>Chuỗi ngọc bừng ánh xanh.<br>Rời bàn thờ khói phủ,<br>Linh ra hồ thật nhanh.</span></li>
+            <li><a class="poem-bnum" href="#b03">03</a><span class="poem-lines">Rơi hồ vào sương bạc,<br>Lạc Thanh Giang mù xa.<br>Tộc Rùa trao mai cổ:<br>Cứu Kim Quy, về nhà!</span></li>
+            <li><a class="poem-bnum" href="#b04">04</a><span class="poem-lines">Đeo mai qua Tam Giới,<br>Thác vàng mã cuốn nhào.<br>Giữa xoáy trời cuồn cuộn,<br>Cánh Phượng Hoàng trăng cao.</span></li>
+            <li><a class="poem-bnum" href="#b05">05</a><span class="poem-lines">Mỏ Kim Tiền phục kích,<br>Xích cũi tù quật tan.<br>Băng cướp lùi tán loạn,<br>Linh thoát vào rừng ngàn.</span></li>
+            <li><a class="poem-bnum" href="#b06">06</a><span class="poem-lines">Giữa rừng đa đêm tối,<br>Cuội giơ đèn dưới trăng.<br>Về Làng Đa chỉ lối,<br>Ngời bóng tiên Chị Hằng.</span></li>
+            <li><a class="poem-bnum" href="#b07">07</a><span class="poem-lines">Cửa hang sâu hiểm trở,<br>Thạch Sanh đánh Chằn Tinh.<br>Lý Thông rình sau đá,<br>Ôm mai, Linh lách mình.</span></li>
+            <li><a class="poem-bnum" href="#b08">08</a><span class="poem-lines">Sơn Tinh nâng vách núi,<br>Thủy Tinh sóng gầm rền.<br>Cõi chia, đường đá nứt,<br>Linh giơ mai tiến lên.</span></li>
+            <li><a class="poem-bnum" href="#b09">09</a><span class="poem-lines"><span class="poem-subtag">09a</span>Gốc Đa, mai đốt ấn,<br>Mắt Kim Quy sáng ngời.<br><span class="poem-subtag">09b</span>Lệ soi bóng bà vẫy:<br>“Kịp về không, con ơi?”</span></li>
+            <li><a class="poem-bnum" href="#b10">10</a><span class="poem-lines">Ngọc xanh bừng mực nước,<br>Huyền thoại tụ bốn bề.<br>Mở bức tranh Tưởng Giới,<br>Gọi đứa con trở về.</span></li>
+          </ol>
+          <p class="poem-note"><b>Vì sao cân nhắc ngũ ngôn:</b> Gọn nhất trên màn hình 390 px (mỗi dòng 5 tiếng), gõ nhịp trống đồng dứt khoát cho các cảnh hành động 4–5 giây. Luật kết câu luân phiên <code>T–B–T–B</code>, vần chính <code>câu 2↔4</code>: <em>Châu–cầu, xanh–nhanh, xa–nhà, nhào–cao, tan–ngàn, trăng–Hằng, Tinh–mình, rền–lên, ngời–ơi, bề–về</em>.</p>
+        </article>
+      </div>
+    </div>
+  </details>
+</section>
+
+<details class="archive">
+  <summary>Lưu trữ · bản storyboard cũ (v1–v7, đã thay thế)</summary>
+  <p class="arch-note">Bản cũ (v4/v1–v7) bị thay thế vì thứ tự đặt Cổng Tam Giới trước Tộc Rùa làm sai đạo cụ mai rùa, thiếu Linh ở b01/b09a/b09b, và cảnh kết xếp hàng ngang kiểu dàn đội hình thay vì áp-phích tỏa tâm.</p>
+  <details class="arch-sec">
+    <summary>Why v1–v3 missed</summary>
+    <div class="arch-body"><div class="wrap"><h2>Why v1–v3 missed</h2><p class="sub">Scored against the reference films.</p> <div class="diags"><div class="diag"><img loading="lazy" src="archive/img/old-paper.jpg" alt="Papercraft contact sheet"><h3>Papercraft</h3><div class="bar"><span>Art</span><b><i style="width:40%"></i></b><em>2/5</em></div><div class="bar"><span>Motion</span><b><i style="width:80%"></i></b><em>4/5</em></div><div class="bar"><span>Story</span><b><i style="width:20%"></i></b><em>1/5</em></div><div class="bar"><span>Style match</span><b><i style="width:60%"></i></b><em>3/5</em></div><ul><li>3D light, depth of field and particles work</li><li>Paper-doll characters, no faces or acting</li><li>Busy frames with no focal subject; every set looks alike</li></ul></div><div class="diag"><img loading="lazy" src="archive/img/old-ink.jpg" alt="Thủy mặc contact sheet"><h3>Thủy mặc</h3><div class="bar"><span>Art</span><b><i style="width:20%"></i></b><em>1/5</em></div><div class="bar"><span>Motion</span><b><i style="width:20%"></i></b><em>1/5</em></div><div class="bar"><span>Story</span><b><i style="width:20%"></i></b><em>1/5</em></div><div class="bar"><span>Style match</span><b><i style="width:20%"></i></b><em>1/5</em></div><ul><li>Right palette, wrong medium: flat vector silhouettes</li><li>Reference is painterly dry brush with close-ups and blur</li><li>Stiff puppets, slideshow camera</li></ul></div><div class="diag"><img loading="lazy" src="archive/img/old-flat.jpg" alt="Comic contact sheet"><h3>Comic</h3><div class="bar"><span>Art</span><b><i style="width:40%"></i></b><em>2/5</em></div><div class="bar"><span>Motion</span><b><i style="width:20%"></i></b><em>1/5</em></div><div class="bar"><span>Story</span><b><i style="width:20%"></i></b><em>1/5</em></div><div class="bar"><span>Style match</span><b><i style="width:60%"></i></b><em>3/5</em></div><ul><li>Palette and pattern borders hit Vinamation</li><li>Bobble-head figures with the same face</li><li>No rack focus or acting beats; camera barely moves</li></ul></div></div> <div class="root"><b>Root causes:</b> ① art drawn by code (SVG/three.js), not painted · ② beats copied from a research list, with no main character, turning point or climax · ③ teardowns copied colours, not camera language.</div></div></div>
+  </details>
+  <details class="arch-sec">
+    <summary>Story spine (old, 12 beats)</summary>
+    <div class="arch-body"><div class="wrap"><h2>Story spine</h2><p class="sub">Linh's story from start to end: a lost child → a chosen Sử Tướng → can she return?</p> <div class="tl"><a href="#arch-b01" class="seg" style="flex:4;background:#8b5cf6" title="Cold open: Sử Tướng"><span>01</span></a><a href="#arch-b02" class="seg" style="flex:5;background:#d6a243" title="Grandma’s tale"><span>02</span></a><a href="#arch-b03" class="seg" style="flex:4;background:#d6a243" title="Literature class"><span>03</span></a><a href="#arch-b04" class="seg" style="flex:4;background:#d6a243" title="Death-anniversary feast"><span>04</span></a><a href="#arch-b05" class="seg" style="flex:4;background:#e05a47" title="The fall"><span>05</span></a><a href="#arch-b06" class="seg" style="flex:4;background:#2fbfa5" title="Turtle elders"><span>06</span></a><a href="#arch-b07" class="seg" style="flex:4;background:#2fbfa5" title="Gold-money mine"><span>07</span></a><a href="#arch-b08" class="seg" style="flex:4;background:#2fbfa5" title="Chú Cuội"><span>08</span></a><a href="#arch-b09a" class="seg" style="flex:4;background:#ff3d5a" title="Thạch Sanh vs Chằn Tinh"><span>09a</span></a><a href="#arch-b09b" class="seg" style="flex:4;background:#ff3d5a" title="Sơn Tinh vs Thủy Tinh"><span>09b</span></a><a href="#arch-b09c" class="seg" style="flex:4;background:#ff3d5a" title="Legends assemble"><span>09c</span></a><a href="#arch-b10" class="seg" style="flex:6;background:#9aa4b2" title="Sealed Kim Quy"><span>10</span></a><a href="#arch-b11" class="seg" style="flex:4;background:#9aa4b2" title="Will she return?"><span>11</span></a><a href="#arch-b12" class="seg" style="flex:5;background:#9aa4b2" title="Title"><span>12</span></a></div><div class="ticks"><span>0s</span><span>15</span><span>30</span><span>45</span><span>60s</span></div><div class="legend"><span><i style="background:#8b5cf6"></i>Hook</span><span><i style="background:#d6a243"></i>Real world</span><span><i style="background:#e05a47"></i>The fall</span><span><i style="background:#2fbfa5"></i>Tưởng Giới</span><span><i style="background:#ff3d5a"></i>Highlight</span><span><i style="background:#9aa4b2"></i>Return?</span></div></div></div>
+  </details>
+  <details class="arch-sec">
+    <summary>Beat board (old, 3 styles)</summary>
+    <div class="arch-body"><div class="wrap"><h2>Beat board</h2><p class="sub">Ink (Bình Ngô) · flat comic (Vinamation) · papercraft diorama. Same beats, same camera. Use the switch to see one style.</p> <div class="board"><article class="beat " id="arch-b01"> <header><em style="background:#8b5cf6">01</em><div><h3>Sử Tướng bị tra hỏi</h3><small>0–4s · Cold open: Sử Tướng</small></div></header> <div class="pair"><figure class="ink"><img loading="lazy" src="archive/img/ink-b01.jpg" alt="Cold open: Sử Tướng"></figure><figure class="flat"><div class="ph"><b>B01</b><span>night, purple moon; a Taoist sorcerer in dark robes grips a young warrior's head as he screams, his body twisting and dissolving into purple smoke; om…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B01</b><span>Papercraft diorama · Cold open: Sử Tướng</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Low push-in · shake on scream</dd><dt>✨</dt><dd>Purple smoke dissolve, ink splatter</dd><dt>🎵</dt><dd>Low drone, kèn bầu cry, chant hit, hard cut to silence<span class="mus"><b>Dread</b> · free bpm · motif — · <span class="iv"><i style="width:80%"></i></span></span><span class="arrs"><span class="ink">Ink: Drone + kèn bầu + one trống hit</span><span class="flat">Flat: Same, adds a low string swell</span><span class="paper">Paper: Low drone, paper rustle, one drum</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-015.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-014.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-8.jpg" alt=""></div> </article><article class="beat " id="arch-b02"> <header><em style="background:#d6a243">02</em><div><h3>Bà kể cổ tích</h3><small>4–9s · Grandma’s tale</small></div></header> <div class="pair"><figure class="ink"><img loading="lazy" src="archive/img/ink-b02.jpg" alt="Grandma’s tale"></figure><figure class="flat"><img loading="lazy" src="archive/img/flat-b02.jpg" alt="Grandma’s tale"></figure><figure class="paper"><div class="ph"><b>B02</b><span>Papercraft diorama · Grandma’s tale</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Slow dolly through the net</dd><dt>✨</dt><dd>Shadow-play figures move on the net</dd><dt>🎵</dt><dd>Bà hums “À ơi…”; đàn bầu answers each phrase<span class="mus"><b>Tender</b> · 60 rubato bpm · motif A · <span class="iv"><i style="width:25%"></i></span></span><span class="arrs"><span class="ink">Ink: Đàn bầu + breathy sáo</span><span class="flat">Flat: Đàn bầu + soft đàn tranh arpeggio</span><span class="paper">Paper: Đàn bầu + music-box tranh plucks</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-016.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-004.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-19.jpg" alt=""></div> </article><article class="beat " id="arch-b03"> <header><em style="background:#d6a243">03</em><div><h3>Tiết Văn 10D4</h3><small>9–13s · Literature class</small></div></header> <div class="pair"><figure class="ink"><div class="ph"><b>B03</b><span>a Hanoi high-school classroom, Linh  stands up defiantly at her desk defending her essay, a smirking boy turns around, the teacher at the blackboard h…</span><i>queued · renders after quota reset</i></div></figure><figure class="flat"><div class="ph"><b>B03</b><span>a Hanoi high-school classroom, Linh  stands up defiantly at her desk defending her essay, a smirking boy turns around, the teacher at the blackboard h…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B03</b><span>Papercraft diorama · Literature class</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Rack focus: classmates → Linh</dd><dt>✨</dt><dd>Chalk dust, paper flutter</dd><dt>🎵</dt><dd>Phách ticks like a clock; tranh plucks quicken as Linh stands<span class="mus"><b>Defiant</b> · 84 bpm · motif A frag. · <span class="iv"><i style="width:30%"></i></span></span><span class="arrs"><span class="ink">Ink: Phách + muted tranh</span><span class="flat">Flat: Tranh + nguyệt rhythm, light pad</span><span class="paper">Paper: Phách + tranh, toy-like</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-005.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-010.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-19.jpg" alt=""></div> </article><article class="beat " id="arch-b04"> <header><em style="background:#d6a243">04</em><div><h3>Ngày giỗ bà</h3><small>13–17s · Death-anniversary feast</small></div></header> <div class="pair"><figure class="ink"><img loading="lazy" src="archive/img/ink-b04.jpg" alt="Death-anniversary feast"></figure><figure class="flat"><div class="ph"><b>B04</b><span>a family ancestor altar with incense smoke, grandmother's framed portrait, fruit and offerings; Linh  kneels alone at night clutching her grandmother'…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B04</b><span>Papercraft diorama · Death-anniversary feast</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Static wide → tilt to beads</dd><dt>✨</dt><dd>Incense smoke, teal glow on beads</dd><dt>🎵</dt><dd>Temple bell, đàn nhị line; plate shatters; music drains to silence<span class="mus"><b>Grief</b> · 56 bpm · motif A minor · <span class="iv"><i style="width:34%"></i></span></span><span class="arrs"><span class="ink">Ink: Bell + nhị solo</span><span class="flat">Flat: Bell + nhị over warm pad</span><span class="paper">Paper: Bell + nhị, felt-room reverb</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-005.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-009.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-25.jpg" alt=""></div> </article><article class="beat " id="arch-b05"> <header><em style="background:#e05a47">05</em><div><h3>Rơi vào Tưởng Giới</h3><small>17–21s · The fall</small></div></header> <div class="pair"><figure class="ink"><img loading="lazy" src="archive/img/ink-b05.jpg" alt="The fall"></figure><figure class="flat"><div class="ph"><b>B05</b><span>Linh falls head-first through a swirling vortex gate in the sky, swept by a torrent of gold coins, votive paper money and joss paper like a giant slid…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B05</b><span>Papercraft diorama · The fall</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Top-down spiral, 2× speed</dd><dt>✨</dt><dd>Coin/joss-paper particle stream</dd><dt>🎵</dt><dd>Reverse whoosh, sênh tiền rattles accelerate, riser → drop<span class="mus"><b>Vertigo</b> · rising bpm · motif C · <span class="iv"><i style="width:65%"></i></span></span><span class="arrs"><span class="ink">Ink: Wind noise + sênh tiền + sub riser</span><span class="flat">Flat: Sênh tiền + t’rưng runs + riser</span><span class="paper">Paper: Sênh tiền + paper-flutter riser</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-011.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-018.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-31.jpg" alt=""></div> </article><article class="beat " id="arch-b06"> <header><em style="background:#2fbfa5">06</em><div><h3>Tộc Rùa, Thanh Giang</h3><small>21–25s · Turtle elders</small></div></header> <div class="pair"><figure class="ink"><img loading="lazy" src="archive/img/ink-b06.jpg" alt="Turtle elders"></figure><figure class="flat"><img loading="lazy" src="archive/img/flat-b06.jpg" alt="Turtle elders"></figure><figure class="paper"><div class="ph"><b>B06</b><span>Papercraft diorama · Turtle elders</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Crane up from Linh to elders</dd><dt>✨</dt><dd>Mist layers drift, eyes ignite</dd><dt>🎵</dt><dd>Trống đồng pulse; sáo plays destiny; chiêng swells as shell is handed over<span class="mus"><b>Awe</b> · 72 bpm · motif B · <span class="iv"><i style="width:60%"></i></span></span><span class="arrs"><span class="ink">Ink: Low drum + sáo + chiêng</span><span class="flat">Flat: Drum + sáo + tranh + pad</span><span class="paper">Paper: Drum + sáo + chiêng</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-013.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-004.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-25.jpg" alt=""></div> </article><article class="beat " id="arch-b07"> <header><em style="background:#2fbfa5">07</em><div><h3>Mỏ Kim Tiền</h3><small>25–29s · Gold-money mine</small></div></header> <div class="pair"><figure class="ink"><div class="ph"><b>B07</b><span>moonlit mine road, a royal money cart with a covered cage is ambushed by masked bandits; an iron chain whips out of the cage; Linh ducks beside the wh…</span><i>queued · renders after quota reset</i></div></figure><figure class="flat"><div class="ph"><b>B07</b><span>moonlit mine road, a royal money cart with a covered cage is ambushed by masked bandits; an iron chain whips out of the cage; Linh ducks beside the wh…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B07</b><span>Papercraft diorama · Gold-money mine</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Whip pan → chain snap</dd><dt>✨</dt><dd>Chain whip motion-smear, dust</dd><dt>🎵</dt><dd>Syncopated trống chầu, kèn bầu, mõ; chain crack on cut<span class="mus"><b>Danger</b> · 100 bpm · motif C · <span class="iv"><i style="width:65%"></i></span></span><span class="arrs"><span class="ink">Ink: Dry drums + kèn bầu only</span><span class="flat">Flat: Full drum kit-style ensemble + kèn</span><span class="paper">Paper: Dry drums + kèn, wood clacks</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-007.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-013.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-42.jpg" alt=""></div> </article><article class="beat " id="arch-b08"> <header><em style="background:#2fbfa5">08</em><div><h3>Chú Cuội, gốc đa</h3><small>29–33s · Chú Cuội</small></div></header> <div class="pair"><figure class="ink"><img loading="lazy" src="archive/img/ink-b08.jpg" alt="Chú Cuội"></figure><figure class="flat"><div class="ph"><b>B08</b><span>under a huge banyan tree at night, Chú Cuội (rustic folk-tale man, axe on shoulder, conical hat on back) walks beside Linh holding a paper lantern; an…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B08</b><span>Papercraft diorama · Chú Cuội</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Side truck, parallax roots</dd><dt>✨</dt><dd>Lantern flicker, moon lady fades in</dd><dt>🎵</dt><dd>Đàn nguyệt plays lullaby in Bắc mode; t’rưng sparkles when Hằng appears<span class="mus"><b>Wonder</b> · 66 bpm · motif A bright · <span class="iv"><i style="width:65%"></i></span></span><span class="arrs"><span class="ink">Ink: Nguyệt + high sáo</span><span class="flat">Flat: Nguyệt + t’rưng + tranh</span><span class="paper">Paper: Nguyệt + t’rưng, lantern hush</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-006.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-019.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-52_5.jpg" alt=""></div> </article><article class="beat hl" id="arch-b09a"> <header><em style="background:#ff3d5a">09a</em><div><h3>Thạch Sanh – Chằn Tinh</h3><small>33–37s · Thạch Sanh vs Chằn Tinh</small></div></header> <div class="pair"><figure class="ink"><div class="ph"><b>B09A</b><span>the woodcutter hero Thạch Sanh, bare-chested with a loincloth and an axe, leaps at a giant many-armed python demon (Chằn Tinh) in a cave; the cunning …</span><i>queued · renders after quota reset</i></div></figure><figure class="flat"><div class="ph"><b>B09A</b><span>the woodcutter hero Thạch Sanh, bare-chested with a loincloth and an axe, leaps at a giant many-armed python demon (Chằn Tinh) in a cave; the cunning …</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B09A</b><span>Papercraft diorama · Thạch Sanh vs Chằn Tinh</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Smash cut · leap freeze</dd><dt>✨</dt><dd>Ink slash wipe / red speedlines</dd><dt>🎵</dt><dd>Drums drive; kèn bầu; chant “Hò!” on the leap<span class="mus"><b>Fury</b> · 120 bpm · motif B frag. · <span class="iv"><i style="width:85%"></i></span></span><span class="arrs"><span class="ink">Ink: Taiko-weight drums + chant</span><span class="flat">Flat: Drums + kèn + brass-like pad</span><span class="paper">Paper: Drums + chant, paper tears on hits</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-015.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-014.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-42.jpg" alt=""></div> </article><article class="beat hl" id="arch-b09b"> <header><em style="background:#ff3d5a">09b</em><div><h3>Sơn Tinh – Thủy Tinh</h3><small>37–41s · Sơn Tinh vs Thủy Tinh</small></div></header> <div class="pair"><figure class="ink"><div class="ph"><b>B09B</b><span>split diagonal composition: the Mountain God Sơn Tinh raising mountain ranges with his arms on the left, the Water God Thủy Tinh riding a towering tid…</span><i>queued · renders after quota reset</i></div></figure><figure class="flat"><div class="ph"><b>B09B</b><span>split diagonal composition: the Mountain God Sơn Tinh raising mountain ranges with his arms on the left, the Water God Thủy Tinh riding a towering tid…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B09B</b><span>Papercraft diorama · Sơn Tinh vs Thủy Tinh</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Split-screen push from both sides</dd><dt>✨</dt><dd>Mountains rise vs wave crest</dd><dt>🎵</dt><dd>Chiêng ostinato vs tranh glissando waves; panned L (mountain) / R (water)<span class="mus"><b>Clash</b> · 120 bpm · motif B · <span class="iv"><i style="width:90%"></i></span></span><span class="arrs"><span class="ink">Ink: Gongs L, tranh R, sub drums</span><span class="flat">Flat: Gongs + tranh + strings</span><span class="paper">Paper: Gongs vs tranh, panned</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-002.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-002.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-31.jpg" alt=""></div> </article><article class="beat hl" id="arch-b09c"> <header><em style="background:#ff3d5a">09c</em><div><h3>Hội tụ huyền thoại</h3><small>41–45s · Legends assemble</small></div></header> <div class="pair"><figure class="ink"><img loading="lazy" src="archive/img/ink-b09c.jpg" alt="Legends assemble"></figure><figure class="flat"><img loading="lazy" src="archive/img/flat-b09c.jpg" alt="Legends assemble"></figure><figure class="paper"><div class="ph"><b>B09C</b><span>Papercraft diorama · Legends assemble</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Pull-back reveal, phoenix sweep</dd><dt>✨</dt><dd>Legends pop in one by one, 6-frame stagger</dd><dt>🎵</dt><dd>Lullaby becomes the anthem: choir + full ensemble; sáo soars with the phoenix<span class="mus"><b>Glory</b> · 120 → hold bpm · motif A anthem · <span class="iv"><i style="width:100%"></i></span></span><span class="arrs"><span class="ink">Ink: Choir + drums + bầu lead</span><span class="flat">Flat: Choir + full ensemble, every instrument</span><span class="paper">Paper: Choir + ensemble, paper-confetti swell</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-016.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-002.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-42.jpg" alt=""></div> </article><article class="beat " id="arch-b10"> <header><em style="background:#9aa4b2">10</em><div><h3>Cây Đa Lớn – phong ấn</h3><small>45–51s · Sealed Kim Quy</small></div></header> <div class="pair"><figure class="ink"><div class="ph"><b>B10</b><span>inside the roots of a colossal ancient banyan, a gigantic golden turtle god sleeps sealed in hanging aerial roots and glowing talismans; Linh which op…</span><i>queued · renders after quota reset</i></div></figure><figure class="flat"><div class="ph"><b>B10</b><span>inside the roots of a colossal ancient banyan, a gigantic golden turtle god sleeps sealed in hanging aerial roots and glowing talismans; Linh which op…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B10</b><span>Papercraft diorama · Sealed Kim Quy</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Slow push into light circle</dd><dt>✨</dt><dd>Talismans burn off, roots unwind</dd><dt>🎵</dt><dd>Đàn bầu destiny over drone; one chiêng strike as light opens<span class="mus"><b>Sacred</b> · 60 bpm · motif B · <span class="iv"><i style="width:60%"></i></span></span><span class="arrs"><span class="ink">Ink: Bầu + drone + chiêng</span><span class="flat">Flat: Bầu + pad + chiêng + t’rưng</span><span class="paper">Paper: Bầu + chiêng + t’rưng</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-006.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-004.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-52_5.jpg" alt=""></div> </article><article class="beat " id="arch-b11"> <header><em style="background:#9aa4b2">11</em><div><h3>Đứa con trở về?</h3><small>51–55s · Will she return?</small></div></header> <div class="pair"><figure class="ink"><div class="ph"><b>B11</b><span>extreme close-up of Linh's eye with a single tear, reflected in it the silhouette of her grandmother waving and the family altar…</span><i>queued · renders after quota reset</i></div></figure><figure class="flat"><div class="ph"><b>B11</b><span>extreme close-up of Linh's eye with a single tear, reflected in it the silhouette of her grandmother waving and the family altar…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B11</b><span>Papercraft diorama · Will she return?</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>ECU hold · rack to reflection</dd><dt>✨</dt><dd>Tear falls, reflection ripples</dd><dt>🎵</dt><dd>Bà's hum, last phrase; đàn bầu bends and doesn't resolve<span class="mus"><b>Longing</b> · free bpm · motif A end · <span class="iv"><i style="width:40%"></i></span></span><span class="arrs"><span class="ink">Ink: Voice + bầu, dry</span><span class="flat">Flat: Voice + bầu + faint tranh</span><span class="paper">Paper: Voice-sub (bầu) + faint tranh</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-005.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-009.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-25.jpg" alt=""></div> </article><article class="beat " id="arch-b12"> <header><em style="background:#9aa4b2">12</em><div><h3>Tựa phim</h3><small>55–60s · Title</small></div></header> <div class="pair"><figure class="ink"><div class="ph"><b>B12</b><span>empty misty landscape with a banyan tree and a small turtle shell resting on a stone, wide negative space at top for a title card, quiet ending frame…</span><i>queued · renders after quota reset</i></div></figure><figure class="flat"><div class="ph"><b>B12</b><span>empty misty landscape with a banyan tree and a small turtle shell resting on a stone, wide negative space at top for a title card, quiet ending frame…</span><i>queued · renders after quota reset</i></div></figure><figure class="paper"><div class="ph"><b>B12</b><span>Papercraft diorama · Title</span><i>queued · agy tonight</i></div></figure></div> <dl><dt>🎥</dt><dd>Locked off</dd><dt>✨</dt><dd>Brush-stroke title write-on</dd><dt>🎵</dt><dd>Trống đồng boom on title, chiêng ring-out, fade<span class="mus"><b>Resolve</b> · — bpm · motif B tail · <span class="iv"><i style="width:60%"></i></span></span><span class="arrs"><span class="ink">Ink: One boom + gong tail</span><span class="flat">Flat: Boom + gong + soft chord</span><span class="paper">Paper: Boom + gong, paper fold sfx</span></span></dd></dl> <div class="refs"><span>ref</span><img loading="lazy" class="r-ink" src="archive/img/ref-bn-017.jpg" alt=""><img loading="lazy" class="r-flat" src="archive/img/ref-hbt-019.jpg" alt=""><img loading="lazy" class="r-paper" src="archive/img/ref-paper-52_5.jpg" alt=""></div> </article></div></div></div>
+  </details>
+  <details class="arch-sec">
+    <summary>Highlight · Legends assemble (old line-up)</summary>
+    <div class="arch-body"><div class="wrap"><h2>Highlight · Legends assemble</h2><p class="sub">33–45s. Build-up of 3 shots that ends on the poster frame.</p> <div class="hlgrid"><figure><div class="pair"><div class="ink"><div class="ph"><b>B09A</b><span>the woodcutter hero Thạch Sanh, bare-chested with a loincloth and an axe, leaps at a giant many-armed python demon (Chằn Tinh) in a cave; the cunning …</span><i>queued · renders after quota reset</i></div></div><div class="flat"><div class="ph"><b>B09A</b><span>the woodcutter hero Thạch Sanh, bare-chested with a loincloth and an axe, leaps at a giant many-armed python demon (Chằn Tinh) in a cave; the cunning …</span><i>queued · renders after quota reset</i></div></div><div class="paper"><div class="ph"><b>B09A</b><span>Papercraft diorama · Thạch Sanh vs Chằn Tinh</span><i>queued · agy tonight</i></div></div></div><figcaption>33–37s · Thạch Sanh – Chằn Tinh</figcaption></figure><figure><div class="pair"><div class="ink"><div class="ph"><b>B09B</b><span>split diagonal composition: the Mountain God Sơn Tinh raising mountain ranges with his arms on the left, the Water God Thủy Tinh riding a towering tid…</span><i>queued · renders after quota reset</i></div></div><div class="flat"><div class="ph"><b>B09B</b><span>split diagonal composition: the Mountain God Sơn Tinh raising mountain ranges with his arms on the left, the Water God Thủy Tinh riding a towering tid…</span><i>queued · renders after quota reset</i></div></div><div class="paper"><div class="ph"><b>B09B</b><span>Papercraft diorama · Sơn Tinh vs Thủy Tinh</span><i>queued · agy tonight</i></div></div></div><figcaption>37–41s · Sơn Tinh – Thủy Tinh</figcaption></figure><figure><div class="pair"><div class="ink"><img loading="lazy" src="archive/img/ink-b09c.jpg" alt="Legends assemble"></div><div class="flat"><img loading="lazy" src="archive/img/flat-b09c.jpg" alt="Legends assemble"></div><div class="paper"><div class="ph"><b>B09C</b><span>Papercraft diorama · Legends assemble</span><i>queued · agy tonight</i></div></div></div><figcaption>41–45s · Hội tụ huyền thoại</figcaption></figure></div></div></div>
+  </details>
+  <details class="arch-sec">
+    <summary>Style bibles (v4)</summary>
+    <div class="arch-body"><div class="wrap"><h2>Style bibles</h2><p class="sub">What to copy from each reference: camera and texture as well as palette. Paper: what to keep and fix from v1.</p> <div class="bible"> <div class="bib"><h3>Ink · Bình Ngô Đại Chiến</h3><div class="strip"><img loading="lazy" src="archive/img/ref-bn-005.jpg" alt=""><img loading="lazy" src="archive/img/ref-bn-007.jpg" alt=""><img loading="lazy" src="archive/img/ref-bn-015.jpg" alt=""><img loading="lazy" src="archive/img/ref-bn-006.jpg" alt=""><img loading="lazy" src="archive/img/ref-bn-013.jpg" alt=""><img loading="lazy" src="archive/img/ref-bn-016.jpg" alt=""></div> <div class="sw"><i style="background:#0b0b0b"></i><i style="background:#3a3d40"></i><i style="background:#8d9094"></i><i style="background:#e6e4df"></i><i style="background:#2fbfa5"></i><i style="background:#b3122b"></i></div> <div class="rules"><b>Frame</b><span>2.33:1, edges dissolve into mist</span><b>Texture</b><span>Dry brush, splatter, grain</span><b>Camera</b><span>ECU eyes/hands ↔ wide charges; motion-smear</span><b>Cuts</b><span>Ink-slash wipes, red bleed</span><b>Type</b><span>Brush calligraphy name cards</span><b>Accent</b><span>Teal = destiny; red = violence only</span></div></div> <div class="bib"><h3>Flat · Vinamation (Hai Bà Trưng)</h3><div class="strip"><img loading="lazy" src="archive/img/ref-hbt-002.jpg" alt=""><img loading="lazy" src="archive/img/ref-hbt-007.jpg" alt=""><img loading="lazy" src="archive/img/ref-hbt-010.jpg" alt=""><img loading="lazy" src="archive/img/ref-hbt-009.jpg" alt=""><img loading="lazy" src="archive/img/ref-hbt-013.jpg" alt=""><img loading="lazy" src="archive/img/ref-hbt-019.jpg" alt=""></div> <div class="sw"><i style="background:#8e1b1b"></i><i style="background:#d6a243"></i><i style="background:#f3e6c8"></i><i style="background:#3f8f5a"></i><i style="background:#1d2b3a"></i><i style="background:#e9c46a"></i></div> <div class="rules"><b>Frame</b><span>16:9, Đông Sơn pattern borders</span><b>Texture</b><span>Two-tone cel, soft gradients</span><b>Camera</b><span>Rack focus (fg blur), slow push</span><b>Cuts</b><span>Dissolves, pattern wipes</span><b>Type</b><span>Serif caps on cream</span><b>Acting</b><span>Faces carry emotion: tears, shouts</span></div></div> <div class="bib"><h3>Paper · pop-up diorama (v4 fix of v1)</h3><div class="strip"><img loading="lazy" src="archive/img/ref-paper-8.jpg" alt=""><img loading="lazy" src="archive/img/ref-paper-25.jpg" alt=""><img loading="lazy" src="archive/img/ref-paper-42.jpg" alt=""><img loading="lazy" src="archive/img/ref-paper-19.jpg" alt=""><img loading="lazy" src="archive/img/ref-paper-31.jpg" alt=""><img loading="lazy" src="archive/img/ref-paper-52_5.jpg" alt=""></div> <div class="sw"><i style="background:#f1e4c8"></i><i style="background:#c8763a"></i><i style="background:#2f5d50"></i><i style="background:#3b3f8f"></i><i style="background:#ffb347"></i><i style="background:#8e1b1b"></i></div> <div class="rules"><b>Keep</b><span>v1 lighting, candle glow, depth of field, particles</span><b>Fix</b><span>Puppets get painted faces that act; one subject per frame</span><b>Fix</b><span>Less clutter; each set has its own palette</span><b>Camera</b><span>Macro, slow dolly, rack focus between paper layers</span><b>Cuts</b><span>Pop-up page turns, fold-outs</span><b>Build</b><span>papercraft skill (three.js); panel = target, not texture</span></div></div> </div></div></div>
+  </details>
+  <details class="arch-sec">
+    <summary>Subtitles · lời dẫn (v4)</summary>
+    <div class="arch-body"><div class="wrap"><h2>Subtitles · lời dẫn</h2><p class="sub">A trailer narrator, in text only. agy writes the lines tonight after the panels are done. Lines appear here automatically.</p> <div class="tiles2"><div><b>Trailer</b><span>narrator</span></div><div><b>VI</b><span>burned in</span></div><div><b>EN</b><span>.srt (CC)</span></div><div><b>8</b><span>lines</span></div><div><b>≤42</b><span>chars/line</span></div><div><b>≤15</b><span>chars/sec</span></div></div> <div class="sbar"><div class="nohl" style="left:55.00%;width:20.00%">highlight · no text</div><div class="nohl t" style="left:91.67%;width:8.33%">title</div><a class="slot" href="#arch-sub-s1" style="left:0.67%;width:5.33%">1</a><a class="slot" href="#arch-sub-s2" style="left:7.50%;width:6.83%">2</a><a class="slot" href="#arch-sub-s3" style="left:22.17%;width:5.00%">3</a><a class="slot" href="#arch-sub-s4" style="left:29.00%;width:5.67%">4</a><a class="slot" href="#arch-sub-s5" style="left:35.50%;width:5.67%">5</a><a class="slot" href="#arch-sub-s6" style="left:49.17%;width:5.33%">6</a><a class="slot" href="#arch-sub-s7" style="left:75.83%;width:8.33%">7</a><a class="slot" href="#arch-sub-s8" style="left:85.83%;width:5.33%">8</a></div><div class="ticks"><span>0s</span><span>15</span><span>30</span><span>45</span><span>60s</span></div> <div class="spv"><figure><div class="fr"><img loading="lazy" src="archive/img/ink-b06.jpg" alt=""><figcaption class="cap-ink" data-slot="s5">Có một thế giới… <i>(sample placement)</i></figcaption></div><span>Ink: brush script, white, no box · 40 px at 1080p (≈3.7% of height)</span></figure> <figure><div class="fr"><img loading="lazy" src="archive/img/flat-b06.jpg" alt=""><figcaption class="cap-flat" data-slot="s5">Có một thế giới… <i>(sample placement)</i></figcaption></div><span>Flat: serif, cream on a soft lacquer-red band · 34 px at 1080p</span></figure><figure><div class="fr"><img loading="lazy" src="archive/img/ref-paper-25.jpg" alt=""><figcaption class="cap-paper" data-slot="s5">Có một thế giới… <i>(sample placement)</i></figcaption></div><span>Paper: serif on a torn paper strip · 34 px at 1080p</span></figure></div> <div class="subs"><article class="subc" id="arch-sub-s1"><div class="sth"><img loading="lazy" src="archive/img/ink-b01.jpg" alt=""><span class="cap" data-slot="s1">✍ agy viết tối nay</span></div> <div class="sb"><b>S1 · 0.4–3.6s</b><small>Sử Tướng bị tra hỏi · 3.2s · ≤ 48 chars</small><p>Hook: a warrior-chosen-one is being broken by dark magic. Ominous, a question.</p><p class="en" data-en="s1"></p></div></article><article class="subc" id="arch-sub-s2"><div class="sth"><img loading="lazy" src="archive/img/ink-b02.jpg" alt=""><span class="cap" data-slot="s2">✍ agy viết tối nay</span></div> <div class="sb"><b>S2 · 4.5–8.6s</b><small>Bà kể cổ tích · 4.1s · ≤ 61 chars</small><p>Introduce the grandmother's fairy tales and a destiny spoken over Linh.</p><p class="en" data-en="s2"></p></div></article><article class="subc" id="arch-sub-s3"><div class="sth"><img loading="lazy" src="archive/img/ink-b04.jpg" alt=""><span class="cap" data-slot="s3">✍ agy viết tối nay</span></div> <div class="sb"><b>S3 · 13.3–16.3s</b><small>Ngày giỗ bà · 3.0s · ≤ 45 chars</small><p>Loss: grandmother gone 10 years; the death-anniversary; Linh alone. Ends before the 16.5 s silence.</p><p class="en" data-en="s3"></p></div></article><article class="subc" id="arch-sub-s4"><div class="sth"><img loading="lazy" src="archive/img/ink-b05.jpg" alt=""><span class="cap" data-slot="s4">✍ agy viết tối nay</span></div> <div class="sb"><b>S4 · 17.4–20.8s</b><small>Rơi vào Tưởng Giới · 3.4s · ≤ 51 chars</small><p>The fall into the world built from what people believe (tín lực).</p><p class="en" data-en="s4"></p></div></article><article class="subc" id="arch-sub-s5"><div class="sth"><img loading="lazy" src="archive/img/ink-b06.jpg" alt=""><span class="cap" data-slot="s5">✍ agy viết tối nay</span></div> <div class="sb"><b>S5 · 21.3–24.7s</b><small>Tộc Rùa, Thanh Giang · 3.4s · ≤ 50 chars</small><p>Tưởng Giới revealed; the Turtle clan; Linh is the chosen Sử Tướng.</p><p class="en" data-en="s5"></p></div></article><article class="subc" id="arch-sub-s6"><div class="sth"><img loading="lazy" src="archive/img/ink-b08.jpg" alt=""><span class="cap" data-slot="s6">✍ agy viết tối nay</span></div> <div class="sb"><b>S6 · 29.5–32.7s</b><small>Chú Cuội, gốc đa · 3.2s · ≤ 48 chars</small><p>The fairy tales she grew up with are alive here (Cuội, Hằng). Calm before the highlight.</p><p class="en" data-en="s6"></p></div></article><article class="subc" id="arch-sub-s7"><div class="sth"><img loading="lazy" src="archive/img/ink-b06.jpg" alt=""><span class="cap" data-slot="s7">✍ agy viết tối nay</span></div> <div class="sb"><b>S7 · 45.5–50.5s</b><small>Cây Đa Lớn – phong ấn · 5.0s · ≤ 75 chars</small><p>The mission: free Thần Kim Quy sealed in the great banyan.</p><p class="en" data-en="s7"></p></div></article><article class="subc" id="arch-sub-s8"><div class="sth"><img loading="lazy" src="archive/img/ink-b06.jpg" alt=""><span class="cap" data-slot="s8">✍ agy viết tối nay</span></div> <div class="sb"><b>S8 · 51.5–54.7s</b><small>Đứa con trở về? · 3.2s · ≤ 48 chars</small><p>The stake: she can only return home if she completes the mission. Question, unresolved.</p><p class="en" data-en="s8"></p></div></article></div></div></div>
+  </details>
+  <details class="arch-sec">
+    <summary>Score · nhạc theo nhịp truyện (v4)</summary>
+    <div class="arch-body"><div class="wrap"><h2>Score · nhạc theo nhịp truyện</h2><p class="sub">One theme, three arrangements. Intensity follows the story; Vietnamese instruments carry the motifs. Recordings: free-licence first (search running).</p> <div class="curvebox"><svg viewBox="0 -30 1000 250" class="curve" role="img" aria-label="Intensity curve 0 to 60 seconds"> <defs><linearGradient id="arch-ig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3d5a" stop-opacity=".55"/><stop offset="1" stop-color="#2fbfa5" stop-opacity=".05"/></linearGradient></defs> <rect x="0" y="0" width="66.66666666666667" height="200" fill="#8b5cf6" opacity=".07"/><text x="4" y="214" class="bl">01</text><rect x="66.66666666666667" y="0" width="83.33333333333333" height="200" fill="#d6a243" opacity=".07"/><text x="70.66666666666667" y="214" class="bl">02</text><rect x="150" y="0" width="66.66666666666669" height="200" fill="#d6a243" opacity=".07"/><text x="154" y="214" class="bl">03</text><rect x="216.66666666666669" y="0" width="66.66666666666663" height="200" fill="#d6a243" opacity=".07"/><text x="220.66666666666669" y="214" class="bl">04</text><rect x="283.3333333333333" y="0" width="66.66666666666669" height="200" fill="#e05a47" opacity=".07"/><text x="287.3333333333333" y="214" class="bl">05</text><rect x="350" y="0" width="66.66666666666669" height="200" fill="#2fbfa5" opacity=".07"/><text x="354" y="214" class="bl">06</text><rect x="416.6666666666667" y="0" width="66.66666666666663" height="200" fill="#2fbfa5" opacity=".07"/><text x="420.6666666666667" y="214" class="bl">07</text><rect x="483.3333333333333" y="0" width="66.66666666666669" height="200" fill="#2fbfa5" opacity=".07"/><text x="487.3333333333333" y="214" class="bl">08</text><rect x="550" y="0" width="66.66666666666674" height="200" fill="#ff3d5a" opacity=".07"/><text x="554" y="214" class="bl">09a</text><rect x="616.6666666666667" y="0" width="66.66666666666663" height="200" fill="#ff3d5a" opacity=".07"/><text x="620.6666666666667" y="214" class="bl">09b</text><rect x="683.3333333333334" y="0" width="66.66666666666663" height="200" fill="#ff3d5a" opacity=".07"/><text x="687.3333333333334" y="214" class="bl">09c</text><rect x="750" y="0" width="100" height="200" fill="#9aa4b2" opacity=".07"/><text x="754" y="214" class="bl">10</text><rect x="850" y="0" width="66.66666666666663" height="200" fill="#9aa4b2" opacity=".07"/><text x="854" y="214" class="bl">11</text><rect x="916.6666666666666" y="0" width="83.33333333333337" height="200" fill="#9aa4b2" opacity=".07"/><text x="920.6666666666666" y="214" class="bl">12</text><rect x="66.66666666666667" y="0" width="5" height="200" fill="#fff" opacity=".18"/><rect x="275" y="0" width="11.666666666666686" height="200" fill="#fff" opacity=".18"/><rect x="748.3333333333333" y="0" width="6.6666666666667425" height="200" fill="#fff" opacity=".18"/><polygon points="0,200 0.0,200.0 1.7,74.0 60.0,56.0 66.7,182.0 71.7,164.0 150.0,155.0 216.7,146.0 250.0,138.8 273.3,182.0 283.3,194.6 290.0,182.0 346.7,83.0 350.0,110.0 416.7,92.0 483.3,83.0 490.0,128.0 550.0,119.0 555.0,56.0 616.7,47.0 683.3,38.0 746.7,20.0 750.0,191.0 756.7,110.0 800.0,92.0 850.0,128.0 866.7,164.0 916.7,164.0 925.0,92.0 950.0,146.0 1000.0,200.0 1000,200" fill="url(#ig)"/><polyline points="0.0,200.0 1.7,74.0 60.0,56.0 66.7,182.0 71.7,164.0 150.0,155.0 216.7,146.0 250.0,138.8 273.3,182.0 283.3,194.6 290.0,182.0 346.7,83.0 350.0,110.0 416.7,92.0 483.3,83.0 490.0,128.0 550.0,119.0 555.0,56.0 616.7,47.0 683.3,38.0 746.7,20.0 750.0,191.0 756.7,110.0 800.0,92.0 850.0,128.0 866.7,164.0 916.7,164.0 925.0,92.0 950.0,146.0 1000.0,200.0" fill="none" stroke="#ff7a8a" stroke-width="2"/><g><line x1="1.6666666666666667" x2="1.6666666666666667" y1="68.00000000000001" y2="58.000000000000014" stroke="#fff" stroke-opacity=".4"/><circle cx="1.6666666666666667" cy="74.00000000000001" r="4" fill="#fff"/><text x="1.6666666666666667" y="54.000000000000014" class="hl2" style="text-anchor:start">Trống cái + kèn bầu cry</text></g><g><line x1="60.00000000000001" x2="60.00000000000001" y1="50" y2="26" stroke="#fff" stroke-opacity=".4"/><circle cx="60.00000000000001" cy="56" r="4" fill="#fff"/><text x="60.00000000000001" y="22" class="hl2" style="text-anchor:middle">Chant “Hự!”</text></g><g><line x1="216.66666666666669" x2="216.66666666666669" y1="140" y2="102" stroke="#fff" stroke-opacity=".4"/><circle cx="216.66666666666669" cy="146" r="4" fill="#fff"/><text x="216.66666666666669" y="98" class="hl2" style="text-anchor:middle">Chuông chùa</text></g><g><line x1="253.3333333333333" x2="253.3333333333333" y1="132.8" y2="122.80000000000001" stroke="#fff" stroke-opacity=".4"/><circle cx="253.3333333333333" cy="138.8" r="4" fill="#fff"/><text x="253.3333333333333" y="118.80000000000001" class="hl2" style="text-anchor:middle">Plate shatter</text></g><g><line x1="350" x2="350" y1="104" y2="80" stroke="#fff" stroke-opacity=".4"/><circle cx="350" cy="110" r="4" fill="#fff"/><text x="350" y="76" class="hl2" style="text-anchor:middle">Drop: coins land</text></g><g><line x1="400" x2="400" y1="104" y2="66" stroke="#fff" stroke-opacity=".4"/><circle cx="400" cy="110" r="4" fill="#fff"/><text x="400" y="62" class="hl2" style="text-anchor:middle">Chiêng swell</text></g><g><line x1="456.6666666666667" x2="456.6666666666667" y1="86" y2="76" stroke="#fff" stroke-opacity=".4"/><circle cx="456.6666666666667" cy="92" r="4" fill="#fff"/><text x="456.6666666666667" y="72" class="hl2" style="text-anchor:middle">Chain crack</text></g><g><line x1="566.6666666666666" x2="566.6666666666666" y1="50" y2="26" stroke="#fff" stroke-opacity=".4"/><circle cx="566.6666666666666" cy="56" r="4" fill="#fff"/><text x="566.6666666666666" y="22" class="hl2" style="text-anchor:middle">Chant “Hò!”</text></g><g><line x1="650" x2="650" y1="41" y2="3" stroke="#fff" stroke-opacity=".4"/><circle cx="650" cy="47" r="4" fill="#fff"/><text x="650" y="-1" class="hl2" style="text-anchor:middle">Gong ×2</text></g><g><line x1="746.6666666666666" x2="746.6666666666666" y1="14" y2="4" stroke="#fff" stroke-opacity=".4"/><circle cx="746.6666666666666" cy="20" r="4" fill="#fff"/><text x="746.6666666666666" y="0" class="hl2" style="text-anchor:middle">Choir peak</text></g><g><line x1="800" x2="800" y1="86" y2="62" stroke="#fff" stroke-opacity=".4"/><circle cx="800" cy="92" r="4" fill="#fff"/><text x="800" y="58" class="hl2" style="text-anchor:middle">Chiêng strike</text></g><g><line x1="925" x2="925" y1="86" y2="48" stroke="#fff" stroke-opacity=".4"/><circle cx="925" cy="92" r="4" fill="#fff"/><text x="925" y="44" class="hl2" style="text-anchor:middle">Trống đồng boom</text></g></svg><div class="ticks"><span>0s</span><span>15</span><span>30</span><span>45</span><span>60s</span></div><div class="legend"><span><i style="background:#ff7a8a"></i>intensity 0–10</span><span><i style="background:#fff"></i>sync hit</span><span><i style="background:rgba(255,255,255,.35)"></i>silence</span></div></div> <h3 class="h3">Leitmotifs</h3><div class="motifs"><div class="motif" style="border-color:#d6a243"><em style="background:#d6a243">A</em><h3>À ơi · lullaby</h3><small>Bà → Linh</small><code>D · F · G · A · G · F · D</code><p>Điệu Nam (gentle, sad) → Điệu Bắc (bright) at the peak</p><p class="mut">b02 hum · b08 đàn nguyệt · b09c full anthem · b11 last phrase</p></div><div class="motif" style="border-color:#2fbfa5"><em style="background:#2fbfa5">B</em><h3>Thiên mệnh · destiny</h3><small>Kim Quy · the turtle shell</small><code>A · C · D … D · C · A (rising 4th)</code><p>Ngũ cung, slow, open fifths</p><p class="mut">b06 sáo · b10 đàn bầu · b12 tail</p></div><div class="motif" style="border-color:#e05a47"><em style="background:#e05a47">C</em><h3>Tín lực · the money world</h3><small>Mỏ Kim Tiền, joss paper</small><code>Ostinato on one note + sênh tiền</code><p>Hơi Oán colour, rhythmic</p><p class="mut">b05 riser · b07 ambush</p></div></div> <h3 class="h3">Who plays when</h3><div class="mx" style="grid-template-columns:150px repeat(14,1fr)"><span></span><b>01</b><b>02</b><b>03</b><b>04</b><b>05</b><b>06</b><b>07</b><b>08</b><b>09a</b><b>09b</b><b>09c</b><b>10</b><b>11</b><b>12</b><span title="monochord, pitch bends: Bà's voice">Đàn bầu<small>monochord, pitch bends: Bà's voice</small></span><i class="d0"></i><i class="d3"></i><i class="d0"></i><i class="d1"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d1"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d3"></i><i class="d3"></i><i class="d0"></i><span title="bamboo flute: mist, wind, destiny">Sáo trúc<small>bamboo flute: mist, wind, destiny</small></span><i class="d0"></i><i class="d1"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d0"></i><i class="d1"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><span title="16-string zither: water, glissandi">Đàn tranh<small>16-string zither: water, glissandi</small></span><i class="d0"></i><i class="d1"></i><i class="d2"></i><i class="d0"></i><i class="d0"></i><i class="d1"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d2"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><span title="moon lute: Cuội & Hằng">Đàn nguyệt<small>moon lute: Cuội & Hằng</small></span><i class="d0"></i><i class="d0"></i><i class="d1"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><span title="2-string fiddle: grief, tension">Đàn nhị<small>2-string fiddle: grief, tension</small></span><i class="d2"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><span title="bronze drum: ancestors, epic pulse">Trống đồng<small>bronze drum: ancestors, epic pulse</small></span><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d1"></i><i class="d3"></i><i class="d0"></i><i class="d0"></i><i class="d2"></i><i class="d2"></i><i class="d3"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><span title="big drums: action">Trống cái / chầu<small>big drums: action</small></span><i class="d3"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d0"></i><i class="d3"></i><i class="d2"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><span title="Central Highlands gongs: the gods">Cồng chiêng<small>Central Highlands gongs: the gods</small></span><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d2"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d3"></i><i class="d2"></i><i class="d0"></i><i class="d2"></i><span title="oboe: war cry, bandits">Kèn bầu<small>oboe: war cry, bandits</small></span><i class="d3"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d0"></i><i class="d2"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><span title="coin clappers: the money world">Sênh tiền<small>coin clappers: the money world</small></span><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d3"></i><i class="d0"></i><i class="d1"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><span title="bamboo xylophone: magic sparkle">T’rưng<small>bamboo xylophone: magic sparkle</small></span><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d2"></i><i class="d0"></i><i class="d0"></i><i class="d2"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d1"></i><i class="d0"></i><i class="d0"></i><span title="woodblock, clapper, temple bell">Mõ · phách · chuông<small>woodblock, clapper, temple bell</small></span><i class="d0"></i><i class="d0"></i><i class="d2"></i><i class="d3"></i><i class="d0"></i><i class="d0"></i><i class="d2"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><span title="Bà's hát ru hum + wordless chèo-style chant">Voice<small>Bà's hát ru hum + wordless chèo-style chant</small></span><i class="d2"></i><i class="d3"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d0"></i><i class="d2"></i><i class="d0"></i><i class="d3"></i><i class="d0"></i><i class="d3"></i><i class="d0"></i></div> <div class="arr2"><div><b>Ink mix</b>Sparse, dry, dark. Drones, đàn bầu, sáo, heavy drums. Silence is a feature.</div><div><b>Flat mix</b>Warm, melodic, fuller. Đàn tranh, nguyệt, t’rưng, soft string pad, more rhythm.</div><div><b>Paper mix</b>Intimate and handmade: tranh and t’rưng like a music box, real paper foley (rustle, fold, tear) on the hits.</div><div><b>All three</b>Same tempo map, same hit points, −14 LUFS, voice is the same take.</div></div> </div></div>
+  </details>
+  <details class="arch-sec">
+    <summary>Run book · Sonnet tonight (v4)</summary>
+    <div class="arch-body"><div class="wrap"><h2>Run book · Sonnet tonight</h2><p class="sub">Sonnet orchestrates, agy draws and judges, tinsel builds. Goal: 1 unlisted teaser on YouTube by 07:00. Full brief: <code>night/NIGHT-RUN.md</code></p> <div class="tiles2"><div><b>07:00</b><span>deadline ICT</span></div><div><b>Unlisted</b><span>@TH-jy9fj</span></div><div><b>≤10%</b><span>Claude weekly</span></div><div><b>20 min</b><span>Sonnet wake</span></div><div><b>5</b><span>tinsel lanes</span></div><div><b>≤8</b><span>rounds / shot</span></div></div> <div class="order"><span class="o1">① Thủy mặc</span><i>→</i><span class="o2">② Comic</span><i>→</i><span class="o3">③ Papercraft</span><small>the next style starts only after the previous one is uploaded</small></div> <h3 class="h3">Who does what, hour by hour</h3><div class="sw2"><div class="swin"><div class="swh"><span></span><div class="hrs"><b style="left:0.00%">20</b><b style="left:9.09%">21</b><b style="left:18.18%">22</b><b style="left:27.27%">23</b><b style="left:36.36%">00</b><b style="left:45.45%">01</b><b style="left:54.55%">02</b><b style="left:63.64%">03</b><b style="left:72.73%">04</b><b style="left:81.82%">05</b><b style="left:90.91%">06</b><b style="left:100.00%">07</b></div></div> <div class="swr"><span>🧠 Sonnet<small>orchestrator</small></span><div class="trk"><div class="tk"><i style="left:0.00%"></i><i style="left:3.03%"></i><i style="left:6.06%"></i><i style="left:9.09%"></i><i style="left:12.12%"></i><i style="left:15.15%"></i><i style="left:18.18%"></i><i style="left:21.21%"></i><i style="left:24.24%"></i><i style="left:27.27%"></i><i style="left:30.30%"></i><i style="left:33.33%"></i><i style="left:36.36%"></i><i style="left:39.39%"></i><i style="left:42.42%"></i><i style="left:45.45%"></i><i style="left:48.48%"></i><i style="left:51.52%"></i><i style="left:54.55%"></i><i style="left:57.58%"></i><i style="left:60.61%"></i><i style="left:63.64%"></i><i style="left:66.67%"></i><i style="left:69.70%"></i><i style="left:72.73%"></i><i style="left:75.76%"></i><i style="left:78.79%"></i><i style="left:81.82%"></i><i style="left:84.85%"></i><i style="left:87.88%"></i><i style="left:90.91%"></i><i style="left:93.94%"></i><i style="left:96.97%"></i></div><div class="rb s" style="left:0.00%;width:2.27%">P0</div><div class="rb s" style="left:11.36%;width:2.28%">judge</div><div class="rb s" style="left:86.36%;width:4.55%">P5</div><div class="rb s up" style="left:90.91%;width:9.09%">P6 upload</div></div></div> <div class="swr"><span>🎨 agy<small>coop peer</small></span><div class="trk"><div class="rb a" style="left:5.27%;width:12.91%">ink panels</div><div class="rb a2" style="left:18.18%;width:4.55%">subs</div><div class="rb a" style="left:22.73%;width:22.72%">comic panels</div><div class="rb a dim" style="left:45.45%;width:22.73%">paper panels</div><div class="rb a3" style="left:13.64%;width:72.72%">judge every shot (P3)</div></div></div> <div class="swr"><span>🧵 tg-spine<small>tinsel · plain</small></span><div class="trk"><div class="rb t" style="left:2.27%;width:11.37%">P1 spine + score + pilot b06</div><div class="rb t" style="left:77.27%;width:9.09%">P4 assemble</div></div></div> <div class="swr"><span>🐝 horde ×5<small>tinsel · goal</small></span><div class="trk"><div class="rb h" style="left:13.64%;width:31.81%">wave 1 · 7 ink shots</div><div class="rb h2" style="left:22.73%;width:54.54%">wave 2 · new ink panels</div></div></div> <div class="gl"><div style="left:13.64%"><em>Pilot passes</em></div><div style="left:45.45%"><em>≥7 shots</em></div><div style="left:77.27%"><em>Assemble</em></div><div style="left:90.91%"><em>Final gate</em></div><div style="left:100.00%"><em>URL</em></div></div></div></div> <h3 class="h3">Phases</h3><div class="phs"><div class="ph2"><b>P0</b><h4>Start</h4><small>Sonnet · 10 min</small><p>quota-axi · count panels · open night/LOG.md</p></div><div class="ph2"><b>P1</b><h4>Spine + pilot</h4><small>tinsel tg-spine · ~1 h</small><p>HyperFrames 60 s project · score-ink.wav from cue sheet · pilot shot b06 end to end</p></div><div class="ph2"><b>P2</b><h4>Shot horde</h4><small>necro --horde --goal ×5 · ~6 h</small><p>One shot per item: animate the panel (parallax, camera, FX), never redraw it · 5 keyframes + self-score</p></div><div class="ph2"><b>P3</b><h4>Judge</h4><small>coop --verify · agy · rolling</small><p>5 keyframes vs panel + ref · 5 scores ≥ 4 to pass · fail → fix (≤ 8 rounds)</p></div><div class="ph2"><b>P4</b><h4>Assemble</h4><small>tinsel tg-spine · ~1 h</small><p>14 shots + score + VI subs burned in + title · ffprobe 60.0 s · −14 LUFS · contact sheet</p></div><div class="ph2"><b>P5</b><h4>Final gate</h4><small>Sonnet + agy · 30 min</small><p>Contact sheet + full scrub: black frames, cut-off text, diacritics, no subs 33–45 s</p></div><div class="ph2"><b>P6</b><h4>Upload</h4><small>Sonnet · browse (Helium) · 20 min</small><p>@TH-jy9fj · Unlisted · not for kids · EN .srt as CC · credits block · URL → RESULT.md</p></div><div class="ph2"><b>P7</b><h4>Next style</h4><small>same loop · if time</small><p>Comic, then papercraft, only if it can finish before 07:00</p></div></div> <div class="two"><div><h3 class="h3">Time gates</h3><table class="gt"><tr><th>By</th><th>Must be true</th><th>Else</th></tr> <tr><td>21:30</td><td>Pilot b06 passes</td><td>Simpler template, retry once</td></tr><tr><td>01:00</td><td>≥ 7 ink shots passed</td><td>4 rounds per shot</td></tr><tr><td>04:30</td><td>Assembly starts</td><td>Missing panels → reuse &amp; ship</td></tr><tr><td>06:00</td><td>Final passes P5</td><td>Ship best, list issues</td></tr><tr><td>07:00</td><td>Unlisted URL</td><td>MP4 + description ready</td></tr></table></div> <div><h3 class="h3">Stop &amp; leave a note</h3><ul class="stops"><li>Channel isn't @TH-jy9fj</li><li>Login, 2FA or captcha</li><li>Claude reaches 10 %</li><li>Disk &lt; 5 GB</li></ul> <h3 class="h3">Fallback · reuse &amp; ship</h3><p class="sub" style="margin:0">Missing ink panel at 04:30 → crop + push-in + re-grade an existing ink panel. Always ship a full 60 s.</p></div></div> <h3 class="h3">Launch (you, in a new Herdr tab)</h3> <pre class="cmd">cd C:/Users/tukum/Downloads/motion-bits claude --model sonnet --dangerously-skip-permissions /loop 20m Read productions/tuong-gioi-storyboard/night/NIGHT-RUN.md, then do the next step. One line per wake in night/LOG.md.</pre> <p class="sub">Unattended means no permission prompts; the brief limits writes to this production and <code>_mb/</code>. Morning check: <code>night/RESULT.md</code> (URL, duration, LUFS, contact sheet, Claude % used).</p></div></div>
+  </details>
+  <details class="arch-sec">
+    <summary>Tonight · hill-climb run (v4)</summary>
+    <div class="arch-body"><div class="wrap"><h2>Tonight · hill-climb run</h2><p class="sub">Necro tinsel lanes, one shot per lane, keep iterating until the shot scores ≥ 4/5.</p><div class="night"> <div class="nstep done"><b>16:00 ✓</b>Board + cue sheet approved</div> <div class="nstep run"><b>16:05 ⟳</b>Necro tinsel: free-licence audio hunt<small>sb-voice ✓ 20 files<br>sb-inst ✓ 18 files</small></div> <div class="nstep wait"><b>20:35 ⏳</b>agy draws panels one style at a time<small>① thủy mặc 7 → ② comic 11 → ③ paper 14</small></div> <div class="nstep wait"><b>after ink panels</b>agy writes 8 subtitle lines (VI + EN .srt)<small>brief: subtitles/brief-subs.md</small></div><div class="nstep wait"><b>~21:30</b>Claude checks licences + panels<small>gaps get a decision</small></div> <div class="nstep wait"><b>overnight</b>Hill-climb: animate → judge → keep best<small>score lane builds audio from kept files</small></div> </div> <h3 class="h3">Audio hunt · results</h3><p class="sub" style="margin:0 0 6px">sb-voice ✓ 20 files (all CC0/CC-BY/PD; I spot-checked 4 licences) · sb-inst ✓ 18 files (7 authentic, rest substitutes)</p> <div class="found"><span class="n" title="not found: đàn bầu takes the lullaby">Hát ru (authentic)<br><small style="color:var(--mut)">not found: đàn bầu takes the lullaby</small></span><span class="p" title="generic, CC0/CC-BY">Humming substitutes ×3<br><small style="color:var(--mut)">generic, CC0/CC-BY</small></span><span class="p" title="generic + 1928 cải lương (PD)">Chant / shouts<br><small style="color:var(--mut)">generic + 1928 cải lương (PD)</small></span><span class="v" title="">Whoosh riser</span><span class="v" title="">Coins ×2</span><span class="v" title="">Chain crack</span><span class="v" title="">Plate shatter</span><span class="p" title="crickets substitute">Night room tone<br><small style="color:var(--mut)">crickets substitute</small></span><span class="v" title="">Wind / mist</span><span class="v" title="">Crowd / bandits ×2</span><span class="v" title="">Fire</span><span class="v" title="">Phoenix wings</span><span class="v" title="">Sub boom</span><span class="v" title="">Magic shimmer</span><span class="v">Đàn bầu ×3</span><span class="v">Sáo trúc</span><span class="v">Đàn tranh</span><span class="v">Đàn nhị</span><span class="v">Trống cái</span><span class="v">Cồng chiêng</span><span class="v">Chuông chùa</span><span class="p">Đàn nguyệt<br><small style="color:var(--mut)">yueqin</small></span><span class="p">Sáo (alt)<br><small style="color:var(--mut)">shakuhachi</small></span><span class="p">Kèn bầu<br><small style="color:var(--mut)">oboe</small></span><span class="p">Sênh tiền<br><small style="color:var(--mut)">coins</small></span><span class="p">T’rưng<br><small style="color:var(--mut)">bali xylophone</small></span><span class="p">Trống đồng<br><small style="color:var(--mut)">drum hit</small></span><span class="p">Mõ · phách<br><small style="color:var(--mut)">mokugyo, stick clacks</small></span></div> <div class="legend" style="margin:-8px 0 18px"><span><i style="background:#2fbfa5"></i>found</span><span><i style="background:#ffb347"></i>substitute</span><span><i style="background:#ff3d5a"></i>not found</span><span><i style="background:#4b5563"></i>searching</span></div><div class="policy"><div><b>✅ Allowed</b>CC0 · Public Domain · CC-BY (credited) · Pixabay licence</div><div><b>⛔ Rejected</b>CC-BY-NC · ND · personal-use · unknown · YouTube rips · AI “Vietnamese” music</div><div><b>🎙 Voice</b>No self-recording. Free hát ru recording → else đàn bầu carries the lullaby</div><div><b>🎛 Fallback</b>Synthesise only the sounds with no free recording</div></div> <div class="flow"><div><b>1 · Panel</b>Approved still</div><span class="arr">→</span><div><b>2 · Layers</b>Split into fg / char / bg / FX</div><span class="arr">→</span><div class="loop"><b>3 · Animate ⟲</b>HyperFrames: camera, parallax, FX, cut</div><span class="arr">→</span><div class="loop"><b>4 · Judge ⟲</b>Render frames → score against rubric and reference</div><span class="arr">→</span><div><b>5 · Keep best</b>Assemble 60s per style</div></div> <table><tr><th>Rubric (1–5)</th><th>5 looks like</th></tr> <tr><td>Art fidelity</td><td>Panel pixels survive; no redraw by code</td></tr> <tr><td>Camera</td><td>Matches the 🎥 note; eased, no robotic linear moves</td></tr> <tr><td>FX</td><td>Matches the ✨ note; layered, with depth</td></tr> <tr><td>Style match</td><td>Side-by-side with its ref frame, it reads as the same film</td></tr> <tr><td>Story read</td><td>Beat reads in &lt; 2s with sound off</td></tr></table> <div class="brief"> <div><b>Goal</b>One finished teaser by morning. Order: ① thủy mặc → ② comic → ③ papercraft. The next starts only when the previous one passes.</div> <div><b>Why</b>v1–v3 failed on art and story; this board fixes both before any motion work</div> <div><b>Constraints</b>Free/local; panels are the source art; ≤ 8 iterations/shot; agy (images + judge) approved for tonight</div> <div><b>Out of scope</b>Redrawing characters in code, new beats, YouTube upload</div> <div><b>Paper lane</b>papercraft skill rebuilds each beat as a 3D diorama, using the panel as the target; judged side by side with the panel</div><div><b>Check</b>ffprobe 60.0s; contact sheet with every shot ≥ 4/5</div> <div><b>Score lane</b>Build from free-licence recordings found by necro (synth only for gaps); hits within ±1 frame of cuts; −14 LUFS; credits block in YouTube description</div><div><b>Output</b><code>productions/tuong-gioi-storyboard/runs/</code>, held for approval</div> </div></div></div>
+  </details>
+</details>
+
+<footer>
+  <span>Tưởng Giới – Đứa Con Trở Về (phỏng theo tiểu thuyết Tưởng Giới, Nhất Quang, 2022) · Teaser hoàn thiện v8 (phụ đề A lục bát, nhạc B→C→B mới)</span>
+  <a href="https://claude.ai/artifact/J8xDX4wNbbMN6SGNNzAytF">Xem quy trình dựng phim v8 &amp; bài học kinh nghiệm →</a>
+</footer>
+
+</div>
+<script>
+(function () {
+  var beats = ["b01","b02","b03","b04","b05","b06","b07","b08","b09","b10"];
+  var labels = {
+    prose: "Văn xuôi gốc",
+    A: "A · Lục bát (đã chọn)",
+    B: "B · Song thất lục bát (7–7–6–8)",
+    C: "C · Ngũ ngôn kể tích (5–5–5–5)"
+  };
+  var poems = {
+    A: {
+      b01: "Màn khuya bà kể Mỵ Châu,\nBé Linh năm tuổi hẹn câu cứu nàng.",
+      b02: "Mười năm đêm giỗ khói nhang,\nĐĩa rơi vỡ lễ, ôm tràng ngọc xanh.",
+      b03: "Thanh Giang Rùa gửi mai lành,\nCứu Kim Quy thoát, mở nhanh đường về.",
+      b04: "Cổng Tam Giới mở bốn bề,\nThác vàng mã cuốn, trăng kề Phượng bay.",
+      b05: "Kim Tiền phục kích vây dày,\nXích tù quật cướp, mở ngay lối rừng.",
+      b06: "Đèn lồng Cuội đón vui mừng,\nBóng Hằng soi lối, sáng bừng Làng Đa.",
+      b07: "Chằn Tinh chặn lối hang ma,\nThạch Sanh rìu chém, Linh ra giữa trời.",
+      b08: "Sơn Tinh dựng núi cao vời,\nThủy Tinh cuộn sóng biển khơi dâng tràn.",
+      b09: "Cây Đa mai đốt bùa tàn,\nThần Kim Quy thức, ánh lan khói mờ.\nLệ rơi soi bóng bà chờ,\nLiệu con có kịp giấc mơ vẹn tròn?",
+      b10: "Ngọc xanh bừng sáng nước non,\nHuyền thiêng Tưởng Giới, đứa con trở về."
+    },
+    B: {
+      b01: "Nghe bà kể chuyện xưa đêm tối,\nBóng trên màn gợi nỗi Mỵ Châu.\nBé Linh năm tuổi gật đầu,\nVào miền cổ tích hẹn câu cứu nàng.",
+      b02: "Mười năm giỗ, trước nhang đĩa vỡ,\nChuỗi ngọc bà rực rỡ ánh xanh.\nÔm tràng ngọc chạy thật nhanh,\nHướng ra bến nước, đêm thanh mặt hồ.",
+      b03: "Rơi đáy nước, sóng xô lạc bến,\nDòng Thanh Giang dẫn đến Rùa trời.\nCụ trao mai cổ dặn lời,\nCứu Kim Quy thoát, về nơi quê nhà.",
+      b04: "Theo mai cổ, bước ra ngưỡng mới,\nVào không trung Tam Giới gió gào.\nThác vàng mã cuốn rơi nhào,\nPhượng Hoàng sải cánh trăng cao dặm trường.",
+      b05: "Núi tiền chất, Thục Vương vây phục,\nMỏ Kim Tiền xe ngục vang rền.\nNép sau bánh gỗ kề bên,\nXích tù quật cướp, chạy lên phía rừng.",
+      b06: "Rừng đa vắng, ánh bừng sao tỏ,\nChú Cuội nâng đèn nhỏ dưới trăng.\nBóng tiên thấp thoáng Chị Hằng,\nLàng Đa dẫn lối, sương giăng cuối đèo.",
+      b07: "Ải hang hiểm, nhũ treo lối chắn,\nChàng Thạch Sanh chém rắn Chằn Tinh.\nLý Thông sau cột lặng rình,\nLuồn ven vách đá, bóng Linh thoát vòng.",
+      b08: "Cõi Tưởng Giới rung lòng đất rạn,\nNúi Sơn Tinh dựng vạn tầng mây.\nThủy Tinh sóng dữ dâng đầy,\nLinh lao đá nứt, hướng cây Đa già.",
+      b09: "Dâng mai đốt Cây Đa bùa khóa,\nThần Kim Quy thức lóa ánh ngời.\nBóng bà trong lệ khẽ rơi,\nLiệu con có kịp vượt khơi trở về?",
+      b10: "Ánh ngọc tỏa sơn khê mực nước,\nNgàn huyền linh xoay trước núi non.\nGiữa tâm, Linh đứng vẹn tròn,\nBừng lên Tưởng Giới, đứa con trở về."
+    },
+    C: {
+      b01: "Trong màn nghe bà kể,\nChuyện công chúa Mỵ Châu.\nBé Linh tròn năm tuổi,\nThề cứu nàng, nguyện cầu.",
+      b02: "Mười năm, đĩa lễ vỡ,\nChuỗi ngọc bừng ánh xanh.\nRời bàn thờ khói phủ,\nLinh ra hồ thật nhanh.",
+      b03: "Rơi hồ vào sương bạc,\nLạc Thanh Giang mù xa.\nTộc Rùa trao mai cổ:\nCứu Kim Quy, về nhà!",
+      b04: "Đeo mai qua Tam Giới,\nThác vàng mã cuốn nhào.\nGiữa xoáy trời cuồn cuộn,\nCánh Phượng Hoàng trăng cao.",
+      b05: "Mỏ Kim Tiền phục kích,\nXích cũi tù quật tan.\nBăng cướp lùi tán loạn,\nLinh thoát vào rừng ngàn.",
+      b06: "Giữa rừng đa đêm tối,\nCuội giơ đèn dưới trăng.\nVề Làng Đa chỉ lối,\nNgời bóng tiên Chị Hằng.",
+      b07: "Cửa hang sâu hiểm trở,\nThạch Sanh đánh Chằn Tinh.\nLý Thông rình sau đá,\nÔm mai, Linh lách mình.",
+      b08: "Sơn Tinh nâng vách núi,\nThủy Tinh sóng gầm rền.\nCõi chia, đường đá nứt,\nLinh giơ mai tiến lên.",
+      b09: "Gốc Đa, mai đốt ấn,\nMắt Kim Quy sáng ngời.\nLệ soi bóng bà vẫy:\n“Kịp về không, con ơi?”",
+      b10: "Ngọc xanh bừng mực nước,\nHuyền thoại tụ bốn bề.\nMở bức tranh Tưởng Giới,\nGọi đứa con trở về."
+    }
+  };
+  var orig = {};
+  beats.forEach(function (id) {
+    var el = document.querySelector("#" + id + " .cap");
+    if (el) orig[id] = el.getAttribute("data-prose") || el.textContent;
+  });
+  var btns = document.querySelectorAll(".segbar button[data-mode]");
+  var cards = document.querySelectorAll(".poem-card[data-poem]");
+  var status = document.getElementById("poem-status");
+
+  function setMode(mode) {
+    beats.forEach(function (id) {
+      var el = document.querySelector("#" + id + " .cap");
+      if (!el) return;
+      if (mode === "prose") {
+        el.textContent = orig[id] || "";
+        el.classList.remove("is-verse");
+      } else {
+        var txt = (poems[mode] && poems[mode][id]) || "";
+        el.textContent = "";
+        txt.split("\n").forEach(function (line, i) {
+          if (i > 0) el.appendChild(document.createElement("br"));
+          el.appendChild(document.createTextNode(line));
+        });
+        el.classList.add("is-verse");
+      }
+    });
+    btns.forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-mode") === mode));
+    });
+    cards.forEach(function (c) {
+      c.classList.toggle("is-active", c.getAttribute("data-poem") === mode);
+    });
+    if (status) {
+      status.innerHTML = 'Đang hiện trên 10 thẻ cảnh: <strong>' + (labels[mode] || mode) + '</strong> · <a href="#board">Xem trên thẻ cảnh ↑</a>';
+    }
+  }
+
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () { setMode(b.getAttribute("data-mode")); });
+  });
+})();
+</script>
+</body>
+</html>

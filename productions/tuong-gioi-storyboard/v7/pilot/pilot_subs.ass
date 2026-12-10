@@ -1,0 +1,21 @@
+﻿[Script Info]
+Title: Tuong Gioi v7 Pilot Subtitles
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Scrim,Noto Sans,62,&H46080A0C,&H00000000,&HFF000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: SubVI,Noto Sans,62,&H00FFFFFF,&H000000FF,&H00080A0C,&H78000000,-1,0,0,0,100,100,0.6,0,1,3.5,2.2,2,120,120,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:07.30,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(180,180)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:00.60,0:00:07.30,SubVI,,0,0,0,,{\fad(180,180)}Mười năm bà đi xa.\NĐêm giỗ, Linh chỉ còn một mình.
+Dialogue: 0,0:00:08.55,0:00:15.45,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(180,180)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:08.55,0:00:15.45,SubVI,,0,0,0,,{\fad(180,180)}Tưởng Giới. Tộc Rùa.\NVà Linh, Sử Tướng được chọn.
+Dialogue: 0,0:00:16.35,0:00:21.40,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(180,180)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:16.35,0:00:21.40,SubVI,,0,0,0,,{\fad(180,180)}Giữa cạm bẫy Mỏ Kim Tiền,\Ncô phải tự tìm lối sống.

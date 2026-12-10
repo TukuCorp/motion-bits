@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tưởng Giới — Agentic Ink Animation Workflow (v8)</title>
+<meta name="claude:search" content="Current v8 production playbook for the Tưởng Giới 60-second monochrome ink-wash teaser: 8-step workflow (90 cr Veo, 0 cr NB3 & Flow Music, -14.0 LUFS), lessons learned, tool/skill verdicts, verified numbers ledger, and collapsed v7 pilot archive.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3efe6;--ink:#1a1a1a;--mute:#5d5a54;--line:#d8d1c3;--teal:#1f8f7c;--red:#9e2a2b;--amber:#a16207;--card:#fbf8f2;--chip:#ede7da}
+[data-theme=dark]{--paper:#141413;--ink:#ece8df;--mute:#a19c92;--line:#34322e;--teal:#4fd1b9;--red:#f87171;--amber:#fbbf24;--card:#1c1b19;--chip:#262420}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#141413;--ink:#ece8df;--mute:#a19c92;--line:#34322e;--teal:#4fd1b9;--red:#f87171;--amber:#fbbf24;--card:#1c1b19;--chip:#262420}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15.5px/1.6 "Noto Sans",system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 18px 80px}
+header h1{font:700 clamp(28px,6vw,48px)/1.08 "Noto Serif",Georgia,serif;margin:0 0 10px;letter-spacing:-.01em}
+header p{color:var(--mute);max-width:70ch;margin:0 0 14px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:0 0 8px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn.pri{background:var(--teal);border-color:var(--teal);color:#fff}
+[data-theme=dark] .btn.pri{color:#0d1412}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.pri{color:#0d1412}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:22px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+.tile b{display:block;font:700 24px/1.15 "Noto Serif",Georgia,serif;color:var(--teal)}
+.tile span{color:var(--mute);font-size:12.5px}
+.tile a{font-weight:700;text-decoration:none;overflow-wrap:anywhere;font-size:12px}
+.flow{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scroll-snap-type:x mandatory}
+.step{flex:0 0 156px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:8px;padding:10px 12px;font-size:12.5px}
+.step b{display:block;font-size:13.5px;margin-bottom:2px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:12px 0 4px}
+.gal.wide{grid-template-columns:1fr}
+figure{margin:0;min-width:0}
+figure img{width:100%;display:block;border-radius:6px;border:1px solid var(--line)}
+figcaption{font-size:12px;color:var(--mute);margin-top:4px}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin:18px 0 24px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+a{color:var(--teal)}
+h2{font:700 24px/1.2 "Noto Serif",Georgia,serif;margin:40px 0 10px;padding-top:6px}
+h3{margin:24px 0 8px;font-size:16.5px}
+.sub{color:var(--mute);margin:0 0 12px;font-size:14px}
+.tw{overflow-x:auto;margin:12px 0 18px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;font-size:13px;min-width:680px;width:100%}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);font-weight:700}
+tr:last-child td{border-bottom:0}
+code{font:12px ui-monospace,Consolas,monospace;background:var(--chip);border:1px solid var(--line);border-radius:4px;padding:0 4px;overflow-wrap:anywhere}
+.tag{display:inline-block;padding:1px 7px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.t-use{background:rgba(31,143,124,.16);color:var(--teal)}
+.t-keep{background:rgba(161,98,7,.16);color:var(--amber)}
+.t-drop{background:rgba(158,42,43,.15);color:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:12px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13.5px}
+.card b{display:block;margin-bottom:4px;color:var(--ink)}
+.lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;margin:12px 0}
+.lesson{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:0 10px 10px 0;padding:11px 14px;font-size:13.5px}
+.lesson b{display:block;margin-bottom:4px;color:var(--ink)}
+.rules li{margin:6px 0}
+details.arch-det{margin:12px 0 18px}
+details.arch-det>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;color:var(--mute);font-size:13.5px;font-weight:600;padding:10px 4px;border-top:1px solid var(--line)}
+details.arch-det>summary::-webkit-details-marker{display:none}
+details.arch-det>summary::before{content:"▸";color:var(--mute);transition:transform .15s;flex:none}
+details.arch-det[open]>summary::before{transform:rotate(90deg)}
+.src{color:var(--mute);font-size:11.5px}
+footer{color:var(--mute);font-size:12.5px;margin-top:44px;padding-top:14px;border-top:1px solid var(--line)}
+@media (max-width:480px){.wrap{padding:20px 14px 64px}.tile b{font-size:21px}table{min-width:560px;font-size:12.5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Current Playbook · Tưởng Giới v8 Full 60 s Teaser · 2026-12-10</p>
+  <h1>Tưởng Giới — Animation Workflow</h1>
+  <p>End-to-end agentic ink-wash (<em>thủy mặc</em>) workflow from the completed <strong>v8</strong> 60.0 s production run: 8 verified stages, real credit &amp; loudness numbers, lessons learned, and tool/skill verdicts. Superseded v1–v7 pilot process and numbers are collapsed at the bottom.</p>
+  <div class="links">
+    <a class="btn pri" href="https://youtu.be/1oqUfLw-eis">Watch final v8 teaser (Public, 1440p, 60.0 s)</a>
+    <a class="btn" href="https://claude.ai/artifact/19MG717BexvW5DvPb6Lk31">Open v8 Storyboard &amp; Lục Bát Subs</a>
+  </div>
+</header>
+
+<div class="tiles">
+  <div class="tile"><b>90 cr</b><span>9 paid Veo takes / cap 100 (50 work + 40 personal, 2 filter refunds)</span></div>
+  <div class="tile"><b>0 cr</b><span>NB3 images (15 frames, 24/30 calls) &amp; Flow Music</span></div>
+  <div class="tile"><b>60.0 s</b><span>2560×1440 master (98.5 MB, 24 fps) · 1080p (54.6 MB)</span></div>
+  <div class="tile"><b>−14.0 LUFS</b><span>TP −2.65 dBTP (1440p AAC 320k) · B→C→B composed track</span></div>
+  <div class="tile"><b>10 / 10</b><span>beats with Linh + Option A Lục bát subs</span></div>
+  <div class="tile"><b>Public</b><span><a href="https://youtu.be/1oqUfLw-eis">youtu.be/1oqUfLw-eis</a> · fan-made credits &amp; CC-BY SFX</span></div>
+</div>
+
+<div class="flow" aria-label="v8 8-step production workflow">
+  <div class="step"><b>1 Story &amp; SVGs</b><code>beats-v8.json</code> + Ember SVGs (0 cr) → board</div>
+  <div class="step"><b>2 Shots &amp; Cap</b>11 shots + prompt drafts + 70/90/170 est. → 100 cr cap</div>
+  <div class="step"><b>3 NB3 Frames</b><code>/u/1</code> 2K start/end pairs (0 cr, 24/30 calls)</div>
+  <div class="step"><b>4 Veo Takes</b>3.1 Lite 8 s F2V, <code>/u/0</code>→<code>/u/1</code> (90 cr, 2 refunds)</div>
+  <div class="step"><b>5 Assembly</b><code>agy</code> ffmpeg + v7 reuse + <code>想界</code> still+push</div>
+  <div class="step"><b>6 Verse Subs</b>3 VN verse forms on board → A Lục bát picked</div>
+  <div class="step"><b>7 Flow Music</b>A/B/C Unlisted → ONE new B→C→B track + 7 SFX</div>
+  <div class="step"><b>8 Master &amp; Pub</b>−14.0 LUFS mux + Public upload w/ credits</div>
+</div>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#pipeline">1. v8 8-Step Pipeline</a>
+  <a href="#lessons">2. Lessons Learned</a>
+  <a href="#process">3. Coop + Necro Process</a>
+  <a href="#approaches">4. Chosen v8 Stack</a>
+  <a href="#skills">5. Skills Verdicts</a>
+  <a href="#tools">6. Tools &amp; Services</a>
+  <a href="#numbers">7. Verified Numbers Ledger</a>
+  <a href="#archive">8. Archived v7 &amp; Earlier</a>
+</nav>
+
+<h2 id="pipeline">1. v8 8-Step Production Pipeline</h2>
+<p class="sub">What actually ran on 2026-12-10 on Windows 11 (Intel Core i5-8250U 4c/8t, UHD 620 no CUDA, 15.84 GiB RAM, 14.3 GiB free on C:, <code>.coop/tg-v7/research/v7aud.md:59-62</code>). Helium browser lanes run strictly serial (<code>DEC-007</code>).</p>
+
+<div class="tw"><table>
+  <thead><tr><th>Step</th><th>Owner</th><th>Tool / Brief</th><th>Actual v8 Result &amp; Gate</th><th>Credits</th></tr></thead>
+  <tbody>
+    <tr><td><strong>1. Story &amp; SVG sketches</strong></td><td>agy + 5 Ember lanes</td><td><code>beats-v8.json</code> + <code>v8ins/v8sk1–3/v8post</code></td><td>10 causally linked beats (60.0 s), Linh in 10/10 scenes, jade beads → <code>#2fbfa5</code> turtle shell, radial <code>想界</code> poster → storyboard page (<code>tg-v8story/08-summary.md:2-3</code>).</td><td>0 cr</td></tr>
+    <tr><td><strong>2. Shot list &amp; credit cap</strong></td><td>Ember (<code>v8p1</code>, <code>v8p2</code>) + agy</td><td><code>shots-v8.json</code> + <code>CREDITS-ESTIMATE.md</code></td><td>11 shots (7 new F2V, 3 v7 reuse <code>s02/s03/s05</code>, 1 <code>s10</code> still+push). Estimate 70/90/170 cr → user approved <strong>100 cr hard cap</strong> (<code>tg-v8prod/ledger.tsv:5-6</code>; <code>CREDITS-ESTIMATE.md:3-8</code>).</td><td>0 cr</td></tr>
+    <tr><td><strong>3. NB3 2K keyframes</strong></td><td>Ember (<code>v8nb3</code>) + claude check</td><td>Flow NB3 (<code>/u/1</code> Pro) + <code>pose_check.py</code></td><td>15 frames (7 start/end pairs + blank-center <code>s10_start.png</code>), <strong>24/30 calls</strong>, balance 950→950. All 7 pairs passed <code>ssim_bg</code> 0.983–0.999, <code>changed</code> 0.028–0.108 (<code>v8nb3/NOTES.md:4,9-11,53-60</code>).</td><td>0 cr</td></tr>
+    <tr><td><strong>4. Veo 3.1 Lite F2V takes</strong></td><td>Ember (<code>v8veo</code>) + claude check</td><td>Veo 3.1 Lite 8 s 720p F2V (frames-only)</td><td>Work <code>/u/0</code> drained first (50→0 = 50 cr), then Personal <code>/u/1</code> (950→910 = 40 cr). <strong>9 paid takes = 90 cr</strong> + 2 filter-deleted refunds at 0 net cr (<code>v8/prod/CREDITS.md:8-36</code>; <code>v8veo/NOTES.md:4,37-39</code>).</td><td>90 cr</td></tr>
+    <tr><td><strong>5. Local assembly</strong></td><td>agy</td><td><code>assemble_v8.py</code> + <code>render_s10.py</code> (<code>ffmpeg</code>)</td><td>1920×1080 24 fps, v7 reuse on <code>s02/s03/s05</code>, <code>s10</code> 4% still+push with <code>_title_paths.svg</code> <code>想界</code> brush write-on, hard cuts / 0.3 s fades, zero warps → <code>tuong-gioi-v8-silent.mp4</code> 60.0 s Unlisted (<code>tg-v8prod/ledger.tsv:13-15</code>).</td><td>0 cr</td></tr>
+    <tr><td><strong>6. Subtitle verse options</strong></td><td>agy</td><td><code>subs/build_subs.py</code> + <code>POEMS.md</code> + <code>v8/index.html</code></td><td>3 prosody-checked Vietnamese verse forms (A Lục bát 6–8, B Song thất lục bát, C Ngũ ngôn) with clean <code>nosubs</code> base, previews, and live storyboard switcher → user picked <strong>Option A Lục bát</strong> (<code>tg-v8prod/ledger.tsv:17,19</code>).</td><td>0 cr</td></tr>
+    <tr><td><strong>7. Flow Music (A/B/C → B→C→B)</strong></td><td>Ember (<code>v8audio</code>, <code>v8yt3</code>, <code>v8bcb</code>)</td><td><code>flowmusic.app</code> (user signed in) + <code>mix_bcb.py</code></td><td>Uploaded A/B/C Unlisted cuts for taste pick; user requested ONE newly composed track with B→C→B arc (no crossfade). <code>v8bcb</code> generated 4 takes, picked <code>cand2</code> (65–125 s) + −18/−24 dB dips + 7 Freesound hits, loudnormed to −14.03 LUFS / −2.72 dBTP (<code>v8bcb/NOTES.md:5-8,63,104-138</code>).</td><td>0 cr</td></tr>
+    <tr><td><strong>8. Final mux &amp; Public upload</strong></td><td>agy + Ember (<code>v8ytfinal</code>)</td><td><code>mux_final.py</code> + <code>YT-DESCRIPTION.txt</code> + YouTube Studio</td><td>Burned <code>subs-A-lucbat.ass</code> onto <code>nosubs</code>, video-copied + muxed AAC 192k → <code>tuong-gioi-v8-final.mp4</code> (60.000 s, −14.0 LUFS, TP −2.37 dBTP, 0 black/freeze); Public upload with fan-made disclaimer &amp; CC BY 4.0 SFX attributions (<code>tg-v8final/04-build-agy.md:8-42</code>; <code>tg-v8final/ledger.tsv:4-9</code>).</td><td>0 cr</td></tr>
+  </tbody>
+</table></div>
+
+<h3>Core production &amp; credit rules</h3>
+<ul class="rules">
+  <li><strong>Clean ink before video:</strong> bold dark ink silhouettes (<code>#101010–#303030</code>), smooth pale fog (<code>#B0B0B0–#F0F0F0</code>), single <code>#2fbfa5</code> teal accent, zero dry-brush noise on faces. Fix framing and props in 0-cr NB3 stills, never via video retakes. <span class="src">(v7-workflow.md:27; v8nb3/NOTES.md:18-23)</span></li>
+  <li><strong>Frames-only F2V &amp; live quote check:</strong> never combine <code>@Linh</code> with start+end frames in Veo Lite. Read live balance before opening a tab, drain Work <code>/u/0</code> (50 cr/day, no rollover, peak-blocked ~14:00–17:00 UTC) down to &lt;10 cr before Personal <code>/u/1</code>, verify live 10 cr quote + running cap before plain <strong>Approve</strong> (never click “Always approve in project”). <span class="src">(v8/prod/CREDITS.md:3-4,33-36)</span></li>
+  <li><strong>Audio headroom &amp; upload size:</strong> target WAV true peak ≤−2.5 dBTP (<code>v8bcb</code> used −2.8 ceiling → −2.72 dBTP) so post-AAC mux stays well under −1.5 dBTP (−2.37 dBTP measured). For <code>browse</code> Studio uploads over 50 MB, re-encode an upload copy at 5.5M bitrate (<code>libx264 -b:v 5.5M -maxrate 6M -bufsize 12M</code> → ~41.7 MB). <span class="src">(v8audio/NOTES.md:32-33; v8bcb/NOTES.md:114-115; v8yt3/NOTES.md:30-39; tg-v8final/ledger.tsv:9)</span></li>
+  <li><strong>Public fan-made credits:</strong> include explicit non-commercial fan-made disclaimer citing <em>Tưởng Giới</em> (Nhất Quang, 2022), list every AI tool &amp; SIL OFL font, and carry exact CC BY 4.0 attribution + modification notes for every Freesound SFX actually used in the final mix. <span class="src">(tg-v8final/04-build-agy.md:42; tg-v8final/ledger.tsv:4-5)</span></li>
+</ul>
+
+<h2 id="lessons">2. Lessons Learned (v8 Evidence)</h2>
+<p class="sub">Eight durable production lessons recorded directly from the 2026-12-10 v8 story, shoot, and final master runs.</p>
+<div class="lessons">
+  <div class="lesson"><b>1. Music “fusion” = compose ONE new track, not a crossfade</b>When the user asked to fuse options B and C into a B→C→B arc, crossfading the old tracks (different keys/tempos) was rejected; composing a single new Flow Music track with the three-part arc in the prompt produced a cohesive low→high→low curve (corr 0.91–0.99 vs new bed, ≈0.00 vs old beds). <span class="src">(tg-v8final/ledger.tsv:3; v8bcb/NOTES.md:5-8,159-160)</span></div>
+  <div class="lesson"><b>2. Vietnamese verse subtitles beat prose</b>Replacing prose captions with prosody-checked <em>lục bát</em> (6–8, max 2 lines/screen, continuous rhyme across all 10 beats) gave the teaser sung-legend rhythm and cleaner phone readability. <span class="src">(tg-v8prod/10-subs-poem.md:2-4; tg-v8prod/ledger.tsv:17,19)</span></div>
+  <div class="lesson"><b>3. Keep the protagonist visible in every beat (10/10)</b>Placing Linh visibly in all 10 beats alongside one returning visual token (jade beads → <code>#2fbfa5</code> turtle shell) eliminated the disconnected slideshow feel of v1–v6. <span class="src">(tg-v8story/08-summary.md:3; tg-v8story/04-checks.md:2-4)</span></div>
+  <div class="lesson"><b>4. Check Ember lane outputs directly when a lane goes idle</b>Ember lane <code>v8p1</code> wrote its full 17 KB <code>prompts.md</code> deliverable and went idle without sending its <code>hc send</code> report-back; inspecting expected output paths unblocked the merge immediately. <span class="src">(tg-v8prod/07-verify-r1.md:6)</span></div>
+  <div class="lesson"><b>5. Startup “blocked (auth)” alerts on <code>agy</code> are false alarms</b>Transient auth-block notices on <code>agy</code> startup clear on their own; verify actual workspace read/run capability before restarting or abandoning a peer session. <span class="src">(tg-night/ledger.tsv:4; tg-v8final/11-docs.md:6)</span></div>
+  <div class="lesson"><b>6. Budget one fix round for Ember SVG sketch drift</b>Generated storyboard SVGs drifted on hair styling (<code>b07</code>) and held props (<code>b06</code> lantern, plus minor lantern hold in <code>s06</code> NB3); plan one targeted visual review and fix pass before locking frames. <span class="src">(tg-v8story/08-summary.md:5-6; tg-v8prod/ledger.tsv:10)</span></div>
+  <div class="lesson"><b>7. Flow Music needs the user’s one-time sign-in</b>Agents never sign in or pass Google auth gates. Once the user signs in on Helium (<code>flowmusic.app</code>), subsequent lanes (<code>v8audio</code>, <code>v8bcb</code>) generate free WAV tracks at 0 Flow video credits. <span class="src">(v7audio/NOTES.md:18-25; v8/prod/audio/NOTES.md:15-19; v8bcb/NOTES.md:18-24)</span></div>
+  <div class="lesson"><b>8. Drain Work Flow <code>/u/0</code> (50 cr/day) before Personal Pro</b>Always read <code>/u/0</code> first (50 cr/day, no rollover, peak-blocked ~14:00–17:00 UTC) and spend it down to 0 before switching tabs to <code>/u/1</code>; in v8 this saved 50 Pro credits (50 work + 40 personal = 90 cr). <span class="src">(v8/prod/CREDITS.md:3,8-20,33-34; v8veo/NOTES.md:37)</span></div>
+</div>
+
+<h2 id="process">3. Process: Coop + Necro Lanes</h2>
+<div class="cards">
+  <div class="card"><b>Role split</b>Driver: Claude (<code>t1j6</code>) owns framing, planning, lane launches, visual/audio signoff, and verification (≤3% weekly quota). Peer/builder: <code>agy</code> owns repo tools, assembly, subtitle prosody, QA, and docs. Labor: free <code>opencode</code> Ember necro lanes run sketches, prompt drafts, NB3, Veo, Flow Music, and Studio uploads. <span class="src">(tg-v8prod/08-summary.md:2,5; tg-v8final/ledger.tsv:2)</span></div>
+  <div class="card"><b>Serial browser rule (<code>DEC-007</code>)</b>Helium shares one live profile, so browser lanes ran strictly one at a time (<code>v8nb3 → v8veo → v8audio → v8yt3 → v8bcb → v8ytfinal</code>), each opening and closing its own tab and never using Google’s in-page account switcher. <span class="src">(tg-v8prod/09-shoot.md:3; v8veo/NOTES.md:37,45)</span></div>
+  <div class="card"><b>User checkpoints</b>Four human gates only: story approval, 100 cr budget cap approval, one-time <code>flowmusic.app</code> login, and creative picks (Option A Lục bát, B→C→B composed track, Public release with credits). <span class="src">(tg-v8prod/ledger.tsv:6,8,17; tg-v8final/ledger.tsv:3-4)</span></div>
+</div>
+
+<h2 id="approaches">4. Chosen v8 Stack</h2>
+<div class="tw"><table>
+  <thead><tr><th>Dimension</th><th>Chosen v8 Approach</th><th>Status</th><th>Evidence</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Story &amp; poster</strong></td><td><strong>10-beat Linh-everywhere spine + radial <code>想界</code> poster</strong></td><td><span class="tag t-use">Proven</span></td><td>Linh visible 10/10, single jade→shell <code>#2fbfa5</code> thread, blank-center NB3 poster + <code>_title_paths.svg</code> brush write-on (<code>tg-v8story/08-summary.md:3</code>; <code>v8nb3/NOTES.md:46</code>).</td></tr>
+    <tr><td><strong>Keyframes</strong></td><td><strong>NB3 2K on <code>/u/1</code> Pro + <code>pose_check.py</code></strong></td><td><span class="tag t-use">Proven</span></td><td>15 frames in 24/30 calls at 0 cr; all 7 pairs passed bg SSIM 0.983–0.999 (<code>v8nb3/NOTES.md:10-11,53-60</code>).</td></tr>
+    <tr><td><strong>Video model</strong></td><td><strong>Veo 3.1 Lite F2V (native 720p, 8 s) + v7 reuse</strong></td><td><span class="tag t-use">Proven</span></td><td>7 new takes (9 paid = 90 cr, 2 filter refunds) + 3 reused v7 takes (<code>s02/s03/s05</code>, saving 30 cr) (<code>v8veo/NOTES.md:4,10-18</code>; <code>CREDITS-ESTIMATE.md:9</code>).</td></tr>
+    <tr><td><strong>Subtitles</strong></td><td><strong>Vietnamese Lục bát verse + 62 px Noto Sans Bold ASS</strong></td><td><span class="tag t-use">Proven</span></td><td>Max 2 lines/beat, 100% continuous rhyme, crisp diacritics over feathered dark scrim, verified across 20-frame 3 s strip (<code>tg-v8final/04-build-agy.md:38</code>).</td></tr>
+    <tr><td><strong>Audio</strong></td><td><strong>Single composed Flow Music B→C→B track + 7 Freesound hits + dips</strong></td><td><span class="tag t-use">Proven</span></td><td><code>cand2</code> (65–125 s) + −18/−24 dB dips + 7 licensed SFX (2 CC BY 4.0, 5 CC0); −14.0 LUFS / −2.37 dBTP post-AAC (<code>v8bcb/NOTES.md:104-152</code>; <code>04-build-agy.md:30-32</code>).</td></tr>
+    <tr><td><strong>Assembly &amp; QA</strong></td><td><strong><code>ffmpeg</code> + <code>mux_final.py</code> + 3 s strips</strong></td><td><span class="tag t-use">Proven</span></td><td>Stream-copy video mux, automated <code>ffprobe</code> + <code>ebur128</code> + <code>loudnorm</code> + <code>blackdetect</code>/<code>freezedetect</code> + visual contact sheet (<code>tg-v8final/04-build-agy.md:17-38</code>).</td></tr>
+  </tbody>
+</table></div>
+
+<details class="arch-det">
+  <summary>Earlier approaches (v1–v6) &amp; rejected alternatives</summary>
+  <div class="tw"><table>
+    <thead><tr><th>Dimension</th><th>Earlier / Rejected Approach</th><th>Verdict</th><th>Why dropped</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Music fusion</strong></td><td>Crossfading old B (F minor ~81 BPM) and C (C# minor ~120 BPM) mixes</td><td><span class="tag t-drop">Rejected in v8</span></td><td>User requested ONE newly composed track with the B→C→B arc inside the composition itself (<code>tg-v8final/ledger.tsv:3</code>; <code>v8bcb/NOTES.md:7-8</code>).</td></tr>
+      <tr><td><strong>Subtitles</strong></td><td>Prose captions; 40 px cursive Playball via HyperFrames (v4–v6)</td><td><span class="tag t-drop">Superseded</span></td><td>Verse reads like a sung legend; cursive vanished on pale fog and HyperFrames slowed render (~10 min) (<code>tg-v8prod/10-subs-poem.md:2</code>; <code>v7-workflow.md:93</code>).</td></tr>
+      <tr><td><strong>Visual medium</strong></td><td>Papercraft diorama (v1) &amp; flat 2D comic (v1–v3)</td><td><span class="tag t-drop">Rejected for ink</span></td><td>Paper-doll / bobble-head faces with no acting; kept only for separate non-ink projects (<code>tg-v7/00-brief.md:29</code>).</td></tr>
+      <tr><td><strong>Motion engine</strong></td><td>Code warps/pose crossfades (v5a–c), Omni 360p faces (v6), <code>@Linh</code>+F2V combined</td><td><span class="tag t-drop">Rejected (DEC-012)</span></td><td>Warps looked watery; 360p softened faces; live probe proved Veo Lite cannot combine <code>@Linh</code> with start+end frames (<code>v7nb3.md:69</code>; <code>v7bible/NOTES.md:62-64</code>).</td></tr>
+      <tr><td><strong>Story &amp; QA</strong></td><td>14×4 s slideshow, Flow-blocked classroom <code>b03</code>, whole-frame RANSAC <code>motion_gate.py</code></td><td><span class="tag t-drop">Dropped</span></td><td>Classroom safety-deleted every attempt; RANSAC absorbed character motion into camera fit (<code>v7/STORYBOARD.md:20</code>; <code>v7-workflow.md:75</code>).</td></tr>
+    </tbody>
+  </table></div>
+</details>
+
+<h2 id="skills">5. Skills Verdict Table</h2>
+<p class="sub">Active skills for ink-wash video production (audited across installed skills in <code>.coop/tg-v7/research/v7skl.md</code>).</p>
+<div class="tw"><table>
+  <thead><tr><th>Skill / Group</th><th>Verdict</th><th>Role &amp; evidence</th></tr></thead>
+  <tbody>
+    <tr><td><code>huashu-art-motion</code></td><td><span class="tag t-use">Use (mine)</span></td><td>Director framing + 15% subtitle-band mask and edge-gradient blank logic adopted into QA scripts (<code>v7skl.md:38</code>).</td></tr>
+    <tr><td><code>anidoodle</code></td><td><span class="tag t-use">Use (craft)</span></td><td>Returning-token story rule (jade beads → turtle shell) and bed-ducking pattern used through v8 (<code>v7skl.md:24</code>; <code>tg-v8story/08-summary.md:3</code>).</td></tr>
+    <tr><td><code>hyperframes</code>, <code>hyperframes-cli</code></td><td><span class="tag t-keep">Titles only</span></td><td>Replaced by <code>ffmpeg</code>+ASS for cut/sub assembly; retained for complex animated title/calligraphy cards (<code>v7-workflow.md:97,109</code>).</td></tr>
+    <tr><td><code>impeccable</code>, <code>animate</code>, <code>choreograph</code>, <code>emil-design-eng</code></td><td><span class="tag t-keep">Keep (UI)</span></td><td>Storyboard and workflow HTML artifact polish and responsive interaction (<code>v7skl.md:25,33-34,41</code>).</td></tr>
+    <tr><td><code>media-use</code>, <code>line-art-animation</code></td><td><span class="tag t-keep">Keep (fallback)</span></td><td>Local mixing/grading reference (skip paid HeyGen); SVG ink fallback for non-Flow shots (<code>v7skl.md:44-45</code>).</td></tr>
+    <tr><td><code>papercraft</code>, <code>pixelcore</code>, <code>games/studio</code></td><td><span class="tag t-keep">Other projects</span></td><td>Non-ink productions only (<code>v7skl.md:47,49,91</code>).</td></tr>
+  </tbody>
+</table></div>
+<details class="arch-det">
+  <summary>Dropped &amp; rejected skills / external tools</summary>
+  <div class="tw"><table>
+    <thead><tr><th>Skill / Tool</th><th>Verdict</th><th>Reason &amp; evidence</th></tr></thead>
+    <tbody>
+      <tr><td><code>reverse-any-video</code>, <code>style-sampling</code></td><td><span class="tag t-drop">Drop</span></td><td>Require paid HyperFrames Pro; replaced by local <code>ffmpeg</code> cadence pass (<code>v7skl.md:52,54</code>; <code>v7-workflow.md:117</code>).</td></tr>
+      <tr><td>Web/mobile Emil skills (<code>animate-expo</code>, <code>write-swift</code>, <code>ask-sonner</code>, <code>break-ui</code>, etc.)</td><td><span class="tag t-drop">Drop</span></td><td>Zero usage in ink video production; React Native / Swift / web-only (<code>v7skl.md:26-37,42-55</code>).</td></tr>
+      <tr><td><code>Higgsfield/Seedance</code>, <code>RIFE</code>, <code>puppet-warp</code>, <code>MusicGen</code>, <code>DaVinci MCP</code>, <code>ComfyUI</code></td><td><span class="tag t-drop">Reject</span></td><td>Violate free-first, no-warp, CC-BY-NC commercial licence, &gt;200 MB cap, or no-CUDA constraints (<code>v7skl.md:68-75</code>; <code>v7-workflow.md:123</code>).</td></tr>
+    </tbody>
+  </table></div>
+</details>
+
+<h2 id="tools">6. Tools &amp; Services Matrix</h2>
+<div class="tw"><table>
+  <thead><tr><th>Tool / Service</th><th>Verdict</th><th>Cost / Limit</th><th>Operational note &amp; evidence</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Google Flow NB3</strong> (<code>/u/1</code> Pro)</td><td><span class="tag t-use">Core</span></td><td>0 cr · 75/day 2K</td><td>2K downloads are 2720×1530 (resize via Lanczos4 to 1920×1080); use Unicode-safe <code>cv2.imdecode(np.fromfile(...))</code> for accented Vietnamese filenames (<code>v8nb3/NOTES.md:12,26</code>).</td></tr>
+    <tr><td><strong>Veo 3.1 Lite F2V</strong> (native 720p)</td><td><span class="tag t-use">Core</span></td><td>10 cr flat / 8 s clip (<code>/u/0</code> 50/day → <code>/u/1</code>)</td><td>8 s only in F2V; frames-only (no <code>@Linh</code>); filter-deleted clips refund to 0 net cr; timeout downloads can be re-fetched on the same project at 0 extra cr (<code>v8/prod/CREDITS.md:33-36</code>).</td></tr>
+    <tr><td><strong>Google Flow Music</strong> (<code>flowmusic.app</code>)</td><td><span class="tag t-use">Core (free)</span></td><td>0 video cr (user signed in)</td><td>Once user signs in on Helium, Instrumental mode generates ~160–181 s stereo 48 kHz WAVs free; supports multi-part arc prompts for single-track B→C→B scores (<code>v8/prod/audio/NOTES.md:15-21</code>; <code>v8bcb/NOTES.md:18-28,60-65</code>).</td></tr>
+    <tr><td><strong><code>browse</code> (Helium)</strong></td><td><span class="tag t-use">Core</span></td><td>Free local extension</td><td>Strict serial queue (<code>DEC-007</code>), own tab, close after, never sign in; Studio upload cap is 50 MB so re-encode &gt;50 MB masters at 5.5M (<code>v8yt3/NOTES.md:30-35</code>; <code>tg-v8final/ledger.tsv:9</code>).</td></tr>
+    <tr><td><strong><code>ffmpeg</code> + <code>ffprobe</code> + <code>libass</code></strong></td><td><span class="tag t-use">Core</span></td><td>Free local CLI (v8.1)</td><td>Assembly, <code>s10</code> zoompan + SVG path write-on, 62 px Noto Sans Bold ASS subs, two-pass <code>loudnorm</code>, <code>ebur128</code>, black/freeze checks, contact sheets (<code>04-build-agy.md:17-38</code>).</td></tr>
+    <tr><td><strong><code>opencode</code> (Ember) &amp; <code>agy</code></strong></td><td><span class="tag t-use">Core agents</span></td><td>Free Go lane / Gemini quota</td><td>Ember executes SVG, prompt, browser, music, and upload lanes; <code>agy</code> owns tools, assembly, subs, QA, and docs (check idle lane files if report-back drops, <code>07-verify-r1.md:6</code>).</td></tr>
+    <tr><td><strong><code>pose_check.py</code> &amp; <code>mux_final.py</code></strong></td><td><span class="tag t-use">Core QA</span></td><td>Free local Python</td><td><code>pose_check.py</code> gates NB3 pairs (bg SSIM ≥0.80, changed 0.02–0.35); <code>mux_final.py</code> verifies duration, streams, LUFS, TP ≤−1.5 dBTP, black/freeze, and 3 s strip (<code>v8nb3/NOTES.md:50-62</code>; <code>04-build-agy.md:10,25-34</code>).</td></tr>
+    <tr><td><strong><code>yt-dlp</code></strong></td><td><span class="tag t-use">Core</span></td><td>Free local CLI</td><td>Reference capture + independent YouTube verification of duration, visibility, and channel (<code>tg-v8prod/ledger.tsv:14-15</code>).</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="numbers">7. Verified Numbers Ledger (v8)</h2>
+<p class="sub">Every measured v8 production metric from 2026-12-10 with its exact source <code>file:line</code>.</p>
+<div class="tw"><table>
+  <thead><tr><th>Category</th><th>Metric</th><th>Measured v8 value</th><th>Source</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Credits</strong></td><td>v8 Veo video spend</td><td><strong>90 cr</strong> (cap 100): Work <code>/u/0</code> 50→0 (<strong>50 cr</strong>) + Personal <code>/u/1</code> 950→910 (<strong>40 cr</strong>); 9 paid takes + 2 filter-deleted refunds (0 net)</td><td><code>v8/prod/CREDITS.md:8-36</code>; <code>v8veo/NOTES.md:4,39</code></td></tr>
+    <tr><td><strong>Credits</strong></td><td>NB3 2K keyframes &amp; Flow Music</td><td><strong>0 cr</strong> · NB3 24/30 calls (15 frames, balance 950→950); Flow Music 0 video cr</td><td><code>v8nb3/NOTES.md:9-11</code>; <code>v8bcb/NOTES.md:22-24</code></td></tr>
+    <tr><td><strong>Savings</strong></td><td>v7 pilot reuse (<code>s02/s03/s05</code>)</td><td>Saved <strong>30 Flow cr</strong> (3 takes) + 7–11 NB3 calls vs shooting all 10 beats fresh</td><td><code>v8/prod/CREDITS-ESTIMATE.md:9,40-43</code></td></tr>
+    <tr><td><strong>NB3 QA</strong></td><td><code>pose_check</code> (7 new pairs)</td><td><code>ssim_bg</code> <strong>0.983–0.999</strong>, <code>changed</code> <strong>0.028–0.108</strong> (all 7 PASS; <code>s09b_end</code> passed on v5 at 0.031)</td><td><code>v8nb3/NOTES.md:23,53-62</code></td></tr>
+    <tr><td><strong>Veo takes</strong></td><td>7 native 720p winners</td><td><code>1280×720</code>, 24 fps, 190 frames, 7.930 s each; <code>s07</code> &amp; <code>s08</code> took 2 paid takes, others 1</td><td><code>v8veo/NOTES.md:8-18,39</code></td></tr>
+    <tr><td><strong>Music arc</strong></td><td><code>music-BCB.wav</code> (<code>cand2</code> 65–125 s)</td><td><code>60.000 s</code>, 48 kHz stereo, −14.03 LUFS / −2.72 dBTP; 5 s <code>ebur128 S</code>: −14.9…−16.2 → −11.9/−11.8 → −18.2 LUFS; dips −32.8 dBFS @49.7 s, −40.7 dBFS @52.7 s</td><td><code>v8bcb/NOTES.md:129-152</code></td></tr>
+    <tr><td><strong>SFX</strong></td><td>Licensed Freesound hits</td><td><strong>7 hits</strong> (2 × CC BY 4.0 by <code>kevp888 / Kevin Luce</code> + 5 × CC0 1.0), processed (−0.5 st, 80 Hz HP, short echo)</td><td><code>v8bcb/NOTES.md:106-124</code>; <code>04-build-agy.md:42</code></td></tr>
+    <tr><td><strong>Master (1080p)</strong></td><td><code>tuong-gioi-v8-final.mp4</code></td><td><strong>60.000000 s</strong>, 1920×1080, 24 fps, h264 + AAC 192k 48 kHz, <strong>54,599,231 B</strong>, <code>ebur128</code> <strong>−14.0 LUFS</strong> (LRA 5.7), <code>loudnorm</code> −14.09 LUFS / <strong>TP −2.37 dBTP</strong>, 0 black / 0 freeze</td><td><code>.coop/tg-v8final/04-build-agy.md:8,25-34</code></td></tr>
+    <tr><td><strong>Master (1440p Public)</strong></td><td><code>tuong-gioi-v8-final-1440p.mp4</code></td><td><strong>60.000 s</strong>, 2560×1440 (Lanczos + post-scale ASS), 24 fps, h264 CRF 16 + AAC 320k, <strong>98.51 MB</strong>, <code>ebur128</code> −13.9 LUFS / <code>loudnorm</code> −14.06 LUFS / TP −2.65 dBTP · Public <a href="https://youtu.be/1oqUfLw-eis">youtu.be/1oqUfLw-eis</a></td><td><code>v8/prod/final/qa/qa_1440p.json</code></td></tr>
+    <tr><td><strong>Review cuts</strong></td><td>Unlisted YouTube review URLs</td><td>Silent: <code>youtu.be/bqzRDrjZFTU</code> · Music A: <code>Dyo7GeQvSpk</code> · B: <code>xfdWr9dwdNE</code> · C: <code>PPL7hhPZxmI</code></td><td><code>tg-v8prod/ledger.tsv:14</code>; <code>v8yt3/NOTES.md:6-8</code></td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="archive">8. Archived v7 Pilot &amp; Earlier Material (Superseded)</h2>
+<details class="arch-det">
+  <summary>v7 pilot numbers, 22.0 s proof gallery &amp; v7-only process notes (superseded by v8)</summary>
+  <p class="sub">The 2026-12-10 <strong>v7 pilot</strong> (<a href="https://youtu.be/fSdDHFBlkeU">Unlisted 22.0 s cut</a>) proved NB3 identity lock and Veo 3.1 Lite 720p F2V on 3 beats (<code>v7_03</code>, <code>v7_05</code>, <code>v7_06</code>) that were later reused in v8 as <code>s02</code>, <code>s03</code>, and <code>s05</code>.</p>
+  <div class="tiles">
+    <div class="tile"><b>30 cr</b><span>v7 pilot: 3 takes on <code>/u/1</code> (930→900)</span></div>
+    <div class="tile"><b>0 cr</b><span>v7 NB3: 9/25 calls (sheet + 6 frames)</span></div>
+    <div class="tile"><b>22.0 s</b><span>1920×1080, 24 fps, 19.47 MB</span></div>
+    <div class="tile"><b>−13.9</b><span>LUFS · TP −1.7 dBTP (fallback bed)</span></div>
+    <div class="tile"><b>52 / 29.5</b><span>blind audio A/B: v7 mix vs v6</span></div>
+  </div>
+  <div class="gal">
+    <figure><img src="img/linh_sheet.jpg" alt="Linh character sheet" loading="lazy"><figcaption>Linh master sheet (NB3, 0 cr — reused in v8)</figcaption></figure>
+    <figure><img src="img/v7_03_start.jpg" alt="v7_03 altar start frame" loading="lazy"><figcaption>v7_03 altar start (reused as v8 s02)</figcaption></figure>
+    <figure><img src="img/v7_05_start.jpg" alt="v7_05 Tộc Rùa start frame" loading="lazy"><figcaption>v7_05 Tộc Rùa start (reused as v8 s03)</figcaption></figure>
+    <figure><img src="img/v7_06_start.jpg" alt="v7_06 Mỏ Kim Tiền start frame" loading="lazy"><figcaption>v7_06 Mỏ Kim Tiền start (reused as v8 s05)</figcaption></figure>
+  </div>
+  <div class="gal wide">
+    <figure><img src="img/strip_03.jpg" alt="v7_03 3 fps strip" loading="lazy"><figcaption>v7_03 take 1 (3 fps): identity holds, teal glow, no warp</figcaption></figure>
+    <figure><img src="img/strip_06.jpg" alt="v7_06 3 fps strip" loading="lazy"><figcaption>v7_06 take 1 (8 s generated, trimmed in assembly)</figcaption></figure>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>v7 Metric / Event</th><th>Measured value / fix</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td><strong>v7 pilot credits</strong></td><td>30 cr total (cap 60): <code>/u/0</code> 8→8 (0 cr), <code>/u/1</code> 930→900 (3×10 cr); NB3 9/25 calls (0 cr)</td><td><code>v7/CREDITS.md:3,23-26</code>; <code>v7bible/NOTES.md:9-12</code></td></tr>
+      <tr><td><strong>v7 NB3 QA &amp; framing</strong></td><td><code>pose_check</code> bg SSIM 0.988–0.996, changed 0.153–0.254; face-height retries <code>v7_05</code> 20%→24%, <code>v7_06</code> 14%→27%</td><td><code>v7bible/NOTES.md:16-18,31-33,42-44</code></td></tr>
+      <tr><td><strong>v7 audio fallback &amp; blind A/B</strong></td><td>Flow Music hit login gate → fallback bed <code>Yearning</code> 142–164 s + VN hits + −24 dB dip won blind A/B <strong>52.0 vs 29.5</strong> (seed <code>20261210</code>)</td><td><code>v7audio/NOTES.md:18-25,36-67</code>; <code>v7/AUDIO-AB.md:18-34</code></td></tr>
+      <tr><td><strong>v7 pilot master &amp; QA</strong></td><td><code>tuong-gioi-v7-pilot.mp4</code>: 22.000 s, 19,470,480 B, −13.9 LUFS, −1.7 dBTP; <code>pilot_check.py</code> PASS (<code>roi_mean_diff=4.685</code>)</td><td><code>v7/PILOT.md:10-16</code>; <code>v7-workflow.md:96</code></td></tr>
+      <tr><td><strong>v7 live UI discoveries</strong></td><td>Veo Lite F2V refused 6 s (“only supports 8-second videos”); <code>@Linh</code> cannot combine with F2V; NB3 editor check needs visible button; blind A/B must not log source floats in NOTES</td><td><code>v7flow/NOTES.md:8-10</code>; <code>v7bible/NOTES.md:58-70</code>; <code>AUDIO-AB.md:8-9</code></td></tr>
+    </tbody>
+  </table></div>
+</details>
+
+<details class="arch-det">
+  <summary>Superseded v4–v6 artifacts &amp; plans (2 items)</summary>
+  <div class="cards">
+    <div class="card"><b>Old board (<code>site/index.html:68-228</code>)</b>v4 3-style board (Ink/Flat/Paper), 40 px cursive subs, and Flow-blocked classroom <code>b03</code> are archived inside the <a href="https://claude.ai/artifact/19MG717BexvW5DvPb6Lk31">v8 storyboard</a>.</div>
+    <div class="card"><b>v5 motion plan &amp; v7 workflow md</b><code>plans/2026-12-09-tg-ink-v5-motion-plan.html</code> (warps, 30 fps, Omni 360p) and <code>plans/2026-12-10-tg-v7-workflow.md</code> (22 s pilot) are superseded by <code>plans/2026-12-10-tg-v8-workflow.md</code>.</div>
+  </div>
+</details>
+
+<footer>
+  Sources: <code>plans/2026-12-10-tg-v8-workflow.md</code> · <code>.coop/tg-v8story/</code> · <code>.coop/tg-v8prod/</code> · <code>.coop/tg-v8final/</code> · <code>productions/tuong-gioi-storyboard/v8/prod/</code> · updated 2026-12-10.
+</footer>
+
+</div>
+</body>
+</html>

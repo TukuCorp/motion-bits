@@ -1,0 +1,284 @@
+{
+  "A-ru": {
+    "wav_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "60.000000",
+        "size": "11520078"
+      }
+    },
+    "wav_loudnorm": {
+      "input_i": "-14.08",
+      "input_tp": "-2.49",
+      "input_lra": "5.60",
+      "input_thresh": "-24.38",
+      "output_i": "-13.98",
+      "output_tp": "-2.00",
+      "output_lra": "5.70",
+      "output_thresh": "-24.21",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.02"
+    },
+    "wav_ebur128": {
+      "I_LUFS": -13.9,
+      "peak_dBFS": null,
+      "LRA_LU": 5.5
+    },
+    "mp4_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "60.000000",
+        "size": "56833251"
+      }
+    },
+    "mp4_loudnorm_audio": {
+      "input_i": "-14.11",
+      "input_tp": "-2.21",
+      "input_lra": "5.60",
+      "input_thresh": "-24.40",
+      "output_i": "-13.97",
+      "output_tp": "-2.00",
+      "output_lra": "5.70",
+      "output_thresh": "-24.21",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.03"
+    },
+    "mp4_video_hash_matches_silent": true,
+    "rms_5s_blocks_dbFS": {
+      "0-5": -13.0,
+      "5-10": -17.0,
+      "10-15": -18.3,
+      "15-20": -16.4,
+      "20-25": -12.3,
+      "25-30": -12.8,
+      "30-35": -14.7,
+      "35-40": -12.1,
+      "40-45": -16.5,
+      "45-50": -13.7,
+      "50-55": -15.5,
+      "55-60": -14.8
+    },
+    "dip_primary_pre_poster": {
+      "before_51.5-52.35": -14.9,
+      "centre_52.65-52.95": -39.6,
+      "after_53.15-54.0": -12.0
+    },
+    "dip_secondary_pre_tear": {
+      "before_48.5-49.4": -15.8,
+      "centre_49.7-49.95": -36.7,
+      "after_50.15-51.0": -17.8
+    }
+  },
+  "B-hanh-trinh": {
+    "wav_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "60.000000",
+        "size": "11520078"
+      }
+    },
+    "wav_loudnorm": {
+      "input_i": "-14.02",
+      "input_tp": "-2.48",
+      "input_lra": "4.90",
+      "input_thresh": "-24.14",
+      "output_i": "-13.78",
+      "output_tp": "-2.00",
+      "output_lra": "4.20",
+      "output_thresh": "-23.87",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.22"
+    },
+    "wav_ebur128": {
+      "I_LUFS": -13.9,
+      "peak_dBFS": null,
+      "LRA_LU": 4.8
+    },
+    "mp4_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "60.000000",
+        "size": "56847254"
+      }
+    },
+    "mp4_loudnorm_audio": {
+      "input_i": "-14.05",
+      "input_tp": "-2.29",
+      "input_lra": "4.90",
+      "input_thresh": "-24.18",
+      "output_i": "-13.79",
+      "output_tp": "-2.00",
+      "output_lra": "4.20",
+      "output_thresh": "-23.88",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.21"
+    },
+    "mp4_video_hash_matches_silent": true,
+    "rms_5s_blocks_dbFS": {
+      "0-5": -16.2,
+      "5-10": -16.7,
+      "10-15": -13.1,
+      "15-20": -13.9,
+      "20-25": -13.4,
+      "25-30": -12.5,
+      "30-35": -12.6,
+      "35-40": -11.6,
+      "40-45": -13.8,
+      "45-50": -11.9,
+      "50-55": -14.7,
+      "55-60": -15.1
+    },
+    "dip_primary_pre_poster": {
+      "before_51.5-52.35": -14.4,
+      "centre_52.65-52.95": -40.5,
+      "after_53.15-54.0": -13.4
+    },
+    "dip_secondary_pre_tear": {
+      "before_48.5-49.4": -13.9,
+      "centre_49.7-49.95": -35.4,
+      "after_50.15-51.0": -15.9
+    }
+  },
+  "C-su-thi": {
+    "wav_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "60.000000",
+        "size": "11520078"
+      }
+    },
+    "wav_loudnorm": {
+      "input_i": "-14.00",
+      "input_tp": "-2.45",
+      "input_lra": "2.50",
+      "input_thresh": "-24.06",
+      "output_i": "-13.89",
+      "output_tp": "-2.02",
+      "output_lra": "2.40",
+      "output_thresh": "-23.95",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.11"
+    },
+    "wav_ebur128": {
+      "I_LUFS": -14.0,
+      "peak_dBFS": null,
+      "LRA_LU": 2.6
+    },
+    "mp4_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "60.000000",
+        "size": "56849404"
+      }
+    },
+    "mp4_loudnorm_audio": {
+      "input_i": "-14.07",
+      "input_tp": "-1.96",
+      "input_lra": "2.60",
+      "input_thresh": "-24.14",
+      "output_i": "-13.89",
+      "output_tp": "-2.00",
+      "output_lra": "2.40",
+      "output_thresh": "-23.95",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.11"
+    },
+    "mp4_video_hash_matches_silent": true,
+    "rms_5s_blocks_dbFS": {
+      "0-5": -14.2,
+      "5-10": -14.2,
+      "10-15": -14.2,
+      "15-20": -13.8,
+      "20-25": -13.9,
+      "25-30": -13.7,
+      "30-35": -14.2,
+      "35-40": -12.3,
+      "40-45": -13.4,
+      "45-50": -11.8,
+      "50-55": -13.6,
+      "55-60": -13.7
+    },
+    "dip_primary_pre_poster": {
+      "before_51.5-52.35": -14.0,
+      "centre_52.65-52.95": -37.2,
+      "after_53.15-54.0": -11.7
+    },
+    "dip_secondary_pre_tear": {
+      "before_48.5-49.4": -12.4,
+      "centre_49.7-49.95": -30.6,
+      "after_50.15-51.0": -13.7
+    }
+  }
+}

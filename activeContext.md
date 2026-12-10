@@ -144,3 +144,26 @@ Plan: plans/2026-12-09-tg-ink-v5-motion-plan.html. Finding: Bình Ngô ref non-c
 - [ ] PHASE-02 build_anim.py (poses + local warps + ink-bleed) + pilots b03, b07; user approves strips
 - [ ] PHASE-03 horde 12 shots (4 muse-ember lanes, agy poses ≤45 images)
 - [ ] PHASE-04 assemble v5, final gate, user approves before upload
+
+## 2026-12-10 — Transcript + redundancy-cleaned version: Lu8XtPFV2gw (Nano Banana 3)
+- [x] Extract manual EN subtitles (yt-dlp, JSON3) → `source/Lu8XtPFV2gw-transcript/Lu8XtPFV2gw-i-tested-the-craziest-use-cases-for-nano-banana-3-insane-results.txt` (205 lines, plain body 1,965 words) + `Lu8XtPFV2gw-plain.txt`
+- [x] Clean redundancy → `...-cleaned.txt` (1,129 words incl. header): filler/false starts/repeats removed, promo [01:49–02:07] and outro [10:28–10:33] dropped with notes, all numbers/model names kept once, timestamps per section
+- [x] Verify (`_mb/verify_Lu8XtPFV2gw.py`): key figures present (<0.1%, 27.6%/25.8%/20.8%, 32×, 26 groups, 727 sheep, 8K); "check this out" 11→0 in body
+
+## 2026-12-10 tg-v7 workflow overhaul + pilot (coop, agy build, necro labor)
+- [x] Research lanes (transcripts, NB3/Flow, audio, skills)
+- [x] Workflow doc plans/2026-12-10-tg-v7-workflow.md + v7 storyboard
+- [x] Linh bible + keyframes (0 cr), 3 Veo Lite takes (30 cr)
+- [x] Audio mix + blind A/B (Flow Music login-gated, fallback bed)
+- [x] Pilot assembled, verified, Unlisted https://youtu.be/fSdDHFBlkeU
+### Results
+Verify PASS 8/10 (.coop/tg-v7/07-verify-r2.md). Next: user Flow Music sign-in; full 60 s v7.
+
+## 2026-12-10 — v8bcb new B→C→B Flow Music track
+Goal: ONE new instrumental Flow Music track whose composition opens in B "Hành journey" world, grows into C "Sử thi" world through the middle, settles back into B theme; trim to 60.000 s -> prod/final/music-new/music-BCB.wav (dips -18dB 49.55-50.00, -24dB 52.50-53.00; hits 20.0/35.0/45.0/53.4; loudnorm -14 LUFS TP<=-2.5). Brief: prod/briefs/v8bcb.md (override wins).
+- [x] Read B/C prompts (prod/audio/NOTES.md), shots-v8.json timing; Helium signed-in, no login/cost shown
+- [x] Generate 4 candidates same arc prompt; download WAVs -> final/music-new/raw/cand1..4-*.wav; close Helium tab
+- [x] Score by ebur128 short-term + RMS per 5s sliding 60s windows: pick cand2 f3bf1688 @65-125s (ebur composite 0.707 / RMS 0.771, best of 4)
+- [x] Mix (mix_bcb.py in lanes/v8bcb, helpers from copied mix_v8.py) + measure (measure_bcb.py): 60.000s, loudnorm -14.03 LUFS TP -2.72 dBTP, dips -40.7/-32.8 dBFS centres
+- [x] NOTES.md in lanes/v8bcb (prompts, track ids, per-5s loudness, pick reason)
+- [ ] hc send t1j6 report-back LAST

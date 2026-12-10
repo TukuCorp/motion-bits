@@ -1,0 +1,224 @@
+{
+  "version": "v8",
+  "title": "Tưởng Giới – Đứa Con Trở Về",
+  "han_nom": "想界",
+  "spine_name": "Chiếc Mai Rùa Dẫn Lối",
+  "total_dur_s": 60.0,
+  "palette": {
+    "paper": "#f3efe6",
+    "ink": "#1a1a1a",
+    "wash": "#bdb6a8",
+    "teal": "#2fbfa5"
+  },
+  "linh_spec": "Linh (15 tuổi; riêng b01 là 5 tuổi): tóc bob đen thẳng ngang cằm rẽ lệch trái nhẹ, áo thun trắng tay ngắn, quần jeans xanh đậm xắn gấu, giày búp bê đen, túi vải đeo chéo vai trái-xuống-hông phải (từ b03 trở đi đựng chiếc mai rùa cổ chạm vân to bằng cái bát ánh xanh #2fbfa5).",
+  "token_arc": "Không có ánh xanh ở b01 → chuỗi hạt ngọc bà để lại sáng #2fbfa5 ở b02 → hóa thành chiếc mai rùa bản đồ ánh #2fbfa5 từ b03 đến b08 → bung vòng sáng mở ấn và đánh thức mắt Thần Kim Quy ở b09 → trục sáng kết nối Linh với đại tự 想界 ở b10.",
+  "scale_ladder": "Sớm: Linh nhỏ bé trước khổng lồ (b03, b04) → Giữa: Linh ngang tầm đồng hành và chiến trận (b05, b06) rồi nhỏ lách qua thần thoại (b07, b08) → Đỉnh: Linh lớn ở trung tâm giải ấn và áp-phích (b09, b10).",
+  "beats": [
+    {
+      "id": "b01",
+      "t0": 0.0,
+      "dur": 6.0,
+      "title_vi": "Lời hứa trong màn",
+      "title_en": "The Bedtime Promise",
+      "caption_vi": "Đêm nghe bà kể chuyện Mỵ Châu, cô bé Linh năm tuổi thề rằng nếu bước vào cổ tích, em sẽ cứu công chúa.",
+      "link": "Mở đầu — lời hứa tuổi thơ trong màn chống muỗi gieo niềm tin mãnh liệt của Linh vào thế giới cổ tích và sợi dây gắn bó với bà nội.",
+      "linh": {
+        "pose": "Linh 5 tuổi ngồi khoanh chân sát bà trong màn, ngước nhìn bóng đèn dầu và giơ tay nhỏ lên như thề hứa.",
+        "scale": "mid",
+        "shell": "chưa có mai rùa (chưa có túi đeo chéo, chưa có ánh xanh #2fbfa5)"
+      },
+      "mythic": [
+        "An Dương Vương (bóng cầm nỏ trên màn)",
+        "Mỵ Châu (bóng rải lông ngỗng trên màn)"
+      ],
+      "setting": "Phòng ngủ nhà bà nội ở Hà Nội ban đêm, bên trong chiếc màn chống muỗi trắng ngà có ngọn đèn dầu ấm.",
+      "sketch_brief": "Khung trung cảnh ấm áp cắt ngang lớp màn chống muỗi: tiền cảnh trái là bà nội gầy búi tóc và bé Linh 5 tuổi tóc bob ngắn ngước mặt giơ tay hứa; trên vách màn rộng bên phải in bóng mực đen rõ nét của công chúa Mỵ Châu rải mấy chiếc lông ngỗng trắng và vua An Dương Vương giương nỏ thần. Chỉ dùng mực đen và lớp wash xám mờ cho ánh đèn dầu, hoàn toàn không dùng màu xanh #2fbfa5."
+    },
+    {
+      "id": "b02",
+      "t0": 6.0,
+      "dur": 7.0,
+      "title_vi": "Đêm giỗ vỡ lễ",
+      "title_en": "The Broken Offering",
+      "caption_vi": "Mười năm sau, đĩa lễ vỡ dưới chân bàn thờ bà; Linh ôm chuỗi hạt ngọc ánh xanh chạy thẳng ra bờ hồ đêm.",
+      "link": "Mười năm sau lời hứa ở b01, bà nội đã khuất; sơ suất làm vỡ đĩa lễ đêm giỗ khiến Linh bị trách mắng và đánh thức ánh xanh trên chuỗi hạt ngọc bà để lại.",
+      "linh": {
+        "pose": "Linh 15 tuổi quỳ nghiêng ba phần tư trước bàn thờ, hai tay nâng chuỗi hạt ngọc sát ngực, ánh mắt quyết tâm hướng ra cửa đêm.",
+        "scale": "large",
+        "shell": "chưa có mai rùa; chuỗi hạt ngọc bà để lại trên tay Linh tỏa sáng #2fbfa5"
+      },
+      "mythic": [
+        "Mỵ Châu (vài chiếc lông ngỗng mờ trong khói hương)",
+        "Thần Kim Quy (ánh sáng ngọc #2fbfa5 gọi từ chuỗi hạt)"
+      ],
+      "setting": "Gian thờ gia đình Hà Nội ban đêm: bàn thờ gỗ, di ảnh bà, bát hương nghi ngút khói, đĩa sứ vỡ dưới sàn gỗ, cửa mở ra bóng hồ đêm xa.",
+      "sketch_brief": "Cận trung cảnh khóa góc máy: tiền cảnh phải là Linh 15 tuổi (bob đen ngang cằm, áo thun trắng, quần jeans) quỳ bên đĩa sứ vỡ, hai tay áp chuỗi hạt ngọc phát ánh xanh #2fbfa5 chiếu nhẹ lên cằm; hậu cảnh trái là bàn thờ gỗ với di ảnh bà và làn khói hương uốn lên thoáng hình hai chiếc lông ngỗng bay về phía ô cửa mở ra mặt hồ đêm."
+    },
+    {
+      "id": "b03",
+      "t0": 13.0,
+      "dur": 7.0,
+      "title_vi": "Tộc Rùa xứ Thanh Giang",
+      "title_en": "Mandate of Thanh Giang",
+      "caption_vi": "Rơi xuống mặt hồ, Linh lạc vào Thanh Giang nơi các cụ Tộc Rùa trao mai rùa bản đồ—cô phải cứu Thần Kim Quy mới được về nhà.",
+      "link": "Bỏ chạy khỏi bàn thờ ở b02, Linh rơi xuống hồ nước sau nhà và trôi thẳng vào Xứ Thanh Giang, nơi Tộc Rùa đáp lời chuỗi hạt bằng chiếc mai rùa thiên mệnh.",
+      "linh": {
+        "pose": "Linh đứng nhỏ bé bên bờ sương tiền cảnh trái, kiễng chân vươn hai tay đón lấy chiếc mai rùa cổ từ cụ rùa khổng lồ.",
+        "scale": "small",
+        "shell": "đang được cụ Rùa hạ đầu trao vào hai tay Linh, tỏa sáng #2fbfa5 (túi vải đeo chéo rỗng bên hông chờ cất mai)"
+      },
+      "mythic": [
+        "Tộc Rùa xứ Thanh Giang (ba cụ rùa khổng lồ hậu duệ Thần Kim Quy)"
+      ],
+      "setting": "Bờ nước mờ sương Xứ Thanh Giang: mặt nước lặng, đá rêu, ba thân rùa cổ cao như ba ngọn đồi trồi lên từ lớp sương bạc.",
+      "sketch_brief": "Trung rộng góc thấp nhấn mạnh tương phản kích cỡ khổng lồ: tiền cảnh trái là Linh nhỏ bé nhưng rõ dáng (bob, áo trắng, jeans, túi vải) vươn hai tay lên; chiếm trọn giữa và phải là cụ Rùa già đồ sộ như ngọn núi rêu cúi cổ hạ chiếc mai rùa chạm vân sáng #2fbfa5 xuống tay Linh, hai cụ rùa khổng lồ nữa hiện bóng mờ sau sương."
+    },
+    {
+      "id": "b04",
+      "t0": 20.0,
+      "dur": 4.0,
+      "title_vi": "Thác vàng mã Tam Giới",
+      "title_en": "The Tín Lực Fall",
+      "caption_vi": "Đeo mai rùa bên hông, Linh theo dấu bản đồ bước qua Cổng Tam Giới, bị thác vàng mã cuốn xuống dưới cánh Phượng Hoàng.",
+      "link": "Lần theo ký hiệu ba đồng tiền vàng khắc trên chiếc mai rùa nhận ở b03, Linh bước qua Cổng Tam Giới và bị dòng tín lực vàng mã cuốn thẳng tới Mỏ Kim Tiền.",
+      "linh": {
+        "pose": "Linh rơi chúc đầu theo dòng xoáy, tóc bob và vạt áo tung ngược, một tay giữ chặt chiếc túi vải có mai rùa bên hông.",
+        "scale": "small",
+        "shell": "nằm trong túi vải đeo chéo bên hông Linh, ló vân mai ánh #2fbfa5"
+      },
+      "mythic": [
+        "Phượng Hoàng (đôi cánh lớn lông đuôi dài vút ngang vầng trăng)"
+      ],
+      "setting": "Bầu trời đêm Cổng Tam Giới xoáy tròn như hố mực, dải thác đồng tiền và giấy tiền vàng mã cuồn cuộn chảy xuống vầng trăng lớn.",
+      "sketch_brief": "Toàn cảnh góc cao chóng mặt (vertigo): vòng xoáy mực đen Cổng Tam Giới mở trên góc trái trên, tuôn dải thác chéo gồm tiền xu và vàng mã xuống góc phải dưới; Linh nhỏ bé rơi theo dòng thác, tay ghì túi vải ló ánh xanh #2fbfa5; góc phải trên là vầng trăng tròn lớn có bóng Phượng Hoàng sải cánh rộng lướt ngang."
+    },
+    {
+      "id": "b05",
+      "t0": 24.0,
+      "dur": 5.0,
+      "title_vi": "Phục kích Mỏ Kim Tiền",
+      "title_en": "Mine Road Ambush",
+      "caption_vi": "Đáp trúng núi tiền của Thục Vương, Linh nép bên bánh xe tiền khi xích sắt từ cũi tù quật lùi băng cướp, mở đường cho cô chạy vào rừng.",
+      "link": "Thác tiền ở b04 đổ Linh thẳng xuống con đường đêm Mỏ Kim Tiền; thoát khỏi trận phục kích xe tiền triều đình giúp cô rẽ vào rừng đông nam theo lời mai rùa chỉ.",
+      "linh": {
+        "pose": "Linh cúi thấp nép sát bánh xe gỗ lớn ở tiền cảnh trái, tay ôm chặt túi mai rùa sẵn sàng lao về phía bìa rừng.",
+        "scale": "mid",
+        "shell": "trong túi vải đeo chéo bên hông Linh, ló mép mai ánh #2fbfa5"
+      },
+      "mythic": [
+        "Lính Thục Vương & trống đồng cổng mỏ",
+        "Tù nhân xích sắt trong cũi xe tiền (băng Vàng Đen ở nền)"
+      ],
+      "setting": "Đường mỏ đêm trăng giữa núi bao tải tiền vàng mã, xe gỗ chở tiền có cũi sắt phủ bạt, chòi gác và trống đồng đặt xa trong sương.",
+      "sketch_brief": "Trung cảnh hành động ngang tầm mắt: tiền cảnh trái là Linh cúi thấp bên bánh xe gỗ khổng lồ, ôm túi đeo chéo ánh xanh #2fbfa5 chuẩn bị chạy; từ cũi sắt trên xe ở giữa khung, một sợi xích sắt vung thành vệt cung đen xé gió sang phải đánh bật hai tên cướp bịt mặt; hậu cảnh mờ wash xám có chòi gác mỏ, núi tiền và bóng trống đồng."
+    },
+    {
+      "id": "b06",
+      "t0": 29.0,
+      "dur": 6.0,
+      "title_vi": "Đèn lồng Chú Cuội",
+      "title_en": "Lantern Under the Giant Moon",
+      "caption_vi": "Giữa rừng đa đêm, Chú Cuội giơ đèn đón Linh và chỉ lối tới Làng Đa dưới vầng trăng khổng lồ in bóng Chị Hằng.",
+      "link": "Chạy thoát về hướng đông nam khỏi Mỏ Kim Tiền ở b05, Linh bước vào rừng đa đêm nơi Chú Cuội trở thành bạn đồng hành và dẫn đường tới Cây Đa Lớn.",
+      "linh": {
+        "pose": "Linh bước song song ngang tầm bên phải Chú Cuội, tay giơ đèn lồng giấy, ngước nhìn phía trước với vẻ nhẹ nhõm.",
+        "scale": "mid",
+        "shell": "trong túi vải đeo chéo bên hông Linh, ánh nhẹ #2fbfa5"
+      },
+      "mythic": [
+        "Chú Cuội",
+        "Chị Hằng (bóng tiên nữ mềm mại trong vầng trăng lớn)"
+      ],
+      "setting": "Con đường mòn dưới tán cây đa cổ thụ rễ buông dày đặc trong đêm sáng trăng khổng lồ.",
+      "sketch_brief": "Trung cảnh di chuyển ngang giàu chiều sâu: cành và rễ đa đen rủ khung trên; giữa-trái là Chú Cuội (nón lá đeo lưng, rìu vác vai, dáng mộc mạc) bước ngang hàng chỉ tay dẫn đường cùng Linh cầm đèn lồng, túi vải ló ánh xanh #2fbfa5; chiếm trọn hậu cảnh phải là vầng trăng tròn rất lớn in bóng duyên dáng của Chị Hằng bằng nét wash xám."
+    },
+    {
+      "id": "b07",
+      "t0": 35.0,
+      "dur": 5.0,
+      "title_vi": "Ải hang Chằn Tinh",
+      "title_en": "The Demon's Pass",
+      "caption_vi": "Lối tắt vào Làng Đa bị hang yêu chặn ngang: Thạch Sanh vung rìu đánh Chằn Tinh dưới mắt Lý Thông, còn Linh ôm mai rùa luồn sát vách hang vượt qua.",
+      "link": "Lối tắt Cuội chỉ ở b06 xuyên thẳng qua cửa hang đèo núi bảo vệ Làng Đa, cuốn Linh vào giữa trận tử chiến của Thạch Sanh, Chằn Tinh và Lý Thông.",
+      "linh": {
+        "pose": "Linh cúi người chạy nhanh sát vách đá tiền cảnh trái-dưới, một tay ôm chặt túi mai rùa, ngoái nhìn trận đánh phía trên.",
+        "scale": "small",
+        "shell": "trong túi vải đeo chéo sát ngực Linh, phát tia sáng #2fbfa5"
+      },
+      "mythic": [
+        "Thạch Sanh",
+        "Chằn Tinh",
+        "Lý Thông (rình sau cột đá)"
+      ],
+      "setting": "Cửa hang đá hiểm trở trên đèo dẫn vào Làng Đa, cột thạch nhũ tối và những vệt tốc độ mực đen.",
+      "sketch_brief": "Khung hành động góc thấp kịch tính: trung tâm-trên là Thạch Sanh đóng khố vung rìu nhảy chéo lao thẳng vào thân mãng xà nhiều tay khổng lồ của Chằn Tinh cuộn chiếm nửa phải khung; góc phải dưới sau cột đá lộ bóng sắc lạnh của Lý Thông đang quan sát; tiền cảnh trái dưới là Linh nhỏ nhưng sắc nét (áo trắng, bob, túi ánh #2fbfa5) cúi người luồn qua khe đá thoát ra cửa hang."
+    },
+    {
+      "id": "b08",
+      "t0": 40.0,
+      "dur": 5.0,
+      "title_vi": "Sơn – Thủy chia cõi",
+      "title_en": "Mountain Against Flood",
+      "caption_vi": "Ra khỏi hang, cõi Tưởng Giới rung chuyển vì Kim Quy bị giam—Linh lao trên dải đá nứt giữa núi Sơn Tinh dựng và sóng Thủy Tinh gầm.",
+      "link": "Vượt qua hang yêu ở b07, Linh chứng kiến cả Tưởng Giới đang rạn vỡ khi Thần Kim Quy mất tự do: cuộc chiến Sơn Tinh – Thủy Tinh xé nát con đường cuối tới Cây Đa Lớn.",
+      "linh": {
+        "pose": "Linh chạy hết tốc lực dọc sống đá hẹp ở giữa-dưới khung, tay giơ mai rùa phía trước như ngọn la bàn rẽ sương.",
+        "scale": "small",
+        "shell": "cầm trên tay đưa ra trước, chiếu tia sáng #2fbfa5 dẫn lối"
+      },
+      "mythic": [
+        "Sơn Tinh",
+        "Thủy Tinh"
+      ],
+      "setting": "Thung lũng biên giới bị xé đôi: bên trái núi đá dựng thẳng đứng, bên phải đại hồng thủy và sóng rồng dâng cao ngút trời.",
+      "sketch_brief": "Bố cục đối xứng chéo sử thi: nửa trái là Sơn Tinh uy nghi vung tay nâng dãy núi đá sắc nhọn; nửa phải là Thủy Tinh cưỡi ngọn sóng thần dữ dội hình đầu rồng đổ ập vào tâm; ở khe hẹp giữa-dưới nơi hai thế lực sắp va vào nhau, bóng Linh nhỏ bé nhưng nổi bật (áo trắng, bob tung bay) chạy băng qua dải đá nứt theo vệt sáng #2fbfa5 từ chiếc mai rùa trên tay."
+    },
+    {
+      "id": "b09",
+      "t0": 45.0,
+      "dur": 8.0,
+      "title_vi": "Mở ấn Cây Đa Lớn",
+      "title_en": "Unsealing Kim Quy",
+      "caption_vi": "Tới gốc Cây Đa Lớn, Linh giơ cao mai rùa thiêu rụi bùa phong ấn đánh thức Thần Kim Quy, giọt lệ trên má soi bóng bà—liệu đứa con có kịp trở về?",
+      "link": "Vượt cơn cuồng nộ ở b08 đưa Linh tới điểm đích cuối cùng trên bản đồ mai rùa—Cây Đa Lớn—nơi chiếc mai rùa phá giải phong ấn và đặt ra câu hỏi liệu cô có thể trở về Dương gian.",
+      "linh": {
+        "pose": "Linh đứng lớn ở trung tâm-trái, hai tay giơ cao chiếc mai rùa sáng rực, mắt ngấn một giọt lệ khi nhìn thẳng vào mắt Thần Kim Quy.",
+        "scale": "large",
+        "shell": "giơ cao trên hai tay Linh, phóng vòng sáng #2fbfa5 đốt cháy lá bùa và thắp sáng mắt Thần Kim Quy"
+      },
+      "mythic": [
+        "Thần Kim Quy (đầu rùa thần khổng lồ bị quấn rễ đa và lá bùa)",
+        "Bóng ký ức Bà nội (hiện mờ trong vòng sáng/giọt lệ)"
+      ],
+      "setting": "Lòng hốc khổng lồ dưới bộ rễ buông của Cây Đa Lớn cổ thụ, lá bùa giấy đang cháy hóa tro bay lơ lửng.",
+      "sketch_brief": "Khung cao trào thiêng liêng: vòm rễ đa buông rủ thành khung vòm kín hai bên; tiền cảnh trung tâm-trái là Linh cỡ lớn (thấy rõ gương mặt, bob, áo trắng, một giọt lệ nhỏ bên má) giơ cao chiếc mai rùa phát vòng tròn ánh sáng #2fbfa5 đốt cháy các lá bùa đang quấn quanh đầu Thần Kim Quy khổng lồ ở bên phải, khiến con mắt rùa thần mở bừng ánh #2fbfa5; trong mép vòng sáng mờ hiện dáng bà nội giơ tay vẫy."
+    },
+    {
+      "id": "b10",
+      "t0": 53.0,
+      "dur": 7.0,
+      "title_vi": "Áp-phích 想界",
+      "title_en": "Poster Finale: 想界",
+      "caption_vi": "Ánh xanh ngọc bùng mở thành bức áp-phích thủy mặc 想界 — Tưởng Giới: Đứa Con Trở Về, đặt Linh ở tâm giữa vòng xoáy huyền thoại Việt.",
+      "link": "Khoảnh khắc Thần Kim Quy mở mắt ở b09 bung toàn bộ thế giới Tưởng Giới và nỗi khắc khoải trở về của Linh thành bức áp-phích điện ảnh kết phim.",
+      "linh": {
+        "pose": "Linh cỡ lớn ở tiền cảnh trung tâm-dưới, bước dứt khoát về phía trước, tay nâng chiếc mai rùa phát trục sáng #2fbfa5 thẳng lên đại tự 想界.",
+        "scale": "large",
+        "shell": "nâng ngang ngực ở trung tâm-dưới, tỏa trục sáng #2fbfa5 nối liền Linh, đại tự 想界 và mắt Thần Kim Quy"
+      },
+      "mythic": [
+        "Phượng Hoàng",
+        "Chị Hằng (trên vầng trăng)",
+        "Sơn Tinh",
+        "Thủy Tinh",
+        "Chú Cuội",
+        "Thần Kim Quy",
+        "Thạch Sanh",
+        "Chằn Tinh",
+        "Mỵ Châu (lông ngỗng bay trong dải tiền vàng mã)"
+      ],
+      "setting": "Bố cục áp-phích truyện tranh / điện ảnh thủy mặc nhiều tầng chiều sâu bao quanh khoảng trắng giấy trung tâm mang đại tự 想界 (tuyệt đối không xếp hàng ngang).",
+      "sketch_brief": "Áp-phích điện ảnh bố cục tỏa tâm (không xếp hàng ngang): chính giữa khoảng giấy sáng rộng là đại tự thư pháp 想界 (từ _title_paths.svg, cao >=200 px) kèm 'Tưởng Giới – Đứa Con Trở Về' ngay dưới (cao >=42 px) và ấn triện nhỏ #2fbfa5; Linh cỡ lớn bước ra ở trung tâm-dưới nâng mai rùa sáng #2fbfa5; vòng ngoài chia 4 tầng tỷ lệ: Phượng Hoàng sải cánh đỉnh trên + Chị Hằng trong trăng sau đại tự, Sơn Tinh góc trái trên đối Thủy Tinh sóng rồng góc phải trên, Chú Cuội bám rễ đa giữa-trái đối đầu Thần Kim Quy mắt #2fbfa5 giữa-phải, Thạch Sanh giao đấu Chằn Tinh góc trái dưới cân bằng dải tiền vàng mã và lông ngỗng Mỵ Châu góc phải dưới."
+    }
+  ]
+}

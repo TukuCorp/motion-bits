@@ -1,0 +1,13 @@
+tab: 1960418051
+
+{"step":"prepare","uploaded":true,"ingredientCount":2,"url":"https://flow.google.com/u/1/project/925c4175-66ab-48c9-ac30-b51bdfe47152","title":"Google Flow – Dec 10 - 09:09","snippet":"Skip to main content\nhome\nDec 10 - 09:09\nmore_vert\nsearch\nfilter_list\nadd\nhelp\nsettings_2\nmore_vert\ndashboard\nAll media\nimage\nImages\naccessibility_new\nCharacters\nmovie\nScenes\ndrive_folder_upload\nUploads\nfolder\nLibrary\nadd\napps_spark_2\nTools\nadd\ndelete\nBin\nleft_panel_close\nCollapse\nspark\nUntitled session\nforum\nsettings_2\nright_panel_close\nMake ONE video with Veo 3.1 Lite, 8 seconds, Frames to Video, Frames to Video: first frame flow_v706_start.png, last frame flow_v706_end.png (10 credits). Keep exact Vietnamese monochrome ink-wash animation style with crisp dark ink contours and faint #2fbfa5 glow at Linh's bag; no 3D render, no glossy surfaces. Locked camera. A heavy iron chain bursts out of the covered cart cage and whips sharply across the right side in a clean arc, kicking up ink-wash dust as masked bandits stagger back. Simultaneously, Linh ducks low beside the cart wheel and sprints two decisive steps forward, clutching her cloth bag, black bob hair streaming back. Keep Linh's face, hair, white T-shirt and blue jeans sharp and consistent throughout. No morphing, no impact explosion, no new objects, no text, no subtitles.\nWhat do you want to create?\n\n\n\n\nadd\nstop\n\nGoogle Flow c"}
+
+Page: moved from https://flow.google.com/u/1/ to https://flow.google.com/u/1/project/925c4175-66ab-48c9-ac30-b51bdfe47152
+
+Console:
+new project clicked: true
+role click failed for Add ingredients to the prompt box: Error: Can't reach button "Add ingredients to the prompt box": <div tabindex="0" _ngcontent-ng-c416615776="" cdkvirtualscrollingelement="" class="cdk-virtual-scrollable page-container">…</div> from <d
+ref click failed for Add ingredients to the prompt box: Error: Can't reach button "Add ingredients to the prompt box": <div tabindex="0" _ngcontent-ng-c416615776="" cdkvirtualscrollingelement="" class="cdk-virtual-scrollable page-container">…</div> from <d
+add ingredients via: evaluate
+attach flow_v706_start.png attempt 0: ingredients 0 -> 1
+attach flow_v706_end.png attempt 0: ingredients 1 -> 2

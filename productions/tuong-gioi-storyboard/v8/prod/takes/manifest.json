@@ -1,0 +1,72 @@
+{
+  "s01": {
+    "file": "productions/tuong-gioi-storyboard/v8/prod/takes/s01_t1.mp4",
+    "take": 1,
+    "trim_in": 0.0,
+    "trim_out": 6.0,
+    "clip_duration_s": 7.93,
+    "width": 1280,
+    "height": 720,
+    "verdict": "accept: 5yo face sharp, hand vow rises, lamp flicker, zero teal, no melt"
+  },
+  "s04": {
+    "file": "productions/tuong-gioi-storyboard/v8/prod/takes/s04_t1.mp4",
+    "take": 1,
+    "trim_in": 0.0,
+    "trim_out": 4.0,
+    "clip_duration_s": 7.93,
+    "width": 1280,
+    "height": 720,
+    "verdict": "accept: diagonal coin/joss rush, clean tumbling silhouette, Phoenix wingbeat across moon, teal peek intact"
+  },
+  "s06": {
+    "file": "productions/tuong-gioi-storyboard/v8/prod/takes/s06_t1.mp4",
+    "take": 1,
+    "trim_in": 0.0,
+    "trim_out": 6.0,
+    "clip_duration_s": 7.93,
+    "width": 1280,
+    "height": 720,
+    "verdict": "accept: Cuoi pointing, Linh face clear, lantern sway smooth, no extra figures"
+  },
+  "s07": {
+    "file": "productions/tuong-gioi-storyboard/v8/prod/takes/s07_t2.mp4",
+    "take": 2,
+    "trim_in": 0.0,
+    "trim_out": 5.0,
+    "clip_duration_s": 7.93,
+    "width": 1280,
+    "height": 720,
+    "verdict": "accept-best-available: single Linh/no duplicate and clean 0-3.3s; residual arch morph of hero+Linh ~3.5-5.0s at small distant scale"
+  },
+  "s08": {
+    "file": "productions/tuong-gioi-storyboard/v8/prod/takes/s08_t2.mp4",
+    "take": 2,
+    "trim_in": 0.0,
+    "trim_out": 5.0,
+    "clip_duration_s": 7.93,
+    "width": 1280,
+    "height": 720,
+    "verdict": "accept: Son Tinh fully visible lifting peaks left, smooth foam wave crest right, Linh ridge sprint with teal beam intact, no splatter/reset"
+  },
+  "s09a": {
+    "file": "productions/tuong-gioi-storyboard/v8/prod/takes/s09a_t1.mp4",
+    "take": 1,
+    "trim_in": 0.0,
+    "trim_out": 5.0,
+    "clip_duration_s": 7.93,
+    "width": 1280,
+    "height": 720,
+    "verdict": "accept: Linh face sharp, clean teal ring expansion burning talismans, Kim Quy eye ignites teal"
+  },
+  "s09b": {
+    "file": "productions/tuong-gioi-storyboard/v8/prod/takes/s09b_t1.mp4",
+    "take": 1,
+    "trim_in": 0.0,
+    "trim_out": 3.0,
+    "clip_duration_s": 7.93,
+    "width": 1280,
+    "height": 720,
+    "verdict": "accept: zero face melt, single blink ~1s + single teal tear, faint grandma silhouette holds"
+  }
+}

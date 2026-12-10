@@ -1,0 +1,68 @@
+{
+  "bed": "raw/cand2-f3bf1688.wav",
+  "trim_start_s": 65.0,
+  "target_i_final": -14.27,
+  "raw_peak": 0.9910773672208036,
+  "hits": [
+    {
+      "name": "whoosh (b04)",
+      "at_s": 20.0,
+      "target_peak": 0.357,
+      "dur_s": 2.2
+    },
+    {
+      "name": "coins (b04)",
+      "at_s": 20.3,
+      "target_peak": 0.221,
+      "dur_s": 2.4
+    },
+    {
+      "name": "trong-cai (b07)",
+      "at_s": 35.0,
+      "target_peak": 0.58,
+      "dur_s": 2.6
+    },
+    {
+      "name": "chain (b07)",
+      "at_s": 36.5,
+      "target_peak": 0.42,
+      "dur_s": 1.2
+    },
+    {
+      "name": "boom (b09a)",
+      "at_s": 45.0,
+      "target_peak": 0.42,
+      "dur_s": 1.2
+    },
+    {
+      "name": "gong (b09a)",
+      "at_s": 45.4,
+      "target_peak": 0.6,
+      "dur_s": 3.2
+    },
+    {
+      "name": "trong-dong (b10)",
+      "at_s": 53.4,
+      "target_peak": 0.44000000000000006,
+      "dur_s": 1.6
+    },
+    {
+      "name": "boom (b10)",
+      "at_s": 53.4,
+      "target_peak": 0.4,
+      "dur_s": 1.4
+    }
+  ],
+  "final_loudnorm_measure": {
+    "input_i": "-14.03",
+    "input_tp": "-2.72",
+    "input_lra": "6.00",
+    "input_thresh": "-24.12",
+    "output_i": "-13.56",
+    "output_tp": "-2.00",
+    "output_lra": "6.10",
+    "output_thresh": "-23.63",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.44"
+  }
+}

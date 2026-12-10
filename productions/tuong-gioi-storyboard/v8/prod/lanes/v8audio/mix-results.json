@@ -1,0 +1,177 @@
+{
+  "A-ru": {
+    "bed": "raw/A-ru-flow.wav",
+    "trim_start_s": 108.0,
+    "scale": 0.45,
+    "loudnorm_pass1": {
+      "input_i": "-18.35",
+      "input_tp": "-4.16",
+      "input_lra": "6.50",
+      "input_thresh": "-28.72",
+      "output_i": "-14.84",
+      "output_tp": "-2.50",
+      "output_lra": "5.70",
+      "output_thresh": "-25.14",
+      "normalization_type": "dynamic",
+      "target_offset": "0.94"
+    },
+    "hits": [
+      {
+        "at_s": 20.0,
+        "target_peak": 0.189,
+        "dur_s": 2.2
+      },
+      {
+        "at_s": 20.3,
+        "target_peak": 0.117,
+        "dur_s": 2.4
+      },
+      {
+        "at_s": 35.0,
+        "target_peak": 0.261,
+        "dur_s": 2.6
+      },
+      {
+        "at_s": 36.5,
+        "target_peak": 0.189,
+        "dur_s": 1.2
+      },
+      {
+        "at_s": 45.4,
+        "target_peak": 0.279,
+        "dur_s": 3.2
+      },
+      {
+        "at_s": 53.4,
+        "target_peak": 0.24750000000000003,
+        "dur_s": 1.6
+      },
+      {
+        "at_s": 53.4,
+        "target_peak": 0.225,
+        "dur_s": 1.4
+      },
+      {
+        "at_s": 54.2,
+        "target_peak": 0.135,
+        "dur_s": 3.0
+      }
+    ],
+    "raw_peak": 0.618585205078125
+  },
+  "B-hanh-trinh": {
+    "bed": "raw/B-hanh-trinh-flow.wav",
+    "trim_start_s": 0.0,
+    "scale": 0.75,
+    "loudnorm_pass1": {
+      "input_i": "-18.05",
+      "input_tp": "-2.79",
+      "input_lra": "10.60",
+      "input_thresh": "-28.38",
+      "output_i": "-12.84",
+      "output_tp": "-2.50",
+      "output_lra": "3.80",
+      "output_thresh": "-22.95",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.56"
+    },
+    "hits": [
+      {
+        "at_s": 20.0,
+        "target_peak": 0.315,
+        "dur_s": 2.2
+      },
+      {
+        "at_s": 20.3,
+        "target_peak": 0.195,
+        "dur_s": 2.4
+      },
+      {
+        "at_s": 35.0,
+        "target_peak": 0.43499999999999994,
+        "dur_s": 2.6
+      },
+      {
+        "at_s": 36.5,
+        "target_peak": 0.315,
+        "dur_s": 1.2
+      },
+      {
+        "at_s": 45.4,
+        "target_peak": 0.46499999999999997,
+        "dur_s": 3.2
+      },
+      {
+        "at_s": 53.4,
+        "target_peak": 0.41250000000000003,
+        "dur_s": 1.6
+      },
+      {
+        "at_s": 53.4,
+        "target_peak": 0.375,
+        "dur_s": 1.4
+      }
+    ],
+    "raw_peak": 0.7234498138869122
+  },
+  "C-su-thi": {
+    "bed": "raw/C-su-thi-flow.wav",
+    "trim_start_s": 15.0,
+    "scale": 1.0,
+    "loudnorm_pass1": {
+      "input_i": "-14.51",
+      "input_tp": "-0.45",
+      "input_lra": "3.20",
+      "input_thresh": "-24.57",
+      "output_i": "-13.74",
+      "output_tp": "-2.50",
+      "output_lra": "2.50",
+      "output_thresh": "-23.79",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.26"
+    },
+    "hits": [
+      {
+        "at_s": 20.0,
+        "target_peak": 0.42,
+        "dur_s": 2.2
+      },
+      {
+        "at_s": 20.3,
+        "target_peak": 0.26,
+        "dur_s": 2.4
+      },
+      {
+        "at_s": 35.0,
+        "target_peak": 0.58,
+        "dur_s": 2.6
+      },
+      {
+        "at_s": 36.5,
+        "target_peak": 0.42,
+        "dur_s": 1.2
+      },
+      {
+        "at_s": 45.4,
+        "target_peak": 0.62,
+        "dur_s": 3.2
+      },
+      {
+        "at_s": 45.0,
+        "target_peak": 0.45,
+        "dur_s": 1.2
+      },
+      {
+        "at_s": 53.4,
+        "target_peak": 0.55,
+        "dur_s": 1.6
+      },
+      {
+        "at_s": 53.4,
+        "target_peak": 0.5,
+        "dur_s": 1.4
+      }
+    ],
+    "raw_peak": 0.9515419585850822
+  }
+}

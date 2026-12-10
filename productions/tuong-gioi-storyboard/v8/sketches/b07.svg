@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#f3efe6"/>
+  <defs>
+    <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2fbfa5" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#2fbfa5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2fbfa5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bdb6a8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#bdb6a8" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <!-- CAVE ROOF -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 0 L1600 0 L1600 108 Q1520 128 1450 112 L1408 228 L1368 114 Q1280 132 1195 114 Q1110 130 1042 116 L1012 205 L978 118 Q890 134 805 116 Q720 132 640 114 Q555 130 475 116 Q395 132 318 118 L278 218 L238 116 Q155 132 78 114 Q35 126 0 112 Z" fill="#1a1a1a" stroke-width="4.5"/>
+    <path d="M140 42 q70 14 135 4 M430 38 q75 15 145 5 M730 42 q70 13 135 4 M1030 38 q75 15 145 5 M1330 42 q65 13 125 4" fill="none" stroke="#f3efe6" stroke-width="1.2" opacity="0.45"/>
+    <path d="M60 300 Q420 412 820 352 Q1220 402 1560 325 L1560 640 Q1100 578 700 628 Q300 588 60 648 Z" fill="#bdb6a8" fill-opacity="0.18" stroke="none"/>
+    <path d="M95 335 l52 34 M1410 305 l56 32 M1460 395 l50 28 M85 435 l48 30" fill="none" stroke-width="1.2" opacity="0.65"/>
+  </g>
+
+  <!-- EXIT ARCH far left -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 462 L150 492 L128 560 L142 640 L124 725 L140 802 L126 868 L0 868 Z" fill="#1a1a1a" fill-opacity="0.88" stroke-width="4.5"/>
+    <path d="M0 558 Q46 526 76 562 Q96 602 90 702 L88 862 L0 862 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M16 630 L66 662 M12 718 L64 746 M18 800 L62 822" fill="none" stroke-width="1.2" opacity="0.55"/>
+  </g>
+
+  <!-- ROCK LEDGE -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 852 Q300 804 620 812 Q980 820 1250 796 L1600 832 L1600 900 L0 900 Z" fill="#bdb6a8" fill-opacity="0.35" stroke-width="4.5"/>
+    <path d="M150 864 l48 18 M350 856 l52 16 M590 866 l52 15 M850 858 l52 15 M1110 852 l52 13 M1360 848 l48 13" fill="none" stroke-width="1.2" opacity="0.8"/>
+  </g>
+
+  <!-- CHAN TINH bent arms -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" fill="#bdb6a8" fill-opacity="0.82" stroke-width="4">
+    <path d="M1075 720 Q1015 655 982 608 Q948 565 934 530 Q926 504 948 498 Q972 494 988 522 Q1012 565 1038 602 Q1065 640 1112 668 Z"/>
+    <path d="M1368 785 Q1432 682 1505 602 Q1472 498 1462 398 Q1464 366 1490 372 Q1514 380 1514 420 Q1514 512 1560 592 Q1576 688 1480 795 Z"/>
+    <path d="M1228 625 Q1272 542 1318 478 Q1306 398 1312 330 Q1316 296 1342 302 Q1364 310 1358 348 Q1356 415 1385 468 Q1368 552 1298 632 Z"/>
+    <path d="M1448 808 Q1500 725 1542 660 Q1560 634 1580 648 Q1594 664 1572 688 Q1532 750 1498 822 Z"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-linecap="round" fill="none" stroke-width="4">
+    <path d="M940 506 q-24 -16 -28 -36 M954 500 q-14 -22 -12 -40 M968 506 q-4 -24 4 -40"/>
+    <path d="M1488 376 q8 -28 0 -48 M1500 382 q20 -20 22 -42 M1482 392 q24 -8 36 -24"/>
+    <path d="M1338 306 q8 -26 2 -46 M1350 314 q20 -16 22 -38 M1342 328 q22 -6 34 -22"/>
+    <path d="M1576 650 q22 -16 36 -14 M1568 670 q24 -4 34 -18"/>
+  </g>
+
+  <!-- CHAN TINH coils -->
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M1180 715 Q1305 778 1422 802 Q1522 820 1552 782" stroke="#1a1a1a" stroke-width="118"/>
+    <path d="M1180 715 Q1305 778 1422 802 Q1522 820 1552 782" stroke="#bdb6a8" stroke-width="90" stroke-opacity="0.88"/>
+    <path d="M1232 652 Q1082 702 1022 762 Q982 812 1082 848 Q1252 888 1432 852 Q1512 836 1532 796" stroke="#1a1a1a" stroke-width="134"/>
+    <path d="M1232 652 Q1082 702 1022 762 Q982 812 1082 848 Q1252 888 1432 852 Q1512 836 1532 796" stroke="#bdb6a8" stroke-width="104" stroke-opacity="0.9"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1518 762 L1588 728 L1552 818 Q1532 792 1518 762 Z" fill="#bdb6a8" fill-opacity="0.9" stroke-width="3.5"/>
+    <path d="M1076 692 L1094 758 M1182 796 L1198 862 M1334 812 L1350 874" fill="none" stroke-width="2.5"/>
+    <path d="M1192 348 Q1282 384 1267 502 Q1257 582 1322 648 L1212 668 Q1162 562 1167 457 Q1170 392 1192 348 Z" fill="#bdb6a8" fill-opacity="0.72" stroke-width="4.5"/>
+    <path d="M1182 442 q42 12 84 2 M1192 512 q40 10 80 0 M1202 582 q38 8 74 -2" fill="none" stroke-width="1.2"/>
+    <!-- HEAD wedge mouth -->
+    <path d="M1200 268 Q1248 242 1302 244 Q1262 268 1214 280 Z" fill="#1a1a1a" stroke-width="3"/>
+    <path d="M1005 340 Q1042 290 1128 264 Q1210 254 1252 300 Q1270 332 1248 362 Q1180 372 1100 364 Q1040 358 1005 340 Z" fill="#bdb6a8" fill-opacity="0.8" stroke-width="4.5"/>
+    <path d="M1012 350 L1242 362 L1238 378 Q1120 394 1026 384 Z" fill="#1a1a1a" stroke-width="2.5"/>
+    <path d="M1026 384 Q1120 410 1236 394 L1224 422 Q1120 444 1044 424 Q1022 410 1026 384 Z" fill="#bdb6a8" fill-opacity="0.88" stroke-width="3.5"/>
+    <path d="M1048 360 L1060 396 L1074 362 M1122 366 L1132 398 L1146 368 M1088 398 L1096 380 L1104 396" fill="#f3efe6" stroke-width="2.2"/>
+    <path d="M1028 366 Q992 376 962 364 M962 364 L944 348 M962 364 L948 382" fill="none" stroke-width="4"/>
+    <path d="M1088 282 Q1128 270 1164 284 L1156 300 Q1124 292 1096 298 Z" fill="#1a1a1a" stroke-width="2.5"/>
+    <path d="M1098 308 Q1124 298 1150 308 Q1138 322 1122 322 Q1107 322 1098 308 Z" fill="#f3efe6" stroke-width="2.5"/>
+    <circle cx="1124" cy="315" r="6" fill="#1a1a1a"/>
+    <circle cx="1032" cy="330" r="4.5" fill="#1a1a1a"/>
+    <path d="M1185 288 q20 12 40 6 M1195 322 q22 10 40 2" fill="none" stroke-width="1.2"/>
+    <path d="M985 252 l-24 -20 M997 238 l-10 -28 M971 274 l-28 -8" fill="none" stroke-width="3"/>
+  </g>
+
+  <!-- LY THONG behind pillar overlapping right half -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1252 650 Q1290 612 1342 620 L1362 690 L1350 812 L1262 812 Z" fill="#bdb6a8" fill-opacity="0.75" stroke-width="3.5"/>
+    <path d="M1296 634 L1320 706 L1300 792" fill="none" stroke-width="2.5"/>
+    <path d="M1262 512 Q1248 540 1246 562 Q1222 578 1218 592 Q1224 604 1244 602 Q1242 618 1252 628 Q1248 644 1266 654 Q1305 666 1342 648 Q1372 630 1378 580 Q1382 530 1348 502 Q1305 484 1262 512 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M1258 548 Q1282 538 1304 548" fill="none" stroke-width="3.5"/>
+    <path d="M1260 562 Q1278 568 1296 562" fill="none" stroke-width="2.2"/>
+    <circle cx="1268" cy="562" r="3.5" fill="#1a1a1a"/>
+    <path d="M1250 614 Q1272 622 1292 612" fill="none" stroke-width="2.5"/>
+    <path d="M1282 642 Q1292 660 1286 674 Q1276 658 1278 646 Z" fill="#1a1a1a" stroke-width="2"/>
+    <path d="M1252 518 Q1260 456 1322 450 Q1380 454 1392 504 Q1348 482 1306 490 Q1276 496 1252 518 Z" fill="#1a1a1a" stroke-width="3"/>
+    <path d="M1296 652 L1318 688 L1340 654" fill="#f3efe6" stroke-width="2.5"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1290 900 L1305 690 L1285 745 L1310 560 L1345 665 L1375 575 L1410 715 L1450 620 L1490 725 L1535 640 L1600 700 L1600 900 Z" fill="#1a1a1a" stroke-width="4.5"/>
+    <path d="M1362 782 l20 34 M1442 816 l18 30 M1400 668 l16 26" fill="none" stroke="#f3efe6" stroke-width="1.2" opacity="0.65"/>
+    <path d="M1292 696 Q1328 704 1330 734 Q1326 764 1298 768 L1286 736 Z" fill="#f3efe6" stroke-width="2.5"/>
+    <path d="M1318 716 q15 2 19 13 M1316 738 q14 1 18 10" fill="none" stroke-width="2"/>
+  </g>
+
+  <!-- THACH SANH: arms behind torso, tilted shoulders -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M420 340 Q525 248 675 210 M400 405 Q505 313 655 270" fill="none" stroke-width="2.5" opacity="0.6"/>
+    <!-- trailing leg thigh + shin with knee bend -->
+    <path d="M722 418 Q658 452 600 462 Q565 468 545 452 Q538 432 565 424 Q630 408 695 398 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M558 440 Q515 458 480 462 Q458 464 460 446 Q465 428 492 430 Q530 432 562 420 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M478 448 q-28 0 -40 16 q20 14 44 4 Z" fill="#f3efe6" stroke-width="3"/>
+    <!-- front leg thigh + diagonal shin -->
+    <path d="M728 415 Q798 430 858 460 Q878 475 862 498 Q842 518 798 498 Q744 472 714 455 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M838 465 Q885 505 918 548 Q930 570 908 578 Q882 580 862 545 Q840 505 826 482 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M908 576 q30 -4 44 10 q-16 18 -42 14 Z" fill="#f3efe6" stroke-width="3"/>
+    <!-- back arm BEHIND torso -->
+    <path d="M632 292 Q578 338 552 396 Q540 424 558 434 Q578 440 592 412 Q620 352 650 320 Z" fill="#f3efe6" stroke-width="4"/>
+    <!-- axe arm BEHIND torso -->
+    <path d="M714 270 Q782 222 848 256 Q876 270 868 292 Q858 310 826 300 Q776 282 744 302 Z" fill="#f3efe6" stroke-width="4"/>
+    <!-- torso tilted -->
+    <path d="M618 282 Q655 248 705 262 Q755 278 758 340 Q756 400 738 442 Q700 460 668 434 Q638 398 628 340 Q624 305 618 282 Z" fill="#f3efe6" stroke-width="4.5"/>
+    <path d="M640 318 Q685 340 730 324 M662 374 Q700 390 734 372" fill="none" stroke-width="2.5"/>
+    <!-- loincloth -->
+    <path d="M662 420 Q716 402 770 424 L762 474 Q714 490 678 468 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M700 472 L694 532 L734 518 L738 470" fill="#1a1a1a" stroke-width="3"/>
+    <path d="M683 434 Q718 422 754 436" fill="none" stroke="#f3efe6" stroke-width="2"/>
+    <!-- fist + back hand -->
+    <circle cx="865" cy="281" r="14" fill="#f3efe6" stroke-width="3"/>
+    <circle cx="562" cy="430" r="12" fill="#f3efe6" stroke-width="3"/>
+    <!-- AXE handle + blade fan up-left of python snout -->
+    <path d="M838 268 L952 308" fill="none" stroke-width="11"/>
+    <path d="M932 218 Q992 228 1002 275 Q1006 315 962 332 Q938 300 932 262 Q930 238 932 218 Z" fill="#bdb6a8" fill-opacity="0.9" stroke-width="4.5"/>
+    <path d="M950 240 Q978 275 962 312" fill="none" stroke-width="2.5"/>
+    <!-- HEAD tilted, band on forehead above eyes -->
+    <path d="M612 238 Q606 184 656 170 Q702 172 710 214 Q712 256 682 272 Q632 276 612 238 Z" fill="#f3efe6" stroke-width="4"/>
+    <path d="M612 210 Q616 164 662 158 Q700 162 710 200 Q684 182 652 186 Q626 190 612 210 Z" fill="#1a1a1a" stroke-width="3"/>
+    <path d="M610 210 Q660 196 712 208 L711 222 Q660 210 611 224 Z" fill="#1a1a1a" stroke-width="2.5"/>
+    <path d="M616 226 Q584 220 560 236 M620 240 Q590 244 566 262" fill="none" stroke-width="3.5"/>
+    <path d="M672 246 Q692 238 706 248" fill="none" stroke-width="4"/>
+    <circle cx="690" cy="256" r="4.5" fill="#1a1a1a"/>
+    <path d="M680 268 Q694 274 706 266" fill="none" stroke-width="2.5"/>
+  </g>
+
+  <!-- LINH sprinting LEFT -->
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 548 Q332 522 442 612 Q488 722 428 838 Q312 878 188 848 Q122 752 134 642 Q138 588 150 548 Z" fill="#bdb6a8" fill-opacity="0.38" stroke="none"/>
+    <path d="M482 618 L638 623 M502 663 L678 671 M498 708 L658 716 M472 578 L598 581" fill="none" stroke-width="2.5" opacity="0.85"/>
+    <!-- trailing leg raised clear of bag: thigh + shin up to foot -->
+    <path d="M332 724 Q382 708 424 708 Q442 710 440 726 Q436 744 398 750 Q356 752 336 742 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M424 706 Q458 682 490 672 Q506 670 500 686 Q490 704 454 712 Q430 716 424 706 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M490 672 q28 -10 42 2 q-8 20 -34 20 Z" fill="#1a1a1a" stroke-width="3"/>
+    <!-- front leg bent silhouette -->
+    <path d="M302 724 Q258 764 238 796 Q226 816 242 828 Q262 838 284 812 Q306 784 318 752 L322 732 Q316 720 302 724 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M238 798 Q214 824 196 840 Q180 854 194 864 Q216 868 238 840 Q252 820 252 804 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M196 848 q-24 12 -22 28 q24 8 42 -6 Z" fill="#1a1a1a" stroke-width="3"/>
+    <path d="M208 856 l24 8" fill="none" stroke="#f3efe6" stroke-width="2.2"/>
+    <!-- arms BEHIND torso -->
+    <path d="M272 662 Q238 706 220 748 Q214 764 228 768 Q244 770 252 748 Q264 714 276 688 Z" fill="#f3efe6" stroke-width="3"/>
+    <path d="M344 680 Q370 708 378 734 Q380 750 364 752 Q348 750 344 726 Q340 702 332 690 Z" fill="#f3efe6" stroke-width="3"/>
+    <!-- torso smooth white tee -->
+    <path d="M246 656 Q240 628 268 618 Q305 606 348 626 Q368 638 362 664 Q356 700 358 728 Q340 752 300 754 Q262 752 248 728 Q242 692 246 656 Z" fill="#f3efe6" stroke-width="4.5"/>
+    <path d="M254 690 Q302 706 350 694" fill="none" stroke-width="1.2"/>
+    <!-- fists -->
+    <path d="M220 752 q-6 18 8 26 q16 -6 16 -24 Z" fill="#f3efe6" stroke-width="3"/>
+    <!-- strap single ink -->
+    <path d="M272 624 L366 722" fill="none" stroke-width="6"/>
+    <!-- HEAD bob + flying strand STROKES (no ponytail mass) -->
+    <path d="M326 550 Q356 538 380 550 M330 574 Q358 566 378 576" fill="none" stroke-width="3"/>
+    <path d="M214 578 Q204 524 252 512 Q300 504 322 542 Q346 554 340 586 L324 564 L316 592 L300 568 L295 596 L281 572 Q277 598 252 604 Q224 606 214 578 Z" fill="#1a1a1a" stroke-width="3.5"/>
+    <path d="M218 584 Q212 602 204 610 Q212 620 224 616 Q226 628 242 634 Q278 642 294 618 L291 586 Q259 570 218 584 Z" fill="#f3efe6" stroke-width="3"/>
+    <circle cx="238" cy="604" r="4" fill="#1a1a1a"/>
+    <path d="M230 593 Q242 587 254 593" fill="none" stroke-width="2.5"/>
+    <path d="M226 622 Q240 630 254 624" fill="none" stroke-width="2"/>
+    <!-- BAG -->
+    <circle cx="394" cy="768" r="32" fill="url(#tealGlow)"/>
+    <path d="M362 742 Q402 730 416 762 Q414 800 382 806 Q356 780 362 742 Z" fill="#bdb6a8" stroke-width="3.5"/>
+    <ellipse cx="390" cy="754" rx="19" ry="13" fill="#2fbfa5" stroke-width="2.5"/>
+    <polygon points="381,749 399,749 404,758 393,765 384,765 377,757" fill="none" stroke="#1a1a1a" stroke-width="1.3"/>
+    <path d="M370 736 q18 -12 30 0 q-6 15 -28 13 Z" fill="#f3efe6" stroke-width="2.5"/>
+  </g>
+  <ellipse cx="298" cy="870" rx="150" ry="12" fill="#1a1a1a" fill-opacity="0.15"/>
+</svg>

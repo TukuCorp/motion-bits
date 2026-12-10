@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="1600" height="900" fill="#f3efe6"/>
+<defs>
+  <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2fbfa5" stop-opacity="0.55"/>
+    <stop offset="55%" stop-color="#2fbfa5" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#2fbfa5" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#bdb6a8" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#bdb6a8" stop-opacity="0.45"/>
+  </linearGradient>
+</defs>
+
+<!-- room wall, floor -->
+<rect x="30" y="40" width="840" height="680" fill="#bdb6a8" fill-opacity="0.14" stroke="#1a1a1a" stroke-width="2.5"/>
+<path d="M30 720 L1570 720" stroke="#1a1a1a" stroke-width="4.5" fill="none"/>
+<path d="M60 770 L1540 770 M140 820 L1460 820" stroke="#1a1a1a" stroke-width="1.2" fill="none" opacity="0.5"/>
+<path d="M180 720 L150 870 M520 720 L500 870 M880 720 L860 870 M1240 720 L1220 870" stroke="#1a1a1a" stroke-width="1.2" fill="none" opacity="0.4"/>
+
+<!-- open doorway to the night lake, right background -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1260 130 L1560 130 L1560 720 L1260 720 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M1295 170 L1525 170 L1525 430 L1295 430 Z" fill="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="1462" cy="228" r="30" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M1450 212 Q1468 226 1458 246 Q1444 240 1442 224 Z" fill="#bdb6a8" stroke="none" opacity="0.7"/>
+  <circle cx="1340" cy="210" r="3" fill="#f3efe6" stroke="none"/>
+  <circle cx="1395" cy="185" r="2.5" fill="#f3efe6" stroke="none"/>
+  <circle cx="1505" cy="285" r="2.5" fill="#f3efe6" stroke="none"/>
+  <circle cx="1355" cy="270" r="2" fill="#f3efe6" stroke="none"/>
+  <!-- lake band inside doorway -->
+  <path d="M1295 430 L1525 430 L1525 720 L1295 720 Z" fill="#bdb6a8" fill-opacity="0.18" stroke="none"/>
+  <path d="M1295 470 Q1360 455 1425 470 Q1475 482 1525 468" stroke="#f3efe6" stroke-width="2.5" fill="none"/>
+  <path d="M1310 530 Q1380 515 1450 532 Q1490 542 1525 532 M1310 600 Q1390 585 1470 602 Q1500 610 1525 602 M1320 670 Q1400 655 1480 672" stroke="#f3efe6" stroke-width="1.2" fill="none" opacity="0.85"/>
+  <path d="M1438 250 L1438 430" stroke="#f3efe6" stroke-width="1.2" fill="none" opacity="0.5" stroke-dasharray="10 14"/>
+  <!-- swung door panel -->
+  <path d="M1260 150 L1196 190 L1196 700 L1260 720 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M1228 230 L1228 640 M1210 300 L1246 300 M1210 520 L1246 520" stroke-width="1.2" fill="none" opacity="0.6"/>
+  <circle cx="1244" cy="450" r="7" fill="#1a1a1a" stroke-width="2.5"/>
+</g>
+
+<!-- ancestor altar, background left -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- framed portrait of Ba -->
+  <rect x="238" y="108" width="238" height="302" fill="#1a1a1a" stroke-width="4.5"/>
+  <rect x="256" y="126" width="202" height="266" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="357" cy="214" r="34" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M322 196 Q320 158 357 152 Q394 158 392 196 Q394 224 382 244 Q378 268 357 272 Q336 268 332 244 Q320 224 322 196 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M324 198 Q328 164 357 160 Q386 164 390 198 Q380 178 357 176 Q334 178 324 198 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M334 214 Q346 208 356 214 M362 214 Q372 208 384 214" stroke-width="2.5" fill="none"/>
+  <path d="M340 228 Q346 232 352 228 M366 228 Q372 232 378 228" stroke-width="1.2" fill="none"/>
+  <path d="M346 252 Q357 258 368 252" stroke-width="2.5" fill="none"/>
+  <path d="M318 306 Q357 282 396 306 L404 392 L310 392 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M332 318 Q357 338 382 318" stroke-width="1.2" fill="none"/>
+  <!-- altar table -->
+  <rect x="110" y="522" width="520" height="26" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M136 548 L150 700 L196 700 L186 548 Z M534 548 L544 700 L590 700 L604 548 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <rect x="150" y="548" width="440" height="104" fill="#bdb6a8" fill-opacity="0.45" stroke-width="4.5"/>
+  <rect x="176" y="570" width="388" height="60" fill="none" stroke-width="2.5"/>
+  <path d="M210 600 Q290 578 370 600 Q450 622 530 600" stroke-width="1.2" fill="none"/>
+  <circle cx="370" cy="603" r="13" fill="none" stroke-width="2.5"/>
+  <path d="M150 652 L590 652" stroke-width="1.2" fill="none" opacity="0.6"/>
+  <!-- incense bowl, candles, vase, fruit plate on altar -->
+  <path d="M318 522 Q330 496 356 496 L386 496 Q400 496 406 522 Q398 530 318 522 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M330 504 L334 470 M356 502 L358 468 M382 504 L388 470" stroke-width="2.5" fill="none"/>
+  <path d="M172 522 L172 474 M196 522 L196 474" stroke-width="2.5"/>
+  <path d="M184 452 Q176 432 184 416 Q192 432 184 452 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M538 522 L538 478 M562 522 L562 478" stroke-width="2.5"/>
+  <path d="M550 458 Q542 438 550 422 Q558 438 550 458 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M452 522 Q446 480 466 462 Q486 480 482 522 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M466 462 Q470 448 484 444" stroke-width="1.2" fill="none"/>
+  <ellipse cx="262" cy="516" rx="42" ry="10" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="246" cy="506" r="9" fill="#bdb6a8" stroke-width="2.5"/>
+  <circle cx="268" cy="502" r="9" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="286" cy="508" r="8" fill="#bdb6a8" stroke-width="2.5"/>
+</g>
+
+<!-- incense smoke curling right, thinning into two goose feathers toward the doorway -->
+<g fill="none" stroke="#1a1a1a" stroke-linecap="round">
+  <path d="M358 470 Q330 420 366 384 Q402 350 380 310 Q364 282 392 262" stroke-width="2.5"/>
+  <path d="M384 468 Q360 418 398 382 Q432 350 414 314 Q402 290 424 274" stroke-width="1.2" opacity="0.8"/>
+  <path d="M424 274 Q486 248 548 268 Q600 284 652 272" stroke-width="2.5"/>
+  <path d="M720 268 Q790 244 856 270 Q900 286 946 276" stroke-width="1.2" opacity="0.75"/>
+  <path d="M440 292 Q520 270 590 288" stroke-width="1.2" opacity="0.65"/>
+  <path d="M392 262 Q470 232 540 252" stroke-width="1.2" opacity="0.6"/>
+</g>
+<g fill="#f3efe6" stroke="#1a1a1a" stroke-width="2.5" stroke-linejoin="round">
+  <path d="M700 282 Q676 306 682 334 Q710 326 722 300 Q718 278 700 282 Z"/>
+  <path d="M1010 296 Q986 320 992 348 Q1020 340 1032 314 Q1028 292 1010 296 Z"/>
+</g>
+<g stroke="#1a1a1a" stroke-width="1.2" fill="none">
+  <path d="M706 288 Q706 312 696 330"/>
+  <path d="M1016 302 Q1016 326 1006 344"/>
+</g>
+
+<!-- cracked ceramic offering plate on the floor -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="648" cy="754" rx="108" ry="24" fill="#f3efe6" stroke-width="4.5"/>
+  <ellipse cx="648" cy="748" rx="72" ry="14" fill="none" stroke-width="2.5"/>
+  <path d="M648 746 L612 734 M648 746 L676 730 M648 746 L700 746 M648 746 L628 764 M648 746 L682 760" stroke-width="2.5" fill="none"/>
+  <path d="M612 734 L596 742 M676 730 L690 740 M700 746 L716 738" stroke-width="1.2" fill="none"/>
+  <path d="M552 762 L526 776 L558 782 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M750 760 L778 772 L752 784 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="584" cy="738" r="10" fill="#bdb6a8" stroke-width="2.5"/>
+  <circle cx="712" cy="740" r="8" fill="#bdb6a8" stroke-width="2.5"/>
+</g>
+
+<!-- Linh, 15, large: kneeling foreground right, NO bag, NO shell; jade beads glowing -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- kneeling dark-jeans mass -->
+  <path d="M962 764 Q1000 688 1092 676 L1284 676 Q1374 688 1412 756 L1436 822 Q1190 856 946 824 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M1010 716 Q1180 694 1350 716 M1026 770 Q1180 792 1340 770" stroke="#f3efe6" stroke-width="1.2" fill="none" opacity="0.75"/>
+  <path d="M1088 700 L1080 812 M1292 700 L1300 812" stroke="#f3efe6" stroke-width="1.2" fill="none" opacity="0.6"/>
+  <!-- folded shins and black flats at the side -->
+  <path d="M1016 796 Q985 812 1002 832 Q1060 842 1108 826 L1100 798 Q1056 782 1016 796 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M1300 798 L1312 830 Q1368 840 1412 822 Q1424 800 1388 788 Q1340 780 1300 798 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M1048 824 L1104 814 M1330 822 L1392 812" stroke="#f3efe6" stroke-width="1.2" fill="none"/>
+  <path d="M1092 706 Q1186 736 1280 706 M1092 786 Q1186 812 1280 786" stroke="#f3efe6" stroke-width="2.5" fill="none"/>
+  <path d="M1186 700 L1186 820" stroke="#f3efe6" stroke-width="1.2" fill="none" opacity="0.7"/>
+  <!-- white T-shirt torso, three-quarter -->
+  <path d="M1052 442 Q1186 412 1320 442 L1356 510 L1314 532 L1306 678 L1068 678 L1058 532 L1016 510 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M1040 486 Q1186 512 1332 486" stroke-width="1.2" fill="none" opacity="0.6"/>
+  <path d="M1100 560 Q1186 578 1274 560 M1092 624 Q1186 642 1282 624" stroke-width="1.2" fill="none" opacity="0.55"/>
+  <path d="M1068 678 Q1186 694 1306 678 L1300 640 Q1186 656 1074 640 Z" fill="#bdb6a8" fill-opacity="0.35" stroke-width="2.5"/>
+  <!-- arms bending inward, hands cupping the beads at her chest -->
+  <path d="M1044 470 Q992 520 1002 586 L1046 596 Q1052 544 1070 502 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M1328 470 Q1382 516 1374 584 L1330 596 Q1322 544 1304 502 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M1010 584 Q1014 640 1076 652 L1132 640 L1124 600 Q1064 612 1042 590 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M1366 584 Q1362 640 1300 652 L1244 640 L1252 600 Q1312 612 1334 590 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <!-- neck and head turned three-quarter toward the doorway (right) -->
+  <path d="M1154 412 L1154 462 Q1186 476 1218 462 L1218 412 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M1102 330 C1094 252 1176 214 1236 238 C1284 258 1300 314 1286 372 C1274 420 1244 450 1206 452 C1160 454 1112 402 1102 330 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <!-- chin-length bob, parted slightly left -->
+  <path d="M1090 336 C1080 228 1178 182 1246 210 C1304 234 1320 304 1308 386 L1304 440 Q1274 452 1256 430 Q1250 392 1258 340 L1248 322 Q1232 344 1202 334 Q1170 324 1152 346 Q1138 384 1146 424 Q1124 448 1100 434 C1092 402 1092 368 1090 336 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M1122 252 Q1146 290 1182 284 M1268 258 Q1284 300 1278 348 M1124 278 Q1116 318 1122 360" stroke="#f3efe6" stroke-width="1.2" fill="none"/>
+  <!-- resolute face, gaze to the right -->
+  <path d="M1134 336 Q1156 326 1178 334 M1210 338 Q1232 328 1254 338" stroke-width="2.5" fill="none"/>
+  <path d="M1140 352 Q1156 346 1172 352 M1216 354 Q1232 346 1248 354" stroke-width="1.2" fill="none"/>
+  <circle cx="1164" cy="366" r="5" fill="#1a1a1a" stroke="none"/>
+  <circle cx="1240" cy="368" r="5" fill="#1a1a1a" stroke="none"/>
+  <path d="M1192 374 Q1200 390 1192 400" stroke-width="1.2" fill="none"/>
+  <path d="M1176 424 Q1196 430 1216 422" stroke-width="2.5" fill="none"/>
+  <path d="M1130 392 Q1140 398 1152 394" stroke="#bdb6a8" stroke-width="1.2" fill="none"/>
+</g>
+
+<!-- teal glow pooling faintly on her chin from the beads -->
+<circle cx="1190" cy="462" r="30" fill="url(#tealGlow)" fill-opacity="0.35"/>
+<ellipse cx="1190" cy="634" rx="118" ry="78" fill="url(#tealGlow)"/>
+
+<!-- Ba's jade bead necklace held at her chest -->
+<g>
+  <circle cx="1188" cy="636" r="78" fill="url(#tealGlow)"/>
+  <path d="M1112 590 Q1188 700 1264 590" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <g fill="#2fbfa5" stroke="#1a1a1a" stroke-width="1.2">
+    <circle cx="1118" cy="596" r="13"/>
+    <circle cx="1142" cy="632" r="13"/>
+    <circle cx="1170" cy="658" r="13"/>
+    <circle cx="1200" cy="666" r="14"/>
+    <circle cx="1230" cy="658" r="13"/>
+    <circle cx="1256" cy="630" r="13"/>
+    <circle cx="1266" cy="594" r="13"/>
+    <circle cx="1156" cy="616" r="9" fill-opacity="0.8"/>
+    <circle cx="1218" cy="618" r="9" fill-opacity="0.8"/>
+  </g>
+  <circle cx="1200" cy="666" r="19" fill="none" stroke="#2fbfa5" stroke-width="2.5"/>
+  <path d="M1200 685 L1200 706" stroke="#2fbfa5" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<!-- cupped hands supporting the bead loop from below -->
+<g fill="#f3efe6" stroke="#1a1a1a" stroke-width="2.5" stroke-linejoin="round">
+  <path d="M1112 652 Q1100 626 1122 616 Q1146 610 1152 634 Q1148 658 1128 664 Q1116 664 1112 652 Z"/>
+  <path d="M1264 652 Q1276 626 1254 616 Q1230 610 1224 634 Q1228 658 1248 664 Q1260 664 1264 652 Z"/>
+  <path d="M1124 630 L1138 648 M1252 630 L1238 648" stroke-width="1.2" fill="none"/>
+</g>
+</svg>

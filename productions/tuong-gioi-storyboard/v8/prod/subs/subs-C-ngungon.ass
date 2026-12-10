@@ -1,0 +1,55 @@
+﻿[Script Info]
+Title: Tuong Gioi v8 — Option C (Ngu Ngon Ke Tich)
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Scrim,Noto Sans,62,&H46080A0C,&H00000000,&HFF000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: SubVI,Noto Sans,62,&H00FFFFFF,&H000000FF,&H00080A0C,&H78000000,-1,0,0,0,100,100,0.6,0,1,3.5,2.2,2,120,120,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:02.96,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:00.35,0:00:02.96,SubVI,,0,0,0,,{\fad(120,120)}Trong màn nghe bà kể,\NChuyện công chúa Mỵ Châu.
+Dialogue: 0,0:00:03.04,0:00:05.65,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:03.04,0:00:05.65,SubVI,,0,0,0,,{\fad(120,120)}Bé Linh tròn năm tuổi,\NThề cứu nàng, nguyện cầu.
+Dialogue: 0,0:00:06.35,0:00:09.46,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:06.35,0:00:09.46,SubVI,,0,0,0,,{\fad(120,120)}Mười năm, đĩa lễ vỡ,\NChuỗi ngọc bừng ánh xanh.
+Dialogue: 0,0:00:09.54,0:00:12.65,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:09.54,0:00:12.65,SubVI,,0,0,0,,{\fad(120,120)}Rời bàn thờ khói phủ,\NLinh ra hồ thật nhanh.
+Dialogue: 0,0:00:13.35,0:00:16.26,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:13.35,0:00:16.26,SubVI,,0,0,0,,{\fad(120,120)}Rơi hồ vào sương bạc,\NLạc Thanh Giang mù xa.
+Dialogue: 0,0:00:16.34,0:00:19.65,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:16.34,0:00:19.65,SubVI,,0,0,0,,{\fad(120,120)}Tộc Rùa trao mai cổ:\NCứu Kim Quy, về nhà!
+Dialogue: 0,0:00:20.35,0:00:22.05,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:20.35,0:00:22.05,SubVI,,0,0,0,,{\fad(120,120)}Đeo mai qua Tam Giới,\NThác vàng mã cuốn nhào.
+Dialogue: 0,0:00:22.13,0:00:23.82,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:22.13,0:00:23.82,SubVI,,0,0,0,,{\fad(120,120)}Giữa xoáy trời cuồn cuộn,\NCánh Phượng Hoàng trăng cao.
+Dialogue: 0,0:00:24.18,0:00:26.37,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:24.18,0:00:26.37,SubVI,,0,0,0,,{\fad(120,120)}Mỏ Kim Tiền phục kích,\NXích cũi tù quật tan.
+Dialogue: 0,0:00:26.45,0:00:28.65,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:26.45,0:00:28.65,SubVI,,0,0,0,,{\fad(120,120)}Băng cướp lùi tán loạn,\NLinh thoát vào rừng ngàn.
+Dialogue: 0,0:00:29.35,0:00:32.05,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:29.35,0:00:32.05,SubVI,,0,0,0,,{\fad(120,120)}Giữa rừng đa đêm tối,\NCuội giơ đèn dưới trăng.
+Dialogue: 0,0:00:32.13,0:00:34.82,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:32.13,0:00:34.82,SubVI,,0,0,0,,{\fad(120,120)}Về Làng Đa chỉ lối,\NNgời bóng tiên Chị Hằng.
+Dialogue: 0,0:00:35.18,0:00:37.46,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:35.18,0:00:37.46,SubVI,,0,0,0,,{\fad(120,120)}Cửa hang sâu hiểm trở,\NThạch Sanh đánh Chằn Tinh.
+Dialogue: 0,0:00:37.54,0:00:39.82,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:37.54,0:00:39.82,SubVI,,0,0,0,,{\fad(120,120)}Lý Thông rình sau đá,\NÔm mai, Linh lách mình.
+Dialogue: 0,0:00:40.18,0:00:42.37,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:40.18,0:00:42.37,SubVI,,0,0,0,,{\fad(120,120)}Sơn Tinh nâng vách núi,\NThủy Tinh sóng gầm rền.
+Dialogue: 0,0:00:42.45,0:00:44.65,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:42.45,0:00:44.65,SubVI,,0,0,0,,{\fad(120,120)}Cõi chia, đường đá nứt,\NLinh giơ mai tiến lên.
+Dialogue: 0,0:00:45.35,0:00:49.82,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(160,160)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:45.35,0:00:49.82,SubVI,,0,0,0,,{\fad(160,160)}Gốc Đa, mai đốt ấn,\NMắt Kim Quy sáng ngời.
+Dialogue: 0,0:00:50.18,0:00:52.72,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(160,160)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:50.18,0:00:52.72,SubVI,,0,0,0,,{\fad(160,160)}Lệ soi bóng bà vẫy:\N“Kịp về không, con ơi?”
+Dialogue: 0,0:00:53.40,0:00:56.41,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:53.40,0:00:56.41,SubVI,,0,0,0,,{\fad(120,120)}Ngọc xanh bừng mực nước,\NHuyền thoại tụ bốn bề.
+Dialogue: 0,0:00:56.49,0:00:59.50,Scrim,,0,0,0,,{\pos(0,0)\blur18\fad(120,120)\p1}m 0 895 l 1920 895 l 1920 1080 l 0 1080{\p0}
+Dialogue: 1,0:00:56.49,0:00:59.50,SubVI,,0,0,0,,{\fad(120,120)}Mở bức tranh Tưởng Giới,\NGọi đứa con trở về.

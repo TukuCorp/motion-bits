@@ -1,0 +1,32 @@
+{
+  "file": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\final\\tuong-gioi-v8-final-1440p.mp4",
+  "size_bytes": 103291106,
+  "size_mb": 98.51,
+  "duration_s": 60.0,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 2560,
+    "height": 1440,
+    "r_frame_rate": "24/1",
+    "bit_rate": "13441905"
+  },
+  "audio_stream": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "bit_rate": "324407"
+  },
+  "loudness": {
+    "ebur128_I_lufs": -13.9,
+    "ebur128_LRA_lu": 5.7,
+    "ebur128_peak_dbfs": -2.7,
+    "loudnorm_I_lufs": -14.06,
+    "loudnorm_TP_dbtp": -2.65,
+    "loudnorm_LRA_lu": 5.9
+  },
+  "compare_png": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\final\\qa\\compare_1440p_vs_1080p.png",
+  "pass": true
+}

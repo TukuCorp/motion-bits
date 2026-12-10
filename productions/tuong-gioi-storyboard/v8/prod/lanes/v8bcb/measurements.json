@@ -1,0 +1,121 @@
+{
+  "wav_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "pcm_s16le",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    ],
+    "format": {
+      "duration": "60.000000",
+      "size": "11520078"
+    }
+  },
+  "wav_loudnorm": {
+    "input_i": "-14.03",
+    "input_tp": "-2.72",
+    "input_lra": "6.00",
+    "input_thresh": "-24.12",
+    "output_i": "-13.56",
+    "output_tp": "-2.00",
+    "output_lra": "6.10",
+    "output_thresh": "-23.63",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.44"
+  },
+  "wav_ebur128": {
+    "I_LUFS": -13.9,
+    "LRA_LU": 5.7,
+    "true_peak_dBFS": -2.7,
+    "shorterm_5s": [
+      {
+        "window_s": "0-5",
+        "median_S_LUFS": -14.9,
+        "max_S_LUFS": -14.7
+      },
+      {
+        "window_s": "5-10",
+        "median_S_LUFS": -15.4,
+        "max_S_LUFS": -14.6
+      },
+      {
+        "window_s": "10-15",
+        "median_S_LUFS": -16.2,
+        "max_S_LUFS": -15.6
+      },
+      {
+        "window_s": "15-20",
+        "median_S_LUFS": -14.4,
+        "max_S_LUFS": -13.3
+      },
+      {
+        "window_s": "20-25",
+        "median_S_LUFS": -13.1,
+        "max_S_LUFS": -12.9
+      },
+      {
+        "window_s": "25-30",
+        "median_S_LUFS": -12.8,
+        "max_S_LUFS": -11.7
+      },
+      {
+        "window_s": "30-35",
+        "median_S_LUFS": -11.9,
+        "max_S_LUFS": -11.7
+      },
+      {
+        "window_s": "35-40",
+        "median_S_LUFS": -11.8,
+        "max_S_LUFS": -11.2
+      },
+      {
+        "window_s": "40-45",
+        "median_S_LUFS": -14.1,
+        "max_S_LUFS": -13.5
+      },
+      {
+        "window_s": "45-50",
+        "median_S_LUFS": -12.5,
+        "max_S_LUFS": -11.8
+      },
+      {
+        "window_s": "50-55",
+        "median_S_LUFS": -16.8,
+        "max_S_LUFS": -12.8
+      },
+      {
+        "window_s": "55-60",
+        "median_S_LUFS": -18.2,
+        "max_S_LUFS": -17.3
+      }
+    ]
+  },
+  "rms_5s_blocks_dbFS": {
+    "0-5": -14.7,
+    "5-10": -14.2,
+    "10-15": -15.0,
+    "15-20": -12.9,
+    "20-25": -12.7,
+    "25-30": -12.1,
+    "30-35": -12.6,
+    "35-40": -12.2,
+    "40-45": -14.1,
+    "45-50": -12.7,
+    "50-55": -16.7,
+    "55-60": -17.7
+  },
+  "dip_primary_pre_poster": {
+    "before_51.5-52.35": -15.9,
+    "centre_52.65-52.95": -40.7,
+    "after_53.15-54.0": -15.3
+  },
+  "dip_secondary_pre_tear": {
+    "before_48.5-49.4": -14.1,
+    "centre_49.7-49.95": -32.8,
+    "after_50.15-51.0": -15.3
+  }
+}

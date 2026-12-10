@@ -1,0 +1,63 @@
+{
+  "mp4": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\final\\tuong-gioi-v8-final.mp4",
+  "wav": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\final\\music-new\\music-BCB.wav",
+  "pass": true,
+  "pass_strict_tp2": true,
+  "gates": {
+    "dur_60s": true,
+    "res_1080p": true,
+    "fps_24": true,
+    "audio_48k_stereo": true,
+    "lufs_in_range": true,
+    "tp_le_neg1_5": true,
+    "tp_le_neg2_0": true,
+    "no_black": true,
+    "no_freeze": true
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "60.000000",
+      "size": "54599231"
+    }
+  },
+  "wav_audio": {
+    "ebur128_I_lufs": -13.9,
+    "ebur128_LRA_lu": 5.7,
+    "ebur128_peak_dbfs": -2.7,
+    "loudnorm_I_lufs": -14.03,
+    "loudnorm_TP_dbtp": -2.72,
+    "loudnorm_LRA_lu": 6.0
+  },
+  "mp4_audio": {
+    "ebur128_I_lufs": -14.0,
+    "ebur128_LRA_lu": 5.7,
+    "ebur128_peak_dbfs": -2.4,
+    "loudnorm_I_lufs": -14.09,
+    "loudnorm_TP_dbtp": -2.37,
+    "loudnorm_LRA_lu": 6.0
+  },
+  "black_runs_gt_045s": [],
+  "freeze_runs_gt_2s": [],
+  "strip_png": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v8\\prod\\final\\qa\\final_strip_3s.png",
+  "loudnorm_run": {
+    "skipped": true
+  }
+}

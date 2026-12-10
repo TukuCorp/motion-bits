@@ -1,0 +1,403 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="1600" height="900" fill="#f3efe6"/>
+<defs>
+  <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2fbfa5" stop-opacity="0.55"/>
+    <stop offset="55%" stop-color="#2fbfa5" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#2fbfa5" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#bdb6a8" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#bdb6a8" stop-opacity="0.45"/>
+  </linearGradient>
+  <!-- reusable goose feather: quill at origin, vane extending +x -->
+  <g id="goose-feather" fill="#f3efe6" stroke="#1a1a1a" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M0 0 Q35 -20 110 -16 Q104 4 56 12 Q18 16 0 0 Z"/>
+    <path d="M4 -1 Q50 -10 102 -14" fill="none" stroke-width="1.2"/>
+    <path d="M24 -8 L34 5 M44 -11 L54 3 M64 -13 L72 0" fill="none" stroke-width="1.2"/>
+  </g>
+  <!-- reusable votive coin -->
+  <g id="votive-coin">
+    <circle r="17" fill="#bdb6a8" fill-opacity="0.75" stroke="#1a1a1a" stroke-width="2.5"/>
+    <rect x="-10" y="-4" width="20" height="8" fill="#f3efe6" stroke="#1a1a1a" stroke-width="1.2"/>
+    <circle r="3.5" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  </g>
+</defs>
+
+<!-- ============ TOP CROWN: full moon behind upper title ============ -->
+<g stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="800" cy="290" r="265" fill="#bdb6a8" fill-opacity="0.28" stroke="#bdb6a8" stroke-width="4.5"/>
+  <circle cx="800" cy="290" r="232" fill="none" stroke="#bdb6a8" stroke-width="1.2" opacity="0.6"/>
+  <circle cx="655" cy="105" r="26" fill="#bdb6a8" fill-opacity="0.35"/>
+  <circle cx="715" cy="65" r="15" fill="#bdb6a8" fill-opacity="0.35"/>
+  <circle cx="610" cy="160" r="17" fill="#bdb6a8" fill-opacity="0.3"/>
+</g>
+
+<!-- Chi Hang: drawn after the phoenix, floating in the moon's upper-right crescent -->
+
+<!-- ============ Phuong Hoang (Phoenix) arching across the very top ============ -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M772 82 Q540 12 260 20 Q520 72 760 100 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M766 98 Q560 62 320 85 Q550 124 754 114 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M760 114 Q585 100 390 145 Q585 150 750 128 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M828 82 Q1060 12 1340 20 Q1080 72 840 100 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M834 98 Q1040 62 1280 85 Q1050 124 846 114 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M840 114 Q1015 100 1210 145 Q1015 150 850 128 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M310 36 Q540 52 720 86 M1290 36 Q1060 52 880 86" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <path d="M370 98 Q560 100 725 108 M1230 98 Q1040 100 875 108" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <!-- tail fan bundled from the body (stop above halo y=230) -->
+  <path d="M792 138 Q735 175 665 195 Q730 205 775 170 Q790 155 794 145 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M798 142 Q795 185 785 215 Q805 220 815 190 Q818 160 808 142 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M808 138 Q865 175 935 195 Q870 205 825 170 Q810 155 806 145 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <!-- upright body with S-neck, head and filled crest fan -->
+  <polygon points="804,30 792,8 818,24" fill="#1a1a1a" stroke-width="1.2"/>
+  <polygon points="818,26 820,2 832,24" fill="#1a1a1a" stroke-width="1.2"/>
+  <polygon points="832,30 848,10 846,34" fill="#1a1a1a" stroke-width="1.2"/>
+  <path d="M800 58 Q834 74 838 106 Q836 142 800 152 Q764 142 762 106 Q766 74 800 58 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M782 94 Q800 108 818 94 M786 114 Q800 124 814 114" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <path d="M796 66 Q790 38 808 30 Q822 26 830 36 L838 44 Q830 52 822 50 Q828 62 820 72 Q806 80 796 66 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <circle cx="820" cy="42" r="14" fill="#1a1a1a" stroke-width="2.5"/>
+  <polygon points="836,40 862,48 834,56" fill="#1a1a1a" stroke-width="2.5"/>
+  <circle cx="826" cy="40" r="3" fill="#f3efe6"/>
+</g>
+
+<!-- Chi Hang floating softly inside the moon's upper-right crescent -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1000 210 Q915 195 880 215 Q920 235 975 228" fill="none" stroke-width="2.5"/>
+  <path d="M1065 210 Q1135 200 1160 218 Q1120 235 1080 228" fill="none" stroke-width="2.5"/>
+  <path d="M1005 120 Q990 160 998 205 L1020 195 Q1014 155 1024 128 Z" fill="#1a1a1a"/>
+  <circle cx="1030" cy="138" r="18" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M1012 134 Q1016 116 1032 118 Q1048 120 1048 136 Q1038 126 1030 128 Q1020 126 1012 134 Z" fill="#1a1a1a"/>
+  <circle cx="1014" cy="118" r="7" fill="#1a1a1a"/>
+  <circle cx="1039" cy="141" r="2.5" fill="#1a1a1a"/>
+  <path d="M1032 133 Q1039 130 1045 133" fill="none" stroke-width="1.2"/>
+  <path d="M1012 156 Q982 185 972 228 L1090 228 Q1080 185 1050 156 Q1031 147 1012 156 Z" fill="#bdb6a8" fill-opacity="0.95" stroke-width="2.5"/>
+  <path d="M1010 175 Q1005 200 1008 225 M1052 175 Q1058 200 1054 225" fill="none" stroke-width="1.2"/>
+  <path d="M1048 162 Q1082 150 1100 132 L1112 142 Q1092 170 1060 176 Z" fill="#bdb6a8" fill-opacity="0.95" stroke-width="2.5"/>
+</g>
+
+<!-- ============ UPPER-LEFT: Son Tinh towering amid mountain crags ============ -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 372 L62 258 L122 332 L182 222 L252 322 L322 238 L392 332 L462 268 L522 372 Z" fill="#bdb6a8" fill-opacity="0.5" stroke-width="4.5"/>
+  <path d="M96 300 L122 332 M212 272 L232 300 M352 286 L372 312 M440 306 L458 330" fill="none" stroke-width="1.2"/>
+  <!-- flowing robe to the left -->
+  <path d="M196 148 Q118 168 68 242 Q128 232 178 212 Z" fill="#bdb6a8" fill-opacity="0.7" stroke-width="2.5"/>
+  <!-- back arm balancing -->
+  <path d="M196 128 L118 186 L128 210 L202 160 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <circle cx="120" cy="198" r="13" fill="#f3efe6" stroke-width="2.5"/>
+  <!-- legs and cloth -->
+  <path d="M198 312 L186 358 L214 360 L216 316 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M256 312 L282 352 L304 340 L272 308 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M186 258 L278 258 L294 320 L172 320 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M186 274 L282 274" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <!-- torso -->
+  <path d="M196 104 Q228 92 262 108 L286 190 Q292 240 268 262 L196 262 Q172 230 178 168 Z" fill="#bdb6a8" fill-opacity="0.9" stroke-width="4.5"/>
+  <path d="M208 142 Q238 132 262 148 M214 196 Q244 188 266 202" fill="none" stroke-width="1.2"/>
+  <path d="M196 150 L268 210 L260 232 L192 176 Z" fill="#1a1a1a" stroke-width="1.2"/>
+  <!-- both arms heaving the peak inward -->
+  <path d="M256 116 L352 150 L346 178 L248 148 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M264 164 L360 206 L352 232 L256 198 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <circle cx="356" cy="164" r="13" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="358" cy="218" r="13" fill="#f3efe6" stroke-width="2.5"/>
+  <!-- the heaved stone peak, thrust toward the title (stops at x=475) -->
+  <path d="M352 118 L430 102 L476 150 L460 222 L400 262 L350 226 L340 158 Z" fill="#bdb6a8" fill-opacity="0.85" stroke-width="4.5"/>
+  <path d="M380 130 L410 180 L392 230 M430 150 L420 200" fill="none" stroke-width="1.2"/>
+  <polygon points="486,168 506,182 488,198" fill="#1a1a1a" stroke-width="1.2"/>
+  <polygon points="478,230 500,240 482,256" fill="#1a1a1a" stroke-width="1.2"/>
+  <!-- head, topknot, beard -->
+  <circle cx="228" cy="82" r="27" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M200 78 Q204 48 232 50 Q258 52 256 80 Q240 64 228 66 Q212 64 200 78 Z" fill="#1a1a1a"/>
+  <circle cx="232" cy="44" r="10" fill="#1a1a1a"/>
+  <path d="M208 104 Q228 152 252 106 Q240 130 228 120 Q216 130 208 104 Z" fill="#1a1a1a"/>
+  <path d="M210 78 L230 83 M252 78 L234 83" fill="none" stroke-width="2.5"/>
+  <circle cx="221" cy="88" r="3.5" fill="#1a1a1a"/>
+  <circle cx="243" cy="88" r="3.5" fill="#1a1a1a"/>
+</g>
+
+<!-- ============ UPPER-RIGHT: Thuy Tinh surging on tidal wave + sea dragon ============ -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1140 372 Q1146 320 1170 292 Q1200 250 1222 208 Q1240 195 1332 174 Q1242 240 1262 302 Q1332 234 1442 220 Q1560 206 1600 252 L1600 372 Z" fill="#bdb6a8" fill-opacity="0.65" stroke-width="4.5"/>
+  <path d="M1332 174 Q1280 184 1270 230 Q1285 266 1322 256 Q1348 246 1338 214 Q1328 194 1306 204" fill="none" stroke-width="2.5"/>
+  <path d="M1210 330 Q1320 280 1440 278 M1520 300 Q1450 262 1370 268" fill="none" stroke-width="1.2"/>
+  <circle cx="1272" cy="196" r="9" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1298" cy="178" r="7" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1248" cy="226" r="7" fill="#f3efe6" stroke-width="1.2"/>
+  <path d="M1432 224 Q1388 232 1384 262 Q1398 288 1426 280 Q1444 272 1436 248 Q1428 232 1412 240" fill="none" stroke-width="2.5"/>
+  <path d="M1546 248 Q1506 254 1502 280 Q1514 302 1538 296" fill="none" stroke-width="2.5"/>
+  <circle cx="1462" cy="232" r="10" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1496" cy="226" r="8" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1564" cy="258" r="9" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1184" cy="286" r="8" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1216" cy="308" r="6" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1330" cy="252" r="9" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1396" cy="240" r="8" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1528" cy="242" r="9" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1580" cy="268" r="8" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1155" cy="322" r="8" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="1163" cy="352" r="7" fill="#f3efe6" stroke-width="1.2"/>
+  <!-- sea-dragon neck and head hooking inward (snout stops at x=1145) -->
+  <path d="M1424 262 Q1332 202 1282 176 L1242 206 Q1302 262 1402 302 Z" fill="#bdb6a8" fill-opacity="0.85" stroke-width="4.5"/>
+  <path d="M1248 138 Q1182 118 1146 154 Q1176 174 1166 196 Q1212 212 1256 186 Q1276 160 1248 138 Z" fill="#bdb6a8" fill-opacity="0.9" stroke-width="4.5"/>
+  <path d="M1176 196 Q1212 204 1248 190" fill="none" stroke-width="2.5"/>
+  <polygon points="1184,164 1202,156 1196,178" fill="#1a1a1a" stroke-width="1.2"/>
+  <polygon points="1224,154 1242,150 1234,172" fill="#1a1a1a" stroke-width="1.2"/>
+  <path d="M1250 140 Q1278 104 1306 98 Q1292 126 1268 142 M1262 158 Q1296 140 1322 148 Q1298 168 1270 170" fill="none" stroke-width="2.5"/>
+  <polygon points="1288,196 1314,206 1292,224" fill="#1a1a1a" stroke-width="1.2"/>
+  <polygon points="1314,228 1340,238 1318,256" fill="#1a1a1a" stroke-width="1.2"/>
+  <path d="M1158 182 Q1138 196 1142 214 Q1158 208 1168 196" fill="none" stroke-width="2.5"/>
+  <circle cx="1216" cy="160" r="7" fill="#1a1a1a"/>
+  <path d="M1202 148 Q1218 140 1234 148" fill="none" stroke-width="2.5"/>
+  <path d="M1176 196 L1188 208 L1200 196 M1214 200 L1226 212 L1238 198" fill="none" stroke-width="1.2"/>
+  <!-- Thuy Tinh standing on the wave -->
+  <path d="M1450 120 L1392 78 L1380 96 L1442 142 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <circle cx="1386" cy="84" r="12" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M1440 108 Q1475 96 1512 110 L1546 242 Q1522 302 1476 296 Q1430 302 1410 236 Z" fill="#bdb6a8" fill-opacity="0.9" stroke-width="4.5"/>
+  <path d="M1448 150 Q1490 190 1520 240 M1456 130 L1506 210" fill="none" stroke-width="1.2"/>
+  <path d="M1446 138 L1516 196 L1508 218 L1440 164 Z" fill="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="1476" cy="84" r="24" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M1452 78 Q1458 52 1482 54 Q1504 56 1502 80 Q1488 64 1476 66 Q1462 64 1452 78 Z" fill="#1a1a1a"/>
+  <path d="M1462 82 L1482 86 M1504 82 L1488 86" fill="none" stroke-width="2.5"/>
+  <circle cx="1472" cy="90" r="3.5" fill="#1a1a1a"/>
+  <circle cx="1494" cy="90" r="3.5" fill="#1a1a1a"/>
+  <circle cx="1544" cy="212" r="12" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M1510 150 Q1540 180 1544 202" fill="none" stroke="#1a1a1a" stroke-width="4.5"/>
+</g>
+
+<!-- ============ MID-LEFT: Cay Da roots + Chu Cuoi with lantern ============ -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 362 Q40 315 105 340 Q150 305 215 335 Q270 310 320 345 Q360 330 382 366 L382 396 Q200 370 0 398 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M60 352 Q120 340 180 352 M220 340 Q280 352 330 348" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <path d="M32 392 L98 392 L90 622 L40 622 Z" fill="#bdb6a8" fill-opacity="0.8" stroke-width="4.5"/>
+  <path d="M40 622 L14 648 M90 622 L112 646" fill="none" stroke-width="2.5"/>
+  <path d="M48 420 L44 600 M74 410 L72 590" fill="none" stroke-width="1.2"/>
+  <path d="M88 382 Q220 350 344 376" fill="none" stroke-width="4.5"/>
+  <path d="M58 452 Q185 412 362 422 L366 448 Q192 442 68 478 Z" fill="#bdb6a8" fill-opacity="0.85" stroke-width="4.5"/>
+  <!-- aerial roots hanging to y=606 -->
+  <path d="M140 388 Q156 490 138 606" fill="none" stroke-width="2.5"/>
+  <path d="M196 382 Q210 485 196 600" fill="none" stroke-width="2.5"/>
+  <path d="M252 380 Q264 480 250 596" fill="none" stroke-width="2.5"/>
+  <path d="M306 382 Q318 478 306 590" fill="none" stroke-width="2.5"/>
+  <path d="M344 390 Q352 470 342 570" fill="none" stroke-width="2.5"/>
+  <path d="M196 500 Q210 520 196 540 M306 480 Q320 500 308 522" fill="none" stroke-width="1.2"/>
+  <!-- conical hat on his back -->
+  <polygon points="216,342 252,266 294,346" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M252 274 L252 338 M233 308 L274 308" fill="none" stroke-width="1.2"/>
+  <!-- seated figure on the branch -->
+  <path d="M268 434 L336 440 L330 466 L274 462 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <path d="M320 460 L340 462 L338 510 L318 508 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <ellipse cx="330" cy="514" rx="13" ry="6" fill="#f3efe6" stroke-width="1.2"/>
+  <path d="M260 360 Q290 346 314 364 L320 440 L258 440 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M264 392 L316 408 M268 418 L318 432" fill="none" stroke-width="1.2"/>
+  <circle cx="288" cy="334" r="24" fill="#f3efe6" stroke-width="4.5"/>
+  <circle cx="284" cy="312" r="9" fill="#1a1a1a"/>
+  <path d="M266 330 Q288 316 308 330 L308 318 Q288 306 266 318 Z" fill="#1a1a1a"/>
+  <circle cx="299" cy="336" r="3" fill="#1a1a1a"/>
+  <path d="M300 348 Q306 352 302 356" fill="none" stroke-width="1.2"/>
+  <!-- axe on shoulder -->
+  <path d="M306 366 L356 310" fill="none" stroke-width="4.5"/>
+  <path d="M348 298 L386 294 L380 334 L346 328 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M354 304 L372 330" fill="none" stroke-width="1.2"/>
+  <!-- arm extended down toward Linh, teal-glinting lantern (clear of the subtitle band) -->
+  <path d="M304 376 L330 432 L314 446 L296 402 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M320 438 L350 506 L334 516 L310 452 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="346" cy="514" r="10" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M352 522 L368 548" fill="none" stroke-width="1.2"/>
+  <circle cx="378" cy="582" r="30" fill="url(#tealGlow)"/>
+  <ellipse cx="378" cy="582" rx="22" ry="26" fill="#f3efe6" stroke-width="2.5"/>
+  <ellipse cx="378" cy="582" rx="8" ry="12" fill="#2fbfa5" fill-opacity="0.85"/>
+  <path d="M365 566 Q378 582 365 598 M391 566 Q378 582 391 598 M358 582 L398 582" fill="none" stroke-width="1.2"/>
+</g>
+
+<!-- ============ MID-RIGHT: Than Kim Quy, colossal head and dome ============ -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="1400" cy="622" rx="220" ry="26" fill="#bdb6a8" fill-opacity="0.4"/>
+  <path d="M1600 342 Q1402 314 1246 398 Q1170 444 1176 542 L1176 612 L1600 612 Z" fill="#bdb6a8" fill-opacity="0.55" stroke-width="4.5"/>
+  <path d="M1176 552 Q1400 526 1600 552 L1600 580 Q1400 554 1176 580 Z" fill="#1a1a1a" fill-opacity="0.85" stroke-width="2.5"/>
+  <polygon points="1330,398 1392,384 1412,438 1352,458 1318,432" fill="none" stroke-width="2.5"/>
+  <polygon points="1458,392 1522,402 1534,460 1472,474 1446,436" fill="none" stroke-width="2.5"/>
+  <polygon points="1366,486 1430,476 1448,528 1384,544 1356,518" fill="none" stroke-width="1.2"/>
+  <path d="M1262 430 L1284 436 M1500 500 L1524 506" fill="none" stroke-width="1.2"/>
+  <path d="M1290 516 Q1298 538 1292 560 M1370 508 Q1378 532 1372 556 M1450 512 Q1458 536 1452 560 M1530 522 Q1538 544 1532 564" fill="none" stroke-width="1.2"/>
+  <!-- trailing roots from the dome underside -->
+  <path d="M1210 600 Q1200 632 1212 656" fill="none" stroke-width="2.5"/>
+  <path d="M1252 606 Q1246 634 1258 654" fill="none" stroke-width="2.5"/>
+  <!-- neck and calm head angled down toward Linh (snout clear of the subtitle, x>=1188) -->
+  <path d="M1240 465 Q1220 545 1278 600 L1340 612 L1246 612 Q1214 540 1240 465 Z" fill="#bdb6a8" fill-opacity="0.85" stroke-width="4.5"/>
+  <path d="M1180 575 Q1150 595 1168 625 Q1200 652 1260 645 Q1300 638 1298 595 Q1296 558 1252 550 Q1210 555 1180 575 Z" fill="#bdb6a8" fill-opacity="0.9" stroke-width="4.5"/>
+  <path d="M1224 574 Q1242 564 1262 572" fill="none" stroke-width="2.5"/>
+  <path d="M1192 632 Q1222 643 1252 638" fill="none" stroke-width="2.5"/>
+  <circle cx="1198" cy="618" r="3.5" fill="#1a1a1a"/>
+  <path d="M1218 610 Q1230 620 1244 622" fill="none" stroke-width="1.2"/>
+  <circle cx="1242" cy="600" r="28" fill="url(#tealGlow)"/>
+  <circle cx="1242" cy="600" r="12" fill="#2fbfa5" stroke-width="2.5"/>
+  <circle cx="1239" cy="600" r="4.5" fill="#1a1a1a"/>
+  <circle cx="1246" cy="596" r="2" fill="#f3efe6"/>
+  <circle cx="1236" cy="502" r="3" fill="#2fbfa5"/>
+  <circle cx="1286" cy="478" r="3" fill="#2fbfa5"/>
+</g>
+
+<!-- ============ LOWER-LEFT: Thach Sanh leaping against Chan Tinh ============ -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="360" cy="720" r="72" fill="#bdb6a8" fill-opacity="0.18"/>
+  <circle cx="440" cy="780" r="58" fill="#bdb6a8" fill-opacity="0.18"/>
+  <circle cx="290" cy="790" r="46" fill="#bdb6a8" fill-opacity="0.15"/>
+  <path d="M300 706 Q330 682 356 700 Q340 724 314 718 M470 726 Q496 706 516 724" fill="none" stroke-width="2.5"/>
+  <!-- Chan Tinh coils -->
+  <path d="M270 852 Q270 790 360 788 Q462 786 472 846 Q478 888 400 892 L322 892 Q260 888 270 852 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M332 802 Q342 752 422 754 Q492 757 486 802 Q472 836 402 834 Q326 832 332 802 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M292 842 Q370 826 452 840 M352 792 Q410 782 464 794" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <!-- rising neck and head -->
+  <path d="M410 796 Q404 720 430 678 L476 688 Q466 750 462 796 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M446 648 Q400 668 406 704 Q430 730 466 716 Q488 690 472 658 Q462 642 446 648 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <polygon points="468,656 502,646 484,674" fill="#1a1a1a" stroke-width="2.5"/>
+  <polygon points="476,684 510,682 488,704" fill="#1a1a1a" stroke-width="2.5"/>
+  <polygon points="408,700 446,714 424,738" fill="#f3efe6" stroke-width="2.5"/>
+  <polygon points="414,702 424,702 418,724" fill="#f3efe6" stroke-width="1.2"/>
+  <polygon points="434,708 444,708 438,728" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="436" cy="678" r="7" fill="#f3efe6"/>
+  <circle cx="462" cy="676" r="7" fill="#f3efe6"/>
+  <circle cx="438" cy="679" r="3" fill="#1a1a1a"/>
+  <circle cx="464" cy="677" r="3" fill="#1a1a1a"/>
+  <path d="M414 716 Q396 728 380 722 M380 722 L364 712 M380 722 L368 734" fill="none" stroke-width="4.5"/>
+  <!-- claw arms reaching left -->
+  <path d="M420 738 L352 718 L346 744 L414 766 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <polygon points="352,718 326,706 330,730" fill="#f3efe6" stroke-width="1.2"/>
+  <polygon points="350,738 324,738 336,758" fill="#f3efe6" stroke-width="1.2"/>
+  <path d="M428 790 L358 782 L354 806 L424 814 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <!-- Thach Sanh leaping diagonally inward -->
+  <path d="M120 690 Q170 660 200 672 M105 730 Q155 712 190 724" fill="none" stroke-width="1.2"/>
+  <path d="M162 724 L88 792 L104 810 L178 752 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <ellipse cx="92" cy="804" rx="14" ry="7" fill="#f3efe6" stroke-width="1.2"/>
+  <path d="M190 740 L226 760 L186 814 L160 796 Z" fill="#1a1a1a" stroke-width="2.5"/>
+  <ellipse cx="168" cy="812" rx="14" ry="7" fill="#f3efe6" stroke-width="1.2"/>
+  <path d="M146 698 L208 714 L198 766 L156 756 Z" fill="#bdb6a8" fill-opacity="0.85" stroke-width="2.5"/>
+  <path d="M166 706 Q192 640 242 614 Q266 604 276 630 L250 692 Q214 722 166 706 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M196 660 Q224 646 250 656 M210 690 Q232 680 252 686" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <path d="M202 658 L132 696 L140 718 L210 686 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="134" cy="706" r="10" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="264" cy="612" r="23" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M242 606 Q248 584 268 586 Q286 588 286 610 Q272 596 262 600 Q250 596 242 606 Z" fill="#1a1a1a"/>
+  <circle cx="278" cy="615" r="3.5" fill="#1a1a1a"/>
+  <path d="M266 605 L288 610" fill="none" stroke-width="2.5"/>
+  <polygon points="286,614 297,621 286,626" fill="#f3efe6" stroke-width="1.2"/>
+  <path d="M278 628 Q285 624 288 629" fill="none" stroke-width="1.2"/>
+  <!-- raised axe arm and axe (blade ends x=388/y=556, clear of the lantern at 378,582) -->
+  <path d="M252 638 L282 592 L300 562 L318 574 L300 602 L278 650 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="306" cy="570" r="11" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M306 570 L350 524" fill="none" stroke-width="4.5"/>
+  <path d="M348 522 L372 492 Q398 512 392 545 Q370 558 346 548 Q338 534 348 522 Z" fill="#bdb6a8" stroke-width="4.5"/>
+  <path d="M354 504 Q378 522 380 542" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+</g>
+
+<!-- ============ LOWER-RIGHT: votive coin ribbon + My Chau feathers ============ -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1600 620 L1600 700 Q1352 730 1182 818 Q1112 856 1084 842 Q1124 758 1284 682 Q1452 610 1600 620 Z" fill="#bdb6a8" fill-opacity="0.4" stroke-width="2.5"/>
+  <rect x="-22" y="-14" width="44" height="28" fill="#f3efe6" stroke-width="1.2" transform="translate(1505,642) rotate(-24)"/>
+  <rect x="-22" y="-14" width="44" height="28" fill="#f3efe6" stroke-width="1.2" transform="translate(1415,682) rotate(18)"/>
+  <rect x="-22" y="-14" width="44" height="28" fill="#f3efe6" stroke-width="1.2" transform="translate(1325,724) rotate(-14)"/>
+  <rect x="-22" y="-14" width="44" height="28" fill="#f3efe6" stroke-width="1.2" transform="translate(1240,772) rotate(22)"/>
+  <rect x="-20" y="-13" width="40" height="26" fill="#f3efe6" stroke-width="1.2" transform="translate(1168,812) rotate(-18)"/>
+  <use href="#votive-coin" transform="translate(1548,668) rotate(20)"/>
+  <use href="#votive-coin" transform="translate(1478,676) rotate(-30) scale(1.1)"/>
+  <use href="#votive-coin" transform="translate(1408,702) rotate(45)"/>
+  <use href="#votive-coin" transform="translate(1342,736) rotate(-15) scale(1.05)"/>
+  <use href="#votive-coin" transform="translate(1282,772) rotate(60)"/>
+  <use href="#votive-coin" transform="translate(1226,802) rotate(-40) scale(0.9)"/>
+  <use href="#votive-coin" transform="translate(1176,824) rotate(25) scale(0.85)"/>
+  <use href="#votive-coin" transform="translate(1492,628) rotate(70) scale(0.8)"/>
+  <use href="#votive-coin" transform="translate(1368,682) rotate(-55) scale(0.75)"/>
+  <!-- five goose feathers curving inward toward Linh's right shoulder -->
+  <use href="#goose-feather" transform="translate(1520,623) rotate(158) scale(1.1)"/>
+  <use href="#goose-feather" transform="translate(1432,663) rotate(168) scale(1.05)"/>
+  <use href="#goose-feather" transform="translate(1342,697) rotate(177)"/>
+  <use href="#goose-feather" transform="translate(1258,727) rotate(186) scale(0.95)"/>
+  <use href="#goose-feather" transform="translate(1178,751) rotate(195) scale(0.9)"/>
+</g>
+
+<!-- mist gathering along the bottom, behind Linh -->
+<rect x="0" y="760" width="1600" height="140" fill="url(#mistGrad)"/>
+<ellipse cx="800" cy="892" rx="170" ry="12" fill="#bdb6a8" fill-opacity="0.45"/>
+
+<!-- ============ clean paper halo behind the title (x 520..1080, y 230..570) ============ -->
+<rect x="520" y="230" width="560" height="340" fill="#f3efe6"/>
+
+<!-- teal aura thread: shell -> up toward the bottom of the title glyphs (drawn UNDER the title) -->
+<g stroke-linecap="round">
+  <path d="M788 726 L794 478 L806 478 L812 726 Z" fill="#2fbfa5" fill-opacity="0.22"/>
+  <path d="M800 478 L800 722" fill="none" stroke="#2fbfa5" stroke-width="2.5"/>
+  <path d="M800 722 Q762 648 748 566 M800 722 Q838 648 852 566" fill="none" stroke="#2fbfa5" stroke-width="1.2" opacity="0.7"/>
+  <circle cx="742" cy="560" r="3" fill="#2fbfa5"/>
+  <circle cx="858" cy="574" r="3" fill="#2fbfa5"/>
+  <circle cx="730" cy="630" r="3" fill="#2fbfa5" opacity="0.8"/>
+  <circle cx="870" cy="646" r="3" fill="#2fbfa5" opacity="0.8"/>
+</g>
+
+<g id="poster-title" fill="#1a1a1a">
+    <!-- 想 (U+60F3, uni60F3) -->
+    <path d="M270 153Q276 162 280 162Q283 163 289 155Q306 138 295 94Q288 70 292 44Q297 18 299 14Q301 10 293 -8Q285 -27 279 -31Q269 -37 254 -40Q243 -41 238 -40Q232 -38 223 -30L208 -18V30Q208 79 214 85Q220 91 234 110Q249 128 256 136Q264 143 270 153ZM598 176Q621 180 653 159Q670 146 673 146Q676 146 694 134Q711 122 713 122Q721 122 750 96Q778 70 778 63Q778 60 782 60Q789 60 804 44Q819 27 816 22Q813 15 819 13Q825 11 825 -20Q824 -47 818 -56Q811 -66 780 -80Q744 -98 712 -98Q679 -99 613 -84Q568 -74 512 -50Q456 -27 441 -11Q410 22 387 65Q371 96 381 114Q384 118 403 106Q422 95 445 80Q488 48 586 31L638 22L663 34Q680 42 684 44Q689 45 694 52Q700 58 700 58Q700 59 696 67Q691 75 687 78Q683 82 669 95L610 151Q588 171 588 173Q588 175 598 176ZM408 216Q408 237 413 240Q418 242 457 235Q497 227 512 222Q526 217 539 206Q553 193 556 182Q559 172 553 155Q539 112 517 109Q497 105 466 126Q436 146 418 174Q408 192 408 216ZM743 249Q753 257 764 257Q783 257 816 252Q849 247 859 242Q870 237 877 224Q884 211 884 196Q884 171 866 148Q849 126 829 126Q819 126 810 132Q802 138 778 162Q755 185 748 195Q740 205 738 219Q734 233 734 238Q735 242 743 249ZM647 749Q652 755 659 754Q666 754 685 745Q710 735 727 730Q743 726 755 712Q767 698 767 685Q765 671 755 650Q745 629 741 615Q738 602 739 488Q740 375 744 362Q749 346 738 279Q735 261 712 238Q689 216 683 216Q676 216 652 258Q629 299 630 310Q632 316 631 316Q630 317 621 312Q611 304 581 302Q561 301 554 298Q547 296 541 290Q531 279 514 270Q497 261 494 264Q490 267 488 278Q486 289 482 303Q477 317 477 332Q477 347 473 350Q469 353 470 364Q470 376 475 380Q482 388 489 542Q493 629 496 658Q498 688 494 692Q489 697 495 705Q521 743 606 744Q641 745 647 749ZM638 700Q629 705 604 707Q579 709 566 707Q548 705 542 696Q536 688 532 666Q527 607 529 602Q531 599 548 608Q565 616 583 618Q623 623 628 582Q630 567 628 563Q627 559 617 554Q602 545 590 545Q578 545 566 539Q555 533 540 535L527 538V515Q527 492 533 492Q539 492 541 496Q543 499 565 504Q604 513 618 487Q624 475 624 469Q624 463 618 454Q610 444 579 439Q548 434 537 436Q529 438 528 436Q527 433 527 415Q527 391 529 382Q531 374 538 373Q545 372 550 377Q555 382 582 383H610L626 364Q646 342 651 356Q654 367 656 404Q660 484 658 574Q657 663 651 683Q648 696 638 700ZM336 795Q339 802 342 804Q345 807 351 806Q360 804 374 790Q387 776 387 768Q387 760 380 737Q368 688 379 683Q382 681 387 687Q391 693 404 689Q418 685 435 686Q461 687 475 670Q489 654 475 637Q470 630 466 630Q461 629 450 632Q425 637 388 636Q379 636 377 634Q375 632 375 624Q375 612 383 608Q391 603 391 577Q391 559 393 554Q395 549 402 545Q414 538 431 535Q449 533 458 522Q467 511 468 488Q471 453 449 431Q444 425 440 424Q436 424 425 428Q409 435 402 442Q394 449 380 456Q366 464 366 472Q366 479 360 479Q356 479 355 462Q354 445 354 384Q352 289 354 260Q355 231 346 220L336 207L325 219Q305 237 295 296Q289 324 297 351Q305 378 307 413Q310 444 306 444Q301 445 280 420Q244 377 220 358Q205 345 166 322Q126 299 121 299Q102 299 144 345Q195 402 217 434L247 479Q270 514 290 554L311 596Q314 602 316 608Q317 615 317 620Q317 624 315 624Q309 624 286 610Q263 596 259 590Q255 583 241 573Q233 566 228 565Q222 564 205 566Q180 569 167 583L155 595L165 603Q192 624 269 650L319 667L325 725Q330 781 336 795Z" transform="translate(545.3,449.7) scale(0.25339,-0.25339)"/>
+    <!-- 界 (U+754C, uni754C) -->
+    <path d="M340 308Q346 314 348 314Q351 313 361 303Q381 284 387 262Q393 241 393 186Q393 169 381 134Q369 99 357 79Q344 60 322 35L284 -9Q268 -27 252 -38Q235 -48 223 -60Q208 -74 209 -68Q211 -60 236 -27Q263 10 292 84Q314 136 318 154Q322 173 322 222Q322 283 328 288Q334 292 334 296Q334 301 340 308ZM596 804Q596 814 633 797Q660 785 666 785Q684 785 698 766Q711 748 708 730Q705 716 695 708Q685 701 670 682Q656 664 656 659Q656 654 644 632Q632 610 632 605Q632 600 620 576Q607 552 608 538Q608 525 602 511Q596 497 588 500Q579 502 569 494L560 484L541 495Q509 511 479 507Q465 506 462 504Q460 501 461 494Q465 478 472 471Q478 464 495 456Q518 446 542 424Q583 387 633 363Q664 349 666 349Q668 349 688 336Q702 327 755 306Q808 286 841 278Q860 271 898 252Q935 234 938 228Q940 222 933 210Q929 203 926 200Q922 198 914 200Q884 205 830 180Q804 167 790 167Q772 167 712 200Q653 232 624 258Q613 269 592 282Q572 295 568 295Q564 295 564 196Q565 96 562 72Q560 48 557 -5Q556 -38 554 -50Q552 -62 545 -71Q535 -85 535 -88Q535 -92 528 -92Q520 -92 520 -96Q520 -100 511 -100Q493 -100 484 -50Q481 -33 482 -26Q482 -18 487 -5Q493 10 494 38Q494 67 493 193L492 369L466 394Q435 423 423 422Q411 421 385 388Q345 337 278 281Q251 258 250 256Q248 253 230 240Q211 228 195 214Q179 199 176 199Q171 199 152 186Q134 172 117 158Q70 118 61 118Q60 118 68 126Q75 134 89 148Q103 161 119 177Q179 237 201 264Q223 290 232 300Q242 309 249 320Q255 331 287 368Q305 390 324 418Q344 447 364 472Q383 498 382 500Q380 501 359 494Q338 486 333 483Q321 473 306 476Q291 480 291 495Q290 503 282 532Q274 560 270 586Q265 611 250 660Q236 709 233 730Q232 743 234 748Q236 754 243 761Q261 778 315 798Q332 802 409 802Q486 803 518 799Q539 795 554 794Q569 792 576 792Q584 793 584 797Q584 800 590 800Q596 800 596 804ZM401 722 400 766 360 767Q293 768 276 749Q264 736 277 688Q283 669 286 654L289 640L313 651Q344 666 392 677L402 680ZM530 757Q512 763 496 766Q481 768 472 768Q463 768 463 765Q463 762 468 754Q474 745 475 718V691H491Q524 691 526 659Q526 645 519 639Q512 633 493 631L478 629L474 595Q471 560 472 558Q474 557 502 560L528 563L530 579Q533 595 540 599Q545 604 558 630Q570 655 578 677Q584 697 584 717Q584 736 577 741Q570 746 530 757ZM392 561Q400 579 400 601Q400 623 396 627Q392 630 370 626Q348 621 336 615Q322 607 310 607Q299 607 298 602Q298 598 306 575Q314 552 318 538Q321 524 324 524Q328 525 356 535Q374 542 380 546Q385 549 392 561Z" transform="translate(787.8,449.7) scale(0.25339,-0.25339)"/>
+    <!-- Subtle brush divider + teal seal stamp -->
+    <path d="M560 496 Q800 489 1040 496" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    <g id="seal-stamp" transform="translate(1056,422)">
+      <rect x="0" y="0" width="38" height="38" rx="4" fill="none" stroke="#2fbfa5" stroke-width="3"/>
+      <path d="M9 11 H29 M19 11 V29 M11 21 H27" fill="none" stroke="#2fbfa5" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <!-- Full Vietnamese title (46 px >= 42 px minimum) -->
+    <text x="800" y="544" text-anchor="middle" font-family="Noto Serif, Georgia, serif" font-weight="700" font-size="46" letter-spacing="1.5" fill="#1a1a1a">Tưởng Giới – Đứa Con Trở Về</text>
+  </g>
+
+<!-- ============ FOREGROUND HERO: Linh surging forward at bottom-center ============ -->
+<g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- jeans, stepping forward -->
+  <path d="M762 786 L838 786 L862 850 L860 884 L832 884 L824 850 L806 850 L798 884 L770 884 L758 836 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M772 872 L796 872 M834 872 L858 872" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <path d="M764 794 L836 794" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <path d="M782 826 Q800 834 820 826" fill="none" stroke="#bdb6a8" stroke-width="1.2"/>
+  <ellipse cx="782" cy="890" rx="20" ry="8" fill="#1a1a1a"/>
+  <ellipse cx="850" cy="888" rx="20" ry="8" fill="#1a1a1a"/>
+  <!-- crossbody bag at right hip -->
+  <path d="M746 716 L860 800" fill="none" stroke="#bdb6a8" stroke-width="4.5"/>
+  <path d="M746 716 L860 800" fill="none" stroke-width="2.5"/>
+  <path d="M838 782 Q888 778 892 812 Q890 846 856 848 Q834 842 834 812 Q834 790 838 782 Z" fill="#bdb6a8" stroke-width="2.5"/>
+  <path d="M838 802 Q864 810 890 802 M864 782 L866 846" fill="none" stroke-width="1.2"/>
+  <!-- neck and white T-shirt -->
+  <rect x="788" y="682" width="24" height="26" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M738 732 C738 712 768 700 800 700 C832 700 862 712 862 732 L886 772 L846 784 L838 752 L836 794 L764 794 L762 752 L754 784 L714 772 Z" fill="#f3efe6" stroke-width="4.5"/>
+  <path d="M774 704 Q800 722 826 704" fill="none" stroke-width="2.5"/>
+  <path d="M768 760 Q786 766 800 760 M832 760 Q816 766 802 760" fill="none" stroke-width="1.2"/>
+  <!-- forearms rising from the sleeves to hold the shell -->
+  <path d="M726 768 L754 756 L760 778 L730 788 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M874 768 L846 756 L840 778 L870 788 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <!-- the carved turtle shell raised in front of her chest -->
+  <circle cx="800" cy="746" r="62" fill="url(#tealGlow)"/>
+  <ellipse cx="800" cy="748" rx="54" ry="40" fill="#2fbfa5" fill-opacity="0.3" stroke-width="2.5"/>
+  <path d="M748 752 Q800 704 852 752 Q800 768 748 752 Z" fill="#f3efe6" fill-opacity="0.5" stroke-width="2.5"/>
+  <polygon points="784,736 816,736 826,752 816,768 784,768 774,752" fill="none" stroke="#2fbfa5" stroke-width="2.5"/>
+  <path d="M784 736 L762 728 M816 736 L838 728 M826 752 L848 752 M774 752 L752 752 M784 768 L768 778 M816 768 L832 778" fill="none" stroke-width="1.2"/>
+  <!-- hands gripping the shell edges -->
+  <circle cx="748" cy="754" r="11" fill="#f3efe6" stroke-width="2.5"/>
+  <circle cx="852" cy="754" r="11" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M740 748 Q748 754 756 748 M844 748 Q852 754 860 748" fill="none" stroke-width="1.2"/>
+  <!-- wind-blown bob (back mass), chin-length, fluttering right -->
+  <path d="M726 692 C714 600 750 566 802 566 C854 566 888 602 876 692 C874 714 856 716 849 694 L845 652 L755 652 L751 694 C744 716 728 714 726 692 Z" fill="#1a1a1a" stroke-width="4.5"/>
+  <path d="M876 648 Q910 632 930 640 M880 676 Q908 668 922 676" fill="none" stroke-width="1.2"/>
+  <!-- face -->
+  <path d="M758 630 C758 600 776 584 800 584 C824 584 842 600 842 630 C842 662 826 686 800 688 C774 686 758 662 758 630 Z" fill="#f3efe6" stroke-width="2.5"/>
+  <path d="M756 624 C760 596 782 582 802 584 C826 586 842 602 844 626 C830 612 818 618 806 606 C796 620 782 612 770 620 C762 626 758 628 756 624 Z" fill="#1a1a1a"/>
+  <path d="M756 630 L752 682 M844 630 L848 682" fill="none" stroke-width="2.5"/>
+  <path d="M766 690 Q760 706 746 710 M834 690 Q840 706 854 710" fill="none" stroke-width="1.2"/>
+  <circle cx="770" cy="668" r="6" fill="#bdb6a8" fill-opacity="0.18"/>
+  <circle cx="830" cy="668" r="6" fill="#bdb6a8" fill-opacity="0.18"/>
+  <path d="M770 638 Q782 632 794 638 M808 638 Q820 632 832 638" fill="none" stroke-width="2.5"/>
+  <path d="M771 654 Q782 647 793 654 Q782 661 771 654 Z M809 654 Q820 647 831 654 Q820 661 809 654 Z" fill="#f3efe6" stroke-width="1.2"/>
+  <circle cx="782" cy="654" r="4.5" fill="#1a1a1a"/>
+  <circle cx="820" cy="654" r="4.5" fill="#1a1a1a"/>
+  <path d="M800 656 Q804 666 799 671" fill="none" stroke-width="1.2"/>
+  <path d="M789 680 Q800 687 811 680" fill="none" stroke-width="2.5"/>
+  <!-- paper highlight strands inside the black bob -->
+  <path d="M744 620 Q752 600 772 590 M856 620 Q848 600 828 590 M740 664 Q748 648 762 642" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <!-- ink mist swirling at her feet -->
+  <path d="M700 872 Q800 856 900 872 M716 888 Q800 876 884 888" fill="none" stroke="#bdb6a8" stroke-width="2.5"/>
+</g>
+</svg>

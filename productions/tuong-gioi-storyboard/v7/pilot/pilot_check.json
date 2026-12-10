@@ -1,0 +1,36 @@
+{
+  "video": "C:/Users/tukum/Downloads/motion-bits/productions/tuong-gioi-storyboard/v7/pilot/tuong-gioi-v7-pilot.mp4",
+  "pass": true,
+  "ffprobe": {
+    "duration": 22.0,
+    "video_streams": 1,
+    "audio_streams": 1,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "expected_dur": 22.0,
+    "dur_ok": true,
+    "streams_ok": true
+  },
+  "audio": {
+    "integrated_lufs": -13.9,
+    "true_peak_dbtp": -1.7,
+    "pass": true
+  },
+  "black_freeze": {
+    "black_runs_gt_045s": [],
+    "freeze_runs_gt_2s": [],
+    "pass": true
+  },
+  "motion_roi": {
+    "segments": 3,
+    "active_area_frac": 0.9972,
+    "roi_mean_diff": 4.685,
+    "blank_run_s": 0.125,
+    "pass": true
+  },
+  "artifacts": [
+    "C:/Users/tukum/Downloads/motion-bits/productions/tuong-gioi-storyboard/v7/pilot/identity_sheet.png",
+    "C:/Users/tukum/Downloads/motion-bits/productions/tuong-gioi-storyboard/v7/pilot/phone_preview.png"
+  ]
+}

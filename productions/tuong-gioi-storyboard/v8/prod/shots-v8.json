@@ -1,0 +1,651 @@
+{
+  "version": "v8-prod",
+  "status": "ready-to-shoot",
+  "title": "Tưởng Giới – Đứa Con Trở Về",
+  "han_nom": "想界",
+  "spine_name": "Chiếc Mai Rùa Dẫn Lối",
+  "total_dur_s": 60.0,
+  "fps": 24,
+  "master_resolution": "1920x1080",
+  "flow_native_resolution": "1280x720",
+  "workflow_ref": "plans/2026-12-10-tg-v7-workflow.md",
+  "storyboard_ref": "productions/tuong-gioi-storyboard/v8/beats-v8.json",
+  "palette": {
+    "paper": "#f3efe6",
+    "ink": "#1a1a1a",
+    "wash": "#bdb6a8",
+    "teal": "#2fbfa5"
+  },
+  "style": {
+    "ink": "Vietnamese ink-wash (thủy mặc) animation frame built for clean motion: bold charcoal-black brush silhouettes and readable facial contours on pale silver-grey rice-paper wash, large smooth fog washes, strong value contrast, one teal accent (#2fbfa5) only; minimal background hatching, no heavy speckle or noisy dry-brush grain over faces, no 3D glossy render, no photographic skin, no text, no letters, 16:9 film frame",
+    "ink_negative": "no glossy highlights, no 3D render, no photographic skin, no cel-shaded sticker outlines, no heavy ink splatter on faces, no watermark text, no subtitles, no music",
+    "style_anchor_ref": "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+    "linh_sheet_ref": "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+  },
+  "linh_bible": {
+    "canon_15yo": "Linh, a 15-year-old Vietnamese girl with chin-to-shoulder straight black bob hair parted slightly left, clear expressive dark eyes, plain white short-sleeve T-shirt, dark blue cuffed jeans, black flat shoes, and a plain woven cloth crossbody bag worn diagonally across her chest (holding a bowl-sized carved antique turtle shell from b03 onward)",
+    "canon_5yo_b01": "Linh at 5 years old, a small Vietnamese girl with a chin-length straight black bob parted slightly left, bright expressive dark eyes, simple white cotton short-sleeve shirt and dark shorts — NO crossbody bag, NO turtle shell, NO #2fbfa5 teal color"
+  },
+  "v7_workflow_rules": [
+    "Veo 3.1 Lite Frames-to-Video (F2V) generates 8 s clips only at 10 credits flat (native 720p); trim shorter slots in ffmpeg assembly (v7/lanes/v7flow/NOTES.md:10).",
+    "Never combine @Linh Flow Character with Frames-to-Video in one Veo 3.1 Lite call (v7/lanes/v7bible/NOTES.md:58-64); bake Linh's identity into NB3 start + end keyframes and strip @Linh from Veo prompts.",
+    "Every new F2V shot requires an NB3 start frame (linh_sheet.png + b12.png refs) and an NB3-edited end frame (approved start frame ref) passing pose_check.py (ssim_bg >= 0.80, changed_frac 0.02-0.35).",
+    "Never attach rough storyboard sketches (v8/sketches/b0*.svg or b0*.png) as NB3 or Flow image references (plans/2026-12-10-tg-v7-workflow.md:31).",
+    "No displacement warps, heat-haze filters, or watery morphs; use hard cuts or 0.3-0.4 s fade-to-black transitions only (workflow.md:32).",
+    "Never bake Vietnamese text or calligraphy into NB3/Flow frames; burn 62 px Noto Sans Bold ASS subtitles via ffmpeg + libass and composite _title_paths.svg in HyperFrames/ffmpeg for s10 (v7nb3.md:84; workflow.md:95-97).",
+    "One clear physical action per clip; locked camera by default; keep faces 22-38% frame height in acting/character beats (workflow.md:30-31)."
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "b01",
+      "lane": "v8p1",
+      "t0": 0.0,
+      "t1": 6.0,
+      "dur": 6.0,
+      "title_vi": "Lời hứa trong màn",
+      "title_en": "The Bedtime Promise",
+      "framing": "Medium interior shot cutting across pale mosquito net; locked camera, warm monochrome oil-lamp light. 5yo Linh + grandmother foreground-left (~28-34% frame height so Linh's face reads clearly), broad cloth net shadow-play screen filling right half.",
+      "transition_in": "fade_black:0.3",
+      "linh": {
+        "age": 5,
+        "pose": "5-year-old Linh sits cross-legged beside her thin elderly grandmother inside the mosquito net, looking up at the oil-lamp shadows and raising one small hand in a childhood promise.",
+        "scale": "mid",
+        "face_height_pct": "24-30%",
+        "token_state": "none — no crossbody bag, no jade beads, no turtle shell",
+        "token_teal": false
+      },
+      "mythic": [
+        "An Dương Vương (crisp black ink shadow raising magic crossbow on mosquito net)",
+        "Mỵ Châu (crisp black ink shadow scattering pale goose feathers on mosquito net)"
+      ],
+      "setting": "Grandmother's Hanoi bedroom at night inside an ivory mosquito net lit by a warm floor oil lamp; monochrome ink and soft warm-grey wash only, zero teal.",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.0,
+        6.0
+      ],
+      "reuse_v7": {
+        "reusable": false,
+        "source_clip": null,
+        "source_keyframes": [],
+        "reuse_note": "New shot (v7_02 was not shot in the 3-beat v7 pilot)."
+      },
+      "takes_planned": {
+        "low": 1,
+        "expected": 1,
+        "high": 2,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Use the 5-year-old younger version of Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png). Vietnamese monochrome ink-wash (thủy mặc) style with bold charcoal-black brush silhouettes, smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face and minimal background hatching, no heavy speckle, no 3D render, no glossy highlights, no photographic skin, no text, no letters, 16:9. Medium interior shot at night inside a pale ivory mosquito net in a grandmother's Hanoi bedroom: foreground-left, 5yo Linh (face ~24–30% of frame height, chin-length straight black bob parted slightly left, simple white cotton short-sleeve shirt, dark shorts) sits cross-legged beside her thin elderly grandmother with a grey hair bun, both faces clear and readable, Linh looking up toward the net wall with her small hands resting in her lap while her grandmother begins a gentle storytelling gesture. A warm floor oil lamp glows in soft warm-grey monochrome wash at lower-left, and the broad right half of the net wall carries a crisp black ink shadow-play of Mỵ Châu scattering a few pale goose feathers and An Dương Vương raising a magic crossbow. Warm monochrome ink and grey wash only, clean brushwork, no text, 16:9.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the same warm monochrome ink-wash style with clean uncluttered brushwork on Linh's face throughout, and keep the mosquito net, bedroom, oil lamp position, shadow-play figures on the right net wall, framing, and Linh's and her grandmother's faces, hair and clothing identical. Change only the small pose and light delta: her grandmother's storytelling hand has opened in a gentle gesture, 5yo Linh has raised one small hand in a childhood vow, the oil-lamp flame flickers a little brighter in warm grey wash, and the pale shadow-play goose feathers have drifted slightly lower down the right net wall.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash style with bold charcoal-black brush silhouettes and smooth pale silver-grey rice-paper/fog wash in warm grey oil-lamp light; no 3D render, no glossy highlights, no photorealism. Locked camera. Medium interior shot inside the pale mosquito net. Linh's grandmother gestures gently while telling the tale, and 5yo Linh, her chin-length black bob hair and white cotton shirt sharp and consistent, raises one small hand in a vow with uneven, deliberate timing; the oil-lamp flame flickers brighter and the pale shadow-play feathers drift slowly down the right net wall, the whole move resolving cleanly within 6 seconds. Keep Linh's face, black bob hair and white shirt sharp and completely consistent throughout. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Nghe bà kể chuyện Mỵ Châu,\nbé Linh thề sẽ cứu nàng công chúa.",
+      "subtitle_en": "Hearing her grandmother's tale of Mỵ Châu,\nlittle Linh vows to save the princess.",
+      "audio_cue": "Quiet continuous score bed fade-in (0.3 s) + soft night crickets + gentle đàn bầu lullaby motif A + breathy sáo trúc; smooth -24 dB bed dip 5.65-6.00 s into 10-year jump"
+    },
+    {
+      "id": "s02",
+      "beat": "b02",
+      "lane": "v8p1",
+      "t0": 6.0,
+      "t1": 13.0,
+      "dur": 7.0,
+      "title_vi": "Đêm giỗ vỡ lễ",
+      "title_en": "The Broken Offering",
+      "framing": "Locked medium close-up (chest-up, Linh face ~28-33% frame height) at wooden ancestor altar at night; Linh foreground three-quarter view beside cracked ceramic plate, framed grandmother portrait + burning incense softly behind.",
+      "transition_in": "fade_black:0.3",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh kneels three-quarter view beside the cracked offering plate, lifting grandmother's jade bead necklace to her chest as her gaze rises with quiet resolve.",
+        "scale": "large",
+        "face_height_pct": "28-33%",
+        "token_state": "grandmother's jade bead necklace held in both hands, igniting #2fbfa5 teal glow onto chin and eyes (no turtle shell yet)",
+        "token_teal": true
+      },
+      "mythic": [
+        "Mỵ Châu (faint drifting goose-feather shapes suggested in rising incense smoke — optional on reshoot)",
+        "Thần Kim Quy (awakening #2fbfa5 jade light calling from the beads)"
+      ],
+      "setting": "Vietnamese family ancestor altar room in Hanoi at night: carved wooden altar, framed portrait of elderly grandmother, incense bowl with curling smoke, cracked porcelain offering plate on wooden floor (optional open door to night lake on reshoot).",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.0,
+        7.0
+      ],
+      "reuse_v7": {
+        "reusable": true,
+        "source_clip": "productions/tuong-gioi-storyboard/v7/lanes/v7flow/v7_03_t1.mp4",
+        "source_keyframes": [
+          "productions/tuong-gioi-storyboard/v7/lanes/v7bible/v7_03_start.png",
+          "productions/tuong-gioi-storyboard/v7/lanes/v7bible/v7_03_end.png"
+        ],
+        "reuse_note": "Direct 0-credit reuse of accepted v7_03_t1.mp4 (7.930 s native 720p, trim 0.00-7.00 s). Minor continuity delta: v7_03 shows crossbody strap on shoulder (bag off-frame) and closed wooden wall instead of open lake doorway; fallback NB3+Veo prompts drafted by v8p1 if user prefers a 10-cr reshoot."
+      },
+      "takes_planned": {
+        "low": 0,
+        "expected": 0,
+        "high": 1,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Use Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png). Vietnamese monochrome ink-wash (thủy mặc) style with bold charcoal-black brush silhouettes, smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face and minimal background hatching, no heavy speckle, no 3D render, no glossy highlights, no photographic skin, no text, no letters, 16:9. Locked medium close-up (chest-up, face ~28–33% of frame height) in a dim Vietnamese ancestor altar room at night: 15-year-old Linh foreground-right in three-quarter view (chin-to-shoulder straight black bob parted slightly left, plain white short-sleeve T-shirt, dark blue jeans) kneels on the dark wooden floor beside a cracked ceramic offering plate, head bowed over the plate, holding her grandmother's jade bead necklace low in both hands with one faint #2fbfa5 teal glint confined to the beads. Left-background stands the carved wooden ancestor altar with a framed portrait of her elderly grandmother and an incense bowl with thin curling smoke holding faint goose-feather wisps, and beside the altar a glimpse of an open doorway leads to the misty night lake beyond. Monochrome ink-wash with clean uncluttered brushwork on Linh's face, teal nowhere else, no text, 16:9.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the same monochrome ink-wash style with clean uncluttered brushwork on Linh's face throughout, and keep the ancestor altar, framed grandmother portrait, incense bowl, cracked offering plate, dark wooden floor, open lake doorway, room, framing and Linh's face, straight black bob hair, white T-shirt and dark blue jeans identical. Change only Linh's pose, gaze and bead light: she has lifted the jade bead necklace up to her chest and raises her determined gaze toward the open lake doorway, the soft #2fbfa5 teal glow from the beads now illuminating her chin and eyes while the incense smoke curls a little thicker behind her.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash style with bold charcoal-black brush silhouettes and smooth pale silver-grey rice-paper/fog wash; no 3D render, no glossy highlights, no photorealism. Locked camera. Medium close-up at the ancestor altar. Thin incense smoke curls upward from the background altar toward the open lake doorway. Linh pauses with her gaze lowered over the cracked plate, inhales slowly, then with uneven, deliberate timing lifts the jade bead necklace to her chest as a soft #2fbfa5 teal glow blooms from the beads, and raises her eyes steadily toward the open doorway with quiet resolve, the whole move resolving cleanly within 7 seconds. Keep Linh's face, straight black bob hair and white T-shirt sharp and completely consistent throughout. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Mười năm sau, đêm giỗ bà vỡ lễ.\nChuỗi hạt ngọc bỗng bừng ánh xanh.",
+      "subtitle_en": "Ten years later, an offering plate shatters.\nHer grandmother's jade beads ignite teal.",
+      "audio_cue": "Temple bell (chuông chùa) at +0.4 s, mournful đàn bầu phrase at +1.2 s, ceramic plate crack accent at +2.2 s, -24 dB breath dip 12.60-13.00 s into Thanh Giang (proven in v7/lanes/v7audio/NOTES.md:58-60)"
+    },
+    {
+      "id": "s03",
+      "beat": "b03",
+      "lane": "v8p1",
+      "t0": 13.0,
+      "t1": 20.0,
+      "dur": 7.0,
+      "title_vi": "Tộc Rùa xứ Thanh Giang",
+      "title_en": "Mandate of Thanh Giang",
+      "framing": "Locked low-angle medium-wide on misty silver-grey riverbank: Linh foreground-left (face ~24% frame height so identity stays sharp despite epic scale contrast) reaching up toward colossal mossy Turtle Elder filling center-right, two giant elders in mist behind.",
+      "transition_in": "fade_black:0.3",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh stands in foreground-left looking up in awe, stepping onto her toes and raising both hands to cradle the glowing carved turtle shell lowered by the colossal Turtle Elder.",
+        "scale": "small",
+        "face_height_pct": "22-26%",
+        "token_state": "carved antique turtle shell glowing #2fbfa5 lowered from elder turtle's mouth into Linh's hands (empty cloth crossbody bag ready at her hip)",
+        "token_teal": true
+      },
+      "mythic": [
+        "Tộc Rùa xứ Thanh Giang (colossal mossy elder turtle foreground-right + two giant turtle silhouettes in silver fog behind)"
+      ],
+      "setting": "Misty Thanh Giang riverbank in high-key silver-grey ink wash: still water, mossy stones, drifting fog, three mountain-sized ancient turtles.",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.93,
+        7.93
+      ],
+      "reuse_v7": {
+        "reusable": true,
+        "source_clip": "productions/tuong-gioi-storyboard/v7/lanes/v7flow/v7_05_t1.mp4",
+        "source_keyframes": [
+          "productions/tuong-gioi-storyboard/v7/lanes/v7bible/v7_05_start.png",
+          "productions/tuong-gioi-storyboard/v7/lanes/v7bible/v7_05_end.png"
+        ],
+        "reuse_note": "Direct 0-credit reuse of accepted v7_05_t1.mp4 (7.930 s native 720p). Trim 0.93-7.93 s (7.0 s) so the shell handover lands cleanly at clip end; fallback prompts drafted by v8p1 for completeness."
+      },
+      "takes_planned": {
+        "low": 0,
+        "expected": 0,
+        "high": 0,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Use Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png). Vietnamese monochrome ink-wash (thủy mặc) style with bold charcoal-black brush silhouettes, smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face and minimal background hatching, no heavy speckle, no 3D render, no glossy highlights, no photographic skin, no text, no letters, 16:9. Locked low-angle medium-wide shot on a misty Thanh Giang riverbank in high-key silver-grey wash: foreground-left, 15-year-old Linh (face ~22–26% of frame height, chin-to-shoulder straight black bob parted slightly left, plain white short-sleeve T-shirt, dark blue jeans, black flat shoes, empty plain woven cloth crossbody bag at her hip) stands looking up in awe with both hands half-raised. Filling center-right, a colossal mossy elder turtle towers like a hill out of pale silver fog, its head still high, holding a bowl-sized carved antique turtle shell glowing faintly #2fbfa5 teal above her hands, with two more giant turtle silhouettes standing in the silver fog behind. Still water, mossy stones and drifting fog in clean smooth wash, no text, 16:9.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the same monochrome ink-wash style with clean uncluttered brushwork on Linh's face throughout, and keep the misty riverbank, still water, mossy stones, background elder turtles in silver fog, framing and Linh's face, straight black bob hair, white T-shirt, dark blue jeans, black flat shoes and empty cloth crossbody bag at her hip identical. Change only the handover action and its light: the colossal elder turtle has slowly lowered its heavy mossy head and placed the glowing carved turtle shell down into Linh's outstretched raised hands as she steps onto her toes to cradle it, and both the elder's eye and the shell now shine brighter #2fbfa5 teal.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash style with bold charcoal-black brush silhouettes and smooth pale silver-grey rice-paper/fog wash; no 3D render, no glossy highlights, no photorealism. Locked camera. Low-angle medium-wide shot on the misty riverbank. Silver mist drifts slowly across the still water. The colossal mossy elder turtle slowly lowers its heavy head toward Linh as its eye ignites #2fbfa5 teal, and, with slow uneven, deliberate timing, Linh steps onto her toes, lifts both hands and cradles the glowing carved turtle shell as it settles into her palms, the handover resolving cleanly within 7 seconds. Keep Linh's face, straight black bob hair, white T-shirt, dark blue jeans and cloth crossbody bag sharp and completely consistent throughout. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Xứ Thanh Giang: Tộc Rùa trao mai cổ.\nMuốn về nhà, phải cứu Thần Kim Quy.",
+      "subtitle_en": "Thanh Giang: the Turtle Clan entrusts the shell.\nFree Kim Quy, or never return home.",
+      "audio_cue": "Deep trống đồng pulse at +0.3 s + soaring sáo trúc destiny motif B + cồng chiêng swell at +4.5 s as shell lands in Linh's hands (v7/lanes/v7audio/NOTES.md:61-62)"
+    },
+    {
+      "id": "s04",
+      "beat": "b04",
+      "lane": "v8p1",
+      "t0": 20.0,
+      "t1": 24.0,
+      "dur": 4.0,
+      "title_vi": "Thác vàng mã Tam Giới",
+      "title_en": "The Tín Lực Fall",
+      "framing": "Locked high-angle vertigo wide shot: swirling black-ink Tam Giới portal vortex upper-left pouring a diagonal waterfall of coins and votive joss paper toward lower-right; small crisp Linh silhouette tumbling mid-stream; giant full moon upper-right crossed by sweeping ink Phoenix wings.",
+      "transition_in": "fade_black:0.3",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh tumbles head-first along the diagonal coin waterfall, bob hair and white T-shirt streaming upward while one hand clamps tightly onto her cloth crossbody bag.",
+        "scale": "small",
+        "face_height_pct": "8-12% (wide silhouette rule: describe silhouette/posture/path, no facial micro-detail)",
+        "token_state": "carved turtle shell tucked inside Linh's cloth crossbody bag at her hip, peeking with #2fbfa5 teal glow",
+        "token_teal": true
+      },
+      "mythic": [
+        "Phượng Hoàng (giant dark-ink Phoenix with long streaming tail plumes gliding across the large full moon upper-right)"
+      ],
+      "setting": "Swirling night sky of Cổng Tam Giới like a dark ink whirlpool pouring a bright ribbon of round square-hole coins and votive joss paper past a luminous full moon.",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.0,
+        4.0
+      ],
+      "reuse_v7": {
+        "reusable": false,
+        "source_clip": null,
+        "source_keyframes": [],
+        "reuse_note": "New shot (v7_04 was not shot in pilot; v8 adds Phoenix across the moon and places this beat AFTER Thanh Giang so Linh carries the turtle shell). Veo 3.1 Lite 8 s at 10 cr flat (trimmed 0-4 s) is cheaper than Omni 720p 4 s (12 cr)."
+      },
+      "takes_planned": {
+        "low": 1,
+        "expected": 1,
+        "high": 2,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Use Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png). Vietnamese monochrome ink-wash (thủy mặc) style with bold charcoal-black brush silhouettes, smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork and minimal background hatching, no heavy speckle, no 3D render, no glossy highlights, no photographic skin, no text, no letters, 16:9. Locked high-angle vertigo wide shot of the night sky at the Three-Realms Gate: a swirling black-ink vortex opens in the upper-left and pours a diagonal waterfall of round square-hole coins and votive joss paper down toward the lower-right. Along that diagonal stream, a small crisp Linh silhouette tumbles head-first, black bob hair and white T-shirt streaming upward, dark blue jeans trailing, one hand clamped onto her plain woven cloth crossbody bag at her hip with the carved turtle shell peeking out in a faint #2fbfa5 teal glow. In the upper-right a giant full moon hangs in pale wash crossed by a sweeping black-ink Phoenix with long streaming tail plumes just entering the moon's edge. Keep the wide silhouette, white shirt, black bob, jeans, bag glow and diagonal path crisp and readable, clean ink contours, no text, 16:9.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the swirling black-ink vortex in the upper-left, the giant full moon in the upper-right, the diagonal coin-and-joss-paper waterfall path, framing and overall monochrome ink-wash style with clean uncluttered brushwork identical. Change only the moving figures along their paths: Linh's small silhouette has tumbled a short way further down the diagonal stream, still head-first with black bob hair and white T-shirt streaming upward and one hand clamped on her glowing cloth crossbody bag, the carved turtle shell inside still peeking #2fbfa5 teal, while the black-ink Phoenix has beaten its wide ink wings fully across the face of the moon with its long tail plumes streaming behind.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash style with bold charcoal-black brush silhouettes and smooth pale silver-grey rice-paper/fog wash; no 3D render, no glossy highlights, no photorealism. Locked camera. High-angle vertigo wide shot. Round square-hole coins and votive joss papers rush diagonally past Linh as she tumbles head-first along the stream with uneven, deliberate rotation, black bob hair and white T-shirt streaming upward, one hand clamped onto her cloth crossbody bag with its faint #2fbfa5 teal glow; above her the black-ink Phoenix beats its wide ink wings cleanly across the giant full moon, long tail plumes trailing, the whole move resolving cleanly within 4 seconds. Keep Linh's black bob hair, white T-shirt, dark blue jeans and cloth crossbody bag sharp and completely consistent throughout. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Theo dấu bản đồ qua Cổng Tam Giới,\nthác vàng mã cuốn cô vào đêm sâu.",
+      "subtitle_en": "Through the Three-Realms Gate,\na torrent of votive gold sweeps her down.",
+      "audio_cue": "Reverse wind whoosh riser + accelerating metallic coin-cascade shimmer + phoenix wing sweep + sub-bass drop into hard cut at 24.0 s"
+    },
+    {
+      "id": "s05",
+      "beat": "b05",
+      "lane": "v8p1",
+      "t0": 24.0,
+      "t1": 29.0,
+      "dur": 5.0,
+      "title_vi": "Phục kích Mỏ Kim Tiền",
+      "title_en": "Mine Road Ambush",
+      "framing": "Locked eye-level medium-action frame: Linh foreground left-center (~27% face height) beside giant wooden money-cart wheel, covered iron prisoner cage on cart behind her, masked bandits charging right, bronze drum and mine watchtowers in silver mist behind.",
+      "transition_in": "cut",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh braces low beside the wooden cart wheel clutching her cloth bag, then ducks and sprints forward past the wheel toward the forest edge as the chain clears the bandits.",
+        "scale": "mid",
+        "face_height_pct": "24-28%",
+        "token_state": "carved turtle shell inside Linh's crossbody bag at her hip, rim glinting #2fbfa5 teal",
+        "token_teal": true
+      },
+      "mythic": [
+        "Lính Thục Vương & trống đồng cổng mỏ (bronze drum and mine watchtowers in background mist)",
+        "Tù nhân xích sắt trong cũi xe tiền (heavy iron chain whipping out from cloth-draped cage against masked Black-Gold bandits)"
+      ],
+      "setting": "Moonlit mountain mine road of Mỏ Kim Tiền with royal wooden money cart, iron-barred prisoner cage, bronze drum, and timber watchtowers in silver fog.",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.8,
+        5.8
+      ],
+      "reuse_v7": {
+        "reusable": true,
+        "source_clip": "productions/tuong-gioi-storyboard/v7/lanes/v7flow/v7_06_t1.mp4",
+        "source_keyframes": [
+          "productions/tuong-gioi-storyboard/v7/lanes/v7bible/v7_06_start.png",
+          "productions/tuong-gioi-storyboard/v7/lanes/v7bible/v7_06_end.png"
+        ],
+        "reuse_note": "Direct 0-credit reuse of accepted v7_06_t1.mp4 (7.930 s native 720p). Trim 0.80-5.80 s (5.0 s) stays inside verified clean span 0.00-6.00 s capturing chain whip (~1.3-3.3 s) + Linh sprint (~4.0-5.7 s) before the 6.00 s direction reversal (v7/lanes/v7flow/NOTES.md:21,23). Residual caveat: camera drifts slightly wider as Linh sprints; fallback prompts drafted by v8p1 if a 10-cr reshoot is chosen."
+      },
+      "takes_planned": {
+        "low": 0,
+        "expected": 0,
+        "high": 1,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Use Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png). Vietnamese monochrome ink-wash (thủy mặc) style with bold charcoal-black brush silhouettes, smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face and minimal background hatching, no heavy speckle, no 3D render, no glossy highlights, no photographic skin, no text, no letters, 16:9. Locked eye-level medium-action shot on a moonlit mountain mine road: foreground-left, 15-year-old Linh (face ~24–28% of frame height, chin-to-shoulder straight black bob parted slightly left, plain white short-sleeve T-shirt, dark blue jeans, black flat shoes, plain woven cloth crossbody bag at her hip with the carved turtle shell rim peeking out in a faint #2fbfa5 teal glint) braces low beside the giant wooden wheel of a royal money cart, clutching her bag tight. Behind her on the cart sits a dark cloth-draped iron prisoner cage with heavy iron chains coiled at its bars, masked bandits rush in from the right, and a bronze drum with timber mine watchtowers stands cleanly in silver fog behind. Sharp ink contours, clean uncluttered face on Linh, low background clutter, no text, 16:9.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the same monochrome ink-wash style with clean uncluttered brushwork on Linh's face throughout, and keep the moonlit mine road, royal money cart and its giant wooden wheel, cloth-draped iron cage, bronze drum, timber watchtowers in silver fog, framing and Linh's face, straight black bob hair, white T-shirt, dark blue jeans, black flat shoes and cloth crossbody bag with its faint #2fbfa5 shell-rim glint identical. Change only the kinetic action: a heavy iron chain has burst out of the cage in a taut black ink arc across the right half of the frame, knocking the masked bandits back in kicked-up dust, while Linh ducks low by the wheel clutching her bag and dashes decisively forward past the wheel toward the forest edge, black bob hair streaming back.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash style with bold charcoal-black brush silhouettes and smooth pale silver-grey rice-paper/fog wash; no 3D render, no glossy highlights, no photorealism. Locked camera. Eye-level medium-action shot on the moonlit mine road. A heavy iron chain bursts out of the cloth-draped cart cage and whips in a taut black ink arc across the right half with uneven, deliberate force, kicking up road dust as the masked bandits stagger back; in the same beat Linh ducks low beside the giant wooden cart wheel clutching her cloth crossbody bag, then dashes decisively forward past the wheel toward the forest edge without reversing, the whole move resolving cleanly within 5 seconds. Keep Linh's face, straight black bob hair, white T-shirt and dark blue jeans sharp and completely consistent throughout. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Phục kích giữa Mỏ Kim Tiền —\nxích sắt mở lối cho Linh thoát vào rừng.",
+      "subtitle_en": "Ambushed on the Gold-Mine road,\nan iron chain clears her path to the woods.",
+      "audio_cue": "Driving trống cái drums from +0.0 s + sharp iron chain whip-crack at +1.4 s + cinematic boom hit at +4.4 s (adapted from v7/lanes/v7audio/NOTES.md:63-65)"
+    },
+    {
+      "id": "s06",
+      "beat": "b06",
+      "lane": "v8p2",
+      "t0": 29.0,
+      "t1": 35.0,
+      "dur": 6.0,
+      "title_vi": "Đèn lồng Chú Cuội",
+      "title_en": "Lantern Under the Giant Moon",
+      "framing": "Locked medium two-shot with rich layered depth: dark hanging banyan aerial roots framing upper edge; center-left Chú Cuội (conical hat slung on back, axe over shoulder) walking alongside Linh on his right (~22-26% face height, three-quarter view holding paper lantern); giant glowing full moon occupying right background with graceful grey-wash silhouette of Chị Hằng.",
+      "transition_in": "fade_black:0.3",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh walks level beside Chú Cuội on his right, holding up a warm paper lantern and looking ahead with brief relief as Cuội points the path toward Banyan Village.",
+        "scale": "mid",
+        "face_height_pct": "22-26%",
+        "token_state": "carved turtle shell inside Linh's cloth crossbody bag at her hip, softly glowing #2fbfa5 teal",
+        "token_teal": true
+      },
+      "mythic": [
+        "Chú Cuội (rustic folk woodcutter with bamboo conical hat on his back and short woodcutter's axe on shoulder, holding/pointing lantern)",
+        "Chị Hằng (graceful ethereal lunar maiden silhouette with flowing silk ribbons in pale grey wash inside the colossal full moon)"
+      ],
+      "setting": "Forest trail beneath ancient banyan branches and dense hanging aerial roots on a bright giant-moon night.",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.0,
+        6.0
+      ],
+      "reuse_v7": {
+        "reusable": false,
+        "source_clip": null,
+        "source_keyframes": [],
+        "reuse_note": "New shot (v8 introduces dedicated Chú Cuội + Chị Hằng companion beat)."
+      },
+      "takes_planned": {
+        "low": 1,
+        "expected": 1,
+        "high": 2,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Style with Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png): Vietnamese monochrome ink-wash (thủy mặc) animation frame built for clean motion, bold charcoal-black brush silhouettes and readable facial contours on smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face, single #2fbfa5 teal accent only, minimal background hatching, no heavy speckle over faces, no 3D render, no glossy highlights, no photographic skin, no cel-shaded sticker outlines, no text, no letters, 16:9 film frame. Locked medium two-shot beneath hanging black banyan aerial roots framing the top edge: center-left, rustic Chú Cuội in a simple folk tunic with a bamboo conical hat slung on his back and a short woodcutter's axe over his shoulder walks level beside 15-year-old Linh on his right (face about 22–26% of frame height, three-quarter view; chin-to-shoulder straight black bob parted slightly left, clear expressive dark eyes, plain white short-sleeve T-shirt, dark blue cuffed jeans, black flat shoes, plain woven cloth crossbody bag worn diagonally across her chest with the carved turtle shell inside at her hip softly glowing #2fbfa5 teal and peeking from the bag), Linh clear and relieved, holding up a warm paper lantern in pale monochrome warm-grey light with no extra colour accent. Occupying the right background, a colossal pale full moon holds a graceful grey-wash silhouette of Chị Hằng with flowing silk ribbons; a forest trail and dense banyan roots layer the midground in smooth fog wash, uncluttered and readable.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the banyan roots, forest trail, giant full moon, Chị Hằng silhouette, framing, ink style, Chú Cuội's and Linh's faces, hair, outfits, lantern and crossbody bag identical. Change only the walking pose and lantern light delta: Chú Cuội has raised one arm pointing steadily ahead toward Banyan Village as both figures have walked two paces forward level together, Linh still clear and relieved beside him holding the warm paper lantern now swung gently forward, the hanging banyan roots stirring softly in the night breeze and the soft #2fbfa5 teal glow from the shell inside her bag unchanged in place and intensity.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash (thủy mặc) drawing style with bold charcoal-black brush silhouettes, smooth pale silver-grey rice-paper/fog wash and single #2fbfa5 teal accent only; no 3D render, no glossy highlights, no photorealism. Locked camera. Medium two-shot beneath hanging banyan aerial roots: Chú Cuội center-left raises one arm and points steadily ahead toward Banyan Village while he and Linh walk two paces forward level together, Linh on his right holding the warm paper lantern as it sways gently, her face, straight black bob hair and white T-shirt sharp and consistent, soft teal glow peeking from the shell in her crossbody bag; the hanging roots stir softly and the giant moon with Chị Hằng's ribboned silhouette holds in the right background. Complete this single walk-and-point action smoothly within the first 6 seconds and settle naturally with no reversing. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Dưới vầng trăng Chị Hằng,\nChú Cuội giơ đèn dẫn lối về Làng Đa.",
+      "subtitle_en": "Beneath Chị Hằng's giant moon,\nChú Cuội raises a lantern toward Banyan Village.",
+      "audio_cue": "Warm sáo trúc flute phrase + gentle footsteps on leaves + distant wind chimes; tension percussion drops out briefly to let companion beat breathe"
+    },
+    {
+      "id": "s07",
+      "beat": "b07",
+      "lane": "v8p2",
+      "t0": 35.0,
+      "t1": 40.0,
+      "dur": 5.0,
+      "title_vi": "Ải hang Chằn Tinh",
+      "title_en": "The Demon's Pass",
+      "framing": "Locked dramatic low-angle wide action frame: jagged dark cave stalactites overhead; upper-center Thạch Sanh mid-leap swinging axe toward giant coiling multi-armed serpent demon Chằn Tinh filling right half; lower-right behind a jagged stalagmite lurks sharp-eyed Lý Thông; lower-left foreground small but crisp Linh ducking past cave rock arch.",
+      "transition_in": "cut",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh crouches low and sprints along the lower-left cave wall toward the exit arch, pressing her cloth crossbody bag tight to her chest while glancing back up at the clash.",
+        "scale": "small",
+        "face_height_pct": "10-14% (wide action silhouette rule: crisp bob/white T-shirt/jeans/teal bag glow, no facial micro-detail)",
+        "token_state": "carved turtle shell pressed against Linh's chest inside crossbody bag, emitting sharp #2fbfa5 teal glimmer",
+        "token_teal": true
+      },
+      "mythic": [
+        "Thạch Sanh (lean shirtless folk hero in loincloth and headband leaping diagonally with raised woodcutter's axe)",
+        "Chằn Tinh (colossal coiling horned serpent-ogre with clawed arms thrashing across right half)",
+        "Lý Thông (calculating silhouette peeking coldly from behind dark rock column at lower-right)"
+      ],
+      "setting": "Perilous mountain cave pass leading to Banyan Village, dark stalactite ceiling, pale mist floor, crisp ink speed-streaks.",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.0,
+        5.0
+      ],
+      "reuse_v7": {
+        "reusable": false,
+        "source_clip": null,
+        "source_keyframes": [],
+        "reuse_note": "New shot. High-complexity multi-figure action beat -> budgeted at 2 expected takes to guard against axe/serpent limb smear."
+      },
+      "takes_planned": {
+        "low": 1,
+        "expected": 2,
+        "high": 2,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Style with Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png): Vietnamese monochrome ink-wash (thủy mặc) animation frame built for clean motion, bold charcoal-black brush silhouettes and readable contours on smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face where visible, single #2fbfa5 teal accent only, minimal background hatching, no heavy speckle over faces, no 3D render, no glossy highlights, no photographic skin, no cel-shaded sticker outlines, no text, no letters, 16:9 film frame. Dramatic low-angle wide cave-pass action frame with a dark stalactite ceiling overhead: upper-center, shirtless Thạch Sanh in a loincloth and headband is mid-leap swinging a woodcutter's axe diagonally down toward the colossal coiling horned serpent-demon Chằn Tinh with clawed arms filling the right half; lower-right behind a dark rock pillar lurks cold-eyed Lý Thông watching; lower-left foreground, small but crisp 15-year-old Linh as a clear silhouette, outfit and path (chin-to-shoulder straight black bob parted slightly left, plain white short-sleeve T-shirt, dark blue cuffed jeans, black flat shoes, plain woven cloth crossbody bag hugged tight to her chest with the carved turtle shell inside emitting a sharp #2fbfa5 teal glow) crouches and darts toward the left cave exit arch while glancing back. Keep Linh as a crisp silhouette, outfit, posture and escape path only, with no tiny facial micro-details; pale mist floor, jagged rocks and ink speed-streaks kept uncluttered.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the cave stalactites, rock pillars and exit arch, mist floor, framing, ink style, Lý Thông's lurking silhouette, and Linh's black bob, white T-shirt, dark jeans, crossbody bag and sharp teal bag glow identical. Change only the clash and escape poses: Thạch Sanh has driven his axe stroke downward as Chằn Tinh's coils rear back with ink speed-streaks, while Linh has darted past the left rock arch clutching her glowing bag tight to her chest, her silhouette now at the cave exit with her escape path completed and the #2fbfa5 teal glow unchanged in colour and sharpness.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash (thủy mặc) drawing style with bold charcoal-black brush silhouettes, smooth pale silver-grey cave mist and single #2fbfa5 teal accent only; no 3D render, no glossy highlights, no photorealism. Locked camera. Low-angle wide cave frame: Thạch Sanh completes one downward axe drive from his upper-center leap as the colossal horned Chằn Tinh's coils rear back on the right with clean ink speed-streaks, and in the same beat Linh darts past the left rock arch clutching her crossbody bag tight to her chest, her straight black bob hair, white T-shirt silhouette and sharp teal bag glow crisp throughout, Lý Thông holding still behind the lower-right pillar. Complete this single clash-and-escape action smoothly within the first 5 seconds and settle naturally with no reversing. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Ải hang Chằn Tinh: Thạch Sanh vung rìu,\nLinh ôm mai rùa luồn qua vách đá.",
+      "subtitle_en": "Demon's Pass: Thạch Sanh strikes Chằn Tinh,\nwhile Linh slips past clutching the shell.",
+      "audio_cue": "Sharp war-drum slam at +0.0 s + metallic axe cleave whoosh at +1.5 s + low monstrous hiss/rumble + rapid stone footsteps"
+    },
+    {
+      "id": "s08",
+      "beat": "b08",
+      "lane": "v8p2",
+      "t0": 40.0,
+      "t1": 45.0,
+      "dur": 5.0,
+      "title_vi": "Sơn – Thủy chia cõi",
+      "title_en": "Mountain Against Flood",
+      "framing": "Locked epic diagonal-symmetry wide shot: left half Sơn Tinh raising jagged rising rock peaks; right half Thủy Tinh riding a towering foaming dragon-headed tsunami cresting inward; center-bottom narrow fractured stone ridge where small sharp Linh sprints forward guided by a bright #2fbfa5 teal compass beam from the shell in her outstretched hands.",
+      "transition_in": "cut",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh sprints full-tilt along the narrow cracked stone ridge at center-bottom, holding the carved turtle shell out in front of her like a glowing compass parting the mist.",
+        "scale": "small",
+        "face_height_pct": "10-14% (wide epic silhouette rule: white T-shirt, streaming black bob, dark jeans, bright teal shell beam)",
+        "token_state": "carved turtle shell held forward in both hands (out of bag), projecting a #2fbfa5 teal guiding beam ahead",
+        "token_teal": true
+      },
+      "mythic": [
+        "Sơn Tinh (commanding mountain god on left lifting jagged ink-stone peaks skyward)",
+        "Thủy Tinh (fierce water god on right wielding trident atop a roaring dragon-crested flood wave)"
+      ],
+      "setting": "Border valley torn in two: vertical jagged ink mountains rising left, colossal floodwater tsunami surging right, fractured rocky causeway running through the center chasm.",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.0,
+        5.0
+      ],
+      "reuse_v7": {
+        "reusable": false,
+        "source_clip": null,
+        "source_keyframes": [],
+        "reuse_note": "New shot (v8 gives Sơn Tinh vs Thủy Tinh its own dedicated escalation beat before Cây Đa Lớn)."
+      },
+      "takes_planned": {
+        "low": 1,
+        "expected": 1,
+        "high": 2,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Style with Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png): Vietnamese monochrome ink-wash (thủy mặc) animation frame built for clean motion, bold charcoal-black brush silhouettes and readable contours on smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face where visible, single #2fbfa5 teal accent only, minimal background hatching, no heavy speckle over faces, no 3D render, no glossy highlights, no photographic skin, no cel-shaded sticker outlines, no text, no letters, 16:9 film frame. Epic diagonal-symmetry wide shot across a split border valley: left half, commanding Sơn Tinh lifts jagged dark-ink mountain peaks skyward; right half, fierce Thủy Tinh wielding a trident rides atop a roaring foaming dragon-headed flood wave cresting inward; narrow fractured stone ridge at center-bottom where small crisp 15-year-old Linh as a clear silhouette, outfit, posture and path (chin-to-shoulder straight black bob streaming back, plain white short-sleeve T-shirt, dark blue cuffed jeans, black flat shoes, empty plain woven cloth crossbody bag swinging at her hip) sprints forward holding the bowl-sized carved antique turtle shell out in front of her in both hands, projecting a bright #2fbfa5 teal guiding beam ahead through the mist. Keep Linh as a crisp silhouette, outfit, posture and ridge path only, with no tiny facial micro-details; the cracked ridge runs cleanly between the two opposed masses in smooth fog wash.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the valley split, ridge, mist, framing, ink style, Sơn Tinh's and Thủy Tinh's poses and masses, and Linh's black bob, white T-shirt, dark jeans, swinging empty crossbody bag and the turtle shell held forward in both hands identical. Change only the opposing surge and sprint delta: the jagged peaks have thrust higher on the left as Thủy Tinh's dragon-headed wave has crested further inward on the right spraying ink foam, while Linh has sprinted straight further along the cracked center ridge following her bright #2fbfa5 teal beam, the beam unchanged in colour and direction and the mist parting cleanly around it.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash (thủy mặc) drawing style with bold charcoal-black brush silhouettes, smooth pale silver-grey mist and single #2fbfa5 teal accent only; no 3D render, no glossy highlights, no photorealism. Locked camera. Epic split-valley wide shot: Sơn Tinh's jagged peaks thrust higher on the left as Thủy Tinh's foaming dragon-headed wave crests and sprays ink foam inward on the right, while Linh sprints straight along the narrow cracked center ridge holding the carved turtle shell forward in both hands, her straight black bob streaming back, white T-shirt silhouette and swinging empty crossbody bag crisp, following the bright #2fbfa5 teal beam through the mist. Complete this single ridge-sprint action smoothly within the first 5 seconds and settle naturally with no reversing. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Núi Sơn Tinh dựng, sóng Thủy Tinh gầm —\ncõi Tưởng Giới đang rạn vỡ từng mảnh.",
+      "subtitle_en": "Sơn Tinh's peaks rise, Thủy Tinh's flood roars —\nTưởng Giới is tearing apart.",
+      "audio_cue": "Full climax trống cái + cồng chiêng swell + earth-crack rumble left + crashing tidal roar right, cutting into sudden -24 dB silence breath 44.65-45.00 s"
+    },
+    {
+      "id": "s09a",
+      "beat": "b09",
+      "lane": "v8p2",
+      "t0": 45.0,
+      "t1": 50.0,
+      "dur": 5.0,
+      "title_vi": "Mở ấn Cây Đa Lớn (Giải ấn)",
+      "title_en": "Unsealing Kim Quy (The Seal Breaks)",
+      "framing": "Locked sacred medium-wide shot framed by towering banyan aerial roots forming an arch on both edges: foreground center-left Linh (`large`, ~24-28% face height, three-quarter view) raising the carved turtle shell overhead; filling right half is colossal sleeping Thần Kim Quy's ancient head bound in paper talismans whose eye ignites #2fbfa5 teal as the expanding teal ring burns the talismans to drifting ash.",
+      "transition_in": "fade_black:0.3",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh stands resolute at center-left with both arms raised high lifting the glowing carved turtle shell overhead toward Thần Kim Quy.",
+        "scale": "large",
+        "face_height_pct": "24-28%",
+        "token_state": "carved turtle shell raised overhead in both hands, radiating an expanding #2fbfa5 teal ring of light that burns away the paper talismans and ignites Kim Quy's eye",
+        "token_teal": true
+      },
+      "mythic": [
+        "Thần Kim Quy (colossal ancient turtle god's head tangled in banyan roots and paper seal talismans, giant eye opening and blazing #2fbfa5 teal)"
+      ],
+      "setting": "Sacred cavern-like hollow beneath the massive hanging aerial roots of the Great Banyan Tree (Cây Đa Lớn); burning paper talismans dissolving into floating ink ash.",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.0,
+        5.0
+      ],
+      "reuse_v7": {
+        "reusable": false,
+        "source_clip": null,
+        "source_keyframes": [],
+        "reuse_note": "New shot (Part A of b09 8.0 s split so seal-breaking + Kim Quy eye awakening has one clear action per workflow.md:31). Climax SFX + face-critical -> budgeted at 2 expected takes."
+      },
+      "takes_planned": {
+        "low": 1,
+        "expected": 2,
+        "high": 2,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Style with Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png): Vietnamese monochrome ink-wash (thủy mặc) animation frame built for clean motion, bold charcoal-black brush silhouettes and readable facial contours on smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face, single #2fbfa5 teal accent only, minimal background hatching, no heavy speckle over faces, no 3D render, no glossy highlights, no photographic skin, no cel-shaded sticker outlines, no text, no letters, 16:9 film frame. Sacred medium-wide shot inside the towering aerial-root arch of the Great Banyan Tree (Cây Đa Lớn), roots framing both edges: foreground center-left, large 15-year-old Linh (face about 24–28% of frame height, three-quarter view; chin-to-shoulder straight black bob parted slightly left, clear expressive dark eyes, plain white short-sleeve T-shirt, dark blue cuffed jeans, black flat shoes, plain woven cloth crossbody bag worn diagonally) stands resolute with both arms raised high lifting the bowl-sized carved antique turtle shell overhead, a small #2fbfa5 teal ring just starting around the raised shell; right half, the colossal ancient head of Thần Kim Quy wrapped in banyan roots and hanging blank paper seal talismans with no readable characters fills the frame, its massive eye still closed.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the banyan roots and arch, framing, ink style, Linh's face, black bob, white T-shirt, jeans, crossbody bag and both arms raised high holding the shell overhead, and Thần Kim Quy's head, roots and scale identical. Change only the teal ring, talisman and eye delta: the #2fbfa5 teal ring has expanded wide across the cavern from the raised shell, burning the blank paper talismans into drifting dark ink ash, and Thần Kim Quy's massive eye has opened wide igniting radiant #2fbfa5 teal, its glow the only new light in the otherwise unchanged composition.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash (thủy mặc) drawing style with bold charcoal-black brush silhouettes, smooth pale silver-grey rice-paper wash and single #2fbfa5 teal accent only; no 3D render, no glossy highlights, no photorealism. Locked camera. Medium-wide shot inside the Great Banyan aerial-root arch: Linh holds her resolute three-quarter pose center-left with both arms raised lifting the carved turtle shell overhead, her face, straight black bob hair and white T-shirt sharp and consistent, as the #2fbfa5 teal ring expands wide across the cavern burning the hanging blank paper talismans into drifting dark ink ash and the colossal Thần Kim Quy eye on the right opens wide igniting radiant teal. Complete this single seal-breaking ring expansion smoothly within the first 5 seconds and settle naturally with no reversing. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Gốc Cây Đa Lớn: mai rùa thiêu rụi bùa ấn,\nđánh thức đôi mắt Thần Kim Quy.",
+      "subtitle_en": "Beneath the Great Banyan, the shell burns the seals\nand awakens Kim Quy's eye.",
+      "audio_cue": "Resonant single cồng chiêng strike at +0.4 s + paper-ember crackle + soaring đàn bầu motif B over deep low drone"
+    },
+    {
+      "id": "s09b",
+      "beat": "b09",
+      "lane": "v8p2",
+      "t0": 50.0,
+      "t1": 53.0,
+      "dur": 3.0,
+      "title_vi": "Mở ấn Cây Đa Lớn (Giọt lệ nhớ bà)",
+      "title_en": "Unsealing Kim Quy (Tear for Grandmother)",
+      "framing": "Locked intimate close-up of Linh's face (~32-38% frame height, three-quarter front view) lit from below by soft #2fbfa5 teal glow: dark banyan roots soften behind her, and within the soft pale-teal edge of the glowing light ring behind her shoulder appears a delicate, translucent ink-wash memory silhouette of her elderly grandmother waving gently.",
+      "transition_in": "cut",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh gazes steadily toward camera-right (toward Kim Quy), blinks once slowly, and a single luminous tear slips down her cheek while her chin catches the upward #2fbfa5 glow.",
+        "scale": "large",
+        "face_height_pct": "32-38%",
+        "token_state": "upward #2fbfa5 teal light radiating from the raised turtle shell just below frame, illuminating Linh's face, tear, and grandmother's memory silhouette",
+        "token_teal": true
+      },
+      "mythic": [
+        "Bóng ký ức Bà nội (delicate, ghostly pale-grey ink-wash silhouette of elderly grandmother with hair bun waving softly inside the edge of the #2fbfa5 light ring)"
+      ],
+      "setting": "Softly blurred dark banyan-root shadow behind a luminous #2fbfa5 halo edge.",
+      "method": "F2V",
+      "flow_model": "veo-3.1-lite-8s",
+      "flow_gen_dur_s": 8,
+      "trim_span_s": [
+        0.0,
+        3.0
+      ],
+      "reuse_v7": {
+        "reusable": false,
+        "source_clip": null,
+        "source_keyframes": [],
+        "reuse_note": "New shot (Part B of b09 8.0 s split: guarantees sharp 720p acting face + clean single tear without cramming two scales into one Veo clip). Trimmed 0.00-3.00 s from 8 s Veo Lite clip (10 cr flat, cheaper than Omni 720p 4 s at 12 cr)."
+      },
+      "takes_planned": {
+        "low": 1,
+        "expected": 1,
+        "high": 2,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Style with Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png): Vietnamese monochrome ink-wash (thủy mặc) animation frame built for clean motion, bold charcoal-black brush silhouettes and readable facial contours on smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face, single #2fbfa5 teal accent only, minimal background hatching, no heavy speckle over faces, no 3D render, no glossy highlights, no photographic skin, no cel-shaded sticker outlines, no text, no letters, 16:9 film frame. Intimate locked close-up of 15-year-old Linh's face (about 32–38% of frame height, three-quarter front view; chin-length straight black bob parted slightly left, clear expressive dark eyes, plain white short-sleeve T-shirt collar visible at frame bottom) gazing steadily toward camera-right with a dry cheek, lit softly from below by upward #2fbfa5 teal glow from the raised carved turtle shell just below frame; soft dark banyan-root shadow behind her, and nestled inside the faint pale #2fbfa5 halo edge behind her shoulder sits a delicate translucent pale-grey ink-wash memory silhouette of her elderly grandmother with a hair bun gently raising a hand to wave.",
+      "nb3_end_prompt": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the close-up framing, banyan-root shadow background, ink style, Linh's face, black bob, white T-shirt collar, steady camera-right gaze and the raised shell's upward teal light source below frame identical. Change only the tear, blink and halo delta: Linh's eyes have just reopened after one slow blink with a single luminous tear slipped cleanly down her cheek catching the #2fbfa5 teal glow, and the faint pale-grey grandmother silhouette inside the halo edge behind her shoulder shimmers very slightly brighter while still translucent and delicate.",
+      "veo_motion_prompt": "Keep exact Vietnamese monochrome ink-wash (thủy mặc) drawing style with bold charcoal-black brush silhouettes, smooth pale silver-grey wash and single #2fbfa5 teal accent only; no 3D render, no glossy highlights, no photorealism. Locked camera. Intimate close-up: Linh's face, chin-length straight black bob hair parted slightly left and white T-shirt collar stay sharp as she gazes steadily toward camera-right, blinks slowly once, and a single luminous tear slips cleanly down her cheek in the soft upward #2fbfa5 teal glow from the shell below frame; the translucent pale-grey grandmother silhouette with a hair bun shimmers softly inside the faint teal halo edge behind her shoulder. Complete this single blink-and-tear action smoothly within the first 3 seconds and settle naturally with no reversing. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "Giọt lệ soi bóng bà...\nLiệu đứa con có kịp trở về?",
+      "subtitle_en": "A tear mirrors her grandmother's smile...\nCan the child still make it home?",
+      "audio_cue": "Bare solo đàn bầu unresolved upward pitch bend over quiet air; clean 0.3 s breath before poster swell at 53.0 s"
+    },
+    {
+      "id": "s10",
+      "beat": "b10",
+      "lane": "v8p2",
+      "t0": 53.0,
+      "t1": 60.0,
+      "dur": 7.0,
+      "title_vi": "Áp-phích 想界",
+      "title_en": "Poster Finale: 想界",
+      "framing": "Radial multi-depth cinema poster composition (NO horizontal lineup): wide bright pale-paper negative space kept completely empty in the exact center for post-composited calligraphy (`想界` + `Tưởng Giới – Đứa Con Trở Về` + `#2fbfa5` seal from v8/sketches/_title_paths.svg). Foreground center-bottom: Linh (`large`, ~26-30% face/bust height) stepping forward holding the glowing #2fbfa5 turtle shell at chest level projecting a subtle vertical teal light thread upward. Four outer scale tiers framing the center: Phoenix wings + moonlit Chị Hằng at top center; Sơn Tinh lifting peaks top-left vs Thủy Tinh dragon wave top-right; Chú Cuội with banyan roots mid-left vs Thần Kim Quy's #2fbfa5 eye mid-right; Thạch Sanh fighting Chằn Tinh lower-left balanced by swirling votive coins and Mỵ Châu goose feathers lower-right.",
+      "transition_in": "fade_black:0.3",
+      "linh": {
+        "age": 15,
+        "pose": "15-year-old Linh strides decisively forward at center-bottom foreground, cradling the glowing carved turtle shell at chest height as a vertical #2fbfa5 teal aura thread rises cleanly into the empty bright paper center.",
+        "scale": "large",
+        "face_height_pct": "22-26%",
+        "token_state": "carved turtle shell raised at chest height center-bottom, radiating a vertical #2fbfa5 teal light axis connecting Linh to the calligraphy space and Kim Quy's eye",
+        "token_teal": true
+      },
+      "mythic": [
+        "Phượng Hoàng (sweeping dark-ink wings crowning top center)",
+        "Chị Hằng (soft wash lunar maiden inside moon behind top-center space)",
+        "Sơn Tinh (raising jagged peaks upper-left)",
+        "Thủy Tinh (riding dragon flood wave upper-right)",
+        "Chú Cuội (banyan roots & lantern mid-left)",
+        "Thần Kim Quy (colossal head with glowing #2fbfa5 eye mid-right)",
+        "Thạch Sanh & Chằn Tinh (dynamic clash lower-left)",
+        "Mỵ Châu (white goose feathers drifting along golden votive-coin ribbon lower-right)"
+      ],
+      "setting": "Layered monochrome ink-wash theatrical poster on pale rice paper with generous empty pale-paper center reserved for vector calligraphy overlay (zero AI-generated text).",
+      "method": "still+push",
+      "flow_model": "nb3-2k-still+hyperframes-push",
+      "flow_gen_dur_s": 0,
+      "trim_span_s": [
+        0.0,
+        7.0
+      ],
+      "reuse_v7": {
+        "reusable": false,
+        "source_clip": null,
+        "source_keyframes": [],
+        "reuse_note": "New shot. Uses 1 NB3 2K clean text-free poster still (0 Flow credits) + smooth 4% push-in and `_title_paths.svg` brush write-on in HyperFrames/ffmpeg (remuxed to -14 LUFS per workflow.md:97), avoiding Veo warping 9 mythic silhouettes or Vietnamese stacked diacritics (v7nb3.md:84). Optional 10-cr Veo F2V ambient-mist alternative is drafted by v8p2 and budgeted in the High estimate."
+      },
+      "takes_planned": {
+        "low": 0,
+        "expected": 0,
+        "high": 1,
+        "unit_credits": 10
+      },
+      "nb3_refs": [
+        "productions/tuong-gioi-storyboard/panels/ink/b12.png",
+        "productions/tuong-gioi-storyboard/v7/lanes/v7bible/linh_sheet.png"
+      ],
+      "nb3_start_prompt": "Use Nano Banana 3 to create ONE single image only, native 2K, 16:9. Tell me the credit cost before generating. Style with Linh from the character sheet (linh_sheet.png) and the ink style reference (b12.png): Vietnamese monochrome ink-wash (thủy mặc) animation frame built for clean motion, bold charcoal-black brush silhouettes and readable facial contours on smooth pale silver-grey rice-paper/fog wash, large smooth fog washes, strong value contrast, clean uncluttered brushwork on Linh's face, single #2fbfa5 teal accent only, minimal background hatching, no heavy speckle over faces, no 3D render, no glossy highlights, no photographic skin, no cel-shaded sticker outlines, no text, no letters, 16:9 film frame. Radial multi-depth theatrical ink-wash cinema poster with no horizontal lineup: leave the broad center pale rice-paper area, about 35% of the frame around the exact center, 100% blank and unobstructed with no calligraphy, no characters, no letters and no seal stamp anywhere in the image; foreground center-bottom, large 15-year-old Linh (face about 22–26% of frame height; chin-to-shoulder straight black bob parted slightly left, clear expressive dark eyes, plain white short-sleeve T-shirt, dark blue cuffed jeans, black flat shoes, plain woven cloth crossbody bag worn diagonally) strides firmly forward holding the glowing #2fbfa5 carved turtle shell at chest level with a clean thin vertical #2fbfa5 light thread rising subtly from the shell toward the empty center. Outer radial tiers frame the blank center: sweeping black-ink Phoenix wings and moonlit Chị Hằng crown the top center; Sơn Tinh raising jagged peaks upper-left balances Thủy Tinh riding a foaming dragon-headed wave upper-right; Chú Cuội with banyan roots and a tiny teal-glinted lantern stands mid-left opposite Thần Kim Quy's colossal head with a glowing #2fbfa5 eye mid-right; Thạch Sanh battling Chằn Tinh fills lower-left, balanced by a swirling votive-coin ribbon and white Mỵ Châu goose feathers lower-right, all in layered monochrome ink wash around the untouched pale center.",
+      "nb3_end_prompt": null,
+      "veo_motion_prompt": "[OPTIONAL +10 cr F2V — default is still+push, see post_motion_spec] Keep exact Vietnamese monochrome ink-wash (thủy mặc) drawing style with bold charcoal-black brush silhouettes, smooth pale silver-grey rice-paper wash and single #2fbfa5 teal accent only; no 3D render, no glossy highlights, no photorealism. Locked camera. Radial poster frame holding still: Linh strides firmly forward in place at center-bottom cradling the glowing shell at chest level while pale mist drifts through the outer tiers, Phoenix wing tips and Chị Hằng's ribbons breathe subtly, Linh's straight black bob hair and white T-shirt hem stir faintly, and the #2fbfa5 aura around the shell, its thin vertical thread and Thần Kim Quy's eye pulses softly; the broad pale center stays completely blank and untouched throughout. Complete this single ambient-breath motion smoothly within the first 7 seconds and settle naturally with no reversing. Camera static. No morphing, no new objects, no text, no subtitles.",
+      "subtitle_vi": "",
+      "subtitle_en": "",
+      "audio_cue": "Resonant trống đồng boom at 53.4 s as `想界` writes on + shimmering cồng chiêng ring-out + final warm đàn bầu resolve fading cleanly to silence at 60.0 s",
+      "post_motion_spec": "Primary is a 7.0 s still+push at 0 Flow credits: HyperFrames/ffmpeg applies a slow 4% center push-in (100% to 104% scale, eased, locked on the exact center of the blank title space) to the approved 2K still with no pan, warp or reframing. Composite `_title_paths.svg` over the blank center in post with brush write-on timed so the main calligraphy strokes write on at 0.4–2.4 s into the shot, the subtitle line writes on at 2.4–3.4 s, and the small #2fbfa5 seal lands last before the push settles and holds to 7.0 s. No text, calligraphy or seal is ever generated inside the NB3 still itself.",
+      "nb3_end_prompt_optional_f2v": "Use Nano Banana 3 to EDIT the first attached image (the approved start frame) and create ONE edited image only, native 2K, 16:9, same framing and size. Tell me the credit cost before generating. Edit this exact image. Keep the radial poster composition, every figure's identity, pose and placement, Linh's face, black bob, white T-shirt, jeans, crossbody bag and chest-level shell, the thin vertical #2fbfa5 thread, and the broad center pale rice-paper area about 35% of the frame 100% blank and unobstructed identical. Change only subtle ambient life: pale mist drifts slightly through the outer tiers, the Phoenix wing tips and Chị Hằng's ribbons stir softly, Linh's bob ends and T-shirt hem stir faintly, and the #2fbfa5 aura around the shell, thread and Kim Quy's eye pulses very softly, with no new objects, no displaced figures and the blank center completely untouched.",
+      "veo_motion_prompt_optional_f2v": "Keep exact Vietnamese monochrome ink-wash (thủy mặc) drawing style with bold charcoal-black brush silhouettes, smooth pale silver-grey rice-paper wash and single #2fbfa5 teal accent only; no 3D render, no glossy highlights, no photorealism. Locked camera. Radial poster frame holding still: Linh strides firmly forward in place at center-bottom cradling the glowing shell at chest level while pale mist drifts through the outer tiers, Phoenix wing tips and Chị Hằng's ribbons breathe subtly, Linh's straight black bob hair and white T-shirt hem stir faintly, and the #2fbfa5 aura around the shell, its thin vertical thread and Thần Kim Quy's eye pulses softly; the broad pale center stays completely blank and untouched throughout. Complete this single ambient-breath motion smoothly within the first 7 seconds and settle naturally with no reversing. Camera static. No morphing, no new objects, no text, no subtitles."
+    }
+  ],
+  "approved_budget_credits": 100,
+  "approved_plan": "Expected plan (90 cr expected, 100 cr hard cap; v7 reuse s02/s03/s05; still+push s10; approved 2026-12-10)"
+}

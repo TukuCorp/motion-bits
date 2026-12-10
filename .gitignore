@@ -22,3 +22,6 @@ source/
 *.bmp
 *.psd
 _mbtools/
+
+__pycache__/
+*.pyc
