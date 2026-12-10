@@ -50,3 +50,10 @@ Results: Flow personal 930 credits left (reset 23 Dec); agy images capped until 
 - [x] 3. Cache note: _segment_key keys on resolved path+size+mtime_ns+in/out/speed (assemble_v5.py:195-200) — newer shot invalidates; b02/b06/b08 mtimes unchanged throughout (18:47/18:58/19:02), fallbacks [] everywhere
 - [x] Notes v5-v5ver.md with measurement table; hc send t1d6 next (last action)
 - Note: this section was appended after the v5ab lane overwrote activeContext.md (~19:54); earlier v5ver checkboxes in this file were lost to that overwrite, results above are from v5-v5ver.md measurements.
+
+## 2026-12-10 v5shotb: re-verified after server restart (brief v5-brief-v5shotb.md)
+
+- [x] b02/b04/b06/b08/b10/b12 .v5.mp4 + _noov + strips + gate.json present; ffprobe 1920x1080@30 durations 5/4/4/4/6/5s match beats.json slots; gate JSON normal+no_overlays pass, pop/pop_local pass
+- [x] test_motion_gate.py + test_build_anim.py re-run 2026-12-10: ALL PASS exit 0 both
+- [x] b08 strip_full looked at; notes v5-v5shotb.md; hc send t1d6 next (last action)
+

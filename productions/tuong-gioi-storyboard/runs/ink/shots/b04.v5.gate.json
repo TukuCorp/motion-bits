@@ -54,5 +54,6 @@
     "pop_threshold": 2.0,
     "pop_local_threshold": 2.0,
     "pop_pass": true
-  }
+  },
+  "overall_pass": true
 }
