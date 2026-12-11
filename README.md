@@ -6,19 +6,24 @@ Short animated videos, small games and visual designs, made by agents with free/
 
 **▶ [Tưởng Giới · teaser v11 (fan-made)](https://youtu.be/FIrWKs8Srvg)** — Unlisted review cut, 90.0 s, 1080p, channel Tung Ho (@TH-jy9fj). Previous release: [teaser v8](https://youtu.be/1oqUfLw-eis) (Public, 60 s, 1440p). Non-commercial fan film inspired by Nhất Quang's novel *Tưởng Giới* (2022); not affiliated with the author or publisher.
 
+## Two looks, same story
+
+v8 is pure monochrome *thủy mặc* (grey ink, one jade accent); v11 is "look B": the same ink wash with thin colour washes on key subjects (ochre earth, teal-black water, jade for Linh's shell) and much bigger action staging. Same scenes side by side:
+
+| | v8 · ink monochrome (60 s, [watch](https://youtu.be/1oqUfLw-eis)) | v11 · ink + limited colour (90 s, [watch](https://youtu.be/FIrWKs8Srvg)) |
+|---|---|---|
+| **Sơn Tinh – Thủy Tinh** | ![Sơn Tinh – Thủy Tinh v8](docs/posters/v8-son-thuy-tinh.jpg) | ![Sơn Tinh – Thủy Tinh v11](docs/posters/son-thuy-tinh.jpg) |
+| **Thạch Sanh – Chằn Tinh** | ![Thạch Sanh – Chằn Tinh v8](docs/posters/v8-thach-sanh.jpg) | ![Thạch Sanh – Chằn Tinh v11](docs/posters/thach-sanh-chan-tinh.jpg) |
+| **Lời hứa trong màn** | ![Lời hứa trong màn v8](docs/posters/v8-loi-hua.jpg) | ![Lời hứa trong màn v11](docs/posters/loi-hua.jpg) |
+| **Thác vàng mã Tam Giới** | ![Thác vàng mã Tam Giới v8](docs/posters/v8-thac-vang-ma.jpg) | ![Thác vàng mã Tam Giới v11](docs/posters/thac-vang-ma.jpg) |
+| **Đèn lồng Chú Cuội** | ![Đèn lồng Chú Cuội v8](docs/posters/v8-chu-cuoi.jpg) | ![Đèn lồng Chú Cuội v11](docs/posters/chu-cuoi.jpg) |
+| **Thần Kim Quy** | ![Thần Kim Quy v8](docs/posters/v8-kim-quy.jpg) | ![Thần Kim Quy v11](docs/posters/kim-quy.jpg) |
+| **Linh** | ![Linh v8](docs/posters/v8-linh.jpg) | ![Linh v11](docs/posters/linh.jpg) |
+| **v8: poster 想界 · v11: đêm giỗ** | ![v8: poster 想界 · v11: đêm giỗ v8](docs/posters/v8-poster.jpg) | ![v8: poster 想界 · v11: đêm giỗ v11](docs/posters/dem-gio.jpg) |
+
 ## Latest: Tưởng Giới v11 (90 s, ink + limited colour)
 
 Linh, fifteen, is pulled from her grandmother's death-anniversary altar into a world of Vietnamese folk tales and has to reach the Thần Kim Quy seal. v11 keeps v8's 50 s story spine and spends the 30 extra seconds only on action: Thạch Sanh against the python demon Chằn Tinh (2 beats) and Sơn Tinh against Thủy Tinh (4 beats, top priority).
-
-| Sơn Tinh – Thủy Tinh | Thạch Sanh – Chằn Tinh |
-|---|---|
-| ![Sơn Tinh vs Thủy Tinh](docs/posters/son-thuy-tinh.jpg) | ![Thạch Sanh vs Chằn Tinh](docs/posters/thach-sanh-chan-tinh.jpg) |
-| **Lời hứa trong màn** | **Đêm giỗ** |
-| ![b01](docs/posters/loi-hua.jpg) | ![b02](docs/posters/dem-gio.jpg) |
-| **Tộc Rùa xứ Thanh Giang** | **Thác vàng mã Tam Giới** |
-| ![b03](docs/posters/toc-rua.jpg) | ![b04](docs/posters/thac-vang-ma.jpg) |
-| **Linh** | **Thần Kim Quy thức tỉnh** |
-| ![b11r](docs/posters/linh.jpg) | ![b12](docs/posters/kim-quy.jpg) |
 
 | | v11 |
 |---|---|
