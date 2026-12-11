@@ -1,0 +1,412 @@
+{
+  "bed": "raw/cand3.wav @0.000s (Flow id 0b170945-45c6-47d3-839a-8a5aa08a6227)",
+  "vocal": "raw/lullaby-vi.wav (Flow id 59086447-bfdb-42da-acdd-254fc8180e35), offset +1.2s",
+  "raw_peak_pre_guard": 1.3064201545314116,
+  "target_i_final": -13.88,
+  "final_loudnorm_measure": {
+    "input_i": "-14.04",
+    "input_tp": "-2.75",
+    "input_lra": "3.10",
+    "input_thresh": "-24.13",
+    "output_i": "-14.24",
+    "output_tp": "-2.71",
+    "output_lra": "3.00",
+    "output_thresh": "-24.30",
+    "normalization_type": "dynamic",
+    "target_offset": "0.24"
+  },
+  "placements": [
+    {
+      "beat": "b01",
+      "t_s": 0.0,
+      "type": "drone",
+      "file": null,
+      "note": "drone bed layer (score-inherent); see drone layer in sfx stem"
+    },
+    {
+      "beat": "b02",
+      "t_s": 6.0,
+      "type": "drone",
+      "file": null,
+      "note": "drone bed layer (score-inherent); see drone layer in sfx stem"
+    },
+    {
+      "beat": "b02",
+      "t_s": 8.25,
+      "type": "boom",
+      "file": "sfx/boom.wav",
+      "at_s": 8.25,
+      "target_peak": 0.42,
+      "dur_s": 1.6,
+      "placed_s": 1.6
+    },
+    {
+      "beat": "b02",
+      "t_s": 8.25,
+      "type": "plate",
+      "file": "sfx/plate.wav",
+      "at_s": 8.25,
+      "target_peak": 0.25,
+      "dur_s": 1.2,
+      "placed_s": 1.2,
+      "note": "lane extra: ceramic bowl-break under the beats boom cue"
+    },
+    {
+      "beat": "b02",
+      "t_s": 11.25,
+      "type": "suckback",
+      "file": "sfx/suckback.wav",
+      "at_s": 11.25,
+      "target_peak": 0.34,
+      "dur_s": 2.2,
+      "placed_s": 2.1528541666666667
+    },
+    {
+      "beat": "b03",
+      "t_s": 13.0,
+      "type": "drone",
+      "file": null,
+      "note": "drone bed layer (score-inherent); see drone layer in sfx stem"
+    },
+    {
+      "beat": "b03",
+      "t_s": 16.0,
+      "type": "horn",
+      "file": "sfx/horn.wav",
+      "at_s": 16.0,
+      "target_peak": 0.3,
+      "dur_s": 3.0,
+      "placed_s": 3.0
+    },
+    {
+      "beat": "b04",
+      "t_s": 20.0,
+      "type": "whoosh",
+      "file": "sfx/whoosh.wav",
+      "at_s": 20.0,
+      "target_peak": 0.3,
+      "dur_s": 2.2,
+      "placed_s": 2.2
+    },
+    {
+      "beat": "b04",
+      "t_s": 20.3,
+      "type": "coins",
+      "file": "sfx/coins.wav",
+      "at_s": 20.3,
+      "target_peak": 0.18,
+      "dur_s": 2.4,
+      "placed_s": 2.4,
+      "note": "lane extra: paper-money stream under the whoosh"
+    },
+    {
+      "beat": "b04",
+      "t_s": 22.25,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "at_s": 22.25,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.5439375
+    },
+    {
+      "beat": "b05",
+      "t_s": 24.0,
+      "type": "stomp",
+      "file": "sfx/stomp.wav",
+      "at_s": 24.0,
+      "target_peak": 0.3,
+      "dur_s": 0.6,
+      "placed_s": 0.6
+    },
+    {
+      "beat": "b05",
+      "t_s": 26.25,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "at_s": 26.25,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.5439375
+    },
+    {
+      "beat": "b05",
+      "t_s": 26.8,
+      "type": "chain",
+      "file": "sfx/chain.wav",
+      "at_s": 26.8,
+      "target_peak": 0.3,
+      "dur_s": 1.5,
+      "placed_s": 1.5,
+      "note": "lane extra: chain whip after the shell swing hit"
+    },
+    {
+      "beat": "b05",
+      "t_s": 27.0,
+      "type": "boom",
+      "file": "sfx/boom.wav",
+      "at_s": 27.0,
+      "target_peak": 0.42,
+      "dur_s": 1.6,
+      "placed_s": 1.6
+    },
+    {
+      "beat": "b06",
+      "t_s": 29.0,
+      "type": "clap",
+      "file": "sfx/clap.wav",
+      "at_s": 29.0,
+      "target_peak": 0.28,
+      "dur_s": 0.4,
+      "placed_s": 0.4
+    },
+    {
+      "beat": "b06",
+      "t_s": 29.75,
+      "type": "clap",
+      "file": "sfx/clap.wav",
+      "at_s": 29.75,
+      "target_peak": 0.28,
+      "dur_s": 0.4,
+      "placed_s": 0.4
+    },
+    {
+      "beat": "b06",
+      "t_s": 31.25,
+      "type": "riser",
+      "file": "sfx/riser.wav",
+      "at_s": 31.25,
+      "target_peak": 0.2,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "beat": "b07",
+      "t_s": 35.0,
+      "type": "drone",
+      "file": null,
+      "note": "drone bed layer (score-inherent); see drone layer in sfx stem"
+    },
+    {
+      "beat": "b07",
+      "t_s": 37.25,
+      "type": "horn",
+      "file": "sfx/horn.wav",
+      "at_s": 37.25,
+      "target_peak": 0.3,
+      "dur_s": 3.0,
+      "placed_s": 3.0
+    },
+    {
+      "beat": "b07",
+      "t_s": 37.25,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "at_s": 37.25,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.5439375
+    },
+    {
+      "beat": "b08",
+      "t_s": 43.0,
+      "type": "drone",
+      "file": null,
+      "note": "drone bed layer (score-inherent); see drone layer in sfx stem"
+    },
+    {
+      "beat": "b08",
+      "t_s": 45.25,
+      "type": "boom",
+      "file": "sfx/boom.wav",
+      "at_s": 45.25,
+      "target_peak": 0.42,
+      "dur_s": 1.6,
+      "placed_s": 1.6
+    },
+    {
+      "beat": "b08",
+      "t_s": 47.5,
+      "type": "whoosh",
+      "file": "sfx/whoosh.wav",
+      "at_s": 47.5,
+      "target_peak": 0.3,
+      "dur_s": 2.2,
+      "placed_s": 2.2
+    },
+    {
+      "beat": "b09",
+      "t_s": 49.0,
+      "type": "riser",
+      "file": "sfx/riser.wav",
+      "at_s": 49.0,
+      "target_peak": 0.2,
+      "dur_s": 6.3,
+      "placed_s": 6.3
+    },
+    {
+      "beat": "b09",
+      "t_s": 50.5,
+      "type": "thunder",
+      "file": "sfx/thunder.wav",
+      "at_s": 50.5,
+      "target_peak": 0.42,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "beat": "b09",
+      "t_s": 52.75,
+      "type": "thunder",
+      "file": "sfx/thunder.wav",
+      "at_s": 52.75,
+      "target_peak": 0.42,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "beat": "b10",
+      "t_s": 55.0,
+      "type": "riser",
+      "file": "sfx/riser.wav",
+      "at_s": 55.0,
+      "target_peak": 0.2,
+      "dur_s": 6.3,
+      "placed_s": 6.3
+    },
+    {
+      "beat": "b10",
+      "t_s": 57.25,
+      "type": "thunder",
+      "file": "sfx/thunder.wav",
+      "at_s": 57.25,
+      "target_peak": 0.42,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "beat": "b10",
+      "t_s": 58.0,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "at_s": 58.0,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.5439375
+    },
+    {
+      "beat": "b11",
+      "t_s": 64.5,
+      "type": "suckback",
+      "file": "sfx/suckback.wav",
+      "at_s": 64.5,
+      "target_peak": 0.34,
+      "dur_s": 2.2,
+      "placed_s": 2.1528541666666667
+    },
+    {
+      "beat": "b11",
+      "t_s": 65.25,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "at_s": 65.25,
+      "target_peak": 0.62,
+      "dur_s": 1.6,
+      "placed_s": 1.5439375
+    },
+    {
+      "beat": "b11",
+      "t_s": 65.25,
+      "type": "thunder",
+      "file": "sfx/thunder.wav",
+      "at_s": 65.25,
+      "target_peak": 0.55,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "beat": "b11",
+      "t_s": 65.25,
+      "type": "boom",
+      "file": "sfx/boom.wav",
+      "at_s": 65.25,
+      "target_peak": 0.5,
+      "dur_s": 1.6,
+      "placed_s": 1.6,
+      "note": "lane extra: boom completes the biggest-hit stack (hit+thunder from beats)"
+    },
+    {
+      "beat": "b11r",
+      "t_s": 71.0,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "at_s": 71.0,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.5439375
+    },
+    {
+      "beat": "b11r",
+      "t_s": 71.75,
+      "type": "drone",
+      "file": null,
+      "note": "drone bed layer (score-inherent); see drone layer in sfx stem"
+    },
+    {
+      "beat": "b12",
+      "t_s": 75.0,
+      "type": "drone",
+      "file": null,
+      "note": "drone bed layer (score-inherent); see drone layer in sfx stem"
+    },
+    {
+      "beat": "b12",
+      "t_s": 76.5,
+      "type": "riser",
+      "file": "sfx/riser.wav",
+      "at_s": 76.5,
+      "target_peak": 0.2,
+      "dur_s": 3.0,
+      "placed_s": 3.0
+    },
+    {
+      "beat": "b12",
+      "t_s": 78.0,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "at_s": 78.0,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.5439375
+    },
+    {
+      "beat": "b12",
+      "t_s": 79.5,
+      "type": "suckback",
+      "file": "sfx/suckback.wav",
+      "at_s": 79.5,
+      "target_peak": 0.34,
+      "dur_s": 2.2,
+      "placed_s": 2.1528541666666667
+    },
+    {
+      "beat": "b12",
+      "t_s": 80.25,
+      "type": "boom",
+      "file": "sfx/boom.wav",
+      "at_s": 80.25,
+      "target_peak": 0.42,
+      "dur_s": 1.6,
+      "placed_s": 1.6
+    },
+    {
+      "beat": "b13",
+      "t_s": 83.0,
+      "type": "drone",
+      "file": null,
+      "note": "drone bed layer (score-inherent); see drone layer in sfx stem"
+    }
+  ],
+  "n_cues_total": 41,
+  "n_cues_with_files": 33
+}

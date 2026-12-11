@@ -16,7 +16,7 @@ b08 Sơn–Thủy); 45–53 s C peaks at the seal then falls away (b09, tear at 
 ## Flow Music (free check)
 
 - Own Helium tab at `https://www.flowmusic.app/` (browser id `helium`); the page showed the
-  signed-in session (`rockerfire23`, PLUS) with a Compose panel. **No sign-in, account switch,
+  signed-in session (`<music-account>`, PLUS) with a Compose panel. **No sign-in, account switch,
   2FA or captcha was performed**; no login wall appeared.
 - **Instrumental mode ON** (switch verified `aria-checked=true` before every Generate),
   Sound description = the arc prompt below. Generate was clicked 4 times; **no paid cost,

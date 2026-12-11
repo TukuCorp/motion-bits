@@ -3,7 +3,7 @@
 Folder: `C:/Users/tukum/Downloads/motion-bits`.
 Output notes: `_mb/yt-upload/NOTES.md` (both public YouTube URLs, verification screenshots/checks). Today is 2026-12-07 (+07).
 
-Context: Earlier today we published Tưởng Giới v1 (papercraft) on YouTube (`tukumalu91 / @TH-jy9fj`, public, not made for kids, credit to Nhất Quang): `https://youtu.be/zcWBAGtPGHE`. Now we need to upload our two newly rendered teaser versions on the **same YouTube channel (`tukumalu91 / @TH-jy9fj`)** with the same settings!
+Context: Earlier today we published Tưởng Giới v1 (papercraft) on YouTube (`<personal-account> / @TH-jy9fj`, public, not made for kids, credit to Nhất Quang): `https://youtu.be/zcWBAGtPGHE`. Now we need to upload our two newly rendered teaser versions on the **same YouTube channel (`<personal-account> / @TH-jy9fj`)** with the same settings!
 
 Out of scope: modifying any video files; deleting existing YouTube videos; touching any user browser tabs you didn't open.
 
@@ -41,7 +41,7 @@ Out of scope: modifying any video files; deleting existing YouTube videos; touch
 2. Open your own tab in the logged-in Helium browser:
    `browse tabs --action new --browser helium --url "https://studio.youtube.com"`
    Pass the returned `tab` id to every `browse execute` call! Never touch the user's other tabs.
-3. Verify you are on the `tukumalu91 / @TH-jy9fj` channel. If YouTube asks for a login or 2FA/CAPTCHA, STOP and report `blocked: needs login/2FA in Helium`.
+3. Verify you are on the `<personal-account> / @TH-jy9fj` channel. If YouTube asks for a login or 2FA/CAPTCHA, STOP and report `blocked: needs login/2FA in Helium`.
 4. Upload Video 1 via YouTube Studio's Create -> Upload videos button (using Playwright `setInputFiles` on the `<input type="file">`), fill Title, Description, select "No, it's not made for kids", advance through Elements/Checks to Visibility, select **Public**, wait for upload/processing to allow publishing, click **Publish**, and record the final `https://youtu.be/...` URL!
 5. Repeat for Video 2 and record its `https://youtu.be/...` URL!
 6. Verify both public URLs load (or show published in YouTube Studio), then close ONLY the tab(s) you opened (`page.close()`).
@@ -53,7 +53,7 @@ Out of scope: modifying any video files; deleting existing YouTube videos; touch
 3. UTF-8 Vietnamese diacritics must be preserved cleanly in titles and descriptions!
 
 ## Done when
-Both videos are published Public on YouTube (`tukumalu91 / @TH-jy9fj`), both `https://youtu.be/...` URLs are verified and written to `_mb/yt-upload/NOTES.md`, and your browser tab is closed.
+Both videos are published Public on YouTube (`<personal-account> / @TH-jy9fj`), both `https://youtu.be/...` URLs are verified and written to `_mb/yt-upload/NOTES.md`, and your browser tab is closed.
 
 ## Last action (mandatory)
 hc send t18k "yt-upload finished: v2=<url1> v3=<url2> notes _mb/yt-upload/NOTES.md"

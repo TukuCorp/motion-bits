@@ -1,0 +1,49 @@
+You are writing Vietnamese verse subtitles and a lullaby for a 90-second teaser "Tưởng Giới – Đứa Con Trở Về". Write ONLY the file `agy_raw.json` in the current folder (UTF-8). Do not edit any other file. Do not build SRT/JSON finals — a later lane does that from your file.
+
+READ FIRST (tone/prosody reference, Phương án A lục bát rules and examples):
+C:/Users/tukum/Downloads/motion-bits/productions/tuong-gioi-storyboard/v8/prod/subs/POEMS.md
+
+TASK
+For each of the 14 beats below write ONE lục bát couplet: line 6 with EXACTLY 6 Vietnamese syllables (tiếng = whitespace-separated token), line 8 with EXACTLY 8 syllables. Also write one English line per beat (idiomatic translation, single line, keep under 80 characters).
+Also write a hát ru lullaby for the grandmother's voice: EXACTLY 4 Vietnamese lines forming two lục bát couplets (6-8-6-8), first line starts with "À ơi". Plus its English translation lines.
+
+PROSODY — checked mechanically; self-check every line before writing:
+1. Syllable counts: 6 and 8 exactly (count whitespace tokens; punctuation attached to a word does not add a syllable).
+2. Vần lưng (REQUIRED): the 6th syllable of the 6-line and the 6th syllable of the 8-line must rhyme — same rime (vowel + final) ignoring tone. Examples that pass: Châu/câu (-âu), nhang/tràng (-ang), về/bề (-ê), xanh/nhanh (-anh), rừng/mừng (-ưng).
+3. Tone pattern (strongly desired, v8 Phương án A): in the 6-line syllables 2 and 6 are Bằng (ngang or huyền), syllable 4 is Trắc (sắc/hỏi/ngã/nặng). In the 8-line syllables 2=B, 4=T, 6=B, 8=B, and syllables 6 and 8 must differ: one ngang, the other huyền.
+4. Liên hoàn (nice to have, NOT required): syllable 8 of couplet n rhymes with syllable 6 of couplet n+1. Never sacrifice rules 1-3 for this.
+Priority if trade-offs: 1 = 2 > 3 > 4. In your reply, list any beat where rule 3 was not met.
+5. Each Vietnamese line ≤ 42 characters including spaces and punctuation. Keep punctuation minimal (comma at end of 6-line and full stop/question at end of 8-line are fine).
+
+CONTENT — stay strictly inside each beat's facts; do not invent plot, names or ending. Use the story's own terms: Linh, bà nội, Mỵ Châu, chuỗi hạt ngọc / tràng ngọc, mai rùa, Tộc Rùa, Thanh Giang, Thần Kim Quy, Cổng Tam Giới, tín lực, vàng mã, Mỏ Kim Tiền, Thục Vương, Chú Cuội, Chị Hằng, Làng Đa, Cây Đa Lớn, Thạch Sanh, Chằn Tinh, Lý Thông, Sơn Tinh, Thủy Tinh, Tưởng Giới, đứa con trở về. The jade-green shell light (#2fbfa5) is Linh's guiding token from b03 onward; at b01 there is no green light yet.
+b13's couplet IS the verse-card text under the big characters 想界: it must stand alone as a closing card (return home / đứa con trở về theme).
+Lullaby: grandmother singing to child Linh — promise, protection, return home; gentle hát ru register.
+
+BEATS (id · time · title — caption — link):
+b01 · 0-6s · Lời hứa trong màn — Đêm nghe bà kể chuyện Mỵ Châu, cô bé Linh năm tuổi thề rằng nếu bước vào cổ tích, em sẽ cứu công chúa. — Mở đầu: lời hứa tuổi thơ trong màn chống muỗi gieo niềm tin mãnh liệt của Linh vào thế giới cổ tích và sợi dây gắn bó với bà nội; chưa hề có ánh xanh ngọc.
+b02 · 6-13s · Đêm giỗ vỡ lễ — Mười năm sau, đĩa lễ vỡ dưới chân bàn thờ bà; Linh ôm chuỗi hạt ngọc ánh xanh bị kéo thẳng xuống mặt hồ đen trong đêm. — Mười năm sau lời hứa ở b01, bà nội đã khuất; sơ suất làm vỡ đĩa lễ đêm giỗ khiến Linh bị trách mắng và đánh thức ánh xanh trên chuỗi hạt ngọc bà để lại, rồi ánh hạt kéo cô ra khỏi bàn thờ xuống mặt hồ đen, cửa vào xứ Thanh Giang ở b03.
+b03 · 13-20s · Tộc Rùa xứ Thanh Giang — Linh lạc vào Thanh Giang nơi các cụ Tộc Rùa trao mai rùa bản đồ — cô phải cứu Thần Kim Quy mới được về nhà. — Cú bị hạt ngọc kéo xuống hồ đen ở b02 trôi Linh thẳng vào Xứ Thanh Giang, nơi Tộc Rùa đáp lời chuỗi hạt bằng chiếc mai rùa thiên mệnh, đạo cụ dẫn đường suốt phần còn lại.
+b04 · 20-24s · Thác vàng mã Tam Giới — Đeo mai rùa bên hông, Linh theo dấu bản đồ bước qua Cổng Tam Giới, bị thác vàng mã cuốn xuống dưới cánh Phượng Hoàng. — Lần theo ký hiệu ba đồng tiền vàng khắc trên chiếc mai rùa nhận ở b03, Linh bước qua Cổng Tam Giới và bị dòng tín lực vàng mã cuốn thẳng tới Mỏ Kim Tiền ở b05.
+b05 · 24-29s · Phục kích Mỏ Kim Tiền — Đáp trúng núi tiền của Thục Vương, Linh vung ánh mai rùa quật xích sắt từ cũi tù lùi băng cướp, xe tiền nổ tung mở đường cho cô chạy vào rừng. — Thác tiền ở b04 đổ Linh thẳng xuống con đường đêm Mỏ Kim Tiền; thoát khỏi trận phục kích xe tiền triều đình giúp cô rẽ vào rừng đông nam theo lời mai rùa chỉ.
+b06 · 29-35s · Đèn lồng Chú Cuội — Giữa rừng đa đêm, Linh giơ đèn lồng giấy soi đường bên Chú Cuội dẫn tới Làng Đa dưới vầng trăng khổng lồ in bóng Chị Hằng. — Chạy thoát về hướng đông nam khỏi Mỏ Kim Tiền ở b05, Linh bước vào rừng đa đêm nơi Chú Cuội trở thành bạn đồng hành và dẫn đường tới lối tắt hang yêu ở b07.
+b07 · 35-43s · Thạch Sanh: nhát rìu — Thạch Sanh vung rìu chém thẳng vào ngọn lửa của Chằn Tinh trong hang yêu; Linh ôm mai rùa nép thấp sau lưng chàng, chống đỡ chờ khe hở. — Lối tắt Cuội chỉ ở b06 xuyên thẳng qua cửa hang đèo núi bảo vệ Làng Đa, cuốn Linh vào giữa trận tử chiến của Thạch Sanh, Chằn Tinh và Lý Thông — cú rìu này mở ra nhịp Chằn Tinh gục ở b08.
+b08 · 43-49s · Thạch Sanh: Chằn Tinh gục — Chằn Tinh gục xuống trong lửa và khói, cửa hang sập đổ sau lưng; Linh giương mai rùa soi đường chạy xuyên qua miệng hang vừa mở. — Ngay sau cú rìu ở b07: yêu gục và miệng hang sập mở đường cho Linh chạy tiếp ra thung lũng Sơn-Thủy ở b09.
+b09 · 49-55s · Núi Sơn Tinh — Ra khỏi hang yêu, Linh bị mặt đất hất nghiêng giữa thung lũng khi Sơn Tinh dựng núi chắn lối vào Cây Đa Lớn, mưa xiên và sét quất qua khe đá. — Thoát hang yêu ở b08, Linh đối diện nhịp đầu của đại chiến Sơn-Thủy xé nát lối vào Cây Đa Lớn: Sơn Tinh dựng núi chắn đường — sóng Thủy Tinh ở b10 và cú va chạm ở b11 theo ngay sau.
+b10 · 55-63s · Sóng Thủy Tinh — Sóng Thủy Tinh gầm lên cuộn thành đầu rồng đổ ập xuống, Linh giơ mai rùa che mặt băng qua khe đá giữa cơn hồng thủy. — Núi của Sơn Tinh ở b09 vừa dựng xong thì sóng của Thủy Tinh ập tới từ phía đối diện, và Linh phải băng qua khe đá giữa hai thế lực để tới Cây Đa Lớn ở b12.
+b11 · 63-71s · Sơn Tinh – Thủy Tinh đại chiến — Sơn Tinh dựng núi chặn nước, Thủy Tinh hô mưa bão cuộn sóng; giữa hai thần, Linh giơ cao mai rùa ngọc tìm đường qua khe đá. — Sóng của Thủy Tinh đập vào khe đá ở b10, giờ cả hai thần giáp mặt; Linh ôm mai rùa tìm đường qua giữa chiến trường để tới Cây Đa Lớn ở b12.
+b11r · 71-75s · Linh phản ứng (insert) — Mảnh đá và bọt sóng quất qua mặt Linh trong tích tắc đại chiến; mai rùa trong tay cô bùng sáng che chắn. — Chèn phản ứng ngay sau cú va chạm lớn nhất ở b11: cận cảnh Linh hứng trọn mưa bụi và ánh mai bùng lên, payoff cảm xúc trước nhịp mở ấn Cây Đa ở b12.
+b12 · 75-83s · Mở ấn Cây Đa + Thần Kim Quy thức tỉnh — Tới gốc Cây Đa Lớn, Linh áp mai rùa vào ấn trên bộ rễ cổ thụ thiêu rụi bùa phong ấn; mắt Thần Kim Quy mở bừng ánh ngọc soi xuống cô. — Vượt cơn cuồng nộ của Sơn-Thủy ở b09-b11r đưa Linh tới Cây Đa Lớn: mở ấn xong Thần Kim Quy thức tỉnh đặt ra câu hỏi trở về, rồi thẻ thơ ở b13 khép mạch truyện.
+b13 · 83-90s · Thẻ thơ + 想界 — Ánh xanh ngọc bùng mở trên nền đen thành thẻ thơ và đại tự 想界 — Tưởng Giới: Đứa Con Trở Về, khép lại vòng xoáy huyền thoại Việt bằng một thẻ đen. — Khoảnh khắc Thần Kim Quy mở mắt ở b12 bung toàn bộ thế giới Tưởng Giới thành thẻ kết phim: thẻ đen với vùng thơ và vùng đại tự 想界.
+
+OUTPUT FILE `agy_raw.json` — exactly this schema, all 14 couplets in beat order:
+{
+  "couplets": [
+    {"beat": "b01", "vi6": "<6 syllables>", "vi8": "<8 syllables>", "en": "<one English line>"},
+    ... b02 ... b13 (14 entries total, last beat "b13")
+  ],
+  "lullaby": {
+    "vi": ["À ơi ... (6 syllables)", "... (8)", "... (6)", "... (8)"],
+    "en": ["...", "...", "...", "..."]
+  }
+}
+Before writing, recount syllables and vần lưng for every couplet and both lullaby couplets. Reply with: file written, any rule-3 tone exceptions, nothing else long.

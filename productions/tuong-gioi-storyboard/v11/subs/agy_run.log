@@ -1,0 +1,6 @@
+Written [agy_raw.json](file:///C:/Users/tukum/Downloads/motion-bits/productions/tuong-gioi-storyboard/v11/subs/agy_raw.json) (14 lục bát couplets + 4-line hát ru lullaby).
+
+- **Verification:** `python -c "..."` confirmed valid UTF-8 JSON, 14 couplets (`6`/`8` syllables, all `vi` lines ≤ 42 chars, all `en` lines < 80 chars), and lullaby `[6, 8, 6, 8]` starting with `"À ơi"` (`[23, 34, 26, 32]` chars, 4 `en` lines).
+- **Rule-3 tone exceptions:** None — all 14 couplets and both lullaby couplets satisfy `2=B, 4=T, 6=B` (6-line) and `2=B, 4=T, 6=B, 8=B` with `6 ≠ 8` (ngang/huyền) plus exact vần lưng.
+
+[stderr]

@@ -4,7 +4,7 @@
 [flow] step=balance tab=1960417842
 tab: 1960417842
 
-{"step":"balance","balance":1010,"closed":true,"openedVia":"header avatar","snippet":"o\ntukumalu91@gmail.com\nPRO\nSwitch account\nmovie_filter_auto\n1,010 Google Flow credits\nResets on 23 Dec at 20:06\nUpgrade\nperson\nCreate avatar","url":"https://flow.google.com/u/1/","title":"Google Flow – AI creative studio for video, images and custom tools"}
+{"step":"balance","balance":1010,"closed":true,"openedVia":"header avatar","snippet":"o\n<personal-account>\nPRO\nSwitch account\nmovie_filter_auto\n1,010 Google Flow credits\nResets on 23 Dec at 20:06\nUpgrade\nperson\nCreate avatar","url":"https://flow.google.com/u/1/","title":"Google Flow – AI creative studio for video, images and custom tools"}
 
 Console:
 no Account details button (TimeoutError: No element matches selector "internal:role=button[name=\"Account details\"i] >> nth=0" (waited 6000 ms)); clicking header avatar
@@ -62,7 +62,7 @@ Page: moved from https://flow.google.com/u/1/project/09dc74eb-e566-4829-8648-ea5
 [flow] step=balance tab=1960417842
 tab: 1960417842
 
-{"step":"balance","balance":1006,"closed":true,"openedVia":"Account details button","snippet":"o\ntukumalu91@gmail.com\nPRO\nSwitch account\nmovie_filter_auto\n1,006 Google Flow credits\nResets on 23 Dec at 20:06\nUpgrade\nperson\nCreate avatar","url":"https://flow.google.com/u/1/project/09dc74eb-e566-4829-8648-ea50462a20ca","title":"Google Flow – Dec 09 - 16:24"}
+{"step":"balance","balance":1006,"closed":true,"openedVia":"Account details button","snippet":"o\n<personal-account>\nPRO\nSwitch account\nmovie_filter_auto\n1,006 Google Flow credits\nResets on 23 Dec at 20:06\nUpgrade\nperson\nCreate avatar","url":"https://flow.google.com/u/1/project/09dc74eb-e566-4829-8648-ea50462a20ca","title":"Google Flow – Dec 09 - 16:24"}
 
 Page: moved from https://flow.google.com/u/1/project/09dc74eb-e566-4829-8648-ea50462a20ca/edit/090525fd-49f0-43c2-ae84-e61405ba13e4 to https://flow.google.com/u/1/project/09dc74eb-e566-4829-8648-ea50462a20ca
 

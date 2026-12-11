@@ -4,7 +4,7 @@ You are **Claude Sonnet**, the orchestrator. You plan, launch, judge and ship. Y
 Source of truth for *what* to make: `site/index.html` (live: https://claude.ai/artifact/19MG717BexvW5DvPb6Lk31) and `beats.json`. This file is *how* and *when*.
 
 ## Goal
-By **07:00 ICT 2026-12-09**, one finished 60 s teaser is uploaded **unlisted** to YouTube channel **@TH-jy9fj** (Google account tukumalu91@gmail.com). Priority: ① thủy mặc (ink) → ② comic (flat) → ③ papercraft. Start the next style only after the previous one is uploaded.
+By **07:00 ICT 2026-12-09**, one finished 60 s teaser is uploaded **unlisted** to YouTube channel **@TH-jy9fj** (Google account <personal-account>). Priority: ① thủy mặc (ink) → ② comic (flat) → ③ papercraft. Start the next style only after the previous one is uploaded.
 
 ## Why
 v1–v3 failed on art and story. Tonight the board fixes both: agy panels are the art (never redrawn in code), the 14 beats are the story, the cue sheet is the sound.

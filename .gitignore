@@ -25,3 +25,14 @@ _mbtools/
 
 __pycache__/
 *.pyc
+
+# Lane logs/probes carry account emails and balances; keep local (public repo)
+productions/**/lanes/**/*.log
+productions/**/lanes/**/*.jsonl
+productions/**/lanes/**/*.json
+productions/**/lanes/**/last_*.txt
+productions/**/lanes/**/*.txt
+productions/tuong-gioi-storyboard/review/.work_email
+
+# Small README posters are tracked on purpose
+!docs/posters/*.jpg

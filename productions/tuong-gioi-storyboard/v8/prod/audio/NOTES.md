@@ -12,7 +12,7 @@ b09 seal s09a 45.0 s, s09b tear 50.0–53.0 s, b10 poster 53.0 s, title write-on
 
 ## Flow Music (free check)
 
-- Signed-in session in Helium (account shown `rockerfire23`, PLUS) — no sign-in,
+- Signed-in session in Helium (account shown `<music-account>`, PLUS) — no sign-in,
   account switch, 2FA or captcha was performed by the agent.
 - Compose panel: **Instrumental mode ON**, Sound description = prompt below,
   Generate clicked. No paid cost was shown at any step; the first generation's

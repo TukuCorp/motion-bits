@@ -1,0 +1,41 @@
+{
+  "file": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v11\\final\\tuong-gioi-v11-1440p.mp4",
+  "duration_s": 90.0,
+  "size_bytes": 207921382,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 2560,
+    "height": 1440,
+    "r_frame_rate": "24/1"
+  },
+  "audio_stream": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+  },
+  "audio": {
+    "ebur128_I_lufs": -14.0,
+    "ebur128_LRA_lu": 7.5,
+    "ebur128_peak_dbfs": -2.3,
+    "loudnorm_I_lufs": -14.09,
+    "loudnorm_TP_dbtp": -2.3,
+    "loudnorm_LRA_lu": 7.6
+  },
+  "black_runs_gt_03s": [],
+  "black_runs_unplanned": [],
+  "freeze_runs_gt_1s": [],
+  "freeze_runs_unplanned": [],
+  "gates": {
+    "dur_90s_pm005": true,
+    "res": true,
+    "fps_24": true,
+    "no_black_gt_03s_outside_b13": true,
+    "no_freeze_gt_1s_outside_planned_holds": true,
+    "lufs_minus14_pm1": true,
+    "tp_le_minus1": true
+  },
+  "pass": true
+}

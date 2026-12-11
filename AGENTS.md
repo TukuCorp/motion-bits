@@ -25,6 +25,7 @@ Raw EN transcripts of reference/workflow videos live here, one `.txt` per video:
 | `867vfqu3Z5Q` — How to Reverse Engineer Any Video (Tonbi's AI Garage) | 1004s | auto en‑orig | `PLDdUVGwLJW7I-transcripts/01-867vfqu3Z5Q-how-to-reverse-engineer-any-video.txt` |
 | `jTc7a5_NPuw` — I Tested the First "Design Taste" Model (It Actually Gets UX) | 810s | manual en | `PLDdUVGwLJW7I-transcripts/02-jTc7a5_NPuw-i-tested-the-first-design-taste-model-it-actually-gets-ux.txt` |
 | `JOYoetswdQY` — How to Make 2D AI Animation with Seedance (Without Wasting Credits) | 811s | auto en‑orig | `PLDdUVGwLJW7I-transcripts/03-JOYoetswdQY-how-to-make-2d-ai-animation-with-seedance-without-wasting-cr.txt` |
+| `rtTasuhY1qg` — How to Edit Music in Trailers Like HBO (Story Slice) | 1324s | auto en‑orig | `rtTasuhY1qg-transcript/rtTasuhY1qg-how-to-edit-music-in-trailers-like-hbo.txt` (134 lines, ~2,318 words; + `-cleaned.txt`) |
 
 Playlist `PLDdUVGwLJW7I` has its own index: `source/PLDdUVGwLJW7I-transcripts/INDEX.md`.
 

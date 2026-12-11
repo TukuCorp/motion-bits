@@ -1,0 +1,102 @@
+{
+  "couplets": [
+    {
+      "beat": "b01",
+      "vi6": "Màn khuya bà kể Mỵ Châu,",
+      "vi8": "Bé Linh năm tuổi hẹn câu cứu nàng.",
+      "en": "Under the net, five-year-old Linh vows to save My Chau."
+    },
+    {
+      "beat": "b02",
+      "vi6": "Mười năm đêm giỗ khói mờ,",
+      "vi8": "Đĩa rơi, tràng ngọc kéo bờ hồ đen.",
+      "en": "Ten years on, a broken plate—the jade beads pull her to the black lake."
+    },
+    {
+      "beat": "b03",
+      "vi6": "Thanh Giang Rùa gửi mai lành,",
+      "vi8": "Cứu Kim Quy thoát, mở nhanh đường về.",
+      "en": "In Thanh Giang, the Turtle Clan gifts a map-shell: free Kim Quy to go home."
+    },
+    {
+      "beat": "b04",
+      "vi6": "Cổng Tam Giới mở bốn bề,",
+      "vi8": "Thác vàng mã cuốn, trăng kề Phượng bay.",
+      "en": "Through the Three-Realms Gate, paper gold sweeps her beneath Phoenix wings."
+    },
+    {
+      "beat": "b05",
+      "vi6": "Kim Tiền phục kích vây dày,",
+      "vi8": "Xích tù quật cướp, mở ngay lối rừng.",
+      "en": "Ambushed at Kim Tien Mine, prison chains scatter raiders and open the woods."
+    },
+    {
+      "beat": "b06",
+      "vi6": "Đèn lồng Cuội đón vui mừng,",
+      "vi8": "Bóng Hằng soi lối, sáng bừng Làng Đa.",
+      "en": "Cuoi's paper lantern lights the night forest to Lang Da under Chi Hang's moon."
+    },
+    {
+      "beat": "b07",
+      "vi6": "Thạch Sanh rìu chém hang ma,",
+      "vi8": "Ôm mai Linh nép, lửa tà Chằn Tinh.",
+      "en": "Thach Sanh cleaves Chan Tinh's fire; Linh ducks behind him clutching the shell."
+    },
+    {
+      "beat": "b08",
+      "vi6": "Chằn Tinh gục xuống tan tành,",
+      "vi8": "Cửa hang sập đổ, mai xanh soi đường.",
+      "en": "Chan Tinh falls as the cave collapses; the green shell lights Linh's escape."
+    },
+    {
+      "beat": "b09",
+      "vi6": "Sơn Tinh dựng núi ngang trời,",
+      "vi8": "Mưa xiên sét quất, đất dời khe sâu.",
+      "en": "Son Tinh raises mountains across the path as rain and lightning lash the gorge."
+    },
+    {
+      "beat": "b10",
+      "vi6": "Thủy Tinh cuộn sóng rồng gào,",
+      "vi8": "Che mai Linh vượt, lũ trào mênh mông.",
+      "en": "Thuy Tinh's dragon wave crashes down; Linh shields her face with the shell."
+    },
+    {
+      "beat": "b11",
+      "vi6": "Hai thần núi sóng giao tranh,",
+      "vi8": "Giơ mai ngọc biếc, tìm nhanh lối mòn.",
+      "en": "Between warring gods of peak and flood, Linh raises the jade shell for a way."
+    },
+    {
+      "beat": "b11r",
+      "vi6": "Đá bay bọt sóng quất tràn,",
+      "vi8": "Mai rùa bùng sáng, ngọc lan che mình.",
+      "en": "Stone and spray lash Linh's face; the shell flares jade-green to shield her."
+    },
+    {
+      "beat": "b12",
+      "vi6": "Cây Đa mai đốt bùa tàn,",
+      "vi8": "Thần Kim Quy thức, ngọc lan rễ già.",
+      "en": "The shell burns the banyan's seal; Kim Quy's jade eyes awaken over Linh."
+    },
+    {
+      "beat": "b13",
+      "vi6": "Ngọc xanh bừng sáng nước non,",
+      "vi8": "Huyền thiêng Tưởng Giới, đứa con trở về.",
+      "en": "Jade light illuminates the realm—Tuong Gioi, the child returns home."
+    }
+  ],
+  "lullaby": {
+    "vi": [
+      "À ơi, cháu ngủ bình an,",
+      "Bà ru cổ tích, trăng ngàn chở che.",
+      "Dù qua trăm suối ngàn non,",
+      "Vòng tay bà đợi, đứa con trở về."
+    ],
+    "en": [
+      "Lullaby, sleep safe and sound,",
+      "Grandma sings old tales beneath the moon's shelter.",
+      "Though you cross a hundred streams and peaks,",
+      "Grandma's arms wait for her child to come home."
+    ]
+  }
+}

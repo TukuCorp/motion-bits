@@ -1,0 +1,387 @@
+{
+  "version": "v11",
+  "title": "Tưởng Giới – Đứa Con Trở Về",
+  "han_nom": "想界",
+  "source_beats": "../beats-v11.json",
+  "source_text": "agy_raw.json — Vietnamese verse written by agy (headless), see agy_prompt.txt / run_agy.py",
+  "lullaby": {
+    "beats": [
+      "b01",
+      "b13"
+    ],
+    "vi_lines": [
+      "À ơi, cháu ngủ bình an,",
+      "Bà ru cổ tích, trăng ngàn chở che.",
+      "Dù qua trăm suối ngàn non,",
+      "Vòng tay bà đợi, đứa con trở về."
+    ],
+    "en_lines": [
+      "Lullaby, sleep safe and sound,",
+      "Grandma sings old tales beneath the moon's shelter.",
+      "Though you cross a hundred streams and peaks,",
+      "Grandma's arms wait for her child to come home."
+    ],
+    "note": "Bà's voice (hát ru): clean at b01, clear again alone under the verse card at b13 — beats-v11.json lullaby.states."
+  },
+  "verse_card_text": {
+    "beat": "b13",
+    "vi_lines": [
+      "Ngọc xanh bừng sáng nước non,",
+      "Huyền thiêng Tưởng Giới, đứa con trở về."
+    ],
+    "en": "Jade light illuminates the realm—Tuong Gioi, the child returns home.",
+    "title_vi": "Thẻ thơ + 想界"
+  },
+  "slots": [
+    {
+      "id": "b01",
+      "beat": "b01",
+      "start": 0.0,
+      "end": 6.0,
+      "dur": 6.0,
+      "title_vi": "Lời hứa trong màn",
+      "vi": "Màn khuya bà kể Mỵ Châu,\nBé Linh năm tuổi hẹn câu cứu nàng.",
+      "vi_lines": [
+        "Màn khuya bà kể Mỵ Châu,",
+        "Bé Linh năm tuổi hẹn câu cứu nàng."
+      ],
+      "en": "Under the net, five-year-old Linh vows to save My Chau.",
+      "vi_chars": [
+        24,
+        34
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 9.83,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b02",
+      "beat": "b02",
+      "start": 6.0,
+      "end": 13.0,
+      "dur": 7.0,
+      "title_vi": "Đêm giỗ vỡ lễ",
+      "vi": "Mười năm đêm giỗ khói mờ,\nĐĩa rơi, tràng ngọc kéo bờ hồ đen.",
+      "vi_lines": [
+        "Mười năm đêm giỗ khói mờ,",
+        "Đĩa rơi, tràng ngọc kéo bờ hồ đen."
+      ],
+      "en": "Ten years on, a broken plate—the jade beads pull her to the black lake.",
+      "vi_chars": [
+        25,
+        34
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 8.57,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b03",
+      "beat": "b03",
+      "start": 13.0,
+      "end": 20.0,
+      "dur": 7.0,
+      "title_vi": "Tộc Rùa xứ Thanh Giang",
+      "vi": "Thanh Giang Rùa gửi mai lành,\nCứu Kim Quy thoát, mở nhanh đường về.",
+      "vi_lines": [
+        "Thanh Giang Rùa gửi mai lành,",
+        "Cứu Kim Quy thoát, mở nhanh đường về."
+      ],
+      "en": "In Thanh Giang, the Turtle Clan gifts a map-shell: free Kim Quy to go home.",
+      "vi_chars": [
+        29,
+        37
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 9.57,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b04",
+      "beat": "b04",
+      "start": 20.0,
+      "end": 24.0,
+      "dur": 4.0,
+      "title_vi": "Thác vàng mã Tam Giới",
+      "vi": "Cổng Tam Giới mở bốn bề,\nThác vàng mã cuốn, trăng kề Phượng bay.",
+      "vi_lines": [
+        "Cổng Tam Giới mở bốn bề,",
+        "Thác vàng mã cuốn, trăng kề Phượng bay."
+      ],
+      "en": "Through the Three-Realms Gate, paper gold sweeps her beneath Phoenix wings.",
+      "vi_chars": [
+        24,
+        39
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 16.0,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b05",
+      "beat": "b05",
+      "start": 24.0,
+      "end": 29.0,
+      "dur": 5.0,
+      "title_vi": "Phục kích Mỏ Kim Tiền",
+      "vi": "Kim Tiền phục kích vây dày,\nXích tù quật cướp, mở ngay lối rừng.",
+      "vi_lines": [
+        "Kim Tiền phục kích vây dày,",
+        "Xích tù quật cướp, mở ngay lối rừng."
+      ],
+      "en": "Ambushed at Kim Tien Mine, prison chains scatter raiders and open the woods.",
+      "vi_chars": [
+        27,
+        36
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 12.8,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b06",
+      "beat": "b06",
+      "start": 29.0,
+      "end": 35.0,
+      "dur": 6.0,
+      "title_vi": "Đèn lồng Chú Cuội",
+      "vi": "Đèn lồng Cuội đón vui mừng,\nBóng Hằng soi lối, sáng bừng Làng Đa.",
+      "vi_lines": [
+        "Đèn lồng Cuội đón vui mừng,",
+        "Bóng Hằng soi lối, sáng bừng Làng Đa."
+      ],
+      "en": "Cuoi's paper lantern lights the night forest to Lang Da under Chi Hang's moon.",
+      "vi_chars": [
+        27,
+        37
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 10.83,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b07",
+      "beat": "b07",
+      "start": 35.0,
+      "end": 43.0,
+      "dur": 8.0,
+      "title_vi": "Thạch Sanh: nhát rìu",
+      "vi": "Thạch Sanh rìu chém hang ma,\nÔm mai Linh nép, lửa tà Chằn Tinh.",
+      "vi_lines": [
+        "Thạch Sanh rìu chém hang ma,",
+        "Ôm mai Linh nép, lửa tà Chằn Tinh."
+      ],
+      "en": "Thach Sanh cleaves Chan Tinh's fire; Linh ducks behind him clutching the shell.",
+      "vi_chars": [
+        28,
+        34
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 7.88,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b08",
+      "beat": "b08",
+      "start": 43.0,
+      "end": 49.0,
+      "dur": 6.0,
+      "title_vi": "Thạch Sanh: Chằn Tinh gục",
+      "vi": "Chằn Tinh gục xuống tan tành,\nCửa hang sập đổ, mai xanh soi đường.",
+      "vi_lines": [
+        "Chằn Tinh gục xuống tan tành,",
+        "Cửa hang sập đổ, mai xanh soi đường."
+      ],
+      "en": "Chan Tinh falls as the cave collapses; the green shell lights Linh's escape.",
+      "vi_chars": [
+        29,
+        36
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 11.0,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b09",
+      "beat": "b09",
+      "start": 49.0,
+      "end": 55.0,
+      "dur": 6.0,
+      "title_vi": "Núi Sơn Tinh",
+      "vi": "Sơn Tinh dựng núi ngang trời,\nMưa xiên sét quất, đất dời khe sâu.",
+      "vi_lines": [
+        "Sơn Tinh dựng núi ngang trời,",
+        "Mưa xiên sét quất, đất dời khe sâu."
+      ],
+      "en": "Son Tinh raises mountains across the path as rain and lightning lash the gorge.",
+      "vi_chars": [
+        29,
+        35
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 10.83,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b10",
+      "beat": "b10",
+      "start": 55.0,
+      "end": 63.0,
+      "dur": 8.0,
+      "title_vi": "Sóng Thủy Tinh",
+      "vi": "Thủy Tinh cuộn sóng rồng gào,\nChe mai Linh vượt, lũ trào mênh mông.",
+      "vi_lines": [
+        "Thủy Tinh cuộn sóng rồng gào,",
+        "Che mai Linh vượt, lũ trào mênh mông."
+      ],
+      "en": "Thuy Tinh's dragon wave crashes down; Linh shields her face with the shell.",
+      "vi_chars": [
+        29,
+        37
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 8.38,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b11",
+      "beat": "b11",
+      "start": 63.0,
+      "end": 71.0,
+      "dur": 8.0,
+      "title_vi": "Sơn Tinh – Thủy Tinh đại chiến",
+      "vi": "Hai thần núi sóng giao tranh,\nGiơ mai ngọc biếc, tìm nhanh lối mòn.",
+      "vi_lines": [
+        "Hai thần núi sóng giao tranh,",
+        "Giơ mai ngọc biếc, tìm nhanh lối mòn."
+      ],
+      "en": "Between warring gods of peak and flood, Linh raises the jade shell for a way.",
+      "vi_chars": [
+        29,
+        37
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 8.38,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b11r",
+      "beat": "b11r",
+      "start": 71.0,
+      "end": 75.0,
+      "dur": 4.0,
+      "title_vi": "Linh phản ứng (insert)",
+      "vi": "Đá bay bọt sóng quất tràn,\nMai rùa bùng sáng, ngọc lan che mình.",
+      "vi_lines": [
+        "Đá bay bọt sóng quất tràn,",
+        "Mai rùa bùng sáng, ngọc lan che mình."
+      ],
+      "en": "Stone and spray lash Linh's face; the shell flares jade-green to shield her.",
+      "vi_chars": [
+        26,
+        37
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 16.0,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b12",
+      "beat": "b12",
+      "start": 75.0,
+      "end": 83.0,
+      "dur": 8.0,
+      "title_vi": "Mở ấn Cây Đa + Thần Kim Quy thức tỉnh",
+      "vi": "Cây Đa mai đốt bùa tàn,\nThần Kim Quy thức, ngọc lan rễ già.",
+      "vi_lines": [
+        "Cây Đa mai đốt bùa tàn,",
+        "Thần Kim Quy thức, ngọc lan rễ già."
+      ],
+      "en": "The shell burns the banyan's seal; Kim Quy's jade eyes awaken over Linh.",
+      "vi_chars": [
+        23,
+        35
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 7.38,
+      "prosody_fail": false,
+      "is_verse_card": false
+    },
+    {
+      "id": "b13",
+      "beat": "b13",
+      "start": 83.0,
+      "end": 90.0,
+      "dur": 7.0,
+      "title_vi": "Thẻ thơ + 想界",
+      "vi": "Ngọc xanh bừng sáng nước non,\nHuyền thiêng Tưởng Giới, đứa con trở về.",
+      "vi_lines": [
+        "Ngọc xanh bừng sáng nước non,",
+        "Huyền thiêng Tưởng Giới, đứa con trở về."
+      ],
+      "en": "Jade light illuminates the realm—Tuong Gioi, the child returns home.",
+      "vi_chars": [
+        29,
+        40
+      ],
+      "syllables": [
+        6,
+        8
+      ],
+      "cps_vi": 10.0,
+      "prosody_fail": false,
+      "is_verse_card": true
+    }
+  ]
+}

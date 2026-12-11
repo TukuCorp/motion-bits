@@ -41,7 +41,7 @@ Log (final run, verbatim key lines):
 EXIT=0
 ```
 
-Result: reached the confirmation, clicked **Reject** (never "Always approve"), balance before = after = **36** (work account `tah@allotropevc.com`), TSV row f05 still `queued` with blank credits, tab closed. No generation was approved in any attempt; balance stayed 36 across every read today.
+Result: reached the confirmation, clicked **Reject** (never "Always approve"), balance before = after = **36** (work account `<work-account>`), TSV row f05 still `queued` with blank credits, tab closed. No generation was approved in any attempt; balance stayed 36 across every read today.
 
 Side effect to know: each dry-run attempt creates a Flow project/session on the work account (4 empty "Dec 09" projects from probing + attempts). They cost nothing; delete them in Flow home if they clutter it.
 

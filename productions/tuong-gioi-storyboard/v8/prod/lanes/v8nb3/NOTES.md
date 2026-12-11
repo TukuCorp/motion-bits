@@ -5,7 +5,7 @@ Outcome: **ok — all 15 deliverables produced, 0 credits spent.**
 
 ## Credits and call count
 
-- Account: Personal Pro `/u/1/` (tukumalu91@gmail.com, PRO), ONE Helium tab (id 1960418151), closed at the end (`browse tabs` list empty afterwards — verified below).
+- Account: Personal Pro `/u/1/` (<personal-account>, PRO), ONE Helium tab (id 1960418151), closed at the end (`browse tabs` list empty afterwards — verified below).
 - **Balance before: 950** credits (header avatar / Account details on https://flow.google.com/u/1/, read before any generation).
 - **Balance after: 950** credits (read after all runs via the lane balance step; `balance_log.jsonl` in this folder). **0 credits spent.** No positive-cost generation was ever approved; no Approve/Reject radios ever appeared on an image generation, so no Reject click was needed. Every agent reply stated Free / 0 credits (some replies the driver's `freeSeen` regex missed, e.g. "Free, 0 credits" variants — the unchanged 950 balance is the proof).
 - **NB3 calls: 24 / 30 cap** (base 15 + 9 retries; see retry table). No sign-in / account-switch / 2FA / captcha prompt ever appeared.

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="1600" height="900" fill="#080b0e"/>
+<defs>
+<radialGradient id="vig" cx="50%" cy="50%" r="72%">
+<stop offset="58%" stop-color="#080b0e" stop-opacity="0"/>
+<stop offset="100%" stop-color="#080b0e" stop-opacity=".7"/>
+</radialGradient>
+<radialGradient id="moon" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#d9d2c0" stop-opacity=".45"/>
+<stop offset="70%" stop-color="#d9d2c0" stop-opacity=".2"/>
+<stop offset="100%" stop-color="#d9d2c0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="jade" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#2fbfa5" stop-opacity=".7"/>
+<stop offset="55%" stop-color="#2fbfa5" stop-opacity=".3"/>
+<stop offset="100%" stop-color="#2fbfa5" stop-opacity="0"/>
+</radialGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10 z" fill="#d9d2c0"/>
+</marker>
+</defs>
+<g id="back">
+<polygon points="0,0 1600,0 1600,900 0,900" fill="#121a20"/>
+<path d="M520 150 Q650 60 800 150 Q760 260 650 265 Q540 260 520 150" fill="none" stroke="#5d7a78" stroke-width="2.2" opacity=".5"/>
+<path d="M560 170 Q660 105 760 170 Q735 235 660 240 Q585 235 560 170" fill="none" stroke="#5d7a78" stroke-width="1" opacity=".5"/>
+<circle cx="1080" cy="500" r="310" fill="url(#moon)"/>
+<circle cx="1080" cy="500" r="285" fill="#d9d2c0" opacity=".85"/>
+<g fill="#121a20">
+<path d="M800 380 Q1050 240 1330 330 Q1200 410 1080 400 Q920 430 800 380"/>
+<path d="M1080 400 Q1180 480 1130 580 Q1040 500 1080 400"/>
+<path d="M1330 330 Q1420 360 1450 430 Q1360 430 1330 330"/>
+<circle cx="1265" cy="355" r="42"/>
+<path d="M1265 355 L1385 300 L1370 360 L1290 380 Z"/>
+</g>
+<path d="M0 200 Q300 150 560 220 M1150 120 Q1400 80 1600 150" stroke="#5d7a78" stroke-width="2.2" fill="none" opacity=".35"/>
+</g>
+<g id="mid">
+<polygon points="560,180 760,240 1120,650 900,760" fill="#e8a24a" opacity=".3"/>
+<polygon points="620,200 720,230 1050,640 950,710" fill="#e8a24a" opacity=".35"/>
+<g fill="#e8a24a">
+<circle cx="720" cy="300" r="16"/><circle cx="780" cy="380" r="19"/><circle cx="850" cy="470" r="17"/>
+<circle cx="920" cy="560" r="20"/><circle cx="990" cy="640" r="16"/>
+</g>
+<g fill="#d9d2c0" opacity=".85">
+<rect x="690" y="340" width="58" height="36" transform="rotate(35 719 358)"/>
+<rect x="800" y="450" width="62" height="38" transform="rotate(35 831 469)"/>
+<rect x="900" y="560" width="58" height="36" transform="rotate(35 929 578)"/>
+<rect x="640" y="250" width="48" height="30" transform="rotate(20 664 265)"/>
+</g>
+<path d="M860 470 Q900 520 880 580 M760 360 Q800 410 780 460" stroke="#5d7a78" stroke-width="2.2" fill="none" opacity=".45"/>
+<g id="linh" transform="rotate(-28 730 430)">
+<path d="M680 520 L650 640 L695 650 L720 550 Z" fill="#121a20" stroke="#d9d2c0" stroke-width="2.2"/>
+<path d="M720 550 L760 645 L800 625 L750 520 Z" fill="#121a20" stroke="#d9d2c0" stroke-width="2.2"/>
+<path d="M665 380 L745 365 L770 510 L680 525 Z" fill="#d9d2c0"/>
+<path d="M745 400 L830 340" stroke="#d9d2c0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M675 410 L615 475" stroke="#d9d2c0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M690 395 L770 520 L805 505 L735 380 Z" fill="#5d7a78" stroke="#d9d2c0" stroke-width="1"/>
+<ellipse cx="780" cy="512" rx="85" ry="65" fill="url(#jade)"/>
+<path d="M750 490 Q785 465 815 500 Q790 535 750 520 Z" fill="#2fbfa5"/>
+<circle cx="705" cy="320" r="52" fill="#d9d2c0"/>
+<path d="M653 320 Q653 260 705 260 Q757 260 757 320 L757 365 Q732 345 705 347 Q678 345 653 365 Z" fill="#121a20" stroke="#d9d2c0" stroke-width="1"/>
+<path d="M640 275 Q610 230 575 220" stroke="#121a20" stroke-width="4" fill="none"/>
+</g>
+</g>
+<g id="fg">
+<rect x="120" y="640" width="150" height="90" fill="#e8a24a" opacity=".45" transform="rotate(-18 195 685)"/>
+<rect x="1290" y="160" width="170" height="100" fill="#d9d2c0" opacity=".35" transform="rotate(22 1375 210)"/>
+<circle cx="250" cy="250" r="24" fill="#e8a24a" opacity=".5"/>
+<circle cx="1420" cy="700" r="28" fill="#e8a24a" opacity=".45"/>
+<path d="M180 780 Q320 720 300 640 Q420 700 380 790 M1250 820 Q1380 750 1360 670" stroke="#5d7a78" stroke-width="2.2" fill="none" opacity=".4"/>
+</g>
+<rect width="1600" height="900" fill="url(#vig)"/>
+<g id="camera">
+<path d="M420 300 L760 470" stroke="#d9d2c0" stroke-width="1.5" stroke-dasharray="12 10" opacity=".7" fill="none" marker-end="url(#ah)"/>
+<rect x="150" y="110" width="1440" height="790" fill="none" stroke="#d9d2c0" stroke-width="1" opacity=".7"/>
+</g>
+</svg>

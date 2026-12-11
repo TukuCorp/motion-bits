@@ -1,0 +1,250 @@
+{
+  "cand1.wav": [
+    {
+      "start_s": 5,
+      "composite15": 0.694,
+      "corr": 0.856,
+      "nrmse": 0.162,
+      "range_db": 8.0,
+      "start_below_peak_db": 4.9,
+      "peak_film_s": 70,
+      "tail75": [
+        -15.0,
+        -15.5,
+        -15.5
+      ]
+    },
+    {
+      "start_s": 0,
+      "composite15": 0.692,
+      "corr": 0.86,
+      "nrmse": 0.168,
+      "range_db": 7.9,
+      "start_below_peak_db": 6.0,
+      "peak_film_s": 70,
+      "tail75": [
+        -14.9,
+        -15.0,
+        -15.5
+      ]
+    },
+    {
+      "start_s": 10,
+      "composite15": 0.659,
+      "corr": 0.838,
+      "nrmse": 0.179,
+      "range_db": 8.0,
+      "start_below_peak_db": 8.0,
+      "peak_film_s": 65,
+      "tail75": [
+        -15.5,
+        -15.5,
+        -16.4
+      ]
+    },
+    {
+      "start_s": 80,
+      "composite15": 0.624,
+      "corr": 0.837,
+      "nrmse": 0.213,
+      "range_db": 5.1,
+      "start_below_peak_db": 3.3,
+      "peak_film_s": 65,
+      "tail75": [
+        -24.6,
+        -26.0,
+        -26.4
+      ]
+    }
+  ],
+  "cand2a.wav": [
+    {
+      "start_s": 5,
+      "composite15": 0.791,
+      "corr": 0.917,
+      "nrmse": 0.127,
+      "range_db": 6.6,
+      "start_below_peak_db": 5.2,
+      "peak_film_s": 50,
+      "tail75": [
+        -16.1,
+        -23.4,
+        -21.2
+      ]
+    },
+    {
+      "start_s": 10,
+      "composite15": 0.765,
+      "corr": 0.886,
+      "nrmse": 0.121,
+      "range_db": 6.6,
+      "start_below_peak_db": 4.8,
+      "peak_film_s": 45,
+      "tail75": [
+        -23.4,
+        -21.2,
+        -13.5
+      ]
+    },
+    {
+      "start_s": 0,
+      "composite15": 0.719,
+      "corr": 0.894,
+      "nrmse": 0.175,
+      "range_db": 6.6,
+      "start_below_peak_db": 6.0,
+      "peak_film_s": 55,
+      "tail75": [
+        -15.3,
+        -16.1,
+        -23.4
+      ]
+    },
+    {
+      "start_s": 80,
+      "composite15": 0.591,
+      "corr": 0.792,
+      "nrmse": 0.201,
+      "range_db": 12.4,
+      "start_below_peak_db": 5.1,
+      "peak_film_s": 55,
+      "tail75": [
+        -19.4,
+        -21.9,
+        -23.3
+      ]
+    }
+  ],
+  "cand2b.wav": [
+    {
+      "start_s": 10,
+      "composite15": 0.682,
+      "corr": 0.838,
+      "nrmse": 0.156,
+      "range_db": 8.2,
+      "start_below_peak_db": 7.3,
+      "peak_film_s": 65,
+      "tail75": [
+        -15.6,
+        -15.3,
+        -12.8
+      ]
+    },
+    {
+      "start_s": 5,
+      "composite15": 0.674,
+      "corr": 0.853,
+      "nrmse": 0.179,
+      "range_db": 8.2,
+      "start_below_peak_db": 7.0,
+      "peak_film_s": 70,
+      "tail75": [
+        -15.2,
+        -15.6,
+        -15.3
+      ]
+    },
+    {
+      "start_s": 50,
+      "composite15": 0.651,
+      "corr": 0.843,
+      "nrmse": 0.192,
+      "range_db": 4.9,
+      "start_below_peak_db": 2.9,
+      "peak_film_s": 45,
+      "tail75": [
+        -12.8,
+        -16.5,
+        -27.4
+      ]
+    },
+    {
+      "start_s": 0,
+      "composite15": 0.619,
+      "corr": 0.83,
+      "nrmse": 0.212,
+      "range_db": 8.0,
+      "start_below_peak_db": 6.6,
+      "peak_film_s": 70,
+      "tail75": [
+        -14.6,
+        -15.2,
+        -15.6
+      ]
+    }
+  ],
+  "cand3.wav": [
+    {
+      "start_s": 30,
+      "composite15": 0.637,
+      "corr": 0.845,
+      "nrmse": 0.208,
+      "range_db": 5.4,
+      "start_below_peak_db": 3.7,
+      "peak_film_s": 60,
+      "tail75": [
+        -12.8,
+        -12.0,
+        -12.2
+      ]
+    },
+    {
+      "start_s": 35,
+      "composite15": 0.623,
+      "corr": 0.825,
+      "nrmse": 0.203,
+      "range_db": 5.4,
+      "start_below_peak_db": 5.2,
+      "peak_film_s": 55,
+      "tail75": [
+        -12.0,
+        -12.2,
+        -11.4
+      ]
+    },
+    {
+      "start_s": 0,
+      "composite15": 0.616,
+      "corr": 0.866,
+      "nrmse": 0.25,
+      "range_db": 5.6,
+      "start_below_peak_db": 4.5,
+      "peak_film_s": 65,
+      "tail75": [
+        -12.9,
+        -13.2,
+        -14.1
+      ]
+    },
+    {
+      "start_s": 40,
+      "composite15": 0.586,
+      "corr": 0.772,
+      "nrmse": 0.186,
+      "range_db": 6.2,
+      "start_below_peak_db": 6.2,
+      "peak_film_s": 70,
+      "tail75": [
+        -12.2,
+        -11.4,
+        -11.5
+      ]
+    }
+  ],
+  "cand4.wav": [
+    {
+      "start_s": 0,
+      "composite15": -0.127,
+      "corr": 0.233,
+      "nrmse": 0.36,
+      "range_db": 9.8,
+      "start_below_peak_db": 5.4,
+      "peak_film_s": 55,
+      "tail75": [
+        -12.6,
+        -12.9,
+        -21.9
+      ]
+    }
+  ]
+}

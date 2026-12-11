@@ -1,0 +1,310 @@
+{
+  "bed": "raw/cand3.wav @10.0s",
+  "raw_peak_pre_guard": 1.1244645832724958,
+  "target_i_final": -14.22,
+  "final_loudnorm_measure": {
+    "input_i": "-13.98",
+    "input_tp": "-2.78",
+    "input_lra": "8.60",
+    "input_thresh": "-24.06",
+    "output_i": "-13.85",
+    "output_tp": "-2.00",
+    "output_lra": "6.80",
+    "output_thresh": "-23.89",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.15"
+  },
+  "sfx_placements": [
+    {
+      "t_s": 8.25,
+      "type": "plate",
+      "file": "sfx/plate.wav",
+      "note": "b02 bowl/ceramic (beats boom cue at same t)",
+      "at_s": 8.25,
+      "target_peak": 0.25,
+      "dur_s": 1.2,
+      "placed_s": 1.2
+    },
+    {
+      "t_s": 16.0,
+      "type": "horn",
+      "file": "sfx/horn.wav",
+      "note": "b03 shell handover",
+      "at_s": 16.0,
+      "target_peak": 0.3,
+      "dur_s": 3.0,
+      "placed_s": 3.0
+    },
+    {
+      "t_s": 20.0,
+      "type": "whoosh",
+      "file": "sfx/whoosh.wav",
+      "note": "b04 paper-money fall",
+      "at_s": 20.0,
+      "target_peak": 0.3,
+      "dur_s": 2.2,
+      "placed_s": 2.2
+    },
+    {
+      "t_s": 20.3,
+      "type": "coins",
+      "file": "sfx/coins.wav",
+      "note": "b04 coin stream",
+      "at_s": 20.3,
+      "target_peak": 0.18,
+      "dur_s": 2.4,
+      "placed_s": 2.4
+    },
+    {
+      "t_s": 22.25,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "note": "b04 hit",
+      "at_s": 22.25,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.544
+    },
+    {
+      "t_s": 24.0,
+      "type": "stomp",
+      "file": "sfx/stomp.wav",
+      "note": "b05 ambush stomps",
+      "at_s": 24.0,
+      "target_peak": 0.3,
+      "dur_s": 0.6,
+      "placed_s": 0.6
+    },
+    {
+      "t_s": 26.25,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "note": "b05 shell swing",
+      "at_s": 26.25,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.544
+    },
+    {
+      "t_s": 26.8,
+      "type": "chain",
+      "file": "sfx/chain.wav",
+      "note": "b05 chain whip",
+      "at_s": 26.8,
+      "target_peak": 0.3,
+      "dur_s": 1.5,
+      "placed_s": 1.5
+    },
+    {
+      "t_s": 27.0,
+      "type": "boom",
+      "file": "sfx/boom.wav",
+      "note": "b05 cart blast",
+      "at_s": 27.0,
+      "target_peak": 0.42,
+      "dur_s": 1.6,
+      "placed_s": 1.6
+    },
+    {
+      "t_s": 31.25,
+      "type": "riser",
+      "file": "sfx/riser.wav",
+      "note": "b06 lantern flare into b07",
+      "at_s": 31.25,
+      "target_peak": 0.2,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "t_s": 37.25,
+      "type": "horn",
+      "file": "sfx/horn.wav",
+      "note": "b07 axe strike horn",
+      "at_s": 37.25,
+      "target_peak": 0.3,
+      "dur_s": 3.0,
+      "placed_s": 3.0
+    },
+    {
+      "t_s": 37.25,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "note": "b07 axe strike",
+      "at_s": 37.25,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.544
+    },
+    {
+      "t_s": 45.25,
+      "type": "boom",
+      "file": "sfx/boom.wav",
+      "note": "b08 monster/cave collapse",
+      "at_s": 45.25,
+      "target_peak": 0.42,
+      "dur_s": 1.6,
+      "placed_s": 1.6
+    },
+    {
+      "t_s": 47.5,
+      "type": "whoosh",
+      "file": "sfx/whoosh.wav",
+      "note": "b08 run-out whoosh",
+      "at_s": 47.5,
+      "target_peak": 0.3,
+      "dur_s": 2.2,
+      "placed_s": 2.2
+    },
+    {
+      "t_s": 49.0,
+      "type": "riser",
+      "file": "sfx/riser.wav",
+      "note": "b09 riser starts",
+      "at_s": 49.0,
+      "target_peak": 0.2,
+      "dur_s": 6.3,
+      "placed_s": 6.3
+    },
+    {
+      "t_s": 50.5,
+      "type": "thunder",
+      "file": "sfx/thunder.wav",
+      "note": "b09 thunder",
+      "at_s": 50.5,
+      "target_peak": 0.42,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "t_s": 52.75,
+      "type": "thunder",
+      "file": "sfx/thunder.wav",
+      "note": "b09 thunder",
+      "at_s": 52.75,
+      "target_peak": 0.42,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "t_s": 55.0,
+      "type": "riser",
+      "file": "sfx/riser.wav",
+      "note": "b10 riser continues",
+      "at_s": 55.0,
+      "target_peak": 0.2,
+      "dur_s": 6.3,
+      "placed_s": 6.3
+    },
+    {
+      "t_s": 57.25,
+      "type": "thunder",
+      "file": "sfx/thunder.wav",
+      "note": "b10 thunder",
+      "at_s": 57.25,
+      "target_peak": 0.42,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "t_s": 58.0,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "note": "b10 wave crash",
+      "at_s": 58.0,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.544
+    },
+    {
+      "t_s": 60.85,
+      "type": "suckback",
+      "file": "sfx/suckback.wav",
+      "note": "brief: swell into the 63.0 hit (ends 63.0)",
+      "at_s": 60.85,
+      "target_peak": 0.34,
+      "dur_s": 2.15,
+      "placed_s": 2.15
+    },
+    {
+      "t_s": 63.0,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "note": "BIGGEST HIT b11 clash (brief timing)",
+      "at_s": 63.0,
+      "target_peak": 0.62,
+      "dur_s": 1.6,
+      "placed_s": 1.544
+    },
+    {
+      "t_s": 63.0,
+      "type": "thunder",
+      "file": "sfx/thunder.wav",
+      "note": "BIGGEST HIT stack",
+      "at_s": 63.0,
+      "target_peak": 0.55,
+      "dur_s": 3.5,
+      "placed_s": 3.5
+    },
+    {
+      "t_s": 63.0,
+      "type": "boom",
+      "file": "sfx/boom.wav",
+      "note": "BIGGEST HIT stack",
+      "at_s": 63.0,
+      "target_peak": 0.5,
+      "dur_s": 1.6,
+      "placed_s": 1.6
+    },
+    {
+      "t_s": 71.0,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "note": "b11r insert hit",
+      "at_s": 71.0,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.544
+    },
+    {
+      "t_s": 76.5,
+      "type": "riser",
+      "file": "sfx/riser.wav",
+      "note": "b12 seal burn riser",
+      "at_s": 76.5,
+      "target_peak": 0.2,
+      "dur_s": 3.0,
+      "placed_s": 3.0
+    },
+    {
+      "t_s": 78.0,
+      "type": "hit",
+      "file": "sfx/hit.wav",
+      "note": "b12 seal burst",
+      "at_s": 78.0,
+      "target_peak": 0.45,
+      "dur_s": 1.6,
+      "placed_s": 1.544
+    },
+    {
+      "t_s": 79.5,
+      "type": "suckback",
+      "file": "sfx/suckback.wav",
+      "note": "b12 eye-open cut (beats t=4.5)",
+      "at_s": 79.5,
+      "target_peak": 0.34,
+      "dur_s": 2.15,
+      "placed_s": 2.15
+    },
+    {
+      "t_s": 80.25,
+      "type": "boom",
+      "file": "sfx/boom.wav",
+      "note": "b12 eye shockwave",
+      "at_s": 80.25,
+      "target_peak": 0.42,
+      "dur_s": 1.6,
+      "placed_s": 1.6
+    }
+  ],
+  "n_sfx_placements": 29
+}

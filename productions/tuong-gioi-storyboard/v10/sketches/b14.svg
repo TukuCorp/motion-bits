@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="1600" height="900" fill="#080b0e"/>
+<defs>
+<radialGradient id="emberpool" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#e8a24a" stop-opacity=".35"/>
+<stop offset="60%" stop-color="#e8a24a" stop-opacity=".12"/>
+<stop offset="100%" stop-color="#e8a24a" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="jadepool" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#2fbfa5" stop-opacity=".4"/>
+<stop offset="100%" stop-color="#2fbfa5" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="vig" cx="50%" cy="50%" r="72%">
+<stop offset="58%" stop-color="#000000" stop-opacity="0"/>
+<stop offset="100%" stop-color="#000000" stop-opacity=".7"/>
+</radialGradient>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d9d2c0"/></marker>
+</defs>
+<g id="back">
+<rect x="0" y="0" width="1600" height="900" fill="#080b0e"/>
+<path d="M0 0 L1600 0 L1600 160 L0 210 Z" fill="#121a20" opacity=".35"/>
+<rect x="600" y="105" width="400" height="120" fill="#121a20" fill-opacity=".35" stroke="#d9d2c0" stroke-width="1" stroke-dasharray="6 6" opacity=".3"/>
+<ellipse cx="800" cy="910" rx="520" ry="150" fill="url(#emberpool)"/>
+<path d="M420 880 L800 850 L1180 880 L1600 860 L1600 900 L0 900 L0 870 Z" fill="#121a20" opacity=".5"/>
+</g>
+<g id="mid">
+<rect x="550" y="310" width="500" height="260" fill="#121a20" fill-opacity=".55" stroke="#d9d2c0" stroke-width="1" opacity=".35"/>
+<path d="M800 845 L800 240" stroke="#2fbfa5" stroke-width="2.2" opacity=".65" fill="none"/>
+<path d="M800 845 L800 240" stroke="#2fbfa5" stroke-width="1" opacity=".35" fill="none"/>
+<ellipse cx="800" cy="260" rx="170" ry="150" fill="url(#jadepool)"/>
+<circle cx="760" cy="700" r="4" fill="#e8a24a" opacity=".8"/>
+<circle cx="845" cy="640" r="3" fill="#e8a24a" opacity=".7"/>
+<circle cx="720" cy="560" r="3" fill="#e8a24a" opacity=".55"/>
+<circle cx="880" cy="760" r="4" fill="#e8a24a" opacity=".6"/>
+<circle cx="690" cy="790" r="3" fill="#e8a24a" opacity=".5"/>
+</g>
+<g id="fg">
+<path d="M0 900 L0 855 L1600 855 L1600 900 Z" fill="#121a20" opacity=".7"/>
+<g id="linh">
+<path d="M770 900 L775 835 L825 835 L830 900 Z" fill="#121a20" stroke="#d9d2c0" stroke-width="1" opacity=".95"/>
+<path d="M778 785 L822 785 L828 845 L772 845 Z" fill="#121a20" stroke="#d9d2c0" stroke-width="1"/>
+<path d="M772 790 Q768 760 800 758 Q832 760 828 790 L824 810 Q800 820 776 810 Z" fill="#080b0e" stroke="#d9d2c0" stroke-width="1"/>
+<ellipse cx="800" cy="820" rx="18" ry="10" fill="#2fbfa5" opacity=".75"/>
+<ellipse cx="800" cy="818" rx="18" ry="10" fill="none" stroke="#d9d2c0" stroke-width="1" opacity=".6"/>
+<path d="M782 795 L792 825 M818 795 L808 825" stroke="#d9d2c0" stroke-width="1" fill="none" opacity=".7"/>
+</g>
+<circle cx="620" cy="870" r="4" fill="#e8a24a" opacity=".8"/>
+<circle cx="980" cy="875" r="3" fill="#e8a24a" opacity=".7"/>
+<circle cx="1100" cy="865" r="4" fill="#e8a24a" opacity=".5"/>
+</g>
+<rect x="0" y="0" width="1600" height="900" fill="url(#vig)"/>
+<g id="camera">
+<rect x="40" y="30" width="1520" height="840" fill="none" stroke="#d9d2c0" stroke-width="1" opacity=".7"/>
+<path d="M1395 842 L1455 842" fill="none" stroke="#d9d2c0" stroke-width="1.5" stroke-dasharray="10 8" opacity=".7" marker-end="url(#arr)"/>
+</g>
+</svg>

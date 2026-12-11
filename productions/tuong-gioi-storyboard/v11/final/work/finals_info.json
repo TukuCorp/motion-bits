@@ -1,0 +1,39 @@
+{
+  "loudnorm": {
+    "pass1": {
+      "input_i": "-13.63",
+      "input_tp": "0.04",
+      "input_lra": "8.40",
+      "input_thresh": "-23.82",
+      "output_i": "-13.86",
+      "output_tp": "-2.60",
+      "output_lra": "7.50",
+      "output_thresh": "-24.01",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.14"
+    },
+    "linear": "false"
+  },
+  "crf_attempts_1080": [
+    {
+      "crf": 20,
+      "size_bytes": 91031858
+    },
+    {
+      "crf": 22,
+      "size_bytes": 72231182
+    },
+    {
+      "crf": 24,
+      "size_bytes": 57638270
+    },
+    {
+      "crf": 26,
+      "size_bytes": 45881814,
+      "note": "post-restart re-encode to meet 50MB upload cap"
+    }
+  ],
+  "crf_1080": 26,
+  "music_src": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v11\\audio2\\music-90.wav",
+  "sfx_src": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\tuong-gioi-storyboard\\v11\\audio2\\stem-sfx-90.wav"
+}

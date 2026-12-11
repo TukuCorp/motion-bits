@@ -1,0 +1,354 @@
+{
+ "version": "v9",
+ "title_vi": "Tưởng Giới: Hỏa Chiến Sông Thanh",
+ "han_nom": "想界",
+ "total_dur_s": 90.0,
+ "verse": "TBD",
+ "linh_spec": "Linh, 15 tuổi: tóc bob đen ngang cằm rẽ lệch nhẹ, áo thun trắng tay ngắn, quần jeans xanh đậm xắn gấu, giày búp bê đen, túi vải đeo chéo; chiếc mai rùa ngọc #2fbfa5 là tín vật duy nhất xuất hiện ở cả 12 nhịp.",
+ "token": "Chiếc mai rùa bản đồ ánh ngọc #2fbfa5 (sợi chỉ từ v8): sáng trong tay Linh ở mọi nhịp, đáp sáng với mắt và mai của Thần Kim Quy ở b11, rồi lụi dần dưới thẻ thơ ở b12.",
+ "credit_summary": {
+  "veo_beats": [
+   "b05",
+   "b06",
+   "b07",
+   "b08",
+   "b09",
+   "b10",
+   "b11"
+  ],
+  "first_takes_cr": 70,
+  "retake_reserve_cr": 20,
+  "total_cap_cr": 90,
+  "note": "User approved 2026-12-11: Act 2 (b05-b07) on Veo as well; full version about 90 cr."
+ },
+ "beats": [
+  {
+   "id": "b01",
+   "act": 1,
+   "start": 0.0,
+   "dur": 7.0,
+   "title_vi": "Mai rùa sáng giữa hội làng",
+   "caption_vi": "Đêm ấy trong hội trường Làng Đa, chiếc mai rùa bản đồ vàng óng sáng lên giữa vòng đuốc khi Linh vừa đánh thức Thần Kim Quy.",
+   "link": "Mở đầu Phần 2: tiếp ngay sau v8 b09 — ánh ngọc Kim Quy vừa tỉnh vẫn còn trong chiếc mai rùa Linh mang về hội trường Làng Đa.",
+   "linh": "Linh cỡ trung ở tiền cảnh phải, nghiêng ba phần tư cúi xem mai rùa trên bàn, ánh ngọc #2fbfa5 hắt lên tay và cằm.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, dark chiaroscuro interior of a Vietnamese village hall at night, near-black room with deep blue-teal shadows and heavy vignette; warm amber torchlight from frame-left rims faces and pools on a low table; the gold-ochre turtle-shell map on the table is the single bright rectangle at center; foreground right, 15-year-old girl Linh (black chin-length bob, white t-shirt, dark rolled jeans, canvas crossbody bag) leaning still over the shell, its jade-green glow #2fbfa5 lighting her hands and chin; blurred elder silhouettes ring the dark background; visible oil-paint brush texture, no text, no letters, no signage, no watermark.",
+   "route": "parallax",
+   "camera": {
+    "move": "slow push-in",
+    "distance_percent": 5,
+    "direction": "forward toward the shell map and Linh",
+    "duration": 7.0
+   },
+   "layers": [
+    "foreground: torch flames and embers at frame-left edge",
+    "Linh leaning over the table, foreground right",
+    "low table with the gold-ochre glowing shell map, center",
+    "ring of seated elder silhouettes in shadow",
+    "background: dark hall beams and near-black interior"
+   ],
+   "motion_notes": "Tableau hold: torch flames flicker on the foreground layer, embers drift up, the jade glow on the shell pulses gently; only the camera push-in moves, figures stay painted still.",
+   "name_tag": "Linh",
+   "veo_motion_prompt": null
+  },
+  {
+   "id": "b02",
+   "act": 1,
+   "start": 7.0,
+   "dur": 7.0,
+   "title_vi": "Chú Cuội bên bàn đồ",
+   "caption_vi": "Chú Cuội cúi xem dấu sông trên mai rùa còn Linh lần theo vệt sáng ngọc #2fbfa5 tìm đường Thủy Tinh sẽ dâng lên.",
+   "link": "Chiếc mai rùa sáng lên ở b01 được đặt giữa bàn hội đồng; Chú Cuội là người đầu tiên cúi đọc lối sông khắc trên mai.",
+   "linh": "Linh cỡ trung ở giữa-trái, đứng sát bàn nhìn theo tay Chú Cuội chỉ vào dấu sông, mai rùa ngọc #2fbfa5 sáng trên mặt bàn trước mặt cô.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, dark chiaroscuro village hall at night, near-black blue-teal shadows, heavy vignette; warm torchlight from frame-right backlight rims two figures over one table; center-right, Chú Cuội (plain peasant clothes, conical hat slung on his back) leaning in a still tableau pose with one finger touching the river bend etched on the gold-ochre shell map; mid-left, 15-year-old Linh (black chin-length bob, white t-shirt, dark rolled jeans) watching the same spot, the shell's jade-green glow #2fbfa5 washing her cheek; elder silhouettes and hall pillars lost in darkness behind; visible brush texture, no text, no letters, no signage, no watermark.",
+   "route": "parallax",
+   "camera": {
+    "move": "slow push-in",
+    "distance_percent": 4,
+    "direction": "forward toward Chú Cuội, Linh and the shell map",
+    "duration": 7.0
+   },
+   "layers": [
+    "foreground: brazier flame and rising smoke wisp, frame-right edge",
+    "Chú Cuội leaning over the table, foreground right",
+    "Linh standing at the table, mid-left",
+    "gold-ochre shell map on the low table, center",
+    "background: elder silhouettes, pillars and near-black hall"
+   ],
+   "motion_notes": "Tableau hold: brazier flame flickers, smoke curls slowly upward, jade glow breathes on the shell; figures do not act, only parallax layers and the push-in move.",
+   "name_tag": "Chú Cuội",
+   "veo_motion_prompt": null
+  },
+  {
+   "id": "b03",
+   "act": 1,
+   "start": 14.0,
+   "dur": 7.0,
+   "title_vi": "Cụ Rùa hé dấu triều",
+   "caption_vi": "Cụ Rùa chạm mai rùa và những vòng sáng ngọc lan ra như sóng triều báo hiệu đoàn Thủy Tinh đang tới.",
+   "link": "Dấu sông Chú Cuội chỉ ở b02 là lối dâng của triều; Cụ Rùa, trưởng lão đọc được điềm triều trên chính chiếc mai rùa.",
+   "linh": "Linh nhỏ ở hậu cảnh giữa, đối diện Cụ Rùa qua bàn đồ, mặt và vai nghiêng về phía mai rùa ngọc #2fbfa5 đang lan sóng sáng.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, dark chiaroscuro village hall at night, near-black room, deep blue-teal shadows, heavy vignette; warm torchlight from frame-left falls across a low table; foreground center, an ancient tortoise elder Cụ Rùa (massive aged turtle head bowed low, one clawed hand resting at the edge of the gold-ochre shell map) in a still tableau pose; painted jade-green ripple rings #2fbfa5 spread across the shell surface from his claw like tide circles; opposite him in mid-background, small 15-year-old Linh (black chin-length bob, white t-shirt, dark rolled jeans) leaning toward the glow; hanging lantern and roof beams dissolve into darkness; visible oil-paint brush texture, no text, no letters, no signage, no watermark.",
+   "route": "parallax",
+   "camera": {
+    "move": "slow push-in",
+    "distance_percent": 6,
+    "direction": "forward toward Cụ Rùa and the rippling shell",
+    "duration": 7.0
+   },
+   "layers": [
+    "foreground: out-of-focus hanging lantern and torch flame, frame-left",
+    "Cụ Rùa bowed over the table, foreground center",
+    "shell map with jade ripple rings on the low table",
+    "Linh opposite, small in mid-background",
+    "background: dark hall beams and elder silhouettes"
+   ],
+   "motion_notes": "Tableau hold: jade ripple rings pulse outward on the shell layer, torch flame flickers, thin incense smoke drifts; the long push-in carries the omen, figures stay still.",
+   "name_tag": "Cụ Rùa",
+   "veo_motion_prompt": null
+  },
+  {
+   "id": "b04",
+   "act": 1,
+   "start": 21.0,
+   "dur": 7.0,
+   "title_vi": "Hội đồng châm đuốc",
+   "caption_vi": "Hội làng châm đuốc quanh bàn đồ, quyết giữ Thần Kim Quy và kéo nhau ra bờ sông trong đêm.",
+   "link": "Điềm triều ở b03 buộc hội đồng ra quyết định: giữ Thần Kim Quy vừa tỉnh, châm đuốc thành vòng và kéo ra bờ sông canh đêm.",
+   "linh": "Linh cỡ trung ở trung tâm, đứng ôm mai rùa ngọc #2fbfa5 trước ngực giữa vòng đuốc, đầu ngẩng nhìn về phía cửa hội trường.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, wide dark chiaroscuro village hall at night, near-black blue-teal shadows, heavy vignette; a ring of warm torchlight from both sides of frame lights a council circle around a low table; center, 15-year-old Linh (black chin-length bob, white t-shirt, dark rolled jeans, canvas crossbody bag) standing still holding the glowing jade-green turtle shell #2fbfa5 to her chest, Chú Cuội beside her with a lit torch, grey-haired elders seated in a ring around the gold-ochre shell map on the table; cool moonlight spills faintly from the open hall door at back-right; visible brush texture, no text, no letters, no signage, no watermark.",
+   "route": "parallax",
+   "camera": {
+    "move": "slow pull-back",
+    "distance_percent": 5,
+    "direction": "backward, widening from the council ring to the hall door",
+    "duration": 7.0
+   },
+   "layers": [
+    "foreground: torch-bearer silhouettes framing left and right edges",
+    "Linh standing center holding the jade shell, Chú Cuội beside her",
+    "seated elder ring and low table with shell map, midground",
+    "background: open hall door with cool moonlight spill, dark beams"
+   ],
+   "motion_notes": "Tableau hold with widening pull-back: torch flames flicker around the ring, embers rise from the braziers, the jade glow pulses at Linh's chest; no figure acts or walks.",
+   "name_tag": null,
+   "veo_motion_prompt": null
+  },
+  {
+   "id": "b05",
+   "act": 2,
+   "start": 28.0,
+   "dur": 8.0,
+   "title_vi": "Đoàn triều dâng dưới cờ teal",
+   "caption_vi": "Ngoài thung lũng sương, đoàn Thủy Tinh dưới cờ teal trồi khỏi mặt nước hướng thẳng về Làng Đa.",
+   "link": "Hội đồng ở b04 tan ra bờ sông canh đêm; nhìn từ bờ, đoàn Thủy Tinh đã trồi lên trong sương — Thần Kim Quy vừa tỉnh khuấy động sông và Thủy Tinh đến đòi lại.",
+   "linh": "Linh rất nhỏ ở tiền cảnh dưới-trái, bóng người trên bờ đá cầm mai rùa ngọc #2fbfa5 sáng như một chấm xanh, bên cạnh một đuốc canh bờ.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, wide foggy river valley before dawn, desaturated ash greens and greys, deep blue-teal shadow fog, dark chiaroscuro sky; cold diffuse moonlight from above-left through storm fog, contrasted by one small warm shore torch at frame-bottom-left; a tide-host rises from the water under rows of muted deep-teal banners, lead boat with a wave-shaped prow mid-frame, the tall cloak silhouette of Thủy Tinh standing still at its prow, ranks of small repeated soldier figures on boats behind in fog; foreground bottom-left on wet shore rocks, tiny silhouette of 15-year-old Linh (black chin-length bob, white t-shirt) holding the jade-green glowing turtle shell #2fbfa5 like a small green dot; visible brush texture, no text, no letters, no signage, no watermark.",
+   "route": "veo",
+   "camera": {
+    "move": "slow lateral drift",
+    "distance_percent": 5,
+    "direction": "rightward across the fog valley toward the lead boat",
+    "duration": 8.0
+   },
+   "layers": [
+    "foreground: wet shore rocks, watch torch and Linh's tiny silhouette with the jade shell",
+    "near fog bank drifting across the river",
+    "lead tide boat with Thủy Tinh silhouette and teal banners",
+    "rows of host boats and small repeating figures in fog",
+    "background: fogbound mountains and storm sky"
+   ],
+   "motion_notes": "Fog banks drift against the camera drift, banner cloth waves on its layer, water sheen flickers under moonlight, the shore torch guttering; the host tableau itself stays painted still.",
+   "name_tag": "Thủy Tinh",
+   "veo_motion_prompt": "In a single 8-second take, the camera drifts slowly right across the foggy river valley while the teal-bannered tide-host rises from the water, banners rippling, fog banks rolling past, the tiny shore torch guttering beside the small silhouette of Linh holding her faint green glowing shell."
+  },
+  {
+   "id": "b06",
+   "act": 2,
+   "start": 36.0,
+   "dur": 8.0,
+   "title_vi": "Trại núi Sơn Tinh",
+   "caption_vi": "Bên kia sông, trại Sơn Tinh nhóm lửa trên núi trong khi Linh và Chú Cuội đứng ở bờ dõi theo.",
+   "link": "Đoàn triều ở b05 phải có thế đối trọng; ánh nhìn vượt qua sông tới trại núi Sơn Tinh, nơi lửa trại là tín hiệu hai bờ đang đối mặt trong sương.",
+   "linh": "Linh nhỏ ở tiền cảnh dưới-trung-trái, bóng cô cùng Chú Cuội đứng trên bờ nhìn sang trại núi, mai rùa ngọc #2fbfa5 ló sáng thấp bên hông cô.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, wide dark valley at night, desaturated teal-grey fog below and near-black storm sky above; cold moonlight from upper-right silver-lines a river ribbon between two ridges; on the far mountain ridge, Sơn Tinh's camp glows with dotted warm campfires and small banners behind a palisade, the tall staff silhouette of Sơn Tinh standing still on the ridge crest; foreground bottom, shore silhouettes of 15-year-old Linh (black chin-length bob, white t-shirt, dark rolled jeans) and Chú Cuội seen from behind looking across the fog, her jade-green turtle shell #2fbfa5 glowing faintly at her side; visible brush texture, dark chiaroscuro, no text, no letters, no signage, no watermark.",
+   "route": "veo",
+   "camera": {
+    "move": "slow lateral drift",
+    "distance_percent": 4,
+    "direction": "leftward across the river toward the mountain camp fires",
+    "duration": 8.0
+   },
+   "layers": [
+    "foreground: shore silhouettes of Linh (jade shell glow low at her side) and Chú Cuội, from behind",
+    "river ribbon and drifting mist, mid-low",
+    "far ridge with campfires, palisade, banners and Sơn Tinh silhouette, mid-high",
+    "background: fog peaks and storm sky"
+   ],
+   "motion_notes": "Campfire embers flicker and rise on the ridge layer, river mist drifts sideways, small camp banners wave faintly; Linh and Chú Cuội remain a still foreground silhouette pair.",
+   "name_tag": "Sơn Tinh",
+   "veo_motion_prompt": "In a single 8-second take, the camera drifts slowly left across the river toward the far mountain camp where campfires flare and flicker on the slope, embers rising, mist moving over the water, while Linh and Chu Cuoi stand still on the near shore watching."
+  },
+  {
+   "id": "b07",
+   "act": 2,
+   "start": 44.0,
+   "dur": 8.0,
+   "title_vi": "Một mình trước sấm chớp",
+   "caption_vi": "Một mình trên bờ sông, Linh ôm mai rùa nhìn sấm chớp xé sương trước đoàn triều đang dâng.",
+   "link": "Đoàn triều ở b05 và trại núi ở b06 cùng hiện trong thung lũng; Linh đứng một mình giữa hai thế lực đọc tia chớp như điềm nổ ra trận hỏa chiến.",
+   "linh": "Linh cỡ trung, một mình ở trung tâm nhìn từ sau ba phần tư, mai rùa ngọc #2fbfa5 sáng thấp trong tay buông bên người, viền lưng rim sáng bởi chớp.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, dark chiaroscuro night shore, desaturated teal-grey fog and near-black storm sky; a lightning flash from upper-left rim-lights the scene in cold white while one planted shore torch at her feet throws a small warm amber pool from below; center, lone 15-year-old Linh (black chin-length bob, white t-shirt, dark rolled jeans) seen from behind in three-quarter silhouette standing still on wet rocks, the jade-green turtle shell #2fbfa5 glowing low in her lowered hand; far across the fog river at right, distant muted teal banners of the tide-host; visible oil-paint brush texture, no text, no letters, no signage, no watermark.",
+   "route": "veo",
+   "camera": {
+    "move": "slow push-in",
+    "distance_percent": 3,
+    "direction": "forward toward Linh's silhouette",
+    "duration": 8.0
+   },
+   "layers": [
+    "foreground: wet rocks, reeds and the planted shore torch",
+    "Linh's lone back silhouette with the glowing jade shell",
+    "fog river with distant teal banners of the tide-host",
+    "background: storm sky plate for the lightning brightness overlay"
+   ],
+   "motion_notes": "Lightning flicker is a brightness-curve overlay pulsing over the still (0 cr per the LOOK route table); fog drifts, reeds sway slightly, torch flame gutters, jade glow pulses at Linh's side.",
+   "name_tag": null,
+   "veo_motion_prompt": "In a single 8-second take, forked lightning flashes twice through the fog above the advancing tide-host, the whole valley pulsing from dark to pale cold light, fog streaming past, while Linh stands alone and still in silhouette holding her faint green shell."
+  },
+  {
+   "id": "b08",
+   "act": 3,
+   "start": 52.0,
+   "dur": 6.0,
+   "title_vi": "Thuyền đèn giấy của Linh",
+   "caption_vi": "Linh nảy ra kế dùng thuyền giấy đốt đèn của làng làm thuyền lửa đánh lạc hướng đoàn triều.",
+   "link": "Điềm chớp ở b07 biến thành hành động: Linh dùng đèn giấy của làng làm thuyền lửa, kế hỏa chiến mở màn Act 3.",
+   "linh": "Linh cỡ trung ở tiền cảnh trái, quỳ một gối bên mép nước châm đèn cho thuyền giấy đầu tiên, mai rùa ngọc #2fbfa5 đeo chéo sáng trong khuỷu tay cô.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, dark chiaroscuro river shore at night, cold desaturated teal mist behind against a multiplying warm orange lantern palette in front; warm lantern and torchlight from below-front lights the waterline; foreground left, 15-year-old Linh (black chin-length bob, white t-shirt, dark rolled jeans) kneeling still at the water's edge lighting the first paper lantern boat, the jade-green turtle shell #2fbfa5 glowing in her bent arm; behind her Chú Cuội and village torch-bearer silhouettes line the shore; a receding row of glowing orange paper lantern boats spreads across the dark river into fog; visible brush texture, no text, no letters, no signage, no watermark.",
+   "route": "veo",
+   "camera": {
+    "move": "slow push-in",
+    "distance_percent": 4,
+    "direction": "forward past Linh toward the launching lantern boats",
+    "duration": 6.0
+   },
+   "layers": [
+    "foreground: first paper lantern boats at the waterline, Linh kneeling lighting one",
+    "Chú Cuội and village torch-bearers along the shore",
+    "receding row of lit paper lantern boats on the river",
+    "background: cold teal fog and the unseen tide-host farther out"
+   ],
+   "motion_notes": "Veo 8 s take trimmed to the 6 s beat: lantern boats bob, push off and drift, flames flicker and throw sparks, shore torches sway, mist slides; Linh stays a still kneeling pose in the start frame.",
+   "name_tag": null,
+   "veo_motion_prompt": "In a single 8-second take, paper-lantern boats bob and drift away from a torchlit shore with flickering flames and rising embers while mist slides across cold dark water."
+  },
+  {
+   "id": "b09",
+   "act": 3,
+   "start": 58.0,
+   "dur": 7.0,
+   "title_vi": "Thuyền lửa lao ra sông",
+   "caption_vi": "Đàn thuyền đèn giấy bốc cháy lao ra giữa sông mang theo Linh và Chú Cuội tiến về đoàn Thủy Tinh.",
+   "link": "Thuyền đèn được châm ở b08 được thả thành đội thuyền lửa lao ra sông nghênh đoàn triều ở b05.",
+   "linh": "Linh nhỏ đứng ở mũi thuyền lửa dẫn đầu giữa khung, giơ mai rùa ngọc #2fbfa5 sáng lên như đèn hiệu, Chú Cuội ngồi chèo sau lưng cô.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, dark river at night flipping from cold to hot: desaturated teal fog and storm sky above, salmon-orange fire palette below; fierce warm firelight from the boats themselves lights the scene from below-center; center, a lead burning paper boat surges across churned water, small 15-year-old Linh (black chin-length bob, white t-shirt) standing still at its prow holding the jade-green glowing turtle shell #2fbfa5 high, Chú Cuội's rowing silhouette seated behind her, trailing fire boats with ember wakes behind; far background, muted teal banners of Thủy Tinh's host materializing in fog; visible brush texture, no text, no letters, no signage, no watermark.",
+   "route": "veo",
+   "camera": {
+    "move": "tracking lateral drift",
+    "distance_percent": 6,
+    "direction": "rightward following the fire-boat charge",
+    "duration": 7.0
+   },
+   "layers": [
+    "foreground: churned wake, foam and drifting embers",
+    "lead fire boat with Linh at the prow (jade shell raised) and Chú Cuội rowing behind",
+    "trailing fire boats with ember trails, midground",
+    "background: tide-host boats and muted teal banners in fog"
+   ],
+   "motion_notes": "Veo 8 s take trimmed to the 7 s beat: fire boats surge and bob forward, flames lick along hulls, ember trails stream, wrecks of wake foam churn, distant banners flap; charge speed carries the beat.",
+   "name_tag": null,
+   "veo_motion_prompt": "In a single 8-second take, a fleet of burning paper boats surges across a dark river leaving ember trails and churned wakes toward distant teal banners in fog."
+  },
+  {
+   "id": "b10",
+   "act": 3,
+   "start": 65.0,
+   "dur": 8.0,
+   "title_vi": "Tên lửa và vụ nổ",
+   "caption_vi": "Tên lửa từ bờ làng rót xuống thuyền đầu của Thủy Tinh khiến vụ nổ hất tung lính triều ra giữa trời lửa.",
+   "link": "Thuyền lửa lao tới ở b09 rút ngắn khoảng cách; tên lửa từ bờ làng rót xuống trúng thuyền đầu của đoàn triều.",
+   "linh": "Linh nhỏ ở tiền cảnh dưới-trái trên thuyền lửa của mình, giơ mai rùa ngọc #2fbfa5 lên trong ánh lửa, bóng áo trắng nổi giữa trường lửa cam.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, climax frame in a flat salmon-orange fire field over dark chiaroscuro edges; blazing explosion light from center-right blows out the scene in hot orange while cold teal fog survives only at the far edges; center-right, a huge fireball erupts on the lead tide boat under muted teal banners, two soldier silhouettes thrown mid-air in a painted frozen arc, diagonal streaks of burning arrows raining from frame-left; foreground bottom-left, small 15-year-old Linh (black chin-length bob, white t-shirt) on her fire boat holding the jade-green turtle shell #2fbfa5 raised against the blast glow; far-left shore archer silhouettes loosing the volley; visible brush texture, smoke and embers, no text, no letters, no signage, no watermark.",
+   "route": "veo",
+   "camera": {
+    "move": "slow push-in",
+    "distance_percent": 6,
+    "direction": "forward toward the explosion",
+    "duration": 8.0
+   },
+   "layers": [
+    "foreground: Linh's fire boat, Linh small holding the raised jade shell",
+    "midground: explosion fireball on the lead tide boat and two thrown soldier silhouettes",
+    "arrow-volley streak layer slanting from frame-left, with far shore archers",
+    "background: smoke columns and the salmon-orange fire sky"
+   ],
+   "motion_notes": "Veo 8 s take fills the 8 s beat: arrows streak down, the fireball expands and rolls, thrown silhouettes arc through smoke, embers and ash drift across the whole field; fastest cut of the piece.",
+   "name_tag": null,
+   "veo_motion_prompt": "In a single 8-second take, burning arrows streak from the left shore into a teal-bannered lead boat that explodes in a salmon-orange fireball, throwing two silhouetted figures through smoke and embers."
+  },
+  {
+   "id": "b11",
+   "act": 3,
+   "start": 73.0,
+   "dur": 7.0,
+   "title_vi": "Kim Quy trồi khỏi sóng",
+   "caption_vi": "Giữa sóng và than hồng, Thần Kim Quy trồi lên khỏi sông, mắt ngọc #2fbfa5 sáng đáp lại chiếc mai trong tay Linh.",
+   "link": "Vụ nổ ở b10 phá thế kiềm của đoàn triều; Thần Kim Quy vừa tỉnh trồi lên giữa sông đáp lại ánh mai rùa trong tay Linh.",
+   "linh": "Linh rất nhỏ ở tiền cảnh dưới-phải trên thuyền lửa cháy dở, bóng người giơ mai rùa ngọc #2fbfa5 đáp sáng với mắt Thần Kim Quy khổng lồ phía trên.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting, epic dark chiaroscuro river scene, palette split hot-orange embers below against cold desaturated teal water and storm sky above; warm firelight from below-left rims wet scales while cold moonlight from above-right shapes the giant; center-back, the colossal head and shell ridge of Thần Kim Quy rises from the river in a still surfacing pose, sheets of water pouring off the shell, both eyes glowing jade-green #2fbfa5; broken tide boats and debris at the edges; foreground bottom-right, tiny silhouette of 15-year-old Linh (black chin-length bob, white t-shirt) on a half-burnt fire boat holding her jade-green turtle shell #2fbfa5 up to answer the god's gaze; visible brush texture, no text, no letters, no signage, no watermark.",
+   "route": "veo",
+   "camera": {
+    "move": "slow pull-back",
+    "distance_percent": 5,
+    "direction": "backward, revealing Kim Quy's full scale above Linh",
+    "duration": 7.0
+   },
+   "layers": [
+    "foreground: half-burnt fire boat, tiny Linh silhouette holding the answering jade shell",
+    "midground: churned water, foam, embers and broken boat debris",
+    "Kim Quy's giant head and shell ridge rising center-back, water sheeting off",
+    "background: broken host boats at the edges, storm sky"
+   ],
+   "motion_notes": "Veo 8 s take trimmed to the 7 s beat: Kim Quy rises and bobs as water sheets cascade off the shell, foam churns, embers drift past, the jade eye-glow flares once; the pull-back sells the scale.",
+   "name_tag": "Thần Kim Quy",
+   "veo_motion_prompt": "In a single 8-second take, a colossal golden turtle god rises from a dark river through falling sheets of water as its jade-green eyes flare and embers drift past broken boats."
+  },
+  {
+   "id": "b12",
+   "act": 4,
+   "start": 80.0,
+   "dur": 10.0,
+   "title_vi": "Thẻ thơ — 想界",
+   "caption_vi": "Lửa tàn trên sông Thanh, Linh nhỏ bé đứng giữa nền đen khi bốn câu lục bát và đại tự 想界 khép lại phần hai.",
+   "link": "Kim Quy trồi lên ở b11 làm lặng sông; lửa tàn về nền đen và nhịp giữ thẻ thơ khép lại theo đúng ngữ pháp hồi kết của clip tham chiếu.",
+   "linh": "Linh rất nhỏ, bóng người ở mép dưới khung ôm mai rùa ngọc #2fbfa5 đã lụi sáng, nhường hai phần ba trên khung cho thẻ thơ và đại tự.",
+   "image_prompt_en": "Painterly semi-realistic digital matte painting reduced to a near-abstract closing card frame: a vast pure-black field occupying the upper two-thirds, dark chiaroscuro with no scenery; a faint warm ember light from below rims the bottom edge; at the very bottom edge, the tiny back silhouette of 15-year-old Linh (black chin-length bob, white t-shirt) holding the dim jade-green turtle shell #2fbfa5, a few last orange embers drifting up from below frame; enormous empty black negative space reserved above for typography added in post; absolutely no text, no letters, no characters in the generated image, no watermark.",
+   "route": "fx_overlay",
+   "camera": {
+    "move": "static hold",
+    "distance_percent": 0,
+    "direction": "none, locked on the verse card",
+    "duration": 10.0
+   },
+   "layers": [
+    "foreground: tiny Linh silhouette and last embers along the bottom edge",
+    "midground: pure black negative space for the 4-line verse overlay",
+    "background: title overlay field for 想界, revealed after the verse"
+   ],
+   "motion_notes": "Held card per the reference ending grammar: embers drift almost imperceptibly at the bottom edge and the jade glow fades; the lục bát verse overlay (TBD, separate job) then the 想界 title are revealed in post over the still.",
+   "name_tag": null,
+   "veo_motion_prompt": null,
+   "verse": "TBD"
+  }
+ ]
+}

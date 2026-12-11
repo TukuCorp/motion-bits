@@ -1,0 +1,879 @@
+{
+  "version": "v11",
+  "title": "Tưởng Giới – Đứa Con Trở Về",
+  "han_nom": "想界",
+  "spine_name": "Chiếc Mai Rùa Dẫn Lối",
+  "total_dur_s": 90.0,
+  "bpm": 80,
+  "palette": [
+    "#000000",
+    "#06090c",
+    "#12262e",
+    "#1d3a42",
+    "#5f7471",
+    "#2fbfa5",
+    "#f0a13c",
+    "#e07a45",
+    "#fa9a6b",
+    "#b8c4c2",
+    "#e8d9c3",
+    "#ffffff"
+  ],
+  "linh_spec": "Linh (15 tuổi; riêng b01 là 5 tuổi): tóc bob đen thẳng ngang cằm rẽ lệch trái nhẹ, áo thun trắng tay ngắn, quần jeans xanh đậm xắn gấu, giày búp bê đen, túi vải đeo chéo vai trái-xuống-hông phải (từ b03 trở đi đựng chiếc mai rùa cổ chạm vân to bằng cái bát ánh xanh #2fbfa5).",
+  "token_arc": "Không có ánh xanh ở b01 → chuỗi hạt ngọc bà để lại sáng #2fbfa5 ở b02, kéo Linh xuống hồ đen → hóa thành chiếc mai rùa bản đồ ánh #2fbfa5 từ b03 đến b11r → vòng sáng mở ấn và mắt Thần Kim Quy ở b12 → trục sáng kết nối Linh với đại tự 想界 trên thẻ đen ở b13.",
+  "lullaby": {
+    "lyrics": "TBD by v11poem",
+    "track": "Separate Flow Music vocal track at the same 80 BPM and key as the instrumental, light reverb on the voice (M6); fallback is a hummed 'À ơi' vowel line if Flow Music will not sing Vietnamese lyrics.",
+    "states": {
+      "b01": "clean — alone over a low drone in Act 1 warmth",
+      "b02": "reverbed — broken ritual, reverb tail stretched over the drone as the beads pull her into the dark",
+      "b03": "muffled — a faint hum through fog and shallow water",
+      "b04": "muffled, almost drowned by the falling paper-money stream",
+      "b05": "muffled like a far radio under stomps",
+      "b06": "muffled like a far radio under claps",
+      "b07": "muffled under horn and hit",
+      "b08": "muffled under boom as the monster falls and the cave caves in",
+      "b09": "muffled under the rising drone",
+      "b10": "muffled under riser and thunder",
+      "b11": "muffled and drowned at the clash peak",
+      "b11r": "muffled, surfacing for one breath in the hit tail",
+      "b12": "muffled under a rising drone, then silent — the score cuts out at the eye opening and SFX carry it",
+      "b13": "clear again — alone under the verse card"
+    }
+  },
+  "credit_summary": {
+    "veo_beats": [
+      "b01",
+      "b02",
+      "b03",
+      "b04",
+      "b05",
+      "b06",
+      "b07",
+      "b08",
+      "b09",
+      "b10",
+      "b11",
+      "b11r",
+      "b12"
+    ],
+    "route_counts": {
+      "veo_lite_takes": 13,
+      "painting": 0,
+      "card": 1
+    },
+    "first_takes_cr": 130,
+    "retake_reserve_cr": 20,
+    "total_cap_cr": 150,
+    "pilot": {
+      "beats": [
+        "b07",
+        "b11"
+      ],
+      "cr": 20,
+      "note": "Pilot takes b07 (Thạch Sanh) + b11 (Sơn–Thủy) = 20 cr sit inside the 130 cr first-take budget; the 20 cr reserve goes to Sơn–Thủy retakes first, then Thạch Sanh, then the rest."
+    },
+    "note": "13 Veo Lite takes at 10 cr = 130 cr, plus 20 cr retake reserve = 150 cr cap (user-approved 2026-12-11); reserve goes to Sơn–Thủy retakes first; read the live quote before every Approve."
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "start": 0.0,
+      "dur": 6.0,
+      "v8_source": "b01",
+      "title_vi": "Lời hứa trong màn",
+      "caption_vi": "Đêm nghe bà kể chuyện Mỵ Châu, cô bé Linh năm tuổi thề rằng nếu bước vào cổ tích, em sẽ cứu công chúa.",
+      "link": "Mở đầu — lời hứa tuổi thơ trong màn chống muỗi gieo niềm tin mãnh liệt của Linh vào thế giới cổ tích và sợi dây gắn bó với bà nội; chưa hề có ánh xanh ngọc.",
+      "linh": "Linh 5 tuổi cao khoảng 35% khung hình, ở điểm một phần ba trái trong màn, ngồi khoanh chân sát bà nội bên phải, mặt quay 3/4 sang phải hướng lên bóng đèn dầu; một tay nhỏ giơ nửa chừng như thề hứa, chưa có mai rùa và không hề có ánh xanh #2fbfa5.",
+      "action_verb": "raises her small hand in a vow as her grandmother covers it",
+      "staging": {
+        "linh_pos": "left third",
+        "linh_height_pct": 35,
+        "facing": "3/4 right"
+      },
+      "others_motion": "Her grandmother, seated screen-right of Linh, leans in, extends one wrinkled hand and settles it over the child's raised hand and the unlit wooden prayer beads resting in her lap; the oil-lamp flame steadies and lamp smoke thins upward.",
+      "route": "veo",
+      "camera": {
+        "move": "slow push-in",
+        "distance_percent": 4,
+        "direction": "forward toward Linh, her grandmother and the lamp",
+        "duration": 6.0
+      },
+      "elemental": [
+        "fire"
+      ],
+      "name_tag": null,
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "drone"
+        }
+      ],
+      "music_note": "Lullaby clean over a low drone; score rests in Act 1 warmth, nothing else enters.",
+      "cut_density": 0,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Night bedroom interior inside a mosquito net, one warm amber oil-lamp pool from frame-left rimming two faces under the same lamp light in one integrated painting; Linh, a 5-year-old girl with a short black bob in pale nightclothes, occupies about 35 percent of the frame height at the left third, seated cross-legged in 3/4 right view facing her grandmother screen-right, one small hand raised halfway in a vow above unlit wooden prayer beads in her grandmother's lap; on the wide mosquito-net surface at frame-right, soft painted shadows of Princess Mỵ Châu scattering white goose feathers and King An Dương Vương drawing the magic crossbow, dim tonal silhouettes only, no jade-green glow anywhere.",
+      "end_frame_delta_en": "Afterward her grandmother's hand rests fully over Linh's raised hand, sealing the vow, and Linh's chin is lifted higher toward the lamp with her lips parted mid-promise. On the net surface screen-right the painted feather shadows have scattered wider and dimmed, while the lamp flame burns steadier and its smoke has thinned to one clean curl.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s, held breath: the oil flame flickers unevenly and its smoke bends sideways, then steadies; Linh lifts her small hand in two short rises with an uneven pause between them, while her grandmother's hand hovers screen-right and does not yet touch hers.",
+          "impact_2_4s": "2-4 s, screen-right: her grandmother's hand settles down over Linh's raised hand and the beads, pressing the small fingers gently flat; Linh turns her face up into the lamp pool toward screen-right and mouths the promise, the first firm contact landing as the focal hit.",
+          "follow_through_4_8s": "4-8 s: Linh keeps her hand pinned under her grandmother's with her chin high, while the painted feather shadows drift wider across the net screen-right and the lamp smoke curls clean; the slow push-in closes a few percent so the joined hands grow in frame."
+        }
+      },
+      "use_range_s": [
+        1.0,
+        7.0
+      ]
+    },
+    {
+      "id": "b02",
+      "start": 6.0,
+      "dur": 7.0,
+      "v8_source": "b02",
+      "title_vi": "Đêm giỗ vỡ lễ",
+      "caption_vi": "Mười năm sau, đĩa lễ vỡ dưới chân bàn thờ bà; Linh ôm chuỗi hạt ngọc ánh xanh bị kéo thẳng xuống mặt hồ đen trong đêm.",
+      "link": "Mười năm sau lời hứa ở b01, bà nội đã khuất; sơ suất làm vỡ đĩa lễ đêm giỗ khiến Linh bị trách mắng và đánh thức ánh xanh trên chuỗi hạt ngọc bà để lại, rồi ánh hạt kéo cô ra khỏi bàn thờ xuống mặt hồ đen — cửa vào xứ Thanh Giang ở b03.",
+      "linh": "Linh 15 tuổi cao khoảng 40% khung hình ở điểm một phần ba phải trước bàn thờ, quỳ nghiêng mặt quay 3/4 sang trái; một tay ôm chuỗi hạt ngọc sát ngực, tay kia vươn sang trái đón chiếc bát hương đang chao đảo trên mép bàn thờ, ánh xanh #2fbfa5 chỉ vừa le lói ở chuỗi hạt. và bắt đầu kéo cô về phía cửa lạnh tối.",
+      "action_verb": "reaches for the toppling incense bowl while clutching the jade beads",
+      "staging": {
+        "linh_pos": "right third",
+        "linh_height_pct": 40,
+        "facing": "3/4 left"
+      },
+      "others_motion": "The incense bowl wobbles on the altar edge, tips past balance and crashes down spilling ash; altar flames gutter sideways in the door draught and incense smoke bends screen-left toward the open door. When the beads flare, their light pulls a thin glittering trail across the floor toward the open door.",
+      "route": "veo",
+      "camera": {
+        "move": "slow push-in",
+        "distance_percent": 5,
+        "direction": "forward past Linh and the toppled altar toward the cold doorway and black lake beyond",
+        "duration": 7.0
+      },
+      "elemental": [
+        "smoke",
+        "fire"
+      ],
+      "name_tag": null,
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "drone"
+        },
+        {
+          "t": 2.25,
+          "type": "boom"
+        },
+        {
+          "t": 5.25,
+          "type": "suckback"
+        }
+      ],
+      "music_note": "Lullaby reverbed and breaking with the ritual; score low drone under a low boom on the bowl's fall, then a suckback as the beads pull Linh into the dark.",
+      "cut_density": 0,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Ancestral altar room at night, one warm candle-and-lamp pool from frame-right lighting Linh, the altar and curling incense in one integrated painting; Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 40 percent of the frame height at the right third, kneeling in 3/4 left view facing the altar screen-left, one hand reaching toward a smoking incense bowl wobbling on the altar edge and the other clutching her grandmother's jade bead necklace at her chest where a faint jade-green glow #2fbfa5 just wakes on her chin and fingers; an intact offering plate waits on the floorboards below the altar edge, a black-and-white framed memorial photo of her late grandmother (the elderly woman from b01: grey hair bun, dark áo bà ba) hangs behind the altar, and an open door spills cold night air at far screen-left.",
+      "end_frame_delta_en": "Afterward the incense bowl lies toppled among shattered porcelain on the floorboards behind her, but Linh is no longer at the altar: drawn down into black water by the glowing beads, she sinks waist-deep at the dark lakeshore clutching the bright jade necklace to her chest, ripples of green light widening screen-right over the black surface as the empty muddy bank falls away behind her.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s: door draught bends the incense smoke screen-left, the altar flames flatten sideways, and the bowl rocks on the altar rim in two quick tilts and a long uneven pause; Linh's reaching hand stops a finger's width short of the rim while her other hand tightens on the beads.",
+          "impact_2_4s": "2-4 s, screen-left: first the bowl tips past balance, then it crashes onto the offering plate and shatters it in a burst of porcelain and ash; Linh snatches her reaching hand back and clutches the beads with both hands as their glow flares up her chin, flinching away from the falling pieces.",
+          "follow_through_4_8s": "4-8 s: ash settles over the shards and smoke keeps streaming screen-left through the doorway; then the bead glow surges and pulls Linh screen-left off her knees — first one stumbling step toward the cold door, a half-second stall as she clutches the necklace, then dragged through the dark toward the lake. She drops off the muddy bank into black water up to her waist, both hands still gripping the glowing beads high at her chest, as the push-in follows her past the empty shore into the widening green ripples."
+        }
+      },
+      "use_range_s": [
+        0.5,
+        7.5
+      ]
+    },
+    {
+      "id": "b03",
+      "start": 13.0,
+      "dur": 7.0,
+      "v8_source": "b03",
+      "title_vi": "Tộc Rùa xứ Thanh Giang",
+      "caption_vi": "Linh lạc vào Thanh Giang nơi các cụ Tộc Rùa trao mai rùa bản đồ — cô phải cứu Thần Kim Quy mới được về nhà.",
+      "link": "Cú bị hạt ngọc kéo xuống hồ đen ở b02 trôi Linh thẳng vào Xứ Thanh Giang, nơi Tộc Rùa đáp lời chuỗi hạt bằng chiếc mai rùa thiên mệnh — đạo cụ dẫn đường suốt phần còn lại.",
+      "linh": "Linh 15 tuổi cao khoảng 32% khung hình ở điểm một phần ba trái dưới bờ sương, kiễng chân trong vùng nước nông, mặt quay 3/4 sang phải; hai tay vươn lên đón chiếc mai rùa cổ chạm vân to bằng cái bát, ánh #2fbfa5 chưa chạm tới tay cô.",
+      "action_verb": "receives the engraved shell as the tortoise elder rises",
+      "staging": {
+        "linh_pos": "left third",
+        "linh_height_pct": 32,
+        "facing": "3/4 right"
+      },
+      "others_motion": "The tortoise elder rises out of the shallows screen-right, water sheeting off its colossal shell, then bows its great head low and shifts its front weight forward — the front drops as the weight shifts forward — lowering the engraved shell toward Linh; two more tortoise silhouettes loom in the fog behind, heads turning slowly toward the exchange.",
+      "route": "veo",
+      "camera": {
+        "move": "slow push-in",
+        "distance_percent": 6,
+        "direction": "forward toward the shell passing between the tortoise elder and Linh",
+        "duration": 7.0
+      },
+      "elemental": [
+        "fog",
+        "water"
+      ],
+      "name_tag": "Cụ Rùa",
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "drone"
+        },
+        {
+          "t": 3.0,
+          "type": "horn"
+        }
+      ],
+      "music_note": "Lullaby muffled to a faint hum through fog and shallow water; score low drone with a low horn as the shell changes hands.",
+      "cut_density": 0,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Cold fog exterior in desaturated teal and grey with deep blue-teal shadow fog, one cold diffuse moonlight source from above-right silver-lining mossy rock and still water in one integrated painting; Linh, a 15-year-old girl with a black chin-length bob, white t-shirt, dark rolled jeans and an empty canvas crossbody bag, occupies about 32 percent of the frame height at the left third, on tiptoe in the shallows in 3/4 right view reaching up with both hands; screen-right a colossal ancient tortoise elder has risen half out of the water lowering an engraved bowl-sized turtle shell, its etched map marks lit jade-green #2fbfa5, toward her empty hands, two more giant tortoise silhouettes looming in the fog behind.",
+      "end_frame_delta_en": "Afterward the engraved shell rests in Linh's two hands at her chest, its map marks lit jade-green and throwing green light up her face. The tortoise elder's head hangs bowed low at her eye level dripping into expanding shallows ripples, and Linh's crossbody bag hangs open at her hip ready to take the shell.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s: fog eddies part screen-right as the water between the rocks bulges upward; Linh rises on tiptoe in the shallows with both hands lifted, unevenly — breath held, fingers opening and closing once — while spray sheets off the rising dark mass behind the descending shell.",
+          "impact_2_4s": "2-4 s, screen-right: first the elder's front drops as its weight shifts forward onto its forelegs, then the engraved shell settles down into Linh's waiting hands in a pulse of jade light; Linh staggers half a step back under the weight and catches the shell against her chest, staring up screen-right at its lowered head.",
+          "follow_through_4_8s": "4-8 s: drips fall from the elder's chin in a thinning curtain, shallows ripples widen unevenly around Linh's ankles, and she lowers the shell toward her open bag still watching the great head; the fog behind closes over the two watching silhouettes as the push-in holds on the exchange."
+        }
+      },
+      "use_range_s": [
+        0.5,
+        7.5
+      ]
+    },
+    {
+      "id": "b04",
+      "start": 20.0,
+      "dur": 4.0,
+      "v8_source": "b04",
+      "title_vi": "Thác vàng mã Tam Giới",
+      "caption_vi": "Đeo mai rùa bên hông, Linh theo dấu bản đồ bước qua Cổng Tam Giới, bị thác vàng mã cuốn xuống dưới cánh Phượng Hoàng.",
+      "link": "Lần theo ký hiệu ba đồng tiền vàng khắc trên chiếc mai rùa nhận ở b03, Linh bước qua Cổng Tam Giới và bị dòng tín lực vàng mã cuốn thẳng tới Mỏ Kim Tiền ở b05.",
+      "linh": "Linh 15 tuổi cao khoảng 32% khung hình ở trung-tâm-trái giữa thác vàng mã Tam Giới, người xoáy theo dòng tiền giấy, mặt quay 3/4 sang phải hướng xuống dòng chảy; một tay nắm chặt miệng túi vải đeo chéo có mai rùa ánh #2fbfa5.",
+      "action_verb": "rides the paper-money fall clutching the shell bag",
+      "staging": {
+        "linh_pos": "left-center",
+        "linh_height_pct": 32,
+        "facing": "3/4 right"
+      },
+      "others_motion": "The Phoenix, a vast silhouette upper screen-right, folds both wings, sweeps down across the pale moon and beats hard once, tail streamers trailing; the paper-money stream twists tighter around its path while smoke and ash rush upward against the fall.",
+      "route": "veo",
+      "camera": {
+        "move": "slow tracking drift",
+        "distance_percent": 6,
+        "direction": "rightward and down following the paper-money waterfall",
+        "duration": 4.0
+      },
+      "elemental": [
+        "water",
+        "smoke"
+      ],
+      "name_tag": null,
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "whoosh"
+        },
+        {
+          "t": 2.25,
+          "type": "hit"
+        }
+      ],
+      "music_note": "Lullaby muffled and nearly drowned by the falling stream; score whoosh-led with one hit as the current quickens.",
+      "cut_density": 0,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Night sky at the swirling Tam Giới Gate in cold teal-grey storm tones with deep blue-teal shadow, one cold moonlight source from above rimming a great spiral vortex pouring a slanting waterfall of gold paper money and ancient coins down toward a huge pale moon in one integrated painting; Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 32 percent of the frame height at the left-center, tumbling along the paper-money stream in 3/4 right view with one hand gripping her canvas crossbody bag where the jade-green turtle shell #2fbfa5 glows at its mouth; upper screen-right the vast painted silhouette of the Phoenix just enters across the moon through cold smoke and drifting ash.",
+      "end_frame_delta_en": "Afterward Linh has dropped to the lower screen-right stretch of the paper-money stream, body leveling out of the tumble with one arm flung wide for balance and the glowing bag still gripped to her hip. The stream behind her arcs in a thinning ribbon of paper and coins, and the Phoenix silhouette now fills the moon screen-right with its wings just beginning their downbeat.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s, wide shot, silhouettes and tempo only: the vortex tightens and the paper stream first lifts in a slow spiral, then drops faster in uneven surges; Linh twists once along the stream clutching her bag, hair and shirt snapping upward against the fall.",
+          "impact_2_4s": "2-4 s, screen-right: the current quickens and a burst of coins and paper sheets past camera level; Linh drops faster than the stream around her, then throws one arm wide and levels her body, the glow at her hip flaring as she steadies.",
+          "follow_through_4_8s": "4-8 s: Linh rides the slanting ribbon downward screen-right with paper streaming past in long arcs, the Phoenix silhouette beats down across the moon behind her, and smoke keeps rushing upward against the fall as the tracking drift carries her toward the lower frame."
+        }
+      },
+      "use_range_s": [
+        2.0,
+        6.0
+      ]
+    },
+    {
+      "id": "b05",
+      "start": 24.0,
+      "dur": 5.0,
+      "v8_source": "b05",
+      "title_vi": "Phục kích Mỏ Kim Tiền",
+      "caption_vi": "Đáp trúng núi tiền của Thục Vương, Linh vung ánh mai rùa quật xích sắt từ cũi tù lùi băng cướp, xe tiền nổ tung mở đường cho cô chạy vào rừng.",
+      "link": "Thác tiền ở b04 đổ Linh thẳng xuống con đường đêm Mỏ Kim Tiền; thoát khỏi trận phục kích xe tiền triều đình giúp cô rẽ vào rừng đông nam theo lời mai rùa chỉ.",
+      "linh": "Linh 15 tuổi cao khoảng 38% khung hình ở điểm một phần ba trái bên bánh xe gỗ lớn, đứng bật dậy xoay người mặt quay 3/4 sang phải; hai tay giơ cao chiếc mai rùa sáng #2fbfa5 như ngọn đèn sắp quật ngang sang phải về phía băng cướp và xe cũi ở trung tâm.",
+      "action_verb": "swings the glowing shell in a wide arc at the robbers",
+      "staging": {
+        "linh_pos": "left third",
+        "linh_height_pct": 38,
+        "facing": "3/4 right"
+      },
+      "others_motion": "Two masked robbers advance screen-left from the cage cart, the first winding up a club overhead and the second gripping the cart chain; as the flare hits they throw their forearms up, recoil screen-right and stumble into bursting coin sacks, while the released chain whips across the road and the cart blasts apart behind them.",
+      "route": "veo",
+      "camera": {
+        "move": "slow lateral drift",
+        "distance_percent": 5,
+        "direction": "rightward across the ambush toward the whipping chain",
+        "duration": 5.0
+      },
+      "elemental": [
+        "fire",
+        "smoke"
+      ],
+      "name_tag": null,
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "stomp"
+        },
+        {
+          "t": 2.25,
+          "type": "hit"
+        },
+        {
+          "t": 3.0,
+          "type": "boom"
+        }
+      ],
+      "music_note": "Lullaby muffled like a far radio under stomps; score stomps land, then hit and boom on the swing and the cart blast.",
+      "cut_density": 1,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Night mine road flipping to a salmon-orange fire palette, one fierce warm firelight source from torches and a burning oil drum at frame-right lighting dust, coin sacks and an iron cage cart in one integrated painting while cold teal fog survives only at the far edges; Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 38 percent of the frame height at the left third beside a huge wooden cart wheel, rising into a swing in 3/4 right view with the jade-green turtle shell #2fbfa5 raised glowing overhead in both hands; center-frame the cage cart door is still shut with its heavy chain coiled at its side, two masked robbers advance from it with a club raised, and money mountains, a watchtower and a bronze drum dissolve into smoke behind.",
+      "end_frame_delta_en": "Afterward the cage-cart door hangs torn open, the heavy chain lies whipped across the road in a loose S with scattered coins glittering along it, and the blasted cart smolders screen-right with one wheel cracked. The robbers have vanished into the smoke at the road's edge, and Linh stands upright in follow-through turned toward the dark forest gap screen-right, shell still raised and glowing in her lowered hand.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s: torch flames flatten screen-left in the night draught and dust lifts off the road; the lead robber winds his club back overhead while Linh draws the glowing shell back over her shoulder beside the cart wheel — first a deep knee bend, a breath held, then the swing loading unevenly.",
+          "impact_2_4s": "2-4 s, screen-right: Linh whips the shell through a wide arc and the jade flare bursts across the robbers' faces; only after they throw their arms up and recoil does the cage door blow open and the heavy chain whip screen-right, knocking the second robber into the coin sacks.",
+          "follow_through_4_8s": "4-8 s: the cart blasts apart screen-right in a fountain of coins and sack cloth, the chain falls link by link across the road under gravity, and Linh lands out of her swing facing the forest gap with the shell trailing jade light, as the robbers scramble screen-right into smoke and embers rise through torchlight."
+        }
+      },
+      "use_range_s": [
+        1.5,
+        6.5
+      ]
+    },
+    {
+      "id": "b06",
+      "start": 29.0,
+      "dur": 6.0,
+      "v8_source": "b06",
+      "title_vi": "Đèn lồng Chú Cuội",
+      "caption_vi": "Giữa rừng đa đêm, Linh giơ đèn lồng giấy soi đường bên Chú Cuội dẫn tới Làng Đa dưới vầng trăng khổng lồ in bóng Chị Hằng.",
+      "link": "Chạy thoát về hướng đông nam khỏi Mỏ Kim Tiền ở b05, Linh bước vào rừng đa đêm nơi Chú Cuội trở thành bạn đồng hành và dẫn đường tới lối tắt hang yêu ở b07.",
+      "linh": "Linh 15 tuổi cao khoảng 35% khung hình ở điểm một phần ba phải rừng đa đêm, bước đi mặt quay 3/4 sang phải; tay phải giơ đèn lồng giấy ngang hông về phía trước, túi vải bên hông ló ánh mai rùa #2fbfa5 nhẹ.",
+      "action_verb": "lifts the paper lantern and lights the path ahead",
+      "staging": {
+        "linh_pos": "right third",
+        "linh_height_pct": 35,
+        "facing": "3/4 right"
+      },
+      "others_motion": "Chú Cuội strides screen-right beside her at frame-center with his axe over one shoulder, weight rocking side to side with each step, then plants his pointing hand forward toward the moonlit gap; hanging roots sway and fog banks drift between the trunks as they pass.",
+      "route": "veo",
+      "camera": {
+        "move": "slow lateral drift",
+        "distance_percent": 4,
+        "direction": "rightward travelling alongside Linh and Chú Cuội toward the moon",
+        "duration": 6.0
+      },
+      "elemental": [
+        "fire",
+        "mist"
+      ],
+      "name_tag": "Chú Cuội",
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "clap"
+        },
+        {
+          "t": 0.75,
+          "type": "clap"
+        },
+        {
+          "t": 2.25,
+          "type": "riser"
+        }
+      ],
+      "music_note": "Lullaby muffled like a far radio under claps; score clap layer with a short riser as the lantern flares.",
+      "cut_density": 0,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Banyan forest path at night, cold desaturated teal fog between dark trunks against one enormous pale moon, a single warm paper-lantern pool lighting the walkers in one integrated painting while cold moonlight from above-right rims hanging roots and leaves; Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 35 percent of the frame height at the right third, walking in 3/4 right view holding a glowing paper lantern at waist height, the jade-green turtle shell #2fbfa5 faintly glowing in her crossbody bag; at frame-center Chú Cuội in plain peasant clothes with his conical hat slung on his back and axe over one shoulder strides in a painted walking pose pointing ahead, and the huge moon filling the background right bears the soft painted silhouette of Chị Hằng.",
+      "end_frame_delta_en": "Afterward the lantern burns high at Linh's shoulder and its warm pool has widened to light the whole path opening screen-right, roots and wet leaves rimmed amber inside the fog. Linh and Chú Cuội have advanced screen-right into that lit opening, her raised lantern arm steady and her face turned up toward the moon gap she is lighting.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s: hanging roots sway in uneven drips of fog and the little lantern flame gutters at Linh's waist; first she takes one stride screen-right, then lifts the lantern in a slow arc to shoulder height while Chú Cuội's pointing arm swings forward beside her.",
+          "impact_2_4s": "2-4 s, screen-right: the lantern flares and its warm pool bursts wider along the path, rim-lighting roots and Linh's upturned face; Linh squints into the flare and holds the lantern higher, stepping into the lit opening as Chú Cuội shades his eyes and strides after her.",
+          "follow_through_4_8s": "4-8 s: the two walk screen-right inside the moving light pool, the lantern swaying with Linh's stride and fog parting unevenly ahead of the glow, while her bag's faint jade answer pulses once at her hip; the lateral drift keeps pace toward the moonlit gap."
+        }
+      },
+      "use_range_s": [
+        1.0,
+        7.0
+      ]
+    },
+    {
+      "id": "b07",
+      "start": 35.0,
+      "dur": 8.0,
+      "v8_source": "b07",
+      "title_vi": "Thạch Sanh: nhát rìu",
+      "caption_vi": "Thạch Sanh vung rìu chém thẳng vào ngọn lửa của Chằn Tinh trong hang yêu; Linh ôm mai rùa nép thấp sau lưng chàng, chống đỡ chờ khe hở.",
+      "link": "Lối tắt Cuội chỉ ở b06 xuyên thẳng qua cửa hang đèo núi bảo vệ Làng Đa, cuốn Linh vào giữa trận tử chiến của Thạch Sanh, Chằn Tinh và Lý Thông — cú rìu này mở ra nhịp Chằn Tinh gục ở b08.",
+      "linh": "Linh 15 tuổi cao khoảng 32% khung hình ở trung-tâm-trái tiền cảnh cửa hang, chồm thấp ngay sau Thạch Sanh, mặt quay 3/4 sang phải ngước về phía Chằn Tinh; hai tay ôm chặt túi mai rùa ánh #2fbfa5 ngang ngực, sẵn sàng luồn qua khe vách khi đường hở.",
+      "action_verb": "braces low behind Thạch Sanh with the shell raised",
+      "staging": {
+        "linh_pos": "left-center",
+        "linh_height_pct": 32,
+        "facing": "3/4 right"
+      },
+      "others_motion": "Thạch Sanh winds his axe back over his shoulder, leaps diagonally screen-right and drives the axe into the serpent's fire-wreathed foremost coil, then recoils into a crouched landing; the many-armed serpent Chằn Tinh rears its coils back, lunges, and recoils thrashing from the axe blow; Lý Thông leans out from behind the stone pillar lower screen-right, then shrinks back as sparks burst.",
+      "route": "veo",
+      "camera": {
+        "move": "slow push-in",
+        "distance_percent": 5,
+        "direction": "forward toward the axe clash above Linh",
+        "duration": 8.0
+      },
+      "elemental": [
+        "fire",
+        "smoke"
+      ],
+      "name_tag": "Thạch Sanh",
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "drone"
+        },
+        {
+          "t": 2.25,
+          "type": "horn"
+        },
+        {
+          "t": 2.25,
+          "type": "hit"
+        }
+      ],
+      "music_note": "Act 3 downbeat: lullaby muffled under the fight; score horn and hit land together on the axe strike.",
+      "cut_density": 1,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Demon cave pass at night in near-black rock shadow, one blazing warm firelight source from torches and burning debris at frame-right throwing sparks and smoke across the cave mouth in one integrated painting while cold teal darkness fills the rock edges; upper center Thạch Sanh, loincloth and axe drawn back in his wind-up, faces the many-armed serpent bulk of Chằn Tinh coiling reared across the right half of frame, Lý Thông's cold watching silhouette tucked behind a stone pillar lower screen-right; foreground at the left-center Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 32 percent of the frame height braced low behind Thạch Sanh in 3/4 right view clutching her canvas bag with the jade-green turtle shell #2fbfa5 glowing at her chest.",
+      "end_frame_delta_en": "Afterward the serpent's struck coils hang thrown back smoking at screen-right with axe sparks raining down through the smoke, and Thạch Sanh has landed crouched center-frame shielding the gap. Linh pushes halfway up from her brace behind him toward the cave-mouth light screen-right, shell still gripped at her chest, while Lý Thông's silhouette presses flat behind the pillar.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s: torch flames lean screen-left and embers stream unevenly through smoke; Thạch Sanh draws his axe back over his shoulder with weight shifting onto his rear foot, the serpent rears and tightens its coils screen-right, and Linh braces low behind him with knees bent under the shell bag.",
+          "impact_2_4s": "2-4 s, screen-right: Thạch Sanh leaps diagonally and drives the axe into the serpent's foremost coil wreathed in fire in a burst of sparks; Linh flinches hard behind him and throws one forearm up over the bag, holding her braced crouch as Lý Thông recoils behind the pillar.",
+          "follow_through_4_8s": "4-8 s: the serpent recoils thrashing screen-right through rolling smoke and its own fire spitting sideways, Thạch Sanh lands crouched in recoil and turns his body across the gap, and Linh pushes halfway up from behind him clutching the glowing shell toward the lit cave opening; embers gutter and settle as the push-in tightens on the clash."
+        }
+      },
+      "use_range_s": [
+        0.0,
+        8.0
+      ]
+    },
+    {
+      "id": "b08",
+      "start": 43.0,
+      "dur": 6.0,
+      "v8_source": "b07 (second half)",
+      "title_vi": "Thạch Sanh: Chằn Tinh gục",
+      "caption_vi": "Chằn Tinh gục xuống trong lửa và khói, cửa hang sập đổ sau lưng; Linh giương mai rùa soi đường chạy xuyên qua miệng hang vừa mở.",
+      "link": "Ngay sau cú rìu ở b07: yêu gục và miệng hang sập mở đường cho Linh chạy tiếp ra thung lũng Sơn–Thủy ở b09.",
+      "linh": "Linh 15 tuổi cao khoảng 35% khung hình ở trung-tâm-trái tiền cảnh cửa hang đang sập, chạy nghiêng mặt quay 3/4 sang phải về phía khe sáng; hai tay giương chiếc mai rùa ánh #2fbfa5 lên trước ngực soi đường qua khói lửa.",
+      "action_verb": "runs through the collapsing cave mouth with the shell lighting the way",
+      "staging": {
+        "linh_pos": "left-center",
+        "linh_height_pct": 35,
+        "facing": "3/4 right"
+      },
+      "others_motion": "The many-armed serpent Chằn Tinh, struck coils smoking, rears once screen-right then collapses in fire and smoke, its bulk slumping slack across the cave floor; cracked lintel slabs at the cave mouth tilt, cave in and crash down behind Linh in falling rock and dust; Thạch Sanh lands crouched from his recoil, then steps back clearing the gap with his axe lowered.",
+      "route": "veo",
+      "camera": {
+        "move": "slow tracking drift",
+        "distance_percent": 6,
+        "direction": "rightward following Linh through the collapsing cave mouth",
+        "duration": 6.0
+      },
+      "elemental": [
+        "fire",
+        "smoke",
+        "rock"
+      ],
+      "name_tag": "Chằn Tinh",
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "drone"
+        },
+        {
+          "t": 2.25,
+          "type": "boom"
+        },
+        {
+          "t": 4.5,
+          "type": "whoosh"
+        }
+      ],
+      "music_note": "Lullaby muffled under the collapse; score boom as the monster falls and the cave mouth caves in, then a whoosh out as Linh runs through.",
+      "cut_density": 1,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Demon cave pass at night continuing the axe strike aftermath, near-black rock shadow with one blazing warm firelight source from torches, burning debris and the struck serpent's fire at frame-right throwing sparks and smoke across the cave mouth in one integrated painting while cold teal darkness fills the rock edges; screen-right the many-armed serpent Chằn Tinh recoils smoking with coils thrown back from the axe blow, upper center Thạch Sanh crouched with axe lowered after his recoil; foreground at the left-center Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 35 percent of the frame height pushing up from her brace in 3/4 right view clutching her canvas bag with the jade-green turtle shell #2fbfa5 glowing at her chest, eyes on the lit gap beyond the cave mouth; cracked rock slabs brace the cave mouth lintel overhead.",
+      "end_frame_delta_en": "Afterward Chằn Tinh lies collapsed screen-right in fire and smoke, its charred coils slack across the cave floor, and the cave mouth behind Linh has caved in under fallen lintel slabs and rubble. Linh has run through to the lit opening beyond the mouth, shell raised forward throwing its jade pool ahead of her, while Thạch Sanh stands back in the smoke at frame-center clearing her path with his axe lowered.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s: torch flames lean screen-left and embers stream unevenly through rolling smoke; the struck serpent rears once screen-right then falters with coils smoking, cracked stones rattle on the lintel overhead, and Linh pushes up from her brace behind Thạch Sanh with the shell raised — first her knees straightening unevenly, a held breath, then her weight loading forward to run.",
+          "impact_2_4s": "2-4 s, screen-right: the serpent collapses in a burst of fire and smoke, its bulk slamming the cave floor; only after it falls do the lintel slabs crack and cave in behind Linh in falling rock and dust, and Linh flinches once then sprints screen-right under the falling debris with the shell lighting the way, Thạch Sanh recoiling back to clear her path.",
+          "follow_through_4_8s": "4-8 s: the collapsed monster burns low screen-right trailing smoke across the mouth while fallen slabs settle in dust and guttering sparks; Linh runs through the lit gap screen-right with the shell held forward throwing its jade pool ahead, hair and shirt snapping in the hot draught, as the tracking drift carries her out of the cave smoke."
+        }
+      },
+      "use_range_s": [
+        1.0,
+        7.0
+      ]
+    },
+    {
+      "id": "b09",
+      "start": 49.0,
+      "dur": 6.0,
+      "v8_source": "b08 (first half)",
+      "title_vi": "Núi Sơn Tinh",
+      "caption_vi": "Ra khỏi hang yêu, Linh bị mặt đất hất nghiêng giữa thung lũng khi Sơn Tinh dựng núi chắn lối vào Cây Đa Lớn, mưa xiên và sét quất qua khe đá.",
+      "link": "Thoát hang yêu ở b08, Linh đối diện nhịp đầu của đại chiến Sơn–Thủy xé nát lối vào Cây Đa Lớn: Sơn Tinh dựng núi chắn đường — sóng Thủy Tinh ở b10 và cú va chạm ở b11 theo ngay sau.",
+      "linh": "Linh 15 tuổi cao khoảng 22% khung hình ở trung-tâm-phải trên dải đá nứt, đang bước một bước thì mặt đất hất nghiêng người, mặt quay 3/4 sang trái ngước nhìn núi dựng lên; hai tay đưa chiếc mai rùa ánh #2fbfa5 ra trước ngực như ngọn la bàn rẽ sương, một tay vung ra giữ thăng bằng.",
+      "action_verb": "is thrown off balance as the ground lifts, looking up with the shell held forward",
+      "staging": {
+        "linh_pos": "right-center",
+        "linh_height_pct": 22,
+        "facing": "3/4 left"
+      },
+      "others_motion": "Sơn Tinh stands screen-left driving his weight forward with both arms raised, thrusting the jagged ridge wall upward in staggered rock slabs; loose stones and debris cascade down the rising wall, storm water surges beyond the valley, rain slants screen-left and lightning forks through tearing fog banks.",
+      "route": "veo",
+      "camera": {
+        "move": "slow push-in",
+        "distance_percent": 4,
+        "direction": "forward toward Linh on the cracked rock strip beneath the rising ridge",
+        "duration": 6.0
+      },
+      "elemental": [
+        "rock",
+        "lightning",
+        "rain",
+        "fog"
+      ],
+      "name_tag": "Sơn Tinh",
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "riser"
+        },
+        {
+          "t": 1.5,
+          "type": "thunder"
+        },
+        {
+          "t": 3.75,
+          "type": "thunder"
+        }
+      ],
+      "music_note": "Lullaby muffled under the gathering drone; score riser starts here, thunder clapping on beats as the ground lifts.",
+      "cut_density": 0,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Storm valley exterior in cold desaturated teal and grey under a near-black sky, one cold lightning flash from upper-left integrated into the painted light; screen-left the towering figure of Sơn Tinh in dark stone armor drives his weight forward with both arms raised, thrusting a wall of sharp mountain ridges up from the earth in staggered slabs with debris just starting to cascade; on a narrow cracked rock strip at the right-center, Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 22 percent of the frame height in 3/4 left view caught mid-step with the heaving ground just tilting her slab, face tilted up at the rising ridge, the jade-green turtle shell #2fbfa5 held forward at her chest cutting a small green path through thin fog, while slanting rain and dark storm water gather along the valley's right edge under forked lightning shapes in the sky.",
+      "end_frame_delta_en": "Afterward the ridge wall stands full height across the screen-left half, fresh rock slabs tilted and locked with debris settled at its base and rain streaming down the wet stone. The cracked strip under Linh has heaved upward and tilted, and she staggers screen-right caught off balance with one knee bent and the glowing shell still held forward at her chest, looking up screen-left at the finished mountain wall as lightning strobes the storm water beyond.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s, wide shot, silhouettes and path only: first rain slants harder screen-left and loose stones rattle on the cracked strip, then the ground heaves unevenly under Linh's boots while fog banks tear screen-right and lightning strobes the valley storm water; Linh staggers half a step with her arms windmilling once — left arm up, a stall, then the right arm thrown forward with the shell.",
+          "impact_2_4s": "2-4 s, screen-left: Sơn Tinh drives his weight forward and the ridge wall thrusts upward in staggered rock slabs, debris cascading screen-down and dust bursting across the strip; only after the first slabs lock does the ground slab under Linh tilt hard, and she drops to one knee then catches herself with the shell arm raised as lightning flashes through the rain.",
+          "follow_through_4_8s": "4-8 s: the mountain ridge locks in with falling pebbles and settling dust, rain sheets screen-left through lightning glare and storm water surges against the new rock wall; Linh scrambles upright on the heaved slab clutching the shell forward, gaze up screen-left, as the push-in closes on her braced figure beneath the risen wall."
+        }
+      },
+      "use_range_s": [
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "id": "b10",
+      "start": 55.0,
+      "dur": 8.0,
+      "v8_source": "b08 (second half)",
+      "title_vi": "Sóng Thủy Tinh",
+      "caption_vi": "Sóng Thủy Tinh gầm lên cuộn thành đầu rồng đổ ập xuống, Linh giơ mai rùa che mặt băng qua khe đá giữa cơn hồng thủy.",
+      "link": "Nửa sau của đại chiến cũ ở v8 b08: núi của Sơn Tinh ở b09 vừa dựng xong thì sóng của Thủy Tinh ập tới từ phía đối diện, và Linh phải băng qua khe đá giữa hai thế lực để tới Cây Đa Lớn ở b12.",
+      "linh": "Linh 15 tuổi cao khoảng 22% khung hình ở trung-tâm-trái khe đá giữa núi và đỉnh sóng, đứng chồm vững mặt quay 3/4 sang phải; hai tay giương chiếc mai rùa ánh #2fbfa5 lên che nửa mặt trước mưa bụi.",
+      "action_verb": "shields her face from the spray with the raised shell",
+      "staging": {
+        "linh_pos": "left-center",
+        "linh_height_pct": 22,
+        "facing": "3/4 right"
+      },
+      "others_motion": "Thủy Tinh stands tall on the wave crest screen-right, first raising one arm and drawing the dragon-crested wave back, then driving it screen-left toward the gap, and recoils standing as the crest breaks; the wave lunges, crashes on the rocks short of Linh and sucks back in foam.",
+      "route": "veo",
+      "chain_from": "b09 last frame",
+      "camera": {
+        "move": "slow push-in",
+        "distance_percent": 6,
+        "direction": "forward toward Linh caught between the ridge gap and the crashing wave",
+        "duration": 8.0
+      },
+      "elemental": [
+        "water",
+        "storm"
+      ],
+      "name_tag": "Thủy Tinh",
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "riser"
+        },
+        {
+          "t": 2.25,
+          "type": "thunder"
+        },
+        {
+          "t": 3.0,
+          "type": "hit"
+        }
+      ],
+      "music_note": "Lullaby muffled under riser and thunder; score riser continues, thunder and hit land on the wave crash.",
+      "cut_density": 1,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Storm flood exterior in cold desaturated teal and deep blue-green shadow under a black rain sky, continuing b09 last frame's risen ridge and storm light in one integrated painting with cold storm light from above-left sheening wet rock and churned spray; at the left edge the receding mountain wall of Sơn Tinh's risen ridge stands in rain fog, the right half holds a colossal wave cresting into a dragon-like head gathering screen-right but not yet crashed, Thủy Tinh silhouetted tall atop the crest with one arm raised; in the narrowing rock gap at the left-center Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 22 percent of the frame height in 3/4 right view braced on cracked rock holding the glowing jade-green turtle shell #2fbfa5 high before her face as the first spray reaches her.",
+      "end_frame_delta_en": "Afterward the dragon-crested wave lies broken in white sheets against the gap rocks short of Linh, backwash sucking foam screen-right off the cracked stone. The ridge wall at the left stands wet and steaming in rain, and Linh has stepped through the gap edge with the shell lowered from her face, turned screen-right toward the valley beyond.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s, wide shot, silhouettes and path only: first rain slants screen-left and foam sucks off the foreground rocks, then the wave draws back screen-right and its crest rears higher in uneven surges while lightning strobes the spray; Linh crouches in the gap lifting the glowing shell before her face as loose pebbles rattle down the ridge wall behind her.",
+          "impact_2_4s": "2-4 s, screen-left: Thủy Tinh drives the crest down and the wave lunges into the gap, crashing on the rocks short of Linh in a burst of spray and shattered debris; Linh braces and turns her shoulder into the blast, holding the shell shield high as rain hammers the ridge behind her and foam explodes around her boots.",
+          "follow_through_4_8s": "4-8 s: the broken wave sucks back screen-right trailing foam, debris and rain streaks through lightning light while the ridge wall sheds dripping stones screen-left; Linh lowers the shell a hand's width and steps screen-right through the wet gap, her whole figure advancing past the ridge edge as the push-in follows."
+        }
+      },
+      "use_range_s": [
+        0.0,
+        8.0
+      ]
+    },
+    {
+      "id": "b11",
+      "start": 63.0,
+      "dur": 8.0,
+      "v8_source": "b08 (clash, expanded)",
+      "title_vi": "Sơn Tinh – Thủy Tinh đại chiến",
+      "caption_vi": "Sơn Tinh dựng núi chặn nước, Thủy Tinh hô mưa bão cuộn sóng; giữa hai thần, Linh giơ cao mai rùa ngọc tìm đường qua khe đá.",
+      "link": "Từ b10: sóng của Thủy Tinh đập vào khe đá, giờ cả hai thần giáp mặt; Linh ôm mai rùa tìm đường qua giữa chiến trường để tới Cây Đa Lớn ở b12.",
+      "linh": "Linh 15 tuổi cao khoảng 18% khung hình ở điểm một phần ba trái trên sống đá nứt tiền cảnh, đứng mặt quay 3/4 sang phải hướng vào điểm va chạm, hai tay giơ cao chiếc mai rùa ánh #2fbfa5 qua đầu — lớn rõ như một vệt sáng giữa chiến trường, không quay lưng.",
+      "action_verb": "raises the glowing shell between the two gods",
+      "staging": {
+        "linh_pos": "left third",
+        "linh_height_pct": 18,
+        "facing": "3/4 right"
+      },
+      "others_motion": "Sơn Tinh on the rising cliff screen-left winds up hoisting a boulder overhead, hurls it screen-right and recoils his throwing arm; Thủy Tinh on the dragon wave screen-right sweeps one arm back coiling the wave, drives it screen-left and recoils standing as the crest takes the blow; a new rock wall rises center-frame between them.",
+      "route": "veo",
+      "chain_from": "b10 last frame",
+      "camera": {
+        "move": "wide crane-down then slow push-in",
+        "distance_percent": 10,
+        "direction": "from the clash overhead down toward Linh on the rock spine",
+        "duration": 8.0
+      },
+      "elemental": [
+        "water",
+        "lightning",
+        "rock",
+        "storm",
+        "explosion"
+      ],
+      "name_tag": null,
+      "sfx": [
+        {
+          "t": 1.5,
+          "type": "suckback"
+        },
+        {
+          "t": 2.25,
+          "type": "hit"
+        },
+        {
+          "t": 2.25,
+          "type": "thunder"
+        }
+      ],
+      "music_note": "Lullaby muffled and drowned at the peak; score suckback into the biggest hit of the film.",
+      "cut_density": 1,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Wide shot of a valley torn in two at night under cold teal storm light and deep blue-green shadow with salmon-orange lightning glare, one integrated painting; screen-left Sơn Tinh, a colossal mountain god in dark stone armor with a glowing ember-orange core, stands on a rising cliff gripping a huge boulder overhead at the top of his wind-up, while screen-right Thủy Tinh, a colossal sea lord in teal scale armor, stands on a dragon-headed wave arched over the valley with one arm drawn back; center-frame the rock wall has not yet risen and forked lightning cracks between the gods lighting the spray; foreground at the left third Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 18 percent of the frame height on a cracked rock spine in 3/4 right view lifting the faint jade-green glowing shell #2fbfa5 overhead in both hands toward the clash.",
+      "end_frame_delta_en": "Afterward the boulder is gone, shattered into falling debris arcs above the center of frame, and the dragon wave is split white against a newly risen rock wall at mid-valley. Linh stands further along the rock spine screen-right of where she started, shell still raised overhead streaming jade light into the spray, with rain and broken rock raining down around the gap she is crossing.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s, wide shot, huge silhouettes and paths only: Sơn Tinh draws his boulder arm back screen-left as loose rock rattles down the cliff, and Thủy Tinh coils the dragon wave back screen-right in two uneven heaves while rain slants and lightning builds between the gods; Linh lifts the glowing shell overhead on the rock spine, first rising on tiptoe, then holding the lift through a held beat.",
+          "impact_2_4s": "2-4 s: first Sơn Tinh hurls the boulder screen-right, then it shatters on the dragon crest center-frame in a white-orange spray burst; debris arcs outward, rain hammers the spine and lightning strobes the burst while Linh flinches on the spine but keeps the shell raised, its jade flare answering at the burst point.",
+          "follow_through_4_8s": "4-8 s: rock fragments and torn water fall screen-down under gravity, a rock wall shoulders up center-frame splitting the wave as debris rains down and lightning strobes the spray; Linh steps screen-right along the spine with the shell held high, a small bright figure advancing through rain as the crane-down settles toward her."
+        }
+      },
+      "use_range_s": [
+        0.0,
+        8.0
+      ]
+    },
+    {
+      "id": "b11r",
+      "start": 71.0,
+      "dur": 4.0,
+      "v8_source": "NEW insert from b08 clash (R7 reaction)",
+      "title_vi": "Linh phản ứng (insert)",
+      "caption_vi": "Mảnh đá và bọt sóng quất qua mặt Linh trong tích tắc đại chiến; mai rùa trong tay cô bùng sáng che chắn.",
+      "link": "Chèn phản ứng (R7): ngay sau cú va chạm lớn nhất ở b11, cận cảnh Linh hứng trọn mưa bụi và ánh mai bùng lên — payoff cảm xúc trước nhịp mở ấn Cây Đa ở b12.",
+      "linh": "Linh 15 tuổi cận cảnh cao khoảng 50% khung hình ở trung-tâm-trái, mặt quay 3/4 sang phải; tóc đen ngang cằm bị mưa bụi quất ngược sang phải, một tay giương mai rùa #2fbfa5 bùng sáng ở mép phải khung hình che trước mặt.",
+      "action_verb": "flinches as spray whips her hair, shell flaring in her raised hand",
+      "staging": {
+        "linh_pos": "left-center",
+        "linh_height_pct": 50,
+        "facing": "3/4 right"
+      },
+      "others_motion": "Sheets of spray and shattered droplets whip screen-right past her face, bounce off the flaring shell and recoil downward; lightning strobes the blurred clash of rock wall and broken wave behind her.",
+      "route": "veo",
+      "camera": {
+        "move": "locked close-up with slight push-in",
+        "distance_percent": 3,
+        "direction": "forward tightening on Linh's face and raised shell",
+        "duration": 4.0
+      },
+      "elemental": [
+        "water",
+        "storm"
+      ],
+      "name_tag": null,
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "hit"
+        },
+        {
+          "t": 0.75,
+          "type": "drone"
+        }
+      ],
+      "music_note": "Lullaby muffled, surfacing for one breath in the hit tail; score holds on the hit tail and a low drone under the insert.",
+      "cut_density": 0,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Tight close-up in the same cold storm light and driving spray as the wide clash, one integrated painting; Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 50 percent of the frame height at the left-center in 3/4 right view, her hair just lifting in the pressure before the blast, one raised hand at the frame-right edge lifting the turtle shell #2fbfa5 as its jade glow begins to flare; spray droplets hang mid-air and the broken wave and risen rock wall blur behind her in lightning light.",
+      "end_frame_delta_en": "Afterward Linh's hair streams plastered back screen-right and drips from her chin, her raised hand still shielding her with the shell flaring steady and bright at the frame edge. The spray that hit her has fallen past in droplets, and behind her blurred shoulder the split wave and risen rock wall smoke in lightning light while she holds her gaze screen-right with her jaw set.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s, close-up: pressure builds unevenly — first loose droplets stall mid-air and rain streaks slant screen-right past her face, then Linh's hair lifts strand by strand while spray sheets hover and lightning strobes the blurred rock wall behind her; her grip tightens on the shell raised at frame-right, its glow swelling against the dark.",
+          "impact_2_4s": "2-4 s: the spray blast and gritty debris hit screen-right and Linh flinches her head aside behind the raised shell as it flares white-jade; droplets and pebble chips bounce off the glow in a rattling fan around her face, rain sheets past her chin, and her free hand clutches the bag strap at her shoulder.",
+          "follow_through_4_8s": "4-8 s: the blast passes and Linh's hair streams back then settles dripping; falling droplets and small debris cross the lightning strobe behind her as she steadies her chin screen-right with the shell flare easing to a hard pulse, the slight push-in tightening on her wet face."
+        }
+      },
+      "use_range_s": [
+        0.0,
+        4.0
+      ]
+    },
+    {
+      "id": "b12",
+      "start": 75.0,
+      "dur": 8.0,
+      "v8_source": "b09 (both halves, merged)",
+      "title_vi": "Mở ấn Cây Đa + Thần Kim Quy thức tỉnh",
+      "caption_vi": "Tới gốc Cây Đa Lớn, Linh áp mai rùa vào ấn trên bộ rễ cổ thụ thiêu rụi bùa phong ấn; mắt Thần Kim Quy mở bừng ánh ngọc soi xuống cô.",
+      "link": "Vượt cơn cuồng nộ của Sơn–Thủy ở b09–b11r đưa Linh tới Cây Đa Lớn — nửa đầu và nửa sau của v8 b09 gộp thành một nhịp: mở ấn xong Thần Kim Quy thức tỉnh đặt ra câu hỏi trở về, rồi thẻ thơ ở b13 khép mạch truyện.",
+      "linh": "Linh 15 tuổi cao khoảng 40% khung hình ở điểm một phần ba trái dưới gốc đa, bước tới mặt quay 3/4 sang phải; hai tay đưa chiếc mai rùa sáng #2fbfa5 áp về phía mặt ấn trên rễ lớn bên phải, người đổ trọng lượng về phía trước.",
+      "action_verb": "presses the shell flat against the seal, then lowers her shielding arm to look into the opening eye",
+      "staging": {
+        "linh_pos": "left third",
+        "linh_height_pct": 40,
+        "facing": "3/4 right"
+      },
+      "others_motion": "Paper talismans wrapped along the roots smoke, ignite one after another screen-right and curl to ash; behind the roots the bound turtle god's brow trembles, its great eyelid cracks jade light, then snaps open screen-right and the massive head lifts as a shockwave of droplets and ash streams off wet scales; the opened eye settles its gaze down screen-left onto Linh.",
+      "route": "veo",
+      "camera": {
+        "move": "slow push-in, then slight pull-back",
+        "distance_percent": 6,
+        "direction": "forward toward Linh and the burning seal, then back as the awakened eye reveals above her",
+        "duration": 8.0
+      },
+      "elemental": [
+        "fire",
+        "smoke"
+      ],
+      "name_tag": "Thần Kim Quy",
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "drone"
+        },
+        {
+          "t": 1.5,
+          "type": "riser"
+        },
+        {
+          "t": 3.0,
+          "type": "hit"
+        },
+        {
+          "t": 4.5,
+          "type": "suckback"
+        },
+        {
+          "t": 5.25,
+          "type": "boom"
+        }
+      ],
+      "music_note": "Lullaby muffled under a rising drone as the seal burns; the score cuts out at the eye opening on a suckback, and hit/boom SFX carry the awakening alone.",
+      "cut_density": 1,
+      "start_frame_prompt_en": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark. Hollow beneath the giant banyan at night in near-black root shadows cut by cold teal fog leaking between the roots, one dim smoldering firelight source at a talisman edge integrated with the faint jade glow of the shell in one integrated painting; Linh, a 15-year-old girl with a black chin-length bob, white t-shirt and dark rolled jeans, occupies about 40 percent of the frame height at the left third in 3/4 right view stepping screen-right with both hands raising the glowing turtle shell #2fbfa5 toward the seal face on a thick root inches in front of her, paper talismans wrapped dark and only faintly smoking along the roots; behind the roots at frame-right the vast shadowed head of a bound turtle god lies still with eyes closed, talisman-covered in the smoke.",
+      "end_frame_delta_en": "Afterward the seal face is burned open in a blackened ring on the root, its edges glowing dull orange, talisman ash falling screen-right through dying embers. Behind the roots the turtle god's great eye stands fully open and glowing steady jade-green above Linh, its gaze settled down on her, while droplets stream off wet scales around her shoulders. Linh's shielding forearm is lowered and her face is tipped fully up into the eye's light, a single tear catching green on her cheek beside the dimmed shell at her side.",
+      "veo_prompt": {
+        "lock": "Vietnamese thủy mặc ink-wash painting on warm rice paper, expressive dry-brush strokes and ink splatter, grey ink tones with thin muted colour washes on key subjects only (ochre earth, teal-black water, jade #2fbfa5 light), misty atmospheric depth, big simple readable shapes, no text, no letters, no watermark.",
+        "motion": {
+          "anticipation_0_2s": "0-2 s: inside the root hollow cold fog drafts screen-left and one talisman edge smokes unevenly; Linh steps screen-right and raises the glowing shell in both hands toward the seal face — first a short reach, a pause to brace her front foot, then her weight pressing forward.",
+          "impact_2_4s": "2-4 s, screen-right: Linh presses the shell flat to the seal and a jade ring bursts outward along the roots; only after the ring touches each talisman do they ignite one by one running screen-right, and Linh recoils half a step shielding her face with her forearm as heat rolls past.",
+          "follow_through_4_8s": "4-8 s: flames gutter root to root into ash falling screen-right and embers settle under gravity; behind the roots the bound brow bulges once, then the great eye snaps open screen-right and a jade shockwave bursts screen-left hurling droplets and ash past Linh. First she throws her forearm fully across her eyes, then only after the blast passes does she lower it and look up into the steadied eye, as the slight pull-back reveals the god's gaze settled on her small lit figure."
+        }
+      },
+      "use_range_s": [
+        0.0,
+        8.0
+      ]
+    },
+    {
+      "id": "b13",
+      "start": 83.0,
+      "dur": 7.0,
+      "v8_source": "b10",
+      "title_vi": "Thẻ thơ + 想界",
+      "caption_vi": "Ánh xanh ngọc bùng mở trên nền đen thành thẻ thơ và đại tự 想界 — Tưởng Giới: Đứa Con Trở Về, khép lại vòng xoáy huyền thoại Việt bằng một thẻ đen.",
+      "link": "Khoảnh khắc Thần Kim Quy mở mắt ở b12 bung toàn bộ thế giới Tưởng Giới thành thẻ kết phim: không còn áp-phích thủy mặc, chỉ còn thẻ đen với vùng thơ bốn câu và vùng đại tự 想界 (đúng ngữ pháp hồi kết của clip tham chiếu).",
+      "linh": "Linh 15 tuổi rất nhỏ, bóng dáng cao khoảng 12% khung hình ở trung-tâm-trái sát mép dưới khung nền đen, quay nghiêng profile sang trái ôm mai rùa ngọc #2fbfa5 đã lụi sáng trước ngực; một trục sáng ngọc mảnh nối từ mai lên vùng đại tự ở trên.",
+      "action_verb": "stands tiny at the lower edge holding the dim shell",
+      "staging": {
+        "linh_pos": "left-center",
+        "linh_height_pct": 12,
+        "facing": "profile left"
+      },
+      "others_motion": "No other body moves in the black field; last orange embers drift up from below frame, thin out and die along the lower edge while the thin jade axis from the shell holds steady into the darkness.",
+      "route": "card",
+      "camera": {
+        "move": "static hold",
+        "distance_percent": 0,
+        "direction": "none, locked on the black verse card",
+        "duration": 7.0
+      },
+      "elemental": [
+        "embers"
+      ],
+      "name_tag": null,
+      "sfx": [
+        {
+          "t": 0.0,
+          "type": "drone"
+        }
+      ],
+      "music_note": "Lullaby clear again and alone under the verse card; score silent, with only a near-silent drone bed for room tone.",
+      "cut_density": 0,
+      "motion_notes": "Held card (0 cr): embers drift almost imperceptibly at the bottom edge, the jade axis holds steady then softens, and the 4-line verse card and the 想界 title are revealed in post over the black still; the generated card itself contains no text."
+    }
+  ]
+}

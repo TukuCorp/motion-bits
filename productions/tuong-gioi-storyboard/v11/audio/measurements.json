@@ -1,0 +1,77 @@
+{
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    ],
+    "format": {
+      "duration": "90.000000",
+      "size": "17280078"
+    }
+  },
+  "loudnorm": {
+    "input_i": "-14.04",
+    "input_tp": "-2.75",
+    "input_lra": "3.10",
+    "input_thresh": "-24.13",
+    "output_i": "-14.24",
+    "output_tp": "-2.71",
+    "output_lra": "3.00",
+    "output_thresh": "-24.30",
+    "normalization_type": "dynamic",
+    "target_offset": "0.24"
+  },
+  "ebur128_I_LRA_TP": [
+    "-70.0",
+    "0.0",
+    "-2.8"
+  ],
+  "mix_rms_checks": {
+    "rms_1s_at_b11_hit_65.0-66.0": -16.4,
+    "rms_1s_before_hit_63.0-64.0": -14.5,
+    "rms_1s_after_hit_67.0-68.0": -15.0,
+    "rms_cut_gap_79.7-80.1_excl_boom": -22.5,
+    "rms_cut_gap_81.0-82.9": -22.0,
+    "rms_b13_lullaby_84.0-89.0": -15.4,
+    "rms_b01_open_1.0-5.0": -13.9,
+    "rms_b12_drone_76.0-79.0": -14.8
+  },
+  "stems": {
+    "stem-bed-90.wav": {
+      "dur_s": 90.0,
+      "rms_bed_after_cut_80-90": -240.0,
+      "rms_0-6": -25.5,
+      "rms_63-71_b11": -20.5,
+      "rms_83-90_b13": -240.0
+    },
+    "stem-lullaby-90.wav": {
+      "dur_s": 90.0,
+      "rms_bed_after_cut_80-90": -22.8,
+      "rms_0-6": -20.8,
+      "rms_63-71_b11": -37.7,
+      "rms_83-90_b13": -21.3
+    },
+    "stem-sfx-90.wav": {
+      "dur_s": 90.0,
+      "rms_bed_after_cut_80-90": -25.8,
+      "rms_0-6": -31.7,
+      "rms_63-71_b11": -20.1,
+      "rms_83-90_b13": -34.9
+    }
+  },
+  "grid_check": {
+    "bpm": 80.0,
+    "n_downbeats": 30,
+    "first_downbeat": 0.0,
+    "last_downbeat": 87.0,
+    "n_beats": 120,
+    "n_hit_times": 29,
+    "hit_min": 8.25,
+    "hit_max": 80.25
+  }
+}

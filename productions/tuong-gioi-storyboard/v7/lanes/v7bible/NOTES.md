@@ -5,7 +5,7 @@ Outcome: **ok — all deliverables produced, 0 credits spent.**
 
 ## Credits and call count
 
-- Account: personal Pro `/u/1/` (tukumalu91@gmail.com, PRO), one Helium tab (id 1960418041), closed at the end (`browse tabs` list empty afterwards).
+- Account: personal Pro `/u/1/` (<personal-account>, PRO), one Helium tab (id 1960418041), closed at the end (`browse tabs` list empty afterwards).
 - **Balance before: 930** credits (`930 Google Flow credits`, header avatar / Account details, read before any generation).
 - **Balance after: 930** credits (read after all runs, independently via `runs/tools/flow_drive.js` balance step). **0 credits spent.**
 - No positive-cost generation was ever approved. Every NB3 agent reply stated Free / 0 credits before generating (e.g. “The credit cost for this generation is Free (0 credits)”, “I'll generate 1 image … (0 credits / Free)”). No Approve/Reject radios ever appeared on an image generation, so no Reject click was needed there.
