@@ -4,7 +4,13 @@ Short animated videos, small games and visual designs, made by agents with free/
 
 [![Tưởng Giới v11 teaser — watch on YouTube](https://img.youtube.com/vi/FIrWKs8Srvg/maxresdefault.jpg)](https://youtu.be/FIrWKs8Srvg)
 
-**▶ [Tưởng Giới · teaser v11 (fan-made)](https://youtu.be/FIrWKs8Srvg)** — Unlisted review cut, 90.0 s, 1080p, channel Tung Ho (@TH-jy9fj). Previous release: [teaser v8](https://youtu.be/1oqUfLw-eis) (Public, 60 s, 1440p). Non-commercial fan film inspired by Nhất Quang's novel *Tưởng Giới* (2022); not affiliated with the author or publisher.
+**▶ [Tưởng Giới · teaser v11 (fan-made)](https://youtu.be/FIrWKs8Srvg)** — ink + limited colour, Unlisted review cut, 90.0 s, 1080p.
+
+[![Tưởng Giới v8 teaser — watch on YouTube](https://img.youtube.com/vi/1oqUfLw-eis/maxresdefault.jpg)](https://youtu.be/1oqUfLw-eis)
+
+**▶ [Tưởng Giới – Đứa Con Trở Về · teaser v8 (fan-made)](https://youtu.be/1oqUfLw-eis)** — ink monochrome, Public, 60.0 s, 1440p.
+
+Both on channel Tung Ho (@TH-jy9fj). Non-commercial fan films inspired by Nhất Quang's novel *Tưởng Giới* (2022); not affiliated with the author or publisher.
 
 ## Two looks, same story
 
