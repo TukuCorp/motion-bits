@@ -65,16 +65,11 @@ Storyboard sketches (tracked SVGs, `v8/sketches/`):
 
 ## Pipeline
 
-```mermaid
-flowchart LR
-    Ref["Reference video<br/>teardown/ + transcripts"] --> Beats["Beat sheet<br/>10–12 beats, 1 set piece each"]
-    Beats --> Sketch["SVG sketches / keyframes<br/>identity lock, one visual token"]
-    Sketch --> Motion["Motion takes<br/>Veo F2V · HyperFrames · papercraft"]
-    Motion --> Assembly["Assembly<br/>ffmpeg concat, subs, music/SFX mix"]
-    Assembly --> QA["QA gate<br/>ffprobe + keyframes + loudness"]
-    QA --> Publish["Upload<br/>credits + licence lines"]
-    Games["games/studio/<br/>Claude-Code-Game-Studios"] -.-> Beats
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/architecture-light.svg">
+  <img alt="Architecture diagram" src=".github/assets/architecture-light.svg">
+</picture>
 
 Gates, in order: beat sheet approved → shot 1 passes a look check → full cut checked with ffprobe duration, loudness (−14 LUFS target) and keyframe screenshots actually opened. "Done" means a rendered file you have watched, not a script that ran.
 
