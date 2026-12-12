@@ -27,8 +27,6 @@ def skill_dirs():
     yield SRC / "alchaincyf_huashu-art-motion"
     yield SRC / "alexgreensh_anidoodle/skills/anidoodle"
     yield SRC / "JDhruv14_line-art-animation"
-    # Game template (Donchitos/Claude-Code-Game-Studios) lives whole in games/studio: its skills need
-    # its own .claude/scripts and hooks, and its `prototype` skill clashes with emilkowalski's.
 
 
 def main():

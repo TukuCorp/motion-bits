@@ -1,6 +1,6 @@
 # motion-bits
 
-Short animated videos, small games and visual designs, made by agents with free/local tools. One folder per production: script, shots, renders and QA evidence together, so any agent can pick a film up cold.
+Short animated videos and visual designs, made by agents with free/local tools. One folder per production: script, shots, renders and QA evidence together, so any agent can pick a film up cold.
 
 [![Tưởng Giới v11 teaser — watch on YouTube](https://img.youtube.com/vi/FIrWKs8Srvg/maxresdefault.jpg)](https://youtu.be/FIrWKs8Srvg)
 
@@ -80,7 +80,6 @@ Gates, in order: beat sheet approved → shot 1 passes a look check → full cut
 | `productions/tuong-gioi-storyboard/` | *Tưởng Giới* ink teaser, v5→v11 iterations; v8 is the public release, v11 the latest cut |
 | `productions/tuong-gioi/`, `…-binhngo/`, `…-haibatrung/` | Papercraft folklore shorts (shots, audio, check) |
 | `teardown/` | Frame-by-frame analysis of reference videos |
-| `games/studio/` | Claude-Code-Game-Studios template — open the agent in that folder; its own `CLAUDE.md` applies |
 | `scripts/` | Assembly, brief generators, skill installer |
 | `plans/` | Workflow run books (start with the v8 plan above) |
 | `source/` | Downloaded inputs + transcript library — **git-ignored, local only** |
@@ -92,7 +91,7 @@ Rendered media (`*.mp4`, `*.png`, `*.wav`, …) is git-ignored by design: **code
 
 | Layer | Tools |
 |---|---|
-| Scenes | `papercraft` (three.js pop-up diorama, `capture.py` → stills/MP4), `pixelcore` (pixel-art film/games) |
+| Scenes | `papercraft` (three.js pop-up diorama, `capture.py` → stills/MP4), `pixelcore` (pixel-art film) |
 | Video | HyperFrames (`npx hyperframes`, local render), ffmpeg 8 |
 | Style | `huashu-art-motion` (ink + 36 styles), `anidoodle` (32 hand-drawn styles), `line-art-animation` (SVG ink figures), `reverse-any-video`, `style-sampling`, `media-use` |
 | Design/motion | `impeccable`, `animate`, `choreograph`, `review-animations` |
