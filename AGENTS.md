@@ -7,6 +7,7 @@ Short animated videos and visual designs, made by agents with free/local tools.
 - **Video:** HyperFrames (`npx hyperframes`, local render). Skills: `hyperframes`, `hyperframes-cli`, `reverse-any-video`, `style-sampling`, `media-use`.
 - **Style skills (added 2026-12-09):** `huashu-art-motion` (ink and 36 art styles, film gate), `anidoodle` (32 hand-drawn code styles), `line-art-animation` (SVG ink figures).
 - **Design:** `impeccable` and the emilkowalski skills (`animate`, `choreograph`, `review-animations`, ...).
+- **Generated assets:** `/banana` (global skill): Nano Banana 3 stills, Veo clips and Flow Music through Flow, with a credit budget and ledger. Use it instead of the per-production Flow scripts.
 - **CLIs already on PATH:** ffmpeg 8, yt-dlp, Node 24, browse (Helium), hex.
 
 Skills are copies in `.claude/skills`, `.opencode/skills` and `.agents/skills` (Claude Code, OpenCode, agy). Re-sync from `_mb/src` clones with `python -X utf8 scripts/install_skills.py`; edit the list there, not the copies.
