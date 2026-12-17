@@ -4,7 +4,7 @@ Short animated videos and visual designs, made by agents with free/local tools.
 
 ## Stack
 - **Scenes:** `papercraft` skill (pop-up paper diorama, three.js; `capture.py` renders stills/MP4) and `pixelcore` (pixel-art films).
-- **Video:** HyperFrames (`npx hyperframes`, local render). Skills: `hyperframes`, `hyperframes-cli`, `reverse-any-video`, `style-sampling`, `media-use`.
+- **Video:** HyperFrames (`npx hyperframes`, local render). Skills: `hyperframes`, `hyperframes-cli`, `reverse-any-video`, `style-sampling`, `media-use`, and `reav` (measured, timecoded teardowns of a source video: cuts, pace, finish, sound; writes `teardown/` evidence and a recipe; run its `scripts/doctor.py` first).
 - **Style skills (added 2026-12-09):** `huashu-art-motion` (ink and 36 art styles, film gate), `anidoodle` (32 hand-drawn code styles), `line-art-animation` (SVG ink figures).
 - **Design:** `impeccable` and the emilkowalski skills (`animate`, `choreograph`, `review-animations`, ...).
 - **Generated assets:** `/banana` (global skill): Nano Banana 3 stills, Veo clips and Flow Music through Flow, with a credit budget and ledger. Use it instead of the per-production Flow scripts.

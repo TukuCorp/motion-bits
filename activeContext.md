@@ -408,3 +408,12 @@ Goal: brief `v11/briefs/v11music2.md` — `V/audio2/music-90.wav` (exactly 90.00
 ### Results (v11music2)
 - [x] `V/audio2/music-90.wav`: 90.000000 s clean instrumental (no vocal/SFX inside), −13.96 LUFS TP −2.75 dBTP LRA 9.2; bed cand4b (`1a3931c1…`) @0 s ebur16 0.787 picked, conform ×0.99502; cand3 test mixes rejected (inaudible opening / broken arc shape). Dip 62.50–63.00 centre −34.5 dBFS, gap 79.7–82.9 −240 dBFS, reprise corr 0.985. `stem-sfx-90.wav` 29 placements (biggest stack @63.0 stem). Review MP4 8.6 MB uploaded TG review (verified last item 12 Dec 02:43:27; script label-check false-negative). 0 cr, tabs closed. Details: `V/audio2/NOTES.md`.
 - [x] v11 FULL RUN DONE 2026-12-12: v11music2 (v8-style instrumental), v11asm QA pass (90.000 s, −14.1 LUFS), v11yt Unlisted https://youtu.be/FIrWKs8Srvg. Veo 200 cr total. Awaiting user review.
+
+## 2026-12-18 reav pilot (from reflect --social)
+
+Why: teardowns are hand-rolled (scene-threshold trials in `teardown/shots.md`), and the judge scored contact sheets at one frame per 2 s, so pacing and audio fit were guesses.
+
+- [x] Vendor reav (MIT, kunchenguid/reav @ 47d1145) via `scripts/install_skills.py reav`; `uv run .claude/skills/reav/scripts/doctor.py` reports nothing missing
+- [ ] Run reav on `source/source.mp4` (Paper Odyssey) into a fresh evidence dir under `_mb/`
+- [ ] Compare its shot count and cut times with `teardown/shots.md` (11 shots at scene 0.3); note where each is right
+- [ ] Keep reav for teardowns if it matches or beats the hand teardown; else remove it from `install_skills.py` and log why in `lessons.md`

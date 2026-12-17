@@ -27,6 +27,8 @@ def skill_dirs():
     yield SRC / "alchaincyf_huashu-art-motion"
     yield SRC / "alexgreensh_anidoodle/skills/anidoodle"
     yield SRC / "JDhruv14_line-art-animation"
+    # Added 2026-12-18 from reflect --social: measured, timecoded video teardowns (MIT, pinned 47d1145).
+    yield SRC / "kunchenguid_reav/skills/reav"
 
 
 def main():
