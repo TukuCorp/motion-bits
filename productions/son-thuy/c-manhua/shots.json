@@ -1,0 +1,851 @@
+{
+  "title": "Sơn Tinh – Thủy Tinh: Nước Dâng, Núi Lên",
+  "lane": "c-manhua",
+  "style": "1990s Hong Kong martial-arts manhua",
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "total_s": 86.0,
+  "captions": [
+    {
+      "shot": "s01",
+      "vi": "Đất Văn Lang, dưới triều Hùng Vương."
+    },
+    {
+      "shot": "s17",
+      "vi": "Nước dâng bao nhiêu, núi lên bấy nhiêu."
+    },
+    {
+      "shot": "s32",
+      "vi": "Hằng năm, nước lại dâng, núi Tản Viên lại cao hơn."
+    }
+  ],
+  "exchanges": [
+    {
+      "id": "setup",
+      "title": "Mở màn — lễ cầu hôn",
+      "direction": "L→R",
+      "swap": false,
+      "seconds": 10.5
+    },
+    {
+      "id": "x1",
+      "title": "Hiệp 1 — Nước tràn, núi chặn (Thủy Tinh đánh)",
+      "direction": "R→L",
+      "swap": false,
+      "seconds": 11.0
+    },
+    {
+      "id": "x2",
+      "title": "Hiệp 2 — Sơn Tinh giật núi phản công",
+      "direction": "L→R",
+      "swap": false,
+      "seconds": 11.0
+    },
+    {
+      "id": "x3",
+      "title": "Hiệp 3 — Sóng thần dâng, vách núi lên (Thủy Tinh đánh)",
+      "direction": "R→L",
+      "swap": false,
+      "seconds": 13.0
+    },
+    {
+      "id": "x4",
+      "title": "Hiệp 4 — Giao đấu giữa không trung",
+      "direction": "L→R",
+      "swap": false,
+      "seconds": 12.0
+    },
+    {
+      "id": "x5",
+      "title": "Hiệp 5 — Mỵ Nương gõ trống, mũi giáo nước (Thủy Tinh đánh)",
+      "direction": "R→L",
+      "swap": false,
+      "seconds": 9.0
+    },
+    {
+      "id": "x6",
+      "title": "Hiệp 6 — Núi dâng như nắm đấm, nước thoái",
+      "direction": "L→R",
+      "swap": false,
+      "seconds": 10.5
+    },
+    {
+      "id": "close",
+      "title": "Kết — Mùa nước lại dâng",
+      "direction": "R→L",
+      "swap": false,
+      "seconds": 9.0
+    }
+  ],
+  "takes": {
+    "T1": {
+      "shots": [
+        "s02",
+        "s03"
+      ],
+      "footage_s": 6.5,
+      "note": "setup: gifts first, late arrival"
+    },
+    "T2": {
+      "shots": [
+        "s05",
+        "s06",
+        "s07"
+      ],
+      "footage_s": 8.0,
+      "note": "exchange 1: water whip vs karst slabs"
+    },
+    "T3": {
+      "shots": [
+        "s09",
+        "s10",
+        "s11"
+      ],
+      "footage_s": 8.0,
+      "note": "exchange 2: hurled pinnacle split by spout"
+    },
+    "T4": {
+      "shots": [
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "footage_s": 8.0,
+      "note": "exchange 3: great wave vs rising wall"
+    },
+    "T5": {
+      "shots": [
+        "s19",
+        "s21",
+        "s22"
+      ],
+      "footage_s": 8.0,
+      "note": "exchange 4: mid-air hit, blow-apart, fall"
+    },
+    "T6": {
+      "shots": [
+        "s23",
+        "s25",
+        "s26"
+      ],
+      "footage_s": 7.0,
+      "note": "exchange 5: drum, water spear, crush"
+    },
+    "T7": {
+      "shots": [
+        "s27",
+        "s28",
+        "s29"
+      ],
+      "footage_s": 7.5,
+      "note": "exchange 6: peaks surge, wave breaks"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "dur": 2.5,
+      "exchange": "setup",
+      "framing": "extreme wide establishing",
+      "camera": "high crane down, slow push right",
+      "action": "wind-up — Dawn over Văn Lang delta: karst peaks screen-left, river and stilt houses screen-right, Đông Sơn drum rim in foreground; mist and smoke rise; no fighters yet.",
+      "phase": "wind-up",
+      "screen_direction": "L→R",
+      "characters": [
+        "none"
+      ],
+      "start_frame": "look/location.png",
+      "end_frame": "frames/s01_end.png",
+      "method": "still",
+      "sfx": "wind, distant bronze drum, far rooster",
+      "music": "low bronze-drum pulse, đàn bầu harmonic",
+      "transition": "slow dissolve in",
+      "caption": "Đất Văn Lang, dưới triều Hùng Vương."
+    },
+    {
+      "id": "s02",
+      "start": 2.5,
+      "dur": 3.5,
+      "exchange": "setup",
+      "framing": "wide two-shot, low angle",
+      "camera": "slow push-in from left",
+      "action": "wind-up — Sơn Tinh (screen-left) kneels before King Hùng's stilt palace and sets mountain gifts down; Mỵ Nương (centre-right) holds the betrothal sash; attendants raise bronze cups; warm hearth light.",
+      "phase": "wind-up",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh",
+        "my_nuong",
+        "king_hung",
+        "attendants"
+      ],
+      "start_frame": "frames/s02_start.png",
+      "end_frame": "frames/s02_end.png",
+      "method": "veo",
+      "sfx": "gong, cloth rustle, hearth crackle",
+      "music": "warm đàn tranh phrase enters",
+      "transition": "hard cut",
+      "take": "T1"
+    },
+    {
+      "id": "s03",
+      "start": 6.0,
+      "dur": 3.0,
+      "exchange": "setup",
+      "framing": "medium, low angle from river",
+      "camera": "whip pan right then tilt up to sky",
+      "action": "hit — Thủy Tinh rises out of the river at screen-right, soaked hair hanging, sees the betrothal sash around Sơn Tinh's shoulder; his face hardens and storm clouds coil behind him; Mỵ Nương turns toward him from the terrace.",
+      "phase": "hit",
+      "screen_direction": "L→R",
+      "characters": [
+        "thuy_tinh",
+        "my_nuong",
+        "son_tinh"
+      ],
+      "start_frame": "frames/s03_start.png",
+      "end_frame": "frames/s03_end.png",
+      "method": "veo",
+      "sfx": "water surge, low thunder roll",
+      "music": "warm phrase cuts to low string drone",
+      "transition": "hard cut",
+      "take": "T1"
+    },
+    {
+      "id": "s04",
+      "start": 9.0,
+      "dur": 1.5,
+      "exchange": "setup",
+      "framing": "insert, low angle",
+      "camera": "snap zoom, frame shake",
+      "action": "hit — Thủy Tinh's open palm slams flat on the river; a circular shock ring and ink splash fly out; behind him a wave rears. Drawn impact shapes, no letters, red flash on frame one.",
+      "phase": "hit",
+      "screen_direction": "L→R",
+      "characters": [
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s04_a.png",
+      "end_frame": "frames/s04_b.png",
+      "method": "sakuga",
+      "sfx": "palm slap on water, deep boom",
+      "music": "boom on downbeat; strings drop out",
+      "transition": "slam cut",
+      "fx": "code-drawn red impact frame, ink splash, circular speed ring"
+    },
+    {
+      "id": "s05",
+      "start": 10.5,
+      "dur": 2.5,
+      "exchange": "x1",
+      "framing": "wide, low angle from water level",
+      "camera": "fast push right toward Thủy Tinh",
+      "action": "wind-up — Thủy Tinh (screen-right) sweeps both arms; the river peels upward into a giant serpent-headed water whip that coils over his head toward screen-left; flooded stilt houses tilt below.",
+      "phase": "wind-up",
+      "screen_direction": "R→L",
+      "characters": [
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s05_start.png",
+      "end_frame": "frames/s05_end.png",
+      "method": "veo",
+      "sfx": "rising water roar, whip crack",
+      "music": "driving drum pattern, low brass",
+      "transition": "hard cut",
+      "take": "T2"
+    },
+    {
+      "id": "s06",
+      "start": 13.0,
+      "dur": 2.5,
+      "exchange": "x1",
+      "framing": "wide two-shot, low tilted angle",
+      "camera": "locked camera with impact shake",
+      "action": "hit — The water whip slams screen-right to screen-left; Sơn Tinh (screen-left) drives his staff down and a diagonal row of karst slabs erupts from the ridge to meet the wave; spray and stone shards explode at the contact point.",
+      "phase": "hit",
+      "screen_direction": "R→L",
+      "characters": [
+        "thuy_tinh",
+        "son_tinh"
+      ],
+      "start_frame": "look/hero-1.png",
+      "end_frame": "frames/s06_end.png",
+      "method": "veo",
+      "sfx": "stone eruption, enormous water smash",
+      "music": "brass hit on impact, drum roll",
+      "transition": "smash cut to impact",
+      "take": "T2",
+      "fx": "code-drawn white slash border, radial speed lines",
+      "hero": "hero-1 — opening clash"
+    },
+    {
+      "id": "s07",
+      "start": 15.5,
+      "dur": 3.0,
+      "exchange": "x1",
+      "framing": "wide, slightly high angle",
+      "camera": "pan left to right with receding water",
+      "action": "aftermath — Water bursts into white spray along the stone wall; Sơn Tinh skids back one step, heels ploughing two ink-black grooves in wet rock; below, stilt houses flood to their thresholds and villagers run up the dike.",
+      "phase": "aftermath",
+      "screen_direction": "R→L",
+      "characters": [
+        "son_tinh"
+      ],
+      "start_frame": "frames/s07_start.png",
+      "end_frame": "frames/s07_end.png",
+      "method": "veo",
+      "sfx": "spray downpour, sliding stone grit",
+      "music": "drums continue, low drone swells",
+      "transition": "hard cut",
+      "take": "T2"
+    },
+    {
+      "id": "s08",
+      "start": 18.5,
+      "dur": 3.0,
+      "exchange": "x1",
+      "framing": "extreme close insert, foreshortened",
+      "camera": "slow push-in, held on twos then freeze",
+      "action": "hit — The wave shapes itself into a colossal open water palm that claps down on a stilt house (screen-right toward left); ink-dripping fingers, splintering poles, a jagged drawn impact burst with no letters; freeze on contact in red and black.",
+      "phase": "hit",
+      "screen_direction": "R→L",
+      "characters": [
+        "none"
+      ],
+      "start_frame": "frames/s08_a.png",
+      "end_frame": "frames/s08_b.png",
+      "method": "sakuga",
+      "sfx": "house timber crack, water clap",
+      "music": "music drops to a single low hit; hold",
+      "transition": "freeze cut",
+      "fx": "code-drawn foreshortened palm speed lines, red/black freeze frame, no-letter impact burst"
+    },
+    {
+      "id": "s09",
+      "start": 21.5,
+      "dur": 2.5,
+      "exchange": "x2",
+      "framing": "medium wide, low angle",
+      "camera": "tilt up with rising arm",
+      "action": "wind-up — Sơn Tinh (screen-left) plants both feet, digs his toes into stone, grips a karst pinnacle and tears it whole from the ridge; dust and roots burst along the seam.",
+      "phase": "wind-up",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh"
+      ],
+      "start_frame": "frames/s09_start.png",
+      "end_frame": "frames/s09_end.png",
+      "method": "veo",
+      "sfx": "stone tearing, deep rumble",
+      "music": "rising strings, bronze bell",
+      "transition": "hard cut",
+      "take": "T3"
+    },
+    {
+      "id": "s10",
+      "start": 24.0,
+      "dur": 3.0,
+      "exchange": "x2",
+      "framing": "wide, extreme low angle from behind Sơn Tinh",
+      "camera": "whip pan left to right with the throw",
+      "action": "hit — Sơn Tinh hurls the karst pinnacle like a spear from screen-left toward screen-right; his foreshortened fist fills the left foreground; the rock tears a white speed-line gash across the storm sky.",
+      "phase": "hit",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh"
+      ],
+      "start_frame": "frames/s10_start.png",
+      "end_frame": "frames/s10_end.png",
+      "method": "veo",
+      "sfx": "huge whoosh, rock roar",
+      "music": "brass rise into hit",
+      "transition": "whip cut",
+      "take": "T3"
+    },
+    {
+      "id": "s11",
+      "start": 27.0,
+      "dur": 2.5,
+      "exchange": "x2",
+      "framing": "wide two-shot from behind the wave",
+      "camera": "snap pan right to Thủy Tinh",
+      "action": "aftermath — Thủy Tinh (screen-right) spins on the river and raises a spiralling water spout that splits the incoming rock in mid-air; shards spin outward; he grins through wet hair.",
+      "phase": "aftermath",
+      "screen_direction": "L→R",
+      "characters": [
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s11_start.png",
+      "end_frame": "frames/s11_end.png",
+      "method": "veo",
+      "sfx": "water cyclone, rock crack",
+      "music": "drums answer, cymbal crash",
+      "transition": "hard cut",
+      "take": "T3"
+    },
+    {
+      "id": "s12",
+      "start": 29.5,
+      "dur": 3.0,
+      "exchange": "x2",
+      "framing": "insert, upward angle",
+      "camera": "rapid zoom out then hold",
+      "action": "hit — The pinning moment of the split: the karst pinnacle cracks open and a flock of bronze-cut Lạc birds pours from the broken stone, wings splayed across white speed lines; drawn shard shapes and ink flecks; no letters.",
+      "phase": "hit",
+      "screen_direction": "L→R",
+      "characters": [
+        "none"
+      ],
+      "start_frame": "frames/s12_a.png",
+      "end_frame": "frames/s12_b.png",
+      "method": "sakuga",
+      "sfx": "stone crack, hundreds of wingbeats",
+      "music": "bright idiophone flutter over drums",
+      "transition": "match cut on wingbeat",
+      "fx": "code-drawn Lạc birds as moving sprites, jagged split border, ink flecks"
+    },
+    {
+      "id": "s13",
+      "start": 32.5,
+      "dur": 2.5,
+      "exchange": "x3",
+      "framing": "extreme wide, low angle",
+      "camera": "slow crane up with the wave",
+      "action": "wind-up — Thủy Tinh (screen-right) stands on the river surface with both arms raised; the whole flood draws back, then rears into a cliff-high wave whose crest curls into a water-only thuồng luồng serpent head; turtles and fish churn in the foam.",
+      "phase": "wind-up",
+      "screen_direction": "R→L",
+      "characters": [
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s13_start.png",
+      "end_frame": "frames/s13_end.png",
+      "method": "veo",
+      "sfx": "ocean suckback, thunder, creature hiss",
+      "music": "low strings swell, huge riser",
+      "transition": "hard cut",
+      "take": "T4"
+    },
+    {
+      "id": "s14",
+      "start": 35.0,
+      "dur": 2.5,
+      "exchange": "x3",
+      "framing": "wide two-shot, low angle",
+      "camera": "push left toward Sơn Tinh with shake",
+      "action": "hit — The wave drives screen-right to screen-left; Sơn Tinh (screen-left) slams his staff across his body and drops to one knee; the mountain ridge thrusts upward in echelon shelves; tiny villagers on a ledge hammer bamboo stakes into new rock.",
+      "phase": "hit",
+      "screen_direction": "R→L",
+      "characters": [
+        "thuy_tinh",
+        "son_tinh",
+        "villagers"
+      ],
+      "start_frame": "frames/s14_start.png",
+      "end_frame": "frames/s14_end.png",
+      "method": "veo",
+      "sfx": "wave roar, bamboo stakes hammered, drum",
+      "music": "brass and drums hit on the shelf rise",
+      "transition": "hard cut",
+      "take": "T4"
+    },
+    {
+      "id": "s15",
+      "start": 37.5,
+      "dur": 3.0,
+      "exchange": "x3",
+      "framing": "wide, high angle over the wall",
+      "camera": "crane down into spray",
+      "action": "aftermath — The wave slams into the rising rock wall and explodes upward in white spray, fish tails and turtle shells; water climbs both flanks; Sơn Tinh's shoulders sink under the crest, his grip reddening on the staff.",
+      "phase": "aftermath",
+      "screen_direction": "R→L",
+      "characters": [
+        "thuy_tinh",
+        "son_tinh"
+      ],
+      "start_frame": "frames/s15_start.png",
+      "end_frame": "frames/s15_end.png",
+      "method": "veo",
+      "sfx": "monumental water crash, falling debris",
+      "music": "drums at full weight, low horn",
+      "transition": "hard cut",
+      "take": "T4"
+    },
+    {
+      "id": "s16",
+      "start": 40.5,
+      "dur": 2.5,
+      "exchange": "x3",
+      "framing": "insert, extreme foreshortened",
+      "camera": "lock-off then 2-frame jitter",
+      "action": "hit — The wave's crest curls over the peak into a giant foreshortened water fist/claw about to smash down on Sơn Tinh; white water fingers, radiating speed lines, red flash frames; drawn claw-shape without letters.",
+      "phase": "hit",
+      "screen_direction": "R→L",
+      "characters": [
+        "none"
+      ],
+      "start_frame": "frames/s16_a.png",
+      "end_frame": "frames/s16_b.png",
+      "method": "sakuga",
+      "sfx": "water claw creak, thunder crack",
+      "music": "hit on the curl; brief silence after",
+      "transition": "slam cut",
+      "fx": "code-drawn water claw burst, red/black flash, radiating lines"
+    },
+    {
+      "id": "s17",
+      "start": 43.0,
+      "dur": 2.5,
+      "exchange": "x3",
+      "framing": "detail insert, low angle",
+      "camera": "slow push-in on the grip",
+      "action": "aftermath — Close on Sơn Tinh's bleeding hand wrapped around the plain dark-wood staff, bare feet rooted in cracked stone, tiny villagers on the ledge at his shoulder height beating a bronze drum and hauling bamboo stakes against the spray.",
+      "phase": "aftermath",
+      "screen_direction": "R→L",
+      "characters": [
+        "son_tinh",
+        "villagers"
+      ],
+      "start_frame": "frames/s17.png",
+      "end_frame": "frames/s17.png",
+      "method": "still",
+      "sfx": "rain on stone, tiny drum, rope strain",
+      "music": "drone and one clear bronze drum beat",
+      "transition": "cut on drum beat",
+      "caption": "Nước dâng bao nhiêu, núi lên bấy nhiêu."
+    },
+    {
+      "id": "s18",
+      "start": 45.5,
+      "dur": 2.0,
+      "exchange": "x4",
+      "framing": "medium wide, worm's-eye from below",
+      "camera": "fast tilt up with the jump",
+      "action": "wind-up — Sơn Tinh coils and launches off the summit from screen-left toward screen-right, body bent like a bow, huge stone-wrapped foreshortened fist filling the upper corner; drawn speed lines and ink flecks.",
+      "phase": "wind-up",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh"
+      ],
+      "start_frame": "frames/s18_a.png",
+      "end_frame": "frames/s18_b.png",
+      "method": "sakuga",
+      "sfx": "foot push-off, air rip",
+      "music": "drum roll accelerates",
+      "transition": "hard cut",
+      "fx": "code-drawn speed lines, dust burst, 2-frame smear"
+    },
+    {
+      "id": "s19",
+      "start": 47.5,
+      "dur": 2.0,
+      "exchange": "x4",
+      "framing": "wide, mid-air, Dutch tilt",
+      "camera": "snap zoom to contact then shake",
+      "action": "hit — Sơn Tinh's fist meets Thủy Tinh's descending water-cloaked heel-kick in mid-air at centre frame; both bodies fully visible and in contact; white shock ring explodes outward and the panel border shatters into ink shards.",
+      "phase": "hit",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh",
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s19_start.png",
+      "end_frame": "frames/s19_end.png",
+      "method": "veo",
+      "sfx": "bone-deep impact crack, thunder",
+      "music": "biggest brass hit begins",
+      "transition": "smash cut",
+      "take": "T5",
+      "fx": "code-drawn shattered panel border"
+    },
+    {
+      "id": "s20",
+      "start": 49.5,
+      "dur": 2.0,
+      "exchange": "x4",
+      "framing": "double-page spread freeze, low angle",
+      "camera": "dead-still freeze, slight breathing zoom",
+      "action": "hit — Freeze on the hit: two ink-black-and-ochre silhouettes locked at the fist and heel, jagged red, black and white no-letter impact shapes radiating outward, the forest ring below bent flat, clouds split apart; the whole page holds still for one breath.",
+      "phase": "hit",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh",
+        "thuy_tinh"
+      ],
+      "start_frame": "look/hero-2.png",
+      "end_frame": "look/hero-2.png",
+      "method": "sakuga",
+      "sfx": "impact tail, ringing silence",
+      "music": "music cuts to ringing held chord",
+      "transition": "freeze frame",
+      "fx": "code-drawn red/black freeze, burst shape, held 12 frames",
+      "hero": "hero-2 — biggest moment / both fighters in contact"
+    },
+    {
+      "id": "s21",
+      "start": 51.5,
+      "dur": 2.5,
+      "exchange": "x4",
+      "framing": "wide, mid-air",
+      "camera": "whip pan apart left/right",
+      "action": "hit — The freeze breaks: Sơn Tinh is blown back toward screen-left and Thủy Tinh spins down toward screen-right; a ring shockwave flattens trees and throws up a circle of river spray below.",
+      "phase": "hit",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh",
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s21_start.png",
+      "end_frame": "frames/s21_end.png",
+      "method": "veo",
+      "sfx": "blast wave, trees snapping",
+      "music": "drums resume, full brass",
+      "transition": "hard cut",
+      "take": "T5"
+    },
+    {
+      "id": "s22",
+      "start": 54.0,
+      "dur": 3.5,
+      "exchange": "x4",
+      "framing": "wide two-shot, low",
+      "camera": "pan left to right settling on foam",
+      "action": "aftermath — Sơn Tinh catches himself on a cliff edge at screen-left, one hand skidding in gravel; Thủy Tinh disappears under the flood at screen-right leaving a spinning foam whirlpool; rain thins over the flooded valley.",
+      "phase": "aftermath",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh",
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s22_start.png",
+      "end_frame": "frames/s22_end.png",
+      "method": "veo",
+      "sfx": "hand skid on rock, deep water gulp",
+      "music": "strings pull back, drone",
+      "transition": "hard cut",
+      "take": "T5"
+    },
+    {
+      "id": "s23",
+      "start": 57.5,
+      "dur": 2.5,
+      "exchange": "x5",
+      "framing": "medium, low angle on the terrace",
+      "camera": "push in on Mỵ Nương then tilt down to the water",
+      "action": "wind-up — Mỵ Nương stands on the palace terrace above the flood, betrothal sash raised in one hand, beating the bronze Đông Sơn drum with the other; drum ripples cross the water; below at screen-right Thủy Tinh roars and the flood coils into a single long water spear.",
+      "phase": "wind-up",
+      "screen_direction": "R→L",
+      "characters": [
+        "my_nuong",
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s23_start.png",
+      "end_frame": "frames/s23_end.png",
+      "method": "veo",
+      "sfx": "three bronze drum beats, rising water whine",
+      "music": "solo bronze drum answers rising strings",
+      "transition": "hard cut",
+      "take": "T6"
+    },
+    {
+      "id": "s24",
+      "start": 60.0,
+      "dur": 2.0,
+      "exchange": "x5",
+      "framing": "wide insert, low angle",
+      "camera": "fast whip pan right to left",
+      "action": "hit — Thủy Tinh hurls the water spear screen-right to screen-left at the terrace; Sơn Tinh leaps across in front of Mỵ Nương and takes the spear through his left shoulder; white flash, red ink burst, jagged no-letter impact shape.",
+      "phase": "hit",
+      "screen_direction": "R→L",
+      "characters": [
+        "thuy_tinh",
+        "son_tinh",
+        "my_nuong"
+      ],
+      "start_frame": "frames/s24_a.png",
+      "end_frame": "frames/s24_b.png",
+      "method": "sakuga",
+      "sfx": "spear hiss, wet impact thud",
+      "music": "brass stab cuts to lone drum",
+      "transition": "slam cut",
+      "fx": "code-drawn spear streak, red impact frame, splash"
+    },
+    {
+      "id": "s25",
+      "start": 62.0,
+      "dur": 2.0,
+      "exchange": "x5",
+      "framing": "medium close-up, low angle",
+      "camera": "slow push-in, slight handheld shake",
+      "action": "aftermath — Sơn Tinh stands with the water spear still in his left shoulder; he wraps his right hand around the water shaft and crushes it in his fist, spray bursting between his fingers; blood threads into the rain on his ochre tunic; behind him Mỵ Nương stands steady, drum mallet raised.",
+      "phase": "aftermath",
+      "screen_direction": "R→L",
+      "characters": [
+        "son_tinh",
+        "my_nuong"
+      ],
+      "start_frame": "look/hero-3.png",
+      "end_frame": "frames/s25_end.png",
+      "method": "veo",
+      "sfx": "water crushing in fist, rain, breath",
+      "music": "lone drum heartbeat under low strings",
+      "transition": "hard cut",
+      "take": "T6",
+      "hero": "hero-3 — close, violent and emotional detail"
+    },
+    {
+      "id": "s26",
+      "start": 64.0,
+      "dur": 2.5,
+      "exchange": "x5",
+      "framing": "wide low angle behind Sơn Tinh",
+      "camera": "tilt up with lightning reveal",
+      "action": "hit — Sơn Tinh straightens, dissolves the broken water spear in his fist; lightning opens the clouds and reveals the whole Tản Viên ridge rising in tiers behind him; Mỵ Nương lifts the sash; at right the flood gathers again.",
+      "phase": "hit",
+      "screen_direction": "R→L",
+      "characters": [
+        "son_tinh",
+        "my_nuong",
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s26_start.png",
+      "end_frame": "frames/s26_end.png",
+      "method": "veo",
+      "sfx": "thunder crack, rock grinding upward",
+      "music": "full brass and drum theme surges",
+      "transition": "hard cut",
+      "take": "T6"
+    },
+    {
+      "id": "s27",
+      "start": 66.5,
+      "dur": 2.5,
+      "exchange": "x6",
+      "framing": "extreme wide, low angle across the valley",
+      "camera": "push left to right along the rising peaks",
+      "action": "wind-up — Sơn Tinh (screen-left) plants both palms on the summit; peak after karst peak thrusts upward from left to right in echelon, dust and birds bursting from the slopes; at far right Thủy Tinh gathers one last sky-high wall of water with a water-dragon head.",
+      "phase": "wind-up",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh",
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s27_start.png",
+      "end_frame": "frames/s27_end.png",
+      "method": "veo",
+      "sfx": "mountain range rising, ocean roar",
+      "music": "massive riser into final brass",
+      "transition": "hard cut",
+      "take": "T7"
+    },
+    {
+      "id": "s28",
+      "start": 69.0,
+      "dur": 2.5,
+      "exchange": "x6",
+      "framing": "wide two-shot, extreme low angle",
+      "camera": "push-in toward the clash, impact shake",
+      "action": "hit — Sơn Tinh pushes both palms forward; tiered karst peaks surge screen-left to screen-right like a fist of mountains into the wave; the water-dragon head shatters into foam against the cliffs; white spray and rock dust fill the frame.",
+      "phase": "hit",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh",
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s28_start.png",
+      "end_frame": "frames/s28_end.png",
+      "method": "veo",
+      "sfx": "colossal rock-on-water smash",
+      "music": "final brass hit sustained",
+      "transition": "smash cut",
+      "take": "T7"
+    },
+    {
+      "id": "s29",
+      "start": 71.5,
+      "dur": 2.5,
+      "exchange": "x6",
+      "framing": "extreme wide, high angle",
+      "camera": "crane back and down",
+      "action": "aftermath — The flood is driven back down the slope toward screen-right; Thủy Tinh is swept away backward, arms flung, dissolving into foam; the mountain range stands huge with tiny Sơn Tinh on the summit; drowned stilt rooftops emerge with foam beards.",
+      "phase": "aftermath",
+      "screen_direction": "L→R",
+      "characters": [
+        "son_tinh",
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s29_start.png",
+      "end_frame": "frames/s29_end.png",
+      "method": "veo",
+      "sfx": "flood receding, foam hiss, timber creak",
+      "music": "brass decays into drone",
+      "transition": "hard cut",
+      "take": "T7"
+    },
+    {
+      "id": "s30",
+      "start": 74.0,
+      "dur": 3.0,
+      "exchange": "x6",
+      "framing": "double-page spread, low angle",
+      "camera": "hold then slow pull-back",
+      "action": "hit — Climactic double-spread freeze: the water-dragon head breaking apart on a karst peak, drawn jagged white, red and black no-letter impact shapes filling the sky, spray frozen mid-air; then the white settles into falling fish.",
+      "phase": "hit",
+      "screen_direction": "L→R",
+      "characters": [
+        "none"
+      ],
+      "start_frame": "frames/s30_a.png",
+      "end_frame": "frames/s30_b.png",
+      "method": "sakuga",
+      "sfx": "final shatter, cascade falling",
+      "music": "last chord, then silence",
+      "transition": "ink-wipe cut",
+      "fx": "code-drawn double-spread burst, red/black flash, settling fish sprites"
+    },
+    {
+      "id": "s31",
+      "start": 77.0,
+      "dur": 5.5,
+      "exchange": "close",
+      "framing": "extreme wide, symmetrical hold",
+      "camera": "very slow pull-back",
+      "action": "aftermath — Yearly return: autumn dusk, the river rises once more from screen-right toward Tản Viên; a far wave crest breaks on the same cliffs; on screen-left Sơn Tinh stands tiny and unmoved on the peak, staff planted, one rock shelf higher; rain, reeds and red sunset clouds move.",
+      "phase": "aftermath",
+      "screen_direction": "R→L",
+      "characters": [
+        "son_tinh",
+        "thuy_tinh"
+      ],
+      "start_frame": "frames/s31.png",
+      "end_frame": "frames/s31.png",
+      "method": "still",
+      "sfx": "rain, distant surf, one far drum",
+      "music": "quiet đàn bầu and low drum pulse",
+      "transition": "fade from ink",
+      "fx": "code-drawn rain, reeds, water-level shimmer, ink-border vignette",
+      "hold": true
+    },
+    {
+      "id": "s32",
+      "start": 82.5,
+      "dur": 3.5,
+      "exchange": "close",
+      "framing": "caption card over ink field",
+      "camera": "static with breathing ink-splash drift",
+      "action": "aftermath — Closing caption card over a dense black-ink splash and a single bronze Lạc-bird silhouette on warm parchment; code-set Vietnamese caption fades in; slow fade to black.",
+      "phase": "aftermath",
+      "screen_direction": "R→L",
+      "characters": [
+        "none"
+      ],
+      "start_frame": "cards/card_close.png",
+      "end_frame": "cards/card_close.png",
+      "method": "card",
+      "sfx": "wind down, single drum tail",
+      "music": "đàn bầu resolves alone",
+      "transition": "fade to black",
+      "caption": "Hằng năm, nước lại dâng, núi Tản Viên lại cao hơn."
+    }
+  ]
+}

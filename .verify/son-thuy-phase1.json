@@ -1,0 +1,48 @@
+{
+  "task": "son-thuy phase 1 text and code",
+  "claims": [
+    {
+      "id": "lint-a-anime",
+      "claim": "a-anime shot list passes its lint",
+      "run": "cd productions/son-thuy/a-anime && python -X utf8 lint_shots.py"
+    },
+    {
+      "id": "test-a-anime",
+      "claim": "a-anime motion test is 4-6 s at 1920x1080",
+      "run": "ffprobe -v error -show_entries stream=width,height,duration -of csv=p=0 productions/son-thuy/a-anime/test/sakuga.mp4",
+      "expect_output": "^1920,1080,(4|5)\\.\\d+|^1920,1080,6\\.0+"
+    },
+    {
+      "id": "lint-b-elemental",
+      "claim": "b-elemental shot list passes its lint",
+      "run": "cd productions/son-thuy/b-elemental && python -X utf8 lint_shots.py"
+    },
+    {
+      "id": "test-b-elemental",
+      "claim": "b-elemental motion test is 4-6 s at 1920x1080",
+      "run": "ffprobe -v error -show_entries stream=width,height,duration -of csv=p=0 productions/son-thuy/b-elemental/test/sakuga.mp4",
+      "expect_output": "^1920,1080,(4|5)\\.\\d+|^1920,1080,6\\.0+"
+    },
+    {
+      "id": "lint-c-manhua",
+      "claim": "c-manhua shot list passes its lint",
+      "run": "cd productions/son-thuy/c-manhua && python -X utf8 lint_shots.py"
+    },
+    {
+      "id": "test-c-manhua",
+      "claim": "c-manhua motion test is 4-6 s at 1920x1080",
+      "run": "ffprobe -v error -show_entries stream=width,height,duration -of csv=p=0 productions/son-thuy/c-manhua/test/sakuga.mp4",
+      "expect_output": "^1920,1080,(4|5)\\.\\d+|^1920,1080,6\\.0+"
+    },
+    {
+      "id": "compile",
+      "claim": "all staged son-thuy scripts compile",
+      "run": "git diff --cached --name-only -- productions/son-thuy | grep '\\.py$' | xargs python -X utf8 -m py_compile"
+    },
+    {
+      "id": "no-private",
+      "claim": "no emails or Flow project links in the staged son-thuy files",
+      "run": "! git diff --cached -- productions/son-thuy | grep -nE '[A-Za-z0-9._%+-]+@(gmail|allotropevc)\\.|flow\\.google\\.com/u/[0-9]+/project/[0-9a-f]{8}'"
+    }
+  ]
+}

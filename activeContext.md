@@ -417,3 +417,16 @@ Why: teardowns are hand-rolled (scene-threshold trials in `teardown/shots.md`), 
 - [ ] Run reav on `source/source.mp4` (Paper Odyssey) into a fresh evidence dir under `_mb/`
 - [ ] Compare its shot count and cut times with `teardown/shots.md` (11 shots at scene 0.3); note where each is right
 - [ ] Keep reav for teardowns if it matches or beats the hand teardown; else remove it from `install_skills.py` and log why in `lessons.md`
+
+## 2026-12-19 son-thuy: three 75-90 s films, Son Tinh vs Thuy Tinh (necro, DeepSeek V4.1 Flash high)
+
+Why: the user wants three style options (anime, elemental adventure, Hong Kong manhua) to review in Google Photos. Claude weekly quota: 29% left at start, stop line 26%.
+
+- [x] Phase 1, 0 credits (done 2026-12-19, reported by the lanes; not all checked by Claude): lanes sta / stb / stc make story, shot list, look, sheets, hero frames, free motion test (`productions/son-thuy/brief-*.md`)
+- [ ] Claude checks the three boards and tests, uploads to album "son-thuy review"
+- [x] USER set the Veo budget 2026-12-19: 330 credits total (about 10 takes per film + 3 shared retakes), `--budget 330 --project son-thuy`
+- [x] Commit and push phase 1 text and code; user said push before the boards were reviewed (user request 2026-12-19; plain git, no PR; stage by name, scan for emails/balances first)
+- [ ] USER gate: approve the three looks in the album before any paid take
+- [ ] Phase 2: keyframes, Veo takes, sakuga sequences, per option
+- [ ] Phase 3: instrumental score, SFX, assembly, QA (ffprobe, strips, loudness)
+- [ ] Upload three finals to the album; log results here

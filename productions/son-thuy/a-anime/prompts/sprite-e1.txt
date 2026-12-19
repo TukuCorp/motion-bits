@@ -1,0 +1,18 @@
+Generate ONE image with Nano Banana 3 (free). Image 1 is the style only: crisp variable-weight ink outlines, flat two-tone cel shading with hard edges, clean theatrical Japanese cel-animation finish; do not copy its landscape or colours. Image 2 is the character SƠN TINH: his face, short black beard, black topknot with two worn brown pheasant feathers, spiral forearm tattoos, faded earth-ochre short pullover tunic with bronze clasp, wrapped dark cloth, bronze belt buckle and armlets, bare feet, plain dark-wood staff with bronze bands; keep his design exactly.
+
+A sprite sheet of consecutive key poses for hand-drawn frame-by-frame action, 16:9 widescreen image, strict grid of 4 columns by 3 rows of equal cells, no borders and no grid lines. Read cells left to right, top row first, then middle row, then bottom row: poses 1 to 12. Every cell has a completely flat, uniform chroma-green background #00FF00 with no shadow, no gradient and no scenery. Same man, same costume, same scale and proportions in every cell; full body in each cell at about 80 percent of the cell height, feet on a consistent baseline near the bottom of the cell, wide empty green margins all around the figure. He faces RIGHT (toward an opponent off-screen to the right) in every pose.
+
+Cell 1: guard stance — side-on facing right, feet shoulder-width apart, staff planted vertically in his forward hand, calm.
+Cell 2: anticipation — weight sinks back onto his rear foot, torso twists, shoulder pulls back, staff lifted behind his hip, eyes locked to the right.
+Cell 3: deep wind-up — low coiled crouch, staff angled down and back, free hand open in front for balance, rear heel dug in.
+Cell 4: launch — body stretching forward off the back foot, leading knee driving up, staff swinging forward in a wide arc, tunic hems and feather tips whipping back.
+Cell 5: thrust — full lunge to the right, front knee bent deep, rear leg straight, staff driven forward horizontally at chest height, tunic and feathers flying back.
+Cell 6: high block — braced on both feet leaning back, staff held horizontally overhead in both hands as if absorbing a heavy downward blow, knees bent, heels skidding.
+Cell 7: stone catch — deep low squat facing right, left palm pressed to the ground, staff planted upright in front, head up, shoulders braced.
+Cell 8: pivot sweep — torso twisted, weight on the front foot, staff sweeping low in a wide arc to the right, free arm flung back for balance, tunic whirling.
+Cell 9: rising strike — driving upward out of bent legs, staff angled up and forward in both hands, free shoulder lifting, feathers trailing.
+Cell 10: follow-through hold — long balanced lunge to the right, staff extended forward, tunic settling, calm face.
+Cell 11: recover to guard — upright side-on stance facing right, staff planted vertically, relaxed, calm.
+Cell 12: completely empty flat chroma-green cell.
+
+Style: crisp tapered ink outlines around every silhouette, flat two-tone cel shading with hard shadow edges, bold readable action silhouettes, natural human anatomy with no extra limbs, no motion blur, no text, no letters, no numbers, no watermark.

@@ -1,0 +1,77 @@
+{
+ "fps": 24,
+ "frames": 120,
+ "duration": 5.0,
+ "keys": [
+  {
+   "key": "k1",
+   "phase": "windup",
+   "start_frame": 0,
+   "frames": 24,
+   "seconds": 1.0,
+   "camera_step": 3,
+   "note": "wind-up, tense push-in on threes (8 x 3 f)",
+   "source": "test\\chain\\k1-windup.png"
+  },
+  {
+   "key": "k2",
+   "phase": "launch",
+   "start_frame": 24,
+   "frames": 12,
+   "seconds": 0.5,
+   "camera_step": 2,
+   "note": "launch, faster push-in on twos, spear streaks in",
+   "source": "test\\chain\\k2-launch.png"
+  },
+  {
+   "key": "k3",
+   "phase": "smear",
+   "start_frame": 36,
+   "frames": 2,
+   "seconds": 0.083,
+   "camera_step": 1,
+   "note": "model-drawn smear frame on ones",
+   "source": "test\\chain\\k3-smear.png"
+  },
+  {
+   "key": "k4",
+   "phase": "contact",
+   "start_frame": 38,
+   "frames": 6,
+   "seconds": 0.25,
+   "camera_step": 1,
+   "note": "contact, hit shake on ones then short hold",
+   "source": "test\\chain\\k4-contact.png"
+  },
+  {
+   "key": "k5",
+   "phase": "impact",
+   "start_frame": 44,
+   "frames": 2,
+   "seconds": 0.083,
+   "camera_step": 1,
+   "note": "model-painted two-colour impact frame, two frames",
+   "source": "test\\chain\\k5-impact.png"
+  },
+  {
+   "key": "k6",
+   "phase": "aftermath",
+   "start_frame": 46,
+   "frames": 18,
+   "seconds": 0.75,
+   "camera_step": 3,
+   "note": "aftermath, push-in on threes with settling shake",
+   "source": "test\\chain\\k6-aftermath.png"
+  },
+  {
+   "key": "k7",
+   "phase": "recovery",
+   "start_frame": 64,
+   "frames": 56,
+   "seconds": 2.333,
+   "camera_step": 3,
+   "note": "recovery guard, slow push-in on threes then hold",
+   "source": "test\\chain\\k7-recovery.png"
+  }
+ ]
+}

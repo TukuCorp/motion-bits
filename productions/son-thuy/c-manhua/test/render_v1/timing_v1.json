@@ -1,0 +1,212 @@
+{
+  "version": "v1",
+  "frames": 120,
+  "seconds": 5.0,
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "modes_frames": {
+    "threes": 45,
+    "twos": 22,
+    "ones": 10,
+    "hold": 43
+  },
+  "phases": [
+    {
+      "key": "K0",
+      "label": "opening braced clash",
+      "phase": "wind-up",
+      "start_frame": 0,
+      "frames": 6,
+      "start_s": 0.0,
+      "end_s": 0.25,
+      "exposure": "threes(3f)",
+      "zoom": [
+        1.05,
+        1.065
+      ]
+    },
+    {
+      "key": "K1",
+      "label": "wind-up coil (anticipation)",
+      "phase": "wind-up",
+      "start_frame": 6,
+      "frames": 24,
+      "start_s": 0.25,
+      "end_s": 1.25,
+      "exposure": "threes(3f)",
+      "zoom": [
+        1.065,
+        1.13
+      ]
+    },
+    {
+      "key": "K2",
+      "label": "launch",
+      "phase": "hit",
+      "start_frame": 30,
+      "frames": 6,
+      "start_s": 1.25,
+      "end_s": 1.5,
+      "exposure": "twos(2f)",
+      "zoom": [
+        1.13,
+        1.165
+      ]
+    },
+    {
+      "key": "K3",
+      "label": "smear",
+      "phase": "hit",
+      "start_frame": 36,
+      "frames": 3,
+      "start_s": 1.5,
+      "end_s": 1.625,
+      "exposure": "ones(1f)",
+      "zoom": [
+        1.15,
+        1.15
+      ]
+    },
+    {
+      "key": "K4",
+      "label": "contact",
+      "phase": "hit",
+      "start_frame": 39,
+      "frames": 3,
+      "start_s": 1.625,
+      "end_s": 1.75,
+      "exposure": "ones(1f)",
+      "zoom": [
+        1.155,
+        1.16
+      ]
+    },
+    {
+      "key": "K5",
+      "label": "red/black impact frame",
+      "phase": "hit",
+      "start_frame": 42,
+      "frames": 4,
+      "start_s": 1.75,
+      "end_s": 1.917,
+      "exposure": "ones(1f)",
+      "zoom": [
+        1.17,
+        1.17
+      ]
+    },
+    {
+      "key": "K4",
+      "label": "freeze hold on contact",
+      "phase": "hit",
+      "start_frame": 46,
+      "frames": 24,
+      "start_s": 1.917,
+      "end_s": 2.917,
+      "exposure": "hold",
+      "zoom": [
+        1.15,
+        1.22
+      ]
+    },
+    {
+      "key": "K6",
+      "label": "aftermath",
+      "phase": "aftermath",
+      "start_frame": 70,
+      "frames": 16,
+      "start_s": 2.917,
+      "end_s": 3.583,
+      "exposure": "twos(2f)",
+      "zoom": [
+        1.16,
+        1.1
+      ]
+    },
+    {
+      "key": "K7",
+      "label": "recovery",
+      "phase": "recovery",
+      "start_frame": 86,
+      "frames": 15,
+      "start_s": 3.583,
+      "end_s": 4.208,
+      "exposure": "threes(3f)",
+      "zoom": [
+        1.1,
+        1.075
+      ]
+    },
+    {
+      "key": "K7",
+      "label": "settle hold",
+      "phase": "recovery",
+      "start_frame": 101,
+      "frames": 19,
+      "start_s": 4.208,
+      "end_s": 5.0,
+      "exposure": "hold",
+      "zoom": [
+        1.075,
+        1.052
+      ]
+    }
+  ],
+  "out": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\son-thuy\\c-manhua\\test\\render_v1\\sakuga_v1.mp4",
+  "strip": "C:\\Users\\tukum\\Downloads\\motion-bits\\productions\\son-thuy\\c-manhua\\test\\strip_v1.png",
+  "source_windows_inside_frame": true,
+  "min_edge_mean_luma": 50.4,
+  "key_source_windows": {
+    "0": {
+      "min_x0": 45.71428571428578,
+      "min_y0": 25.71428571428578,
+      "min_x1": 1861.4084507042253,
+      "min_y1": 1047.042253521127
+    },
+    "1": {
+      "min_x0": 57.86164834674264,
+      "min_y0": 31.601896549227376,
+      "min_x1": 1802.752899864569,
+      "min_y1": 1011.592513738094
+    },
+    "2": {
+      "min_x0": 108.04417179551513,
+      "min_y0": 61.36562195391514,
+      "min_x1": 1781.570148311902,
+      "min_y1": 1001.7615464249809
+    },
+    "3": {
+      "min_x0": 122.93892046814426,
+      "min_y0": 66.46387084124132,
+      "min_x1": 1792.5041378594487,
+      "min_y1": 1005.59430562385
+    },
+    "4": {
+      "min_x0": 120.67098757120777,
+      "min_y0": 63.90729412200335,
+      "min_x1": 1750.818852226063,
+      "min_y1": 984.6461033527794
+    },
+    "5": {
+      "min_x0": 133.29141674361074,
+      "min_y0": 74.75811828513048,
+      "min_x1": 1774.3170577692517,
+      "min_y1": 997.8350413620537
+    },
+    "6": {
+      "min_x0": 80.13684376194647,
+      "min_y0": 48.41036159284147,
+      "min_x1": 1786.9472532057655,
+      "min_y1": 1005.1331703762648
+    },
+    "7": {
+      "min_x0": 47.45247148288979,
+      "min_y0": 26.692015209125543,
+      "min_x1": 1832.7272727272727,
+      "min_y1": 1030.909090909091
+    }
+  }
+}
