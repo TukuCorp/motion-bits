@@ -1,0 +1,16 @@
+18:42:17
+LOCK 1172 at 18:40:55
+11128 powershell.exe "C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE" -NoLogo -NoProfile -NonInteractive -Command "powershell -NoProfile -ExecutionPolicy Bypass
+6736 powershell.exe "C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -File film/_scratch/run_image.ps1 -Prompt film/prompts/
+24260 powershell.exe "C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE" -NoLogo -NoProfile -NonInteractive -Command "python -X utf8 C:/Users/tukum/.claude/skills/
+1172 python.exe "C:\Users\tukum\AppData\Local\Programs\Python\Python314\python.exe" -X utf8 C:/Users/tukum/.claude/skills/banana/scripts/banana.py image --prompt @doc
+9128 powershell.exe "C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE" -NoLogo -NoProfile -NonInteractive -Command "python -X utf8 C:/Users/tukum/.claude/skills/
+2880 python.exe "C:\Users\tukum\AppData\Local\Programs\Python\Python314\python.exe" -X utf8 C:/Users/tukum/.claude/skills/banana/scripts/banana.py video --prompt @C:/
+frames:
+  T1.png 4236667 11:34:18
+  T2.png 4129868 17:48:43
+  T3.png 4245691 17:53:54
+  T4.png 4274922 18:01:18
+  T5.png 4262872 18:16:27
+  T6.png 4078336 18:23:36
+  T7.png 4249677 18:30:57

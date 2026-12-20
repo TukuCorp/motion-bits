@@ -1,0 +1,30 @@
+pilot_test.mp4 4906525 6.041667 [('video', 'h264', 1920, 1080, '145', '6.041667'), ('audio', 'aac', None, None, '284', '6.037000')] 
+t1_test.mp4 2074468 2.333000 [('video', 'h264', 1920, 1080, '53', '2.208333'), ('audio', 'aac', None, None, '111', '2.333000')] 
+== t1_test.log 904
+  a s s e m b l e :   c u t s = 2   w i n d o w   0 . 0 0 0 - 2 . 3 3 3   s   ( 2 . 3 3 3   s )     o u t = f i l m \ _ s c r a t c h \ t 1 _ t e s t . m p 4     s c o r e = s c o r e . w a v   ( o f f s e t   0 . 0 0   s )  
+ a u d i o :   p r e m i x   I = - 1 6 . 0 0   L U F S     g a i n   + 2 . 0 0   d B     - >   m a s t e r   I = - 1 4 . 0 0   L U F S   T P = - 1 . 7 0   d B T P  
+     c 0 1   T 1   0 . 0 0 0 - 1 . 1 6 7   x 1 . 0 0   c r o p   1 2 4 0 p x     f r a m e s   2 8     [ 1 6 . 3 s ]  
+     c 0 2   T 1   1 . 1 6 7 - 2 . 3 3 3   x 1 . 2 4   c r o p   1 0 0 0 p x     f r a m e s   2 8     [ 2 3 . 8 s ]  
+ v i d e o - o n l y :   v i d e o _ o n l y . m p 4   f r a m e s = 5 6   ( 2 . 3 3 3   s )  
+ O U T   f i l m \ _ s c r a t c h \ t 1 _ t e s t . m p 4     1 9 2 0 x 1 0 8 0   2 4 . 0 0 f p s   2 . 3 3 3 s   2 . 0 7   M B   a u d i o = T r u e   f r a m e s = 5 6  
+ 
+== pilot_test.log 1824
+    f r a m e s   5 4     [ 3 . 3 s ]  
+     c 0 6   P   5 . 2 9 2 - 7 . 7 5 0   x 1 . 2 5   c r o p   1 0 2 4 p x     f r a m e s   5 9     [ 8 . 3 s ]  
+ v i d e o - o n l y :   v i d e o _ o n l y . m p 4   f r a m e s = 1 4 5   ( 6 . 0 4 2   s )  
+ O U T   C : \ U s e r s \ t u k u m \ D o w n l o a d s \ m o t i o n - b i t s \ p r o d u c t i o n s \ s o n - t h u y \ c - m a n h u a \ f i l m \ _ s c r a t c h \ p i l o t _ t e s t . m p 4     1 9 2 0 x 1 0 8 0   2 4 . 0 0 f p s   6 . 0 4 2 s   4 . 9 1   M B   a u d i o = T r u e   f r a m e s = 1 4 5  
+ s t r i p :   p i l o t _ t e s t - s t r i p . j p g   1 6 0 0 x 2 2 4   t i l e s = 1 3   @   2   f p s  
+ e x i t = 0  
+ c o d e c _ n a m e = p c m _ s 1 6 l e  
+ r _ f r a m e _ r a t e = 0 / 0  
+ d u r a t i o n = 6 . 0 4 1 7 0 8  
+ s i z e = 1 1 6 0 1 5 0  
+ c o d e c _ n a m e = h 2 6 4  
+ w i d t h = 1 9 2 0  
+ h e i g h t = 1 0 8 0  
+ r _ f r a m e _ r a t e = 2 4 / 1  
+ c o d e c _ n a m e = a a c  
+ r _ f r a m e _ r a t e = 0 / 0  
+ d u r a t i o n = 6 . 0 4 1 6 6 7  
+ s i z e = 4 9 0 6 5 2 5  
+ 

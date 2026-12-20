@@ -1,0 +1,5 @@
+PROC 8244 powershell.exe powershell -NoProfile -Command "
+$out = @()
+Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'banana
+NO LOCK
+CHECKED 13:23:45

@@ -1,0 +1,22 @@
+13:23:48
+NO LOCK
+PROC 8080 bash.exe "C:\Program Files\Git\usr\bin\bash.exe" -c "python -X utf8 film/_scratch/audit_tests.py > film/_scra
+PROC 22236 bash.exe "C:\Program Files\Git\usr\bin\bash.exe" -c "python -X utf8 film/_scratch/audit_tests.py > film/_scra
+PROC 15280 python.exe C:\Users\tukum\AppData\Local\Programs\Python\Python314\python.exe -X utf8 film/_scratch/audit_tests.
+PROC 4372 ffprobe.exe ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,duration,r_fr
+PROC 14876 bash.exe "C:\Program Files\Git\usr\bin\bash.exe" -c "powershell -NoProfile -ExecutionPolicy Bypass -File film
+PROC 12916 bash.exe "C:\Program Files\Git\usr\bin\bash.exe" -c "powershell -NoProfile -ExecutionPolicy Bypass -File film
+files in film:
+  assemble.py 30680
+  build_sheet.py 3695
+  edl.json 18293
+  frames_log.md 2604
+  lint_film.py 29781
+  music_choice.md 2463
+  music_shape.py 4770
+  NOTES.md 2593
+  sfx.json 10896
+  sfx_plan.md 5347
+  takes.json 16002
+  takes.md 6193
+  test_lint_film.py 7041

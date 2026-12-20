@@ -1,0 +1,603 @@
+{
+  "meta": {
+    "film": "Nước dâng, núi cao — Sơn Tinh vs Thủy Tinh (lane a-anime)",
+    "lane": "stfa",
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "planned_duration_frames": 1492,
+    "planned_duration_s": 62.167,
+    "target_duration_s": [
+      60,
+      70
+    ],
+    "rules": {
+      "fight_cut_min_s": 0.8,
+      "fight_cut_max_s": 3.5,
+      "take_cuts_min": 2,
+      "take_cuts_max": 3,
+      "punch_in_min": 1.0,
+      "punch_in_max": 1.35,
+      "min_speed": 0.85,
+      "max_freeze_frames": 4,
+      "max_painted_stills": 2,
+      "max_still_s": 2.5,
+      "max_captions": 3
+    },
+    "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+    "notes": "27 cuts on a 24 fps frame grid; 9 takes (8 new + paid pilot), 3 cuts per take. Every fight take follows action -> reaction -> consequence, and every action cut is immediately answered by its reaction cut. No painted stills or cards are planned: the film runs on real moving takes from first frame to last; captions are set in code in stage 3. brief3-camera (evening 2026-12-19) replaces camera rules: depth staging, camera moves, camera test t03; left/right axis cancelled; cut durations/ranges for the real takes will be updated after the camera test.",
+    "captions": [
+      {
+        "id": "cap1",
+        "text": "Phong Châu — đời Hùng Vương thứ mười tám",
+        "start_frame": 24,
+        "end_frame": 106,
+        "cuts": [
+          "c01",
+          "c02"
+        ]
+      },
+      {
+        "id": "cap2",
+        "text": "Nước dâng bao nhiêu,",
+        "start_frame": 1376,
+        "end_frame": 1448,
+        "cuts": [
+          "c26",
+          "c27"
+        ]
+      },
+      {
+        "id": "cap3",
+        "text": "…núi cao bấy nhiêu.",
+        "start_frame": 1450,
+        "end_frame": 1488,
+        "cuts": [
+          "c27"
+        ]
+      }
+    ]
+  },
+  "cuts": [
+    {
+      "id": "c01",
+      "take": "t01",
+      "exchange": "Opening",
+      "kind": "opening",
+      "purpose": "setup",
+      "framing": "eye-level wide establishing, three-quarter view along causeway",
+      "punch_in": 1.0,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 7,
+      "src_out_frame": 69,
+      "duration_frames": 62,
+      "duration_s": 2.583,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Amber dusk wide: the procession crosses the flooded causeway; bearers mid-step with splashes, palanquin curtains and Mỵ Nương's sleeves lifting, Sơn Tinh striding ahead at left, Thủy Tinh arriving on a curved teal swell at right trailing a water ribbon. Caption 1 fades in."
+    },
+    {
+      "id": "c02",
+      "take": "t01",
+      "exchange": "Opening",
+      "kind": "opening",
+      "purpose": "turn",
+      "framing": "punch-in on palanquin and Mỵ Nương",
+      "punch_in": 1.32,
+      "crop_focus": [
+        0.42,
+        0.58
+      ],
+      "speed": 1.0,
+      "src_in_frame": 69,
+      "src_out_frame": 117,
+      "duration_frames": 48,
+      "duration_s": 2.0,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Punch-in toward the palanquin: Mỵ Nương leans past the amber curtain and turns to look back over her shoulder toward the river horizon, wind streaming her hair, sleeve and the curtains; the palanquin sways and bearers keep walking."
+    },
+    {
+      "id": "c03",
+      "take": "t01",
+      "exchange": "Opening",
+      "kind": "opening",
+      "purpose": "arrival",
+      "framing": "medium wide, dais and both suitors in view",
+      "punch_in": 1.12,
+      "crop_focus": [
+        0.5,
+        0.55
+      ],
+      "speed": 1.0,
+      "src_in_frame": 117,
+      "src_out_frame": 174,
+      "duration_frames": 57,
+      "duration_s": 2.375,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Wider again: Sơn Tinh reaches the foot of the drum dais; Thủy Tinh wades in on the rising swell with the water ribbon coiling around his arm; all three keep moving, storm bank creeping in on the right horizon."
+    },
+    {
+      "id": "c04",
+      "take": "t02",
+      "exchange": "E1",
+      "kind": "fight",
+      "purpose": "action",
+      "framing": "low-angle wide side-on at the waterline",
+      "punch_in": 1.0,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 7,
+      "src_out_frame": 55,
+      "duration_frames": 48,
+      "duration_s": 2.0,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Amber dusk, low wide side-on: Thủy Tinh at right sweeps both arms up and across, tearing the river channel up into a glassy ribbon that coils overhead; Sơn Tinh at left drives his staff down as a karst slab cracks up out of the water."
+    },
+    {
+      "id": "c05",
+      "take": "t02",
+      "exchange": "E1",
+      "kind": "fight",
+      "purpose": "reaction",
+      "framing": "punch-in on Sơn Tinh and rising slab",
+      "punch_in": 1.22,
+      "crop_focus": [
+        0.41,
+        0.55
+      ],
+      "speed": 1.0,
+      "src_in_frame": 55,
+      "src_out_frame": 105,
+      "duration_frames": 50,
+      "duration_s": 2.083,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Punch-in on Sơn Tinh at left: braced behind the rising karst slab, both hands on his planted staff, feathers and tunic whipping while the water ribbon tightens overhead."
+    },
+    {
+      "id": "c06",
+      "take": "t02",
+      "exchange": "E1",
+      "kind": "fight",
+      "purpose": "consequence",
+      "framing": "wide two-shot for the crossing strike and burst",
+      "punch_in": 1.05,
+      "crop_focus": [
+        0.5,
+        0.52
+      ],
+      "speed": 1.0,
+      "src_in_frame": 105,
+      "src_out_frame": 174,
+      "duration_frames": 69,
+      "duration_s": 2.875,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Wide again: Thủy Tinh snaps both arms forward and the ribbon becomes a water spear streaking right-to-left into the slab; the spear shatters into a thousand amber mirror droplets, slab chunks tumble, spray sheets across the causeway, Thủy Tinh recoils while Sơn Tinh steps forward through the falling drops."
+    },
+    {
+      "id": "c07",
+      "take": "t03",
+      "exchange": "E2",
+      "kind": "fight",
+      "purpose": "action",
+      "framing": "steep high aerial diagonal over delta and river edge",
+      "punch_in": 1.0,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 7,
+      "src_out_frame": 57,
+      "duration_frames": 50,
+      "duration_s": 2.083,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Steep high aerial diagonal: Thủy Tinh rides a rising standing wave at right and sweeps both arms up, the swell rearing into a towering curling barrel behind him while the storm front pours across the amber horizon; Sơn Tinh low-left sprints through ankle-deep terraces."
+    },
+    {
+      "id": "c08",
+      "take": "t03",
+      "exchange": "E2",
+      "kind": "fight",
+      "purpose": "reaction",
+      "framing": "punch-in on Sơn Tinh sprinting the terraces",
+      "punch_in": 1.25,
+      "crop_focus": [
+        0.4,
+        0.58
+      ],
+      "speed": 1.0,
+      "src_in_frame": 57,
+      "src_out_frame": 107,
+      "duration_frames": 50,
+      "duration_s": 2.083,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Punch-in on Sơn Tinh at lower-left: racing across the flooded terraces, each footfall kicking a cube of karst up out of the water a stride ahead; he leaps onto the first tilting cube, staff back, feathers and tunic whipping, rock chips flying."
+    },
+    {
+      "id": "c09",
+      "take": "t03",
+      "exchange": "E2",
+      "kind": "fight",
+      "purpose": "consequence",
+      "framing": "high aerial, barrel hollow and rock staircase",
+      "punch_in": 1.08,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 107,
+      "src_out_frame": 175,
+      "duration_frames": 68,
+      "duration_s": 2.833,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Aerial tracks down along the barrel: Sơn Tinh bounds up a tumbling staircase of karst cubes inside the curling hollow toward Thủy Tinh, who crouches low on the inner water wall with one hand trailing spray; the wave roof curls overhead, cubes drop behind him, tiny stilt roofs far below."
+    },
+    {
+      "id": "c10",
+      "take": "t04",
+      "exchange": "E2",
+      "kind": "fight",
+      "purpose": "action",
+      "framing": "pilot extreme wide inside barrel, tilted low angle",
+      "punch_in": 1.0,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 5,
+      "src_out_frame": 53,
+      "duration_frames": 48,
+      "duration_s": 2.0,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Pilot take, inside the barrel: Sơn Tinh bounds up the tumbling rock cubes at left, each foot pushing a rock down as he leaps, staff swinging back; Thủy Tinh skates the inner water wall at right, leaning into the turn as the barrel rolls over them."
+    },
+    {
+      "id": "c11",
+      "take": "t04",
+      "exchange": "E2",
+      "kind": "fight",
+      "purpose": "reaction",
+      "framing": "pilot punch-in on the clash at center",
+      "punch_in": 1.18,
+      "crop_focus": [
+        0.5,
+        0.46
+      ],
+      "speed": 1.0,
+      "src_in_frame": 53,
+      "src_out_frame": 101,
+      "duration_frames": 48,
+      "duration_s": 2.0,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "They leap at each other: Sơn Tinh's staff comes down left-to-right; Thủy Tinh sweeps both arms up and a thick rope of water catches the staff and bursts into spray between them."
+    },
+    {
+      "id": "c12",
+      "take": "t04",
+      "exchange": "E2",
+      "kind": "fight",
+      "purpose": "consequence",
+      "framing": "pilot wider two-shot, spin-past and second swing",
+      "punch_in": 1.06,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 101,
+      "src_out_frame": 158,
+      "duration_frames": 57,
+      "duration_s": 2.375,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "They spin past each other: Sơn Tinh lands low on a rock, turns and swings again; Thủy Tinh ducks under the staff and whips water back right-to-left; rocks fall, foam tears off the wave, hair and cloth stream."
+    },
+    {
+      "id": "c13",
+      "take": "t05",
+      "exchange": "E3",
+      "kind": "fight",
+      "purpose": "action",
+      "framing": "over-the-shoulder wide from behind Sơn Tinh",
+      "punch_in": 1.0,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 7,
+      "src_out_frame": 53,
+      "duration_frames": 46,
+      "duration_s": 1.917,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Over Sơn Tinh's shoulder, storm teal: Thủy Tinh on the serpent's foaming brow at right claps both palms overhead; the water-serpent head rears higher with jaws opening and shoals churning, and a silver rain wall drops across the valley while the first karst slabs thrust up at center-left."
+    },
+    {
+      "id": "c14",
+      "take": "t05",
+      "exchange": "E3",
+      "kind": "fight",
+      "purpose": "reaction",
+      "framing": "punch-in left on Sơn Tinh and rising hill tiers",
+      "punch_in": 1.28,
+      "crop_focus": [
+        0.4,
+        0.55
+      ],
+      "speed": 1.0,
+      "src_in_frame": 53,
+      "src_out_frame": 105,
+      "duration_frames": 52,
+      "duration_s": 2.167,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Punch-in left: Sơn Tinh plants his staff and raises his free hand; hills thrust up tier on tier in echelon slabs, tilted forests riding up with roots and soil pouring off; tiny villagers on the new crest hammer bamboo stakes and beat bronze drums while waves shatter below."
+    },
+    {
+      "id": "c15",
+      "take": "t05",
+      "exchange": "E3",
+      "kind": "fight",
+      "purpose": "consequence",
+      "framing": "wider over-the-shoulder, second flood and sealing into the cliff",
+      "punch_in": 1.1,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 105,
+      "src_out_frame": 174,
+      "duration_frames": 69,
+      "duration_s": 2.875,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Wider: Thủy Tinh drives both arms down and a second flood surges up the mountain's waist in stair-step breakers, smashing on each tier; Sơn Tinh calmly steps backward into the cliff face at left and the stone closes around him like water as the flood breaks over the ledge."
+    },
+    {
+      "id": "c16",
+      "take": "t06",
+      "exchange": "E4",
+      "kind": "fight",
+      "purpose": "action",
+      "framing": "medium close two-shot at eye level",
+      "punch_in": 1.0,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 7,
+      "src_out_frame": 47,
+      "duration_frames": 40,
+      "duration_s": 1.667,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Medium close two-shot, storm rain: jaws of foam burst on the empty ledge at lower left; Thủy Tinh at right twists mid-step and snaps his head back over his shoulder toward a crack of ochre light splitting the wet cliff, water coils rising around his forearms."
+    },
+    {
+      "id": "c17",
+      "take": "t06",
+      "exchange": "E4",
+      "kind": "fight",
+      "purpose": "reaction",
+      "framing": "punch-in toward the split cliff and staff sweep",
+      "punch_in": 1.2,
+      "crop_focus": [
+        0.47,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 47,
+      "src_out_frame": 97,
+      "duration_frames": 50,
+      "duration_s": 2.083,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Sơn Tinh steps out of the split cliff at left, water pouring off his shoulders, staff spinning; his low sweep drags a crescent ridge of ochre rock across the flood and splits the tall wave crest behind Thủy Tinh in two, water walls peeling apart like paper, spray and rock chips flying."
+    },
+    {
+      "id": "c18",
+      "take": "t06",
+      "exchange": "E4",
+      "kind": "fight",
+      "purpose": "consequence",
+      "framing": "two-shot, ridge run and staff catch with shockwave ring",
+      "punch_in": 1.08,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 97,
+      "src_out_frame": 174,
+      "duration_frames": 77,
+      "duration_s": 3.208,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Sơn Tinh runs the ridge top through the parting wave walls straight at Thủy Tinh, who backpedals on the wave face hauling water coils up; Sơn Tinh thrusts the staff, Thủy Tinh catches the shaft with one hand and pale water spirals up the wood as a shockwave ring opens between their faces."
+    },
+    {
+      "id": "c19",
+      "take": "t07",
+      "exchange": "E4",
+      "kind": "fight",
+      "purpose": "action",
+      "framing": "tight close profile two-shot on staff catch",
+      "punch_in": 1.35,
+      "crop_focus": [
+        0.5,
+        0.46
+      ],
+      "speed": 1.0,
+      "src_in_frame": 7,
+      "src_out_frame": 49,
+      "duration_frames": 42,
+      "duration_s": 1.75,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Tight close profile: Thủy Tinh's hand clamped on the staff shaft, pale water spiralling up the dark wood like a live serpent, shockwave ring rippling the rain between their faces; Sơn Tinh lets go with his left hand, rocks back and draws his open right palm."
+    },
+    {
+      "id": "c20",
+      "take": "t07",
+      "exchange": "E4",
+      "kind": "fight",
+      "purpose": "reaction",
+      "framing": "close on open-palm chest strike",
+      "punch_in": 1.28,
+      "crop_focus": [
+        0.48,
+        0.46
+      ],
+      "speed": 1.0,
+      "src_in_frame": 49,
+      "src_out_frame": 98,
+      "duration_frames": 49,
+      "duration_s": 2.042,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Sơn Tinh's open right palm drives into Thủy Tinh's chest with a hard smack; contact holds: Thủy Tinh folds around the hand, his grip flies off the staff, eyes wide, the water ribbon bursting off the wood and the shockwave ring collapsing into spray."
+    },
+    {
+      "id": "c21",
+      "take": "t07",
+      "exchange": "E4",
+      "kind": "fight",
+      "purpose": "consequence",
+      "framing": "wide two-shot, Thủy Tinh's long skid across the flood",
+      "punch_in": 1.04,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 98,
+      "src_out_frame": 174,
+      "duration_frames": 76,
+      "duration_s": 3.167,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Wide again: Thủy Tinh is driven backward toward screen-right, lands on his heels on the flood and skids far away ploughing two long furrows of spray, hair, riverweed and tunic streaming; Sơn Tinh straightens at left with his staff reclaimed, rain and spray whipping across the gap."
+    },
+    {
+      "id": "c22",
+      "take": "t08",
+      "exchange": "E5",
+      "kind": "fight",
+      "purpose": "action",
+      "framing": "extreme wide low angle, tiny fighters against colossal wave",
+      "punch_in": 1.0,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 7,
+      "src_out_frame": 55,
+      "duration_frames": 48,
+      "duration_s": 2.0,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Extreme wide low angle: Thủy Tinh on the wave spur at lower right throws both arms straight up; the sea stands up behind him and storm clouds drain into a colossal thuồng luồng wave taller than Tản Viên, foam brow breaking, shoals churning up its glassy face, lightning in its hollow; Sơn Tinh tiny on the summit ledge at far left."
+    },
+    {
+      "id": "c23",
+      "take": "t08",
+      "exchange": "E5",
+      "kind": "fight",
+      "purpose": "reaction",
+      "framing": "punch-in on Sơn Tinh and the lifting summit",
+      "punch_in": 1.32,
+      "crop_focus": [
+        0.39,
+        0.45
+      ],
+      "speed": 1.0,
+      "src_in_frame": 55,
+      "src_out_frame": 105,
+      "duration_frames": 50,
+      "duration_s": 2.083,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Punch-in on the summit at left: Sơn Tinh braces against the gale, then thrusts his staff down into the summit rock; the peak lifts one more tier in echelon slabs, forests and roots riding up with soil pouring off, carrying him up toward the falling crest."
+    },
+    {
+      "id": "c24",
+      "take": "t08",
+      "exchange": "E5",
+      "kind": "fight",
+      "purpose": "consequence",
+      "framing": "wide, white-out contact and split wave curtains",
+      "punch_in": 1.06,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 105,
+      "src_out_frame": 175,
+      "duration_frames": 70,
+      "duration_s": 2.917,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Wide: the wave crest falls onto the lifted peak and the staff meets it in a white-out flash with thin vermilion edges; the wave splits around the peak like two curtains of glass, spray and rock shards hang and pour, clouds tear open and sheets of water start to drop away."
+    },
+    {
+      "id": "c25",
+      "take": "t09",
+      "exchange": "Closing",
+      "kind": "closing",
+      "purpose": "aftermath",
+      "framing": "high-angle wide crane from above and behind Thủy Tinh",
+      "punch_in": 1.0,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 7,
+      "src_out_frame": 57,
+      "duration_frames": 50,
+      "duration_s": 2.083,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "High-angle crane from behind Thủy Tinh: the flood collapses down the stepped terraces in white sheets; Thủy Tinh chest-deep at lower right sinks as the teal water closes in a swirl around him, one arm still raised toward the mountain; the serpent-shaped mass of rain tears apart into wisps."
+    },
+    {
+      "id": "c26",
+      "take": "t09",
+      "exchange": "Closing",
+      "kind": "closing",
+      "purpose": "return",
+      "framing": "crane drift, storm breaking to amber over reappearing terraces",
+      "punch_in": 1.12,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 57,
+      "src_out_frame": 107,
+      "duration_frames": 50,
+      "duration_s": 2.083,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Rain thins to silver streaks, the storm cloud peels back to the upper right and amber dusk opens from the left; wet green-brown terraces, ochre-grey rock and still pools reappear as the flood drains; far out a narrow strip of teal swell gathers on the calm horizon. Caption 2."
+    },
+    {
+      "id": "c27",
+      "take": "t09",
+      "exchange": "Closing",
+      "kind": "closing",
+      "purpose": "coda",
+      "framing": "calm amber delta, rebuilt ridge village and far lone swell",
+      "punch_in": 1.22,
+      "crop_focus": [
+        0.5,
+        0.5
+      ],
+      "speed": 1.0,
+      "src_in_frame": 107,
+      "src_out_frame": 175,
+      "duration_frames": 68,
+      "duration_s": 2.833,
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "content": "Crane drifts across the calm amber delta: rebuilt ridge village with fresh thatch, new bamboo stakes and tiny villagers beating bronze drums glows warm, stilt houses reflected in still pools; on the lone far swell a tiny silhouette walks toward the mountain again with a thin water ribbon trailing. Caption 3."
+    }
+  ]
+}

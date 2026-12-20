@@ -1,0 +1,31 @@
+film arc: total 62.96 s
+    0.00-  2.33 s  tense opening (T1)
+    2.33-  8.38 s  fight 1 pilot (P)
+    8.38- 31.88 s  rising x2-x3 (T2-T4)
+   31.88- 47.54 s  peak x4-x5 (T5-T6)
+   47.54- 55.29 s  final surge x6 (T7)
+   55.29- 62.96 s  release (T8)
+
+== candA-Mountain-Flood.wav: 65.89 s after 1.80 s leading silence (need >= 62.96 s)  I=-13.9 LUFS LRA=9.2 TP=0.3 dBTP
+  tense opening (T1)         0.00-  2.33  RMS  -18.5 dBFS
+  fight 1 pilot (P)          2.33-  8.38  RMS  -18.6 dBFS
+  rising x2-x3 (T2-T4)       8.38- 31.88  RMS  -13.3 dBFS
+  peak x4-x5 (T5-T6)        31.88- 47.54  RMS  -12.2 dBFS
+  final surge x6 (T7)       47.54- 55.29  RMS  -15.4 dBFS
+  release (T8)              55.29- 62.96  RMS  -17.3 dBFS
+  2s RMS profile: [-18.0, -23.7, -15.2, -22.5, -15.0, -12.6, -13.6, -12.7, -13.8, -14.5, -13.0, -13.0, -11.6, -13.9, -15.0, -12.6, -13.5, -12.2, -12.7, -12.1, -11.5, -11.2, -10.2, -19.0, -18.7, -12.6, -15.8, -14.9, -20.1, -15.8, -16.9, -40.6, -57.2]
+  arc correlation with target [0.0, 1.0, 2.5, 3.5, 4.0, -2.5]: +0.665  length_ok=True
+  duration_s=65.89 I=-13.90 LRA=9.20 TP=0.30
+
+== candB-1.wav: 63.54 s after 2.60 s leading silence (need >= 62.96 s)  I=-13.9 LUFS LRA=10.6 TP=0.7 dBTP
+  tense opening (T1)         0.00-  2.33  RMS  -18.8 dBFS
+  fight 1 pilot (P)          2.33-  8.38  RMS  -20.9 dBFS
+  rising x2-x3 (T2-T4)       8.38- 31.88  RMS  -13.0 dBFS
+  peak x4-x5 (T5-T6)        31.88- 47.54  RMS  -12.3 dBFS
+  final surge x6 (T7)       47.54- 55.29  RMS  -11.9 dBFS
+  release (T8)              55.29- 62.96  RMS  -24.5 dBFS
+  2s RMS profile: [-18.6, -21.0, -24.5, -18.8, -14.5, -13.7, -12.6, -13.2, -13.3, -12.7, -12.3, -14.4, -12.9, -13.2, -13.0, -11.8, -11.8, -11.7, -12.1, -11.7, -11.4, -11.7, -14.6, -15.0, -12.6, -10.9, -11.7, -13.5, -21.5, -24.4, -32.0, -68.9]
+  arc correlation with target [0.0, 1.0, 2.5, 3.5, 4.0, -2.5]: +0.948  length_ok=True
+  duration_s=63.54 I=-13.90 LRA=10.60 TP=0.70
+
+BEST by arc correlation: candB-1.wav (+0.948)

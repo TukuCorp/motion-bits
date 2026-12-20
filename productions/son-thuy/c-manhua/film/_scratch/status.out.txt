@@ -1,0 +1,13 @@
+13:13:25
+t1_test files:
+  t1_test-strip.jpg 43550 12:27:44
+  t1_test.log 902 13:12:20
+  t1_test.mp4 2101738 13:12:20
+  t1_test_frames.png 2067157 12:27:34
+log:
+assemble: cuts=2 window 0.000-2.333 s (2.333 s)  out=film\_scratch\t1_test.mp4  score=score.wav (offset 0.00 s)
+audio: premix I=-16.00 LUFS  gain +2.00 dB  -> master I=-14.00 LUFS TP=-1.70 dBTP
+  c01 T1 0.000-1.167 x1.00 crop 1240px  frames 28  [6.5s]
+  c02 T1 1.167-2.333 x1.24 crop 1000px  frames 28  [15.2s]
+video-only: video_only.mp4 frames=56 (2.333 s)
+OUT film\_scratch\t1_test.mp4  1920x1080 24.00fps 2.333s 2.10 MB audio=True frames=56

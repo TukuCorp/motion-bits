@@ -1,0 +1,3 @@
+t1_test: 2121166 B  width=1920 height=1080 r_frame_rate=24/1 duration=2.333333 nb_read_frames=56  || I:         -14.0 LUFS LRA:         0.0 LU Peak:       -2.1 dBFS  mtime=13:15:38
+pilot_test: 4906222 B  width=1920 height=1080 r_frame_rate=24/1 duration=6.041667 nb_read_frames=145  || I:         -14.5 LUFS LRA:         1.2 LU Peak:       -1.8 dBFS  mtime=13:15:53
+opening_test: 6603290 B  width=1920 height=1080 r_frame_rate=24/1 duration=8.375000 nb_read_frames=201  || I:         -14.2 LUFS LRA:         1.2 LU Peak:       -1.8 dBFS  mtime=13:16:27

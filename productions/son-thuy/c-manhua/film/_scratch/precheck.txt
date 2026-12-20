@@ -1,0 +1,12 @@
+lint --no-files rc=0
+fight energy (film order): [2, 3, 3, 4, 5, 5, 5]
+captions (3): cap1→c01: Đất Văn Lang, dưới triều Hùng Vương. | cap2→c15: Nước dâng bao nhiêu, núi lên bấy nhiêu. | cap3→c27: Hằng năm, nước lại dâng, núi Tản Viên lại cao hơn.
+impact frames (4): IF1@ c14+18f×3, IF2@ c17+0f×3, IF3@ c20+6f×2, IF4@ c23+8f×3
+LINT PASS
+selftest rc=0 SELFTEST PASS
+ledger {"file": "C:\\Users\\tukum\\.banana\\ledger.jsonl", "projects": {"game-slop": {"credits": 0, "image": 77, "video": 0, "music": 0}, "art": {"credits": 0, "image": 7, "video": 0, "music": 0}, "son-thuy": {"credits": 60, "image": 53, "video": 6, "music": 8}}}
+ledger rows for lane c-manhua: 2026-12-19T11:34:18 image 0c T1.png
+music: candA-Mountain-Flood.wav 13128542
+music: candB-Bamboo-Shadow.wav 12814040
+music: score.json 852
+music: score.wav 12198542

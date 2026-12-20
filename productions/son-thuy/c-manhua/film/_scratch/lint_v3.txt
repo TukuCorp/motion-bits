@@ -1,0 +1,12 @@
+== lint no-files rc=0
+LINT PASS
+fight energy (film order): [2, 3, 3, 4, 5, 5, 5]
+captions (3): cap1→c01: Đất Văn Lang, dưới triều Hùng Vương. | cap2→c14: Nước dâng bao nhiêu, núi lên bấy nhiêu. | cap3→c26: Hằng năm, nước lại dâng, núi Tản Viên lại cao hơn.
+impact frames (4): IF1@ c13+18f×3, IF2@ c16+0f×3, IF3@ c19+6f×2, IF4@ c22+8f×3
+== lint with-files rc=1
+LINT FAIL: 5 error(s)
+  [T08] T2: end_frame missing: 'film/frames/T2-end.png'
+  [T08] T4: end_frame missing: 'film/frames/T4-end.png'
+  [T08] T7: end_frame missing: 'film/frames/T7-end.png'
+  [T08] T8: start_frame missing: 'film/frames/T8.png'
+  [T08] T8: end_frame missing: 'film/frames/T8-end.png'
