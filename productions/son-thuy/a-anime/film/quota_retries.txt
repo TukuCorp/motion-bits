@@ -1,0 +1,22 @@
+# stfa NB3 quota log (2026-12-19)
+Status at 12:45 ICT: automation deleted at caller direction (t1y2, 12:11). NO image calls before 17:40 ICT; caller timer will message this lane at ~17:40. Image attempts already logged earlier (11:34): quota 0 images left for 24h window, resets about 16:35-17:35.
+attempts=0 (automation canceled before any retry ran)
+12:11 caller t1y2: quota is shared and not our fault; cancel retry automation; make no image calls before 17:40; GO for takes t01 and t02.
+
+## Brief 4 (2026-12-20) image quota retries (film/frames/t05..t09 end frames)
+Attempt log (ICT). Rule: try one image call after free work; on limit/timeout wait 60 min and retry, max 8 retries; never --fallback.
+attempt 1  10:12-10:25  t05 end frame  submitted 5/5 refs; image_wait timed out after 700s ("timeout waiting for the image; last=undefined"); no quota message shown; exit 2; no file; 0 credits. Next retry >= 11:15.
+retry 1 / attempt 2  11:26:45-11:38:39  t05 end frame  submitted 5/5 refs; image_wait timed out after 700s again; no quota message; exit 2; no file; 0 credits. Next retry >= 12:40.
+retry 2 / attempt 3  12:40:30-12:52:14  t05 end frame  submitted 5/5 refs; image_wait timed out after 700s again; no quota message; exit 2; no file; 0 credits. Next retry >= 13:52.
+retry 3 / attempt 4  13:52:43-13:53:44  t05 end frame  image_start timed out waiting for New project after Flow navigated to an existing project URL; nothing submitted, no file, 0 credits.
+attempt 5  13:55-14:05:19  t05 end frame  submitted 5/5 refs; image_wait timed out after 700s again; no quota message; exit 2; no file; 0 credits. Next retry >= 15:05.
+retry 4 / attempt 6  15:05:31-15:17:14  t05 end frame  submitted 5/5 refs; image_wait timed out after 700s again; no quota message; exit 2; no file; 0 credits. Next retry >= 16:17.
+retry 5 / attempt 7  16:17:24-16:29:04  t05 end frame  submitted 5/5 refs; image_wait timed out after 700s again; no quota message; exit 2; no file; 0 credits. Next retry >= 17:29.
+retry 6 / attempt 8  17:29:18-17:32:25  t05 end frame  SUCCESS: ready in ~2.5 min, 1920x1080 RGB, 2K Original size, 0 credits.
+End frames made free after reset (all 1920x1080, opened and approved):
+- frames/t05-raising-end.png  17:32  (high above new ridge; Sơn Tinh large left on crest, villagers+drum, Thủy Tinh small in flood right, serpent coils; start/end on-model, same rain/teal/amber line, camera low OTS -> high aerial)
+- frames/t06-split-stone-end.png  17:35  (low beside Thủy Tinh on one knee in flooded causeway right foreground, Sơn Tinh tall left with staff, drum dais centre, split cliff left, storm wave right)
+- frames/t07-open-palm-end.png  17:38  (Sơn Tinh shoulder + huge open palm near-left foreground, Thủy Tinh small deep right skidding in spray; storm sky/lightning, same place)
+- frames/t08-summit-end.png  17:41  (high wide beneath splitting crest: two glassy wave curtains, lifted summit with Sơn Tinh ochre staff rammed into crest white flash, Thủy Tinh small lower-right on wave face, amber line far left)
+- frames/t09-waters-return-end.png  17:45  (high wide amber delta, rebuilt thatched house foreground left, village+drums, terraces, storm cloud peeling right, far teal swell with tiny lone walker; same place/light)
+- one transient pre-submit image_start timeout on t09 (17:42, nothing submitted) retried immediately; 5 successful image calls total, 0 credits.

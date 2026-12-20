@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "lane": "stfa",
+    "film": "Nước dâng, núi cao — Sơn Tinh vs Thủy Tinh (lane a-anime)",
+    "angle": "Speed and scale: the delta run, the barrel wave, rocks used as stepping stones, a fall from height, and the yearly return. Sea and storm stay the same inside each take.",
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "take_length_s": 8.0,
+    "take_length_frames": 192,
+    "total_takes": 9,
+    "new_takes": 8,
+    "fight_takes": 7,
+    "pilot": {
+      "take_id": "t04",
+      "source_video": "../../pilot/A.mp4",
+      "source_prompt": "../../pilot/A.txt",
+      "credits_spent": 10
+    },
+    "credits_per_take": 10,
+    "credits_allowance": 100,
+    "new_take_allowance": 80,
+    "retake_allowance": 20,
+    "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+    "screen_direction_legend": "Brief3-camera cancels ST-L/TT-R: stage in depth, one fighter large in the foreground, the other small and deep, attack toward/away from the lens; costume colour (ochre Sơn Tinh vs teal Thủy Tinh) tells them apart.",
+    "energy_legend": "1 calm setup, 2 movement, 3 first clash, 4 wide-scale attack, 5 peak clash / white-out",
+    "colors_hex": {
+      "amber": "#f0a13c",
+      "teal_dark": "#12262e",
+      "teal_mid": "#1d3a42",
+      "ochre": "#d9a55b"
+    },
+    "camera_brief": "productions/son-thuy/brief3-camera.md (replaces every camera rule in brief2-common.md)",
+    "camera_test_take": "t03",
+    "camera_moves_allowed": [
+      "half orbit around the clash",
+      "chase cam low behind a runner",
+      "rides the wave or flying rock to its target",
+      "crane dive from the sky to ground level",
+      "whip from attacker to defender",
+      "fall beside the falling man",
+      "under-the-leap worm's-eye pass",
+      "fast pull-back revealing the giant scale",
+      "spiral up the mountain as it rises"
+    ]
+  },
+  "takes": [
+    {
+      "id": "t01",
+      "order": 1,
+      "exchange": "Opening",
+      "kind": "opening",
+      "pilot": false,
+      "new_take": true,
+      "title": "The Suitors and Mỵ Nương",
+      "start_frame": "frames/t01-opening.png",
+      "frame_prompt_file": "prompts/frame-t01.txt",
+      "prompt_file": "prompts/t01-video.txt",
+      "planned_usable_seconds": 4.667,
+      "usable_range_frames": [
+        2,
+        176
+      ],
+      "cuts": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "energy": 2,
+      "credits_planned": 10,
+      "status": "generated_kept",
+      "camera": "opening glide and orbit: starts low behind the procession, arcs around the palanquin, sweeps ahead of the dais",
+      "characters": [
+        "Mỵ Nương",
+        "Sơn Tinh",
+        "Thủy Tinh",
+        "bearers",
+        "villagers"
+      ],
+      "refs": [
+        "../look/style.png",
+        "../look/son-tinh.png",
+        "../look/thuy-tinh.png",
+        "../look/location.png"
+      ],
+      "summary": "Amber dusk: the wedding procession crosses the flooded causeway toward the bronze-drum dais. Mỵ Nương leans out of the amber-curtained palanquin and looks back; Sơn Tinh strides ahead through the shallows, staff across his back; Thủy Tinh arrives late on a low teal swell trailing a spooling water ribbon. All three are moving in one continuous take.",
+      "camera_move": "opening glide and orbit around the palanquin",
+      "end_frame": null,
+      "usable_windows_frames": [
+        [
+          2,
+          50
+        ],
+        [
+          112,
+          176
+        ]
+      ],
+      "verdict": "Kept. Window A src 2-50 (0.08-2.08 s): Mỵ Nương in the amber palanquin, Sơn Tinh left, Thủy Tinh wading right, dais intact. Window B src 112-190 (4.67-7.92 s): Thủy Tinh rises in the curling swirl at right, Sơn Tinh walks left toward the dais, palanquin silk billowing centre-left, Mỵ Nương not visible. Cut around src 50-112 (2.1-4.7 s): giant orange silk cloud + duplicated Mỵ Nương."
+    },
+    {
+      "id": "t02",
+      "order": 2,
+      "exchange": "E1",
+      "kind": "fight",
+      "pilot": false,
+      "new_take": true,
+      "title": "The Thrown River",
+      "start_frame": "frames/t02-thrown-river.png",
+      "frame_prompt_file": "prompts/frame-t02.txt",
+      "prompt_file": "prompts/t02-video.txt",
+      "planned_usable_seconds": 5.417,
+      "usable_range_frames": [
+        16,
+        156
+      ],
+      "cuts": [
+        "c04",
+        "c05",
+        "c06"
+      ],
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "energy": 3,
+      "credits_planned": 10,
+      "status": "retake_kept_t02b",
+      "camera": "half orbit around the clash, from low behind Thủy Tinh's shoulder to low in front of Sơn Tinh",
+      "characters": [
+        "Sơn Tinh",
+        "Thủy Tinh"
+      ],
+      "refs": [
+        "../look/style.png",
+        "../look/son-tinh.png",
+        "../look/thuy-tinh.png",
+        "../look/location.png"
+      ],
+      "summary": "Storm teal rain: Thủy Tinh (teal-black, right) sweeps a coiled water ribbon up and charges across the flooded causeway at Sơn Tinh (ochre, left, braced with his staff); they lock in a close grapple, Sơn Tinh plants his feet and heaves Thủy Tinh off his feet, flips him over and slams him onto his back in the flood; Thủy Tinh surfaces half-sunk as the splash spreads. Retake t02b replaces the old ribbon-spear take.",
+      "camera_move": "half orbit around the clash",
+      "end_frame": null,
+      "executed_retake": {
+        "file": "takes/t02-orig.mp4 (old t02 kept as backup); takes/t02.mp4 will be the retake t02b",
+        "prompt_used": "prompts/t02b-video.txt (legacy framing prompt, 2026-12-19 18:36)",
+        "note": "rewritten prompts/t02-video.txt carries the brief3 half-orbit camera for any future rerun"
+      },
+      "video_file": "takes/t02b.mp4",
+      "usable_windows_frames": [
+        [
+          16,
+          40
+        ],
+        [
+          50,
+          156
+        ]
+      ],
+      "verdict": "Kept retake t02b (takes/t02b.mp4). Windows src 16-40 (0.67-1.67 s) and src 50-136 (2.08-5.67 s); skip src 41-49 (1.71-2.04 s) white radial spray burst. Background dais drifts to huts after ~2 s (accepted; no retake). v3 fix: window B extended to src 156 (+20 f; frames 130-165 checked in cache/t02b-f130-165.png: clean, TT pushes up from foam)."
+    },
+    {
+      "id": "t03",
+      "order": 3,
+      "exchange": "E2",
+      "kind": "fight",
+      "pilot": false,
+      "new_take": true,
+      "title": "Barrel Rises",
+      "start_frame": "frames/t03-chase-start.png",
+      "frame_prompt_file": "prompts/frame-t03c-start.txt",
+      "prompt_file": "prompts/t03-video.txt",
+      "planned_usable_seconds": 5.917,
+      "usable_range_frames": [
+        0,
+        180
+      ],
+      "cuts": [
+        "c07",
+        "c08",
+        "c09"
+      ],
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "energy": 4,
+      "credits_planned": 10,
+      "status": "camtest_passed_kept",
+      "camera": "rides the wave and rock to target: starts low behind Sơn Tinh's heels on the terraces, races the kicked cubes, lifts on board the barrel wave around the curl, ends high over Thủy Tinh's shoulder",
+      "characters": [
+        "Sơn Tinh",
+        "Thủy Tinh"
+      ],
+      "refs": [
+        "../look/style.png",
+        "../look/son-tinh.png",
+        "../look/thuy-tinh.png",
+        "../look/location.png"
+      ],
+      "summary": "Camera-test take promoted to cut: low behind Sơn Tinh's heels on the flooded terraces, chasing him up rising karst cubes while Thủy Tinh small and deep rides the barrel wave on the right; they clash mid-air inside the curl; a white spray burst hides the impact, then the camera settles high over Thủy Tinh's shoulder in the near-right foreground with Sơn Tinh small and deep on the rock terraces at left.",
+      "camera_move": "rides the wave or flying rock to its target",
+      "camera_test": true,
+      "end_frame": "frames/t03-chase-end.png",
+      "end_frame_prompt_file": "prompts/frame-t03c-end.txt",
+      "usable_windows_frames": [
+        [
+          0,
+          106
+        ],
+        [
+          144,
+          180
+        ]
+      ],
+      "verdict": "PASSED as camera test, kept in the cut (no retake). Real 3D camera move and >90 degree turn confirmed on camtest.jpg and 6 fps strips. Clean windows: src 0-106 (0-4.417 s: low behind Sơn Tinh's heels, chase over rising rock cubes, mid-air clash in the barrel crest) and src 144-180 (6.00-7.50 s: high over Thủy Tinh's shoulder, TT large right foreground, ST small left on rock). Defect: src 106-144 (4.417-6.00 s) white radial spray blob and dense foam still swallowing the bodies; 24 fps check of frames 136-151 shows frames 138-143 still foam-clouded, frames 144+ cleanly separated. No retake.",
+      "video_file": "takes/camtest.mp4"
+    },
+    {
+      "id": "t04",
+      "order": 4,
+      "exchange": "E2",
+      "kind": "fight",
+      "pilot": true,
+      "new_take": false,
+      "title": "Inside the Barrel (pilot)",
+      "start_frame": "frames/pilot-a.png",
+      "frame_prompt_file": null,
+      "frame_origin": "first frame extracted from ../../pilot/A.mp4 and scaled to 1920x1080 with Lanczos; its start key was ../look/hero-2.png",
+      "prompt_file": "prompts/t04-pilot.txt",
+      "planned_usable_seconds": 5.875,
+      "usable_range_frames": [
+        5,
+        146
+      ],
+      "cuts": [
+        "c10",
+        "c11",
+        "c12"
+      ],
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "energy": 4,
+      "credits_planned": 0,
+      "credits_spent": 10,
+      "status": "paid_pilot_kept",
+      "camera": "existing paid pilot take: sideways track inside the curling barrel wave (legacy framing, exempt from brief3 prompt rewrite)",
+      "characters": [
+        "Sơn Tinh",
+        "Thủy Tinh"
+      ],
+      "refs": [],
+      "summary": "Existing pilot take: inside Thủy Tinh's barrel wave, Sơn Tinh sprints up tumbling karst cubes screen-left while Thủy Tinh skates the inner water wall screen-right; they leap, the staff comes down and Thủy Tinh ropes it with water; they spin past, Sơn Tinh lands low on a rock and swings again while Thủy Tinh ducks and whips water back. Checked frame by frame: the wave holds to about 7.33 s and changes at about 7.6 s; planned usable range is kept conservative at 0.21-6.58 s.",
+      "camera_move": "pilot sideways barrel track (legacy)",
+      "end_frame": null,
+      "usable_windows_frames": [
+        [
+          5,
+          146
+        ]
+      ],
+      "verdict": "Paid pilot kept. Usable src 5-146 (0.21-6.08 s), 3 fps + 6 fps strips rechecked: 0.21-6.0 s clean inside the barrel (Sơn Tinh bounds ochre rocks left, Thủy Tinh skates the inner water wall right, staff swing/water rope burst ~3.7-4.2 s, TT spins in inner curl, both face off again 5.5-6.0 s). White star flashes start ~6.17 s and ~6.5 s; background flattens to yellow-green delta after ~7.3 s. Cut c12 ends at src 146 (6.083 s) before the first white star flash; planned 158 (6.58 s) was too late."
+    },
+    {
+      "id": "t05",
+      "order": 5,
+      "exchange": "E3",
+      "kind": "fight",
+      "pilot": false,
+      "new_take": true,
+      "title": "The Raising",
+      "start_frame": "frames/t05-raising.png",
+      "frame_prompt_file": "prompts/frame-t05.txt",
+      "prompt_file": "prompts/t05-video.txt",
+      "planned_usable_seconds": 8.0,
+      "usable_range_frames": [
+        0,
+        192
+      ],
+      "cuts": [
+        "c13",
+        "c14",
+        "c15"
+      ],
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "energy": 4,
+      "credits_planned": 10,
+      "status": "generated_kept",
+      "camera": "spiral up the mountain as it rises: starts low behind Sơn Tinh's shoulder, spirals up around the clash as karst tiers thrust up, ends high above the new ridge",
+      "characters": [
+        "Sơn Tinh",
+        "Thủy Tinh",
+        "villagers",
+        "thuồng luồng",
+        "shoals"
+      ],
+      "refs": [
+        "../look/style.png",
+        "../look/son-tinh.png",
+        "../look/thuy-tinh.png",
+        "../look/location.png"
+      ],
+      "summary": "Storm teal rain: the water-serpent lunges from the right while Thủy Tinh leaps down its neck toward Sơn Tinh, who springs off a rising karst slab to meet him; Sơn Tinh hooks Thủy Tinh's arm with his free left hand and hurls him down into the flood, lands on the new ridge as hills thrust up tier on tier and tiny villagers beat bronze drums on the crest; the camera spirals up the mountain as it rises.",
+      "camera_move": "spiral up the mountain as it rises",
+      "end_frame": "frames/t05-raising-end.png",
+      "end_frame_prompt_file": "prompts/frame-t05-end.txt",
+      "usable_windows_frames": [
+        [
+          0,
+          192
+        ]
+      ],
+      "verdict": "Generated 17:51 ICT, price 10, 1280x720 24 fps 8.0 s. Clean window src 0-187 (0-7.79 s), 3 fps + 6 fps strips opened. Action as delivered: Sơn Tinh large near-left on the ridge with staff and raised hand; the colossal serpent rears on the right; Thủy Tinh leaps down from the serpent's neck (1.2-1.7 s) and lands facing Sơn Tinh; they grapple on the ridge (1.9-3.3 s) with the serpent neck arched overhead; Sơn Tinh flings Thủy Tinh off the right edge (3.3-4.1 s); Thủy Tinh plunges into the flood right (4.0-4.3 s), a tall white spout rises and collapses (5.5-6.6 s); Sơn Tinh stands on the new ridge with a few villagers and a bronze drum and raises his staff (7.0-7.8 s). Defects/notes: prompt asked a mid-air collision and hurl; actual is a ridge grapple + off-edge throw, still one coherent exchange. Camera moves from low OTS to a wider high pull-back on the ridge, less of a full 150-degree spiral. No merged bodies, no duplication, no costume swap. Kept, no retake. v2 fix: last frame extended to src 188 (7.83 s), frames 184-191 verified clean in cache/t05-f184-191.png. v3 fix: full 192 f used, cuts rebalanced (c13 leap 0-34, c14 land/grapple/hurl 34-108, c15 aftermath 108-192)."
+    },
+    {
+      "id": "t06",
+      "order": 6,
+      "exchange": "E4",
+      "kind": "fight",
+      "pilot": false,
+      "new_take": true,
+      "title": "The Split Stone",
+      "start_frame": "frames/t06-split-stone-v2.png",
+      "frame_prompt_file": "prompts/frame-t06b.txt",
+      "prompt_file": "prompts/t06-video.txt",
+      "planned_usable_seconds": 7.667,
+      "usable_range_frames": [
+        0,
+        192
+      ],
+      "cuts": [
+        "c16",
+        "c17",
+        "c18"
+      ],
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "energy": 5,
+      "credits_planned": 10,
+      "status": "generated_kept",
+      "camera": "fall beside the falling man: starts low behind Thủy Tinh's shoulder, whips around Sơn Tinh's leap, then falls with flipped Thủy Tinh to end low beside him in the water",
+      "characters": [
+        "Sơn Tinh",
+        "Thủy Tinh"
+      ],
+      "refs": [
+        "../look/style.png",
+        "../look/son-tinh.png",
+        "../look/thuy-tinh.png",
+        "../look/location.png"
+      ],
+      "summary": "Storm teal rain: Thủy Tinh springs from the right toward Sơn Tinh, who bursts out of the split ochre cliff on the left; Sơn Tinh traps Thủy Tinh's right wrist with his left hand, twists his hip and flips him onto his back in the flooded causeway; Thủy Tinh rolls up onto one knee while Sơn Tinh stands over him; the camera falls beside Thủy Tinh to end low at water level.",
+      "camera_move": "fall beside the falling man",
+      "end_frame": "frames/t06-split-stone-end.png",
+      "end_frame_prompt_file": "prompts/frame-t06-end.txt",
+      "usable_windows_frames": [
+        [
+          0,
+          35
+        ],
+        [
+          43,
+          192
+        ]
+      ],
+      "verdict": "Generated 17:57 ICT, price 10, 1280x720 24 fps 8.0 s. 3 fps + 6 fps strips plus 24 fps frames 32-45 opened. Clean windows src 0-35 (0-1.458 s: Thủy Tinh large near-right foreground twists, Sơn Tinh bursts out of the split cliff on the left and lunges in, staff swinging) and src 43-191 (1.792-7.958 s: close grapple, Sơn Tinh lifts and flips Thủy Tinh overhead, slams him down into the flooded causeway 3.5-3.8 s in a tall splash with legs kicking up 4.0-4.8 s, Sơn Tinh stands over him and Thủy Tinh rises onto one knee from 5.0 s to a low standoff, camera low beside the water). Defect skipped: src 35-43 (1.458-1.792 s) radial white star-burst overlapping the contact (24 fps check cache/t06-f32-45.png shows frames 35-42 burst, 43+ clean). Kept, no retake; prompt not changed for t07-t09 (R7 check: t05/t06 both delivered one exchange; t06's star-burst is cut around at the cut boundary like t02b). v2 fix: window B extended to src 192, frames 184-191 verified clean in cache/t06-f184-191.png."
+    },
+    {
+      "id": "t07",
+      "order": 7,
+      "exchange": "E4",
+      "kind": "fight",
+      "pilot": false,
+      "new_take": true,
+      "title": "The Open Palm",
+      "start_frame": "frames/t07-open-palm-v2.png",
+      "frame_prompt_file": "prompts/frame-t07b.txt",
+      "prompt_file": "prompts/t07-video.txt",
+      "planned_usable_seconds": 8.0,
+      "usable_range_frames": [
+        0,
+        192
+      ],
+      "cuts": [
+        "c19",
+        "c20",
+        "c21"
+      ],
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "energy": 5,
+      "credits_planned": 10,
+      "status": "retake_kept_t07b",
+      "camera": "whip from attacker to defender: starts tight behind Sơn Tinh's shoulder on the staff, whips around the palm strike to chase Thủy Tinh's skid, whips back to Sơn Tinh's open palm",
+      "characters": [
+        "Sơn Tinh",
+        "Thủy Tinh"
+      ],
+      "refs": [
+        "../look/style.png",
+        "../look/son-tinh.png",
+        "../look/thuy-tinh.png",
+        "../look/location.png"
+      ],
+      "summary": "Close over the staff in the rain: Thủy Tinh wrenches the shaft toward himself; Sơn Tinh releases his lower hand and drives his open right palm into Thủy Tinh's chest; Thủy Tinh is thrown backward and skids far across the flood in two furrows of spray while Sơn Tinh holds his open palm extended in the near-left foreground; the camera whips with the strike and back to the palm.",
+      "camera_move": "whip from attacker to defender",
+      "end_frame": "frames/t07-open-palm-end.png",
+      "end_frame_prompt_file": "prompts/frame-t07-end.txt",
+      "usable_windows_frames": [
+        [
+          0,
+          192
+        ]
+      ],
+      "verdict": "Original t07 kept as backup (takes/t07.mp4) but REPLACED by retake t07b (takes/t07-retake.mp4, 18:35 ICT, price 10, 1280x720, 8.0 s) after the old c21 palm tail (42.5-44.5 s) was ranked the weakest fight cut: ~1.5 s held alone on the palm with Thủy Tinh out of frame until 7.67 s. One change in prompt: bring the camera back to palm + Thủy Tinh visible small right by 6 s and have Sơn Tinh follow through. Retake 3/6 fps strips + 24 fps frames opened: 0-1.0 s Sơn Tinh draws back with water ring between them; 1.33-2.67 s open right palm drives into Thủy Tinh's chest and holds the contact; 2.7-2.9 s small white star glow at the contact; 2.9-3.83 s a swirling ring of water whips around them as Thủy Tinh is spun out; 4.0-5.3 s Thủy Tinh skids far right across the flood in white spray; 5.5-7.96 s Sơn Tinh holds his huge open right palm in the near-left foreground with Thủy Tinh clearly visible small and deep on the right in every frame, and the pose matches the approved end frame. Retake beats the old c21 on strips (opponent visible, composition stronger); defects: brief star glow 2.7-2.9 s + stylised water ring 2.9-3.8 s, both kept inside c20 as moving action; no doubling/costume swap. Kept retake. v2 fix: retake window extended to src 192, frames 184-191 verified clean in cache/t07r-f184-191.png.",
+      "video_file": "takes/t07-retake.mp4",
+      "executed_prompt": "prompts/t07-video-retake.txt"
+    },
+    {
+      "id": "t08",
+      "order": 8,
+      "exchange": "E5",
+      "kind": "fight",
+      "pilot": false,
+      "new_take": true,
+      "title": "The Summit",
+      "start_frame": "frames/t08-summit.png",
+      "frame_prompt_file": "prompts/frame-t08.txt",
+      "prompt_file": "prompts/t08-video.txt",
+      "planned_usable_seconds": 8.0,
+      "usable_range_frames": [
+        0,
+        192
+      ],
+      "cuts": [
+        "c22",
+        "c23",
+        "c24"
+      ],
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "energy": 5,
+      "credits_planned": 10,
+      "status": "generated_kept",
+      "camera": "under-the-leap worm's-eye pass: starts low at water level in the flooded valley, rushes upward under the two leaping bodies, ends high beneath the splitting wave crest",
+      "characters": [
+        "Sơn Tinh",
+        "Thủy Tinh",
+        "thuồng luồng",
+        "shoals"
+      ],
+      "refs": [
+        "../look/style.png",
+        "../look/son-tinh.png",
+        "../look/thuy-tinh.png",
+        "../look/location.png"
+      ],
+      "summary": "Storm teal white-out: Thủy Tinh sprints up the colossal thuồng luồng wave on the right and leaps off its lip toward the summit on the left, while Sơn Tinh springs from the summit ledge to meet him; staff and crossed forearms collide mid-air; the summit lifts Sơn Tinh one more tier toward the falling crest, and he rams his staff into the crest in a blinding white flash that splits the wave in two glassy curtains.",
+      "camera_move": "under-the-leap worm's-eye pass",
+      "end_frame": "frames/t08-summit-end.png",
+      "end_frame_prompt_file": "prompts/frame-t08-end.txt",
+      "usable_windows_frames": [
+        [
+          0,
+          192
+        ]
+      ],
+      "verdict": "Generated 18:14 ICT, price 10, 1280x720 24 fps 8.0 s (first dry-run at 18:09 hit an old project tab and rejected nothing; second dry-run 18:11 price 10). 3 fps + 6 fps strips opened. Clean whole take src 0-192 (0-8.0 s). Actually: 0-1.0 s extreme wide valley view, Sơn Tinh tiny on the summit ledge left, Thủy Tinh lower right on the wave spur with arms raised, colossal wave filling the right; 1.17-1.67 s both spring (Sơn Tinh up off summit, Thủy Tinh off the wave lip); 1.83-3.17 s they fly at each other with white diagonal speed lines, collide mid-air and lock staff against forearms; 3.33-4.0 s thrown apart, Sơn Tinh lands on summit left, Thủy Tinh drops to the wave face; 4.17-5.5 s Sơn Tinh braces on the summit while Thủy Tinh climbs the wave; 5.67-6.9 s Sơn Tinh rams his staff into the falling crest in a huge white radial flash (intended white-out) with both figures silhouetted; 7.0-7.83 s the wave splits into two glassy curtains around the lifted peak with Sơn Tinh on the peak and Thủy Tinh small lower right. Defect/notes: white speed lines during the mid-air flight and a large star flash 6.0-6.8 s (kept as the film's biggest hit, matches white-out brief); no doubling/costume swap. Camera: wide low valley -> rises under the leap -> high beneath the splitting crest (move works). Kept, no retake."
+    },
+    {
+      "id": "t09",
+      "order": 9,
+      "exchange": "Closing",
+      "kind": "closing",
+      "pilot": false,
+      "new_take": true,
+      "title": "The Waters Return",
+      "start_frame": "frames/t09-waters-return.png",
+      "frame_prompt_file": "prompts/frame-t09.txt",
+      "prompt_file": "prompts/t09-video.txt",
+      "planned_usable_seconds": 6.667,
+      "usable_range_frames": [
+        0,
+        160
+      ],
+      "cuts": [
+        "c25",
+        "c26",
+        "c27"
+      ],
+      "screen_direction": "DEPTH: large foreground / small deep; Sơn Tinh ochre vs Thủy Tinh teal (left/right axis cancelled by brief3-camera)",
+      "energy": 2,
+      "credits_planned": 10,
+      "status": "generated_kept",
+      "camera": "closing crane pull-back: starts high behind Thủy Tinh's raised arm, cranes up and back in a long arc over the draining terraces and rebuilt village, ends high and wide over the amber delta",
+      "characters": [
+        "Thủy Tinh",
+        "villagers"
+      ],
+      "refs": [
+        "../look/style.png",
+        "../look/thuy-tinh.png",
+        "../look/location.png"
+      ],
+      "summary": "Closing after the flood: Thủy Tinh sinks chest-deep in the right foreground with one arm raised toward the mountain on the left as the flood drains down the terraces; rain thins, storm cloud peels back to the upper right and amber dusk opens from the left; the rebuilt ridge village glows warm with tiny villagers beating a bronze drum while a lone tiny silhouette walks toward the mountain on the far teal swell; the camera cranes high and wide over the amber delta.",
+      "camera_move": "closing crane pull-back over the delta",
+      "end_frame": "frames/t09-waters-return-end.png",
+      "end_frame_prompt_file": "prompts/frame-t09-end.txt",
+      "usable_windows_frames": [
+        [
+          0,
+          160
+        ]
+      ],
+      "verdict": "Generated 18:22 ICT, price 10, 1280x720 24 fps 8.0 s (first paid attempt 18:19 stopped pre-submit at the Flow prompt box, nothing spent; retried immediately). 3 fps + 6 fps strips and 24 fps tail frames 148-191 opened. Clean whole take src 0-192 (0-8.0 s). Actually: 0-1.5 s Thủy Tinh seen from behind chest-deep in teal water (right of center, teal-black tunic, wet hair) with one arm raised toward the village/terraces on the left; flooded terraces, storm clouds, amber glow opening at left; 1.5-2.5 s rain sheets sweep across, he sinks as the water swirls; 2.5-4.5 s the storm breaks, amber sun opens from the left, Thủy Tinh's silhouette sinks arm-up while a close bamboo fence post slides through the near-left foreground (camera cranes up and back); 4.5-6.5 s high wide over the calm amber delta, rebuilt thatched house foreground left, terraces and pools, tiny dark dot of Thủy Tinh going under, far teal swell on horizon; 6.5-8.0 s the sky/landscape eases from amber dusk into bright green-blue delta with clouds and rain over the hills and the far swell with a tiny dark speck on it. Defect/notes: 6.5-8.0 s has a painterly time-of-day/landscape morph (sun dissolves into green hills) — in the closing, not the fight; kept as coda because it gives the village/terraces glow and the far swell walker cue. Camera clearly cranes high and back over fence/village (strong 3D move). No doubling, costume swap, freeze or warp. Kept, no retake. v2 fix: tail trimmed to src 184 (7.67 s) to shorten the amber->green landscape morph in c27. v3 fix: c27 cut ends at src 160 (6.67 s) to remove the amber->green daylight morph at the tail; ends on the warm amber delta."
+    }
+  ]
+}

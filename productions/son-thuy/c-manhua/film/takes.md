@@ -1,0 +1,24 @@
+# Takes — lane c-manhua (stfc) — brief3-camera plan
+
+Credit cap: **10 new takes max (100 credits)** for this lane (pilot paid separately, 10, `productions/son-thuy/pilot/C.mp4`). Ledger checked before every call (`~/.banana/ledger.jsonl`); price must be 10 or stop and report.
+
+Current spend: **T1 10 credits (retired)** + **T5 10 credits (camtest, shot 19:00)** = 20. Planned: T0, T2, T3, T4, T6, T7, T8 = 70. Total 90 of 100; 1 spare take left. The camtest dry-run (`--end` + start) quoted 10 credits with 2 frames attached and was approved at 10.
+
+| take | role · exchange · move | status | chat | credits | start → end frames | cuts (planned) | defects / notes |
+|---|---|---|---|---|---|---|---|
+| **T0** | opener · setup · `crane-dive-orbit` (palace roof beam → drop → half-orbit to Mỵ Nương's shoulder) | frame queued | — | (10) | T0.png → T0-end.png (to make) | c01 [0.083–2.417] wide; c02 [2.5–5.0] medium 1.18×; c03 [5.167–7.5] close 1.28× | new moving-camera opener replaces retired T1 |
+| **P** | fight · x1 · existing pilot excerpt (no move; 1.83 s only) | existing | <flow-link> | 0 | — | c04 [0.000–0.917] wide (serpent lash); c05 [5.417–6.333] close 1.22× (staff–heel burst) | black smoke f33–~70 and the rest of the pilot excluded; brief3: existing takes used only for their best 1–2 s |
+| **T2** | fight · x2 · `ride-flying-rock` (launch over Sơn Tinh's shoulder, chase the hurled pinnacle, end low behind Thủy Tinh on the spout) | start kept; end pending | — | (10) | T2.png → T2-end.png (to make) | c06 [0.083–2.667] medium; c07 [2.75–5.333] wide 1.12×; c08 [5.5–7.917] close 1.28× | start frame kept (OTS depth, Thủy Tinh deep right) |
+| **T3** | fight · x3 · `ride-the-wave` (behind flooded stilt roof → sweep up onto wave face → ride crest over village) | start + end to make | — | (10) | T3.png (new) → T3-end.png | c09 [0.083–3.167] wide; c10 [3.333–5.667] close 1.28×; c11 [5.75–7.917] medium 1.10× | old side-on T3 frame retired; new prompt from behind a flooded roof with depth |
+| **T4** | fight · x3 · `fast-pullback-scale` (close above staff slam → accelerating pull-back revealing lifted ridge) | start kept; end pending | <flow-link> | (10) | T4.png → T4-end.png (to make) | c12 [0.083–2.667] wide; c13 [2.833–5.417] medium 1.18× (IF1 +0.750 s); c14 [5.5–7.917] close 1.32× caption 2 | cream page border → `src_inset` 0.015 |
+| **T5** | fight · x4 · `half-orbit-clash` — **CAMTEST** | **shot 19:00** | <flow-link> | 10 | T5.png → T5-end.png (both exist) | c15 [0.083–2.75] wide; c16 [2.833–4.667] close 1.28× (IF2 +0.000 s, panel shatter); c17 [4.833–7.917] medium 1.12× | 8.0 s 1280×720, −13.3 LUFS, price 10. Opened `T5.strip.png` + `camtest.jpg`: camera moved (low front → centred clash over paddies → cliff + river ring → high behind Thủy Tinh's shoulder, Sơn Tinh small on cliff left, river below). Flaws: stepped move not one smooth orbit (first ~1.4 s barely moves), Veo white star-burst covers the contact 1.5–2.4 s, Thủy Tinh jumps small-in-river (5.3 s) → huge foreground (5.7 s). Full notes `camtest.md`. Usable window to set after GO. |
+| **T6** | fight · x5 · `whip-attacker-to-defender` (behind Thủy Tinh's throwing arm on the wave → whip across the river with the spear → low beside Sơn Tinh's crushing fist) | start + end to make | — | (10) | T6.png (new) → T6-end.png | c18 [0.0–2.583] medium; c19 [2.667–4.833] close 1.25× (IF3 +0.250 s); c20 [4.917–7.917] wide 1.08× | old side-on T6 frame retired |
+| **T7** | fight · x6 · `crane-dive-sky-to-ground` (high in storm sky → steep dive → low behind Sơn Tinh's shoulder on the summit) | start kept; end pending | <flow-link> | (10) | T7.png → T7-end.png (to make) | c21 [0.083–2.75] wide; c22 [2.917–4.75] close 1.32× (IF4 +0.333 s, panel shatter); c23 [4.917–7.917] medium 1.10× | start frame kept (extreme high valley) |
+| **T8** | closer · close · `glide-crane` (low past wet stilt roof and reeds → glide/crane up across valley to cliff foot looking up at Sơn Tinh) | start + end to make | — | (10) | T8.png (new) → T8-end.png | c24 [0.083–2.417] wide; c25 [2.583–4.75] close 1.30×; c26 [4.917–7.5] wide 1.08× caption 3 | old static T8 prompt retired |
+| ~~T1~~ | retired | shot 12:18, **unused** | <flow-link> | 10 | — | — | brief3: flat fixed side-on camera; tunic drift from f57; 10 credits spent, counts toward cap |
+
+## Take-audio vetting (stage 3)
+- T1 (unused now), P: see `frames_log.md` / previous table (pilot noise/impacts only, kept low). **T5** (`film/_scratch/T5_audio_spec.png` to inspect before use). T0/T2/T3/T4/T6/T7/T8: audit each when takes arrive; any speech/music → drop take audio whole.
+
+## Tests (old plan, before brief3)
+- `assemble.py` pilot-only / T1 / opening tests passed & strips opened under the previous EDL; EDL is now rebuilt for brief3 (26 cuts, 1480 f = 61.667 s): `lint_film.py --no-files` PASS; with files the only remaining errors are missing new frames/end frames.

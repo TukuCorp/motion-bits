@@ -1,0 +1,564 @@
+{
+  "lane": "c-manhua",
+  "film": "Sơn Tinh – Thủy Tinh: Nước Dâng, Núi Lên",
+  "path_base": "productions/son-thuy/c-manhua",
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "camera_rule": "brief3-camera.md: flying 3D action camera; staged in depth; each new take has a distinct camera move and a start + end frame",
+  "budget": {
+    "new_takes_planned": 8,
+    "new_takes_max": 10,
+    "retired_takes": 1,
+    "spare_takes_left": 1,
+    "credits_planned": 80,
+    "credits_retired": 10,
+    "credits_budget": 100,
+    "price_per_take": 10
+  },
+  "exchanges": [
+    {
+      "id": "setup",
+      "title": "Mở màn — lễ cầu hôn",
+      "direction": "L→R"
+    },
+    {
+      "id": "x1",
+      "title": "Hiệp 1 — Nước trào, núi chặn (Thủy Tinh đánh)",
+      "direction": "R→L"
+    },
+    {
+      "id": "x2",
+      "title": "Hiệp 2 — Sơn Tinh giật núi phản công",
+      "direction": "L→R"
+    },
+    {
+      "id": "x3",
+      "title": "Hiệp 3 — Sóng thần dâng, vách núi lên (Thủy Tinh đánh)",
+      "direction": "R→L"
+    },
+    {
+      "id": "x4",
+      "title": "Hiệp 4 — Giao đấu giữa không trung",
+      "direction": "L→R"
+    },
+    {
+      "id": "x5",
+      "title": "Hiệp 5 — Mỵ Nương gõ trống, mũi giáo nước (Thủy Tinh đánh)",
+      "direction": "R→L"
+    },
+    {
+      "id": "x6",
+      "title": "Hiệp 6 — Núi dâng như nắm đấm, nước thoái",
+      "direction": "L→R"
+    },
+    {
+      "id": "close",
+      "title": "Kết — Mùa nước lại dâng",
+      "direction": "R→L"
+    }
+  ],
+  "retired_takes": [
+    {
+      "id": "T1",
+      "reason": "brief3: flat fixed side-on camera; unusable under the moving-camera rule",
+      "status": "shot 12:18",
+      "credits": 10,
+      "source_video": "film/takes/T1.mp4",
+      "chat": "<flow-link>",
+      "note": "Clean window was only 0-2.333 s (Thủy Tinh tunic drift after). Retired unused; 10 credits count toward the 100 cap."
+    }
+  ],
+  "takes": [
+    {
+      "id": "T0",
+      "order": 1,
+      "role": "opener",
+      "pilot": false,
+      "exchange": "setup",
+      "move": "crane-dive-orbit",
+      "move_text": "crane drops from just under the palace roof beam past eaves and carved post into the courtyard, half-orbit to Mỵ Nương's shoulder",
+      "title": "The suitors and Mỵ Nương — crane from the roof down into the sash-betrothal and the late arrival from the river",
+      "characters": [
+        "son-tinh",
+        "my-nuong",
+        "thuy-tinh"
+      ],
+      "screen_direction": "L→R",
+      "energy": 1,
+      "cuts": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "planned_usable_seconds": 7.167,
+      "usable_ranges": [
+        [
+          0.0,
+          7.95
+        ]
+      ],
+      "src_inset": 0.0,
+      "start_frame": "film/frames/T0.png",
+      "end_frame": "film/frames/T0-end.png",
+      "frame_prompt_file": "film/prompts/frame-T0.txt",
+      "frame_end_prompt_file": "film/prompts/frame-T0-end.txt",
+      "prompt_file": "film/prompts/T0.txt",
+      "source_video": "film/takes/T0.mp4",
+      "refs": [
+        {
+          "file": "look/style.png",
+          "role": "style only (manhua ink, airbrushed ochre/teal, halftone grain)"
+        },
+        {
+          "file": "look/son-tinh.png",
+          "role": "Sơn Tinh face, topknot with two feathers, ochre pullover tunic, bronze clasp, staff"
+        },
+        {
+          "file": "look/my-nuong.png",
+          "role": "Mỵ Nương face, gold/crimson dress, bronze Đông Sơn drum, betrothal sash"
+        },
+        {
+          "file": "look/thuy-tinh.png",
+          "role": "Thủy Tinh face, wet loose hair, teal-black pullover tunic, riverweed sash, wave tattoos"
+        },
+        {
+          "file": "look/location.png",
+          "role": "Văn Lang delta place and dusk split-light (ochre left, teal right)"
+        }
+      ],
+      "camera_axis": "high-crane-to-shoulder",
+      "credits": 10,
+      "status": "planned"
+    },
+    {
+      "id": "P",
+      "order": 2,
+      "role": "fight",
+      "pilot": true,
+      "exchange": "x1",
+      "move": "existing-pilot-excerpt",
+      "move_text": "existing pilot take: only its best 1.83 s (serpent lash 0.92 s + staff-heel collision burst 0.92 s)",
+      "title": "Pilot excerpt — the serpent-headed water whip lash, and the staff-heel collision burst",
+      "characters": [
+        "son-tinh",
+        "thuy-tinh"
+      ],
+      "screen_direction": "R→L",
+      "energy": 2,
+      "cuts": [
+        "c04",
+        "c05"
+      ],
+      "planned_usable_seconds": 1.833,
+      "usable_ranges": [
+        [
+          0.0,
+          0.917
+        ],
+        [
+          5.417,
+          6.333
+        ]
+      ],
+      "src_inset": 0.0,
+      "start_frame": null,
+      "end_frame": null,
+      "frame_prompt_file": null,
+      "frame_end_prompt_file": null,
+      "prompt_file": "../pilot/C.txt",
+      "source_video": "../pilot/C.mp4",
+      "strip": "../pilot/C.strip.png",
+      "refs": [],
+      "camera_axis": "existing-locked-wide",
+      "credits": 0,
+      "status": "existing-excerpt",
+      "note": "Existing pilot take (already paid). Brief3: existing takes may be used only for their best 1-2 seconds -> 2 excerpts, 1.833 s total: serpent lash f0-21, staff-heel collision burst f130-151. Black-smoke frames f33-~70 excluded."
+    },
+    {
+      "id": "T2",
+      "order": 3,
+      "role": "fight",
+      "pilot": false,
+      "exchange": "x2",
+      "move": "ride-flying-rock",
+      "move_text": "camera launches over Sơn Tinh's shoulder, chases the hurled karst pinnacle across the valley, ends low behind Thủy Tinh on the spout",
+      "title": "Sơn Tinh hurls a torn karst pinnacle; Thủy Tinh's waterspout splits it; Lạc birds pour out",
+      "characters": [
+        "son-tinh",
+        "thuy-tinh"
+      ],
+      "screen_direction": "L→R",
+      "energy": 3,
+      "cuts": [
+        "c06",
+        "c07",
+        "c08"
+      ],
+      "planned_usable_seconds": 7.583,
+      "usable_ranges": [
+        [
+          0.0,
+          7.95
+        ]
+      ],
+      "src_inset": 0.0,
+      "start_frame": "film/frames/T2.png",
+      "end_frame": "film/frames/T2-end.png",
+      "frame_prompt_file": "film/prompts/frame-T2.txt",
+      "frame_end_prompt_file": "film/prompts/frame-T2-end.txt",
+      "prompt_file": "film/prompts/T2.txt",
+      "source_video": "film/takes/T2.mp4",
+      "refs": [
+        {
+          "file": "look/style.png",
+          "role": "style only (manhua ink, airbrushed ochre/teal, halftone grain)"
+        },
+        {
+          "file": "look/son-tinh.png",
+          "role": "Sơn Tinh face, topknot with two feathers, ochre pullover tunic, bronze clasp, staff"
+        },
+        {
+          "file": "look/thuy-tinh.png",
+          "role": "Thủy Tinh face, wet loose hair, teal-black pullover tunic, riverweed sash, wave tattoos"
+        },
+        {
+          "file": "look/location.png",
+          "role": "Văn Lang delta place and dusk split-light (ochre left, teal right)"
+        }
+      ],
+      "camera_axis": "over-shoulder-to-spout",
+      "credits": 10,
+      "status": "planned"
+    },
+    {
+      "id": "T3",
+      "order": 4,
+      "role": "fight",
+      "pilot": false,
+      "exchange": "x3",
+      "move": "ride-the-wave",
+      "move_text": "camera starts behind a flooded stilt roof, sweeps up onto the wave face and rides the crest over the flooded village",
+      "title": "Thủy Tinh draws the flood back; the wave crest curls into a water-only serpent-dragon head and rides down on the village",
+      "characters": [
+        "thuy-tinh"
+      ],
+      "screen_direction": "R→L",
+      "energy": 3,
+      "cuts": [
+        "c09",
+        "c10",
+        "c11"
+      ],
+      "planned_usable_seconds": 7.583,
+      "usable_ranges": [
+        [
+          0.0,
+          7.95
+        ]
+      ],
+      "src_inset": 0.0,
+      "start_frame": "film/frames/T3.png",
+      "end_frame": "film/frames/T3-end.png",
+      "frame_prompt_file": "film/prompts/frame-T3.txt",
+      "frame_end_prompt_file": "film/prompts/frame-T3-end.txt",
+      "prompt_file": "film/prompts/T3.txt",
+      "source_video": "film/takes/T3.mp4",
+      "refs": [
+        {
+          "file": "look/style.png",
+          "role": "style only (manhua ink, airbrushed ochre/teal, halftone grain)"
+        },
+        {
+          "file": "look/thuy-tinh.png",
+          "role": "Thủy Tinh face, wet loose hair, teal-black pullover tunic, riverweed sash, wave tattoos"
+        },
+        {
+          "file": "look/location.png",
+          "role": "Văn Lang delta place and dusk split-light (ochre left, teal right)"
+        }
+      ],
+      "camera_axis": "roof-fg-to-wave-crest",
+      "credits": 10,
+      "status": "planned"
+    },
+    {
+      "id": "T4",
+      "order": 5,
+      "role": "fight",
+      "pilot": false,
+      "exchange": "x3",
+      "move": "fast-pullback-scale",
+      "move_text": "camera starts close above Sơn Tinh's staff slam, snaps back and up in a fast accelerating pull-back revealing the whole lifted ridge in echelon",
+      "title": "Sơn Tinh slams his staff to one knee; the ridge rises in echelon shelves; the wave breaks on the rising wall",
+      "characters": [
+        "son-tinh"
+      ],
+      "screen_direction": "R→L",
+      "energy": 4,
+      "cuts": [
+        "c12",
+        "c13",
+        "c14"
+      ],
+      "planned_usable_seconds": 7.583,
+      "usable_ranges": [
+        [
+          0.0,
+          7.95
+        ]
+      ],
+      "src_inset": 0.015,
+      "start_frame": "film/frames/T4.png",
+      "end_frame": "film/frames/T4-end.png",
+      "frame_prompt_file": "film/prompts/frame-T4.txt",
+      "frame_end_prompt_file": "film/prompts/frame-T4-end.txt",
+      "prompt_file": "film/prompts/T4.txt",
+      "source_video": "film/takes/T4.mp4",
+      "refs": [
+        {
+          "file": "look/style.png",
+          "role": "style only (manhua ink, airbrushed ochre/teal, halftone grain)"
+        },
+        {
+          "file": "look/son-tinh.png",
+          "role": "Sơn Tinh face, topknot with two feathers, ochre pullover tunic, bronze clasp, staff"
+        },
+        {
+          "file": "look/location.png",
+          "role": "Văn Lang delta place and dusk split-light (ochre left, teal right)"
+        }
+      ],
+      "camera_axis": "high-three-quarter-to-far-pullback",
+      "credits": 10,
+      "status": "planned"
+    },
+    {
+      "id": "T5",
+      "order": 6,
+      "role": "fight",
+      "pilot": false,
+      "exchange": "x4",
+      "move": "half-orbit-clash",
+      "move_text": "camera opens low behind Sơn Tinh's foreshortened fist, swings a fast rising half-orbit around the mid-air clash, ends high behind Thủy Tinh's shoulder as he plunges",
+      "title": "CAMTEST — mid-air: Sơn Tinh's stone-dusted fist against Thủy Tinh's water-wrapped heel; both blown apart",
+      "characters": [
+        "son-tinh",
+        "thuy-tinh"
+      ],
+      "screen_direction": "L→R",
+      "energy": 5,
+      "cuts": [
+        "c15",
+        "c16",
+        "c17"
+      ],
+      "planned_usable_seconds": 7.583,
+      "usable_ranges": [
+        [
+          0.0,
+          7.95
+        ]
+      ],
+      "src_inset": 0.0,
+      "camtest": true,
+      "start_frame": "film/frames/T5.png",
+      "end_frame": "film/frames/T5-end.png",
+      "frame_prompt_file": "film/prompts/frame-T5.txt",
+      "frame_end_prompt_file": "film/prompts/frame-T5-end.txt",
+      "prompt_file": "film/prompts/T5.txt",
+      "source_video": "film/takes/T5.mp4",
+      "refs": [
+        {
+          "file": "look/style.png",
+          "role": "style only (manhua ink, airbrushed ochre/teal, halftone grain)"
+        },
+        {
+          "file": "look/son-tinh.png",
+          "role": "Sơn Tinh face, topknot with two feathers, ochre pullover tunic, bronze clasp, staff"
+        },
+        {
+          "file": "look/thuy-tinh.png",
+          "role": "Thủy Tinh face, wet loose hair, teal-black pullover tunic, riverweed sash, wave tattoos"
+        },
+        {
+          "file": "look/location.png",
+          "role": "Văn Lang delta place and dusk split-light (ochre left, teal right)"
+        }
+      ],
+      "camera_axis": "low-fist-to-high-over-shoulder",
+      "credits": 10,
+      "status": "camtest-shooting"
+    },
+    {
+      "id": "T6",
+      "order": 7,
+      "role": "fight",
+      "pilot": false,
+      "exchange": "x5",
+      "move": "whip-attacker-to-defender",
+      "move_text": "camera starts behind Thủy Tinh's throwing arm on the wave, whips fast left across the river with the flying water spear, ends low beside Sơn Tinh's crushing fist on the terrace",
+      "title": "Thủy Tinh hurls the sky-long water spear; Sơn Tinh leaps into its path, takes it through the left shoulder and crushes the shaft; Mỵ Nương drums",
+      "characters": [
+        "son-tinh",
+        "my-nuong",
+        "thuy-tinh"
+      ],
+      "screen_direction": "R→L",
+      "energy": 5,
+      "cuts": [
+        "c18",
+        "c19",
+        "c20"
+      ],
+      "planned_usable_seconds": 7.75,
+      "usable_ranges": [
+        [
+          0.0,
+          7.95
+        ]
+      ],
+      "src_inset": 0.0,
+      "start_frame": "film/frames/T6.png",
+      "end_frame": "film/frames/T6-end.png",
+      "frame_prompt_file": "film/prompts/frame-T6.txt",
+      "frame_end_prompt_file": "film/prompts/frame-T6-end.txt",
+      "prompt_file": "film/prompts/T6.txt",
+      "source_video": "film/takes/T6.mp4",
+      "refs": [
+        {
+          "file": "look/style.png",
+          "role": "style only (manhua ink, airbrushed ochre/teal, halftone grain)"
+        },
+        {
+          "file": "look/son-tinh.png",
+          "role": "Sơn Tinh face, topknot with two feathers, ochre pullover tunic, bronze clasp, staff"
+        },
+        {
+          "file": "look/my-nuong.png",
+          "role": "Mỵ Nương face, gold/crimson dress, bronze Đông Sơn drum, betrothal sash"
+        },
+        {
+          "file": "look/thuy-tinh.png",
+          "role": "Thủy Tinh face, wet loose hair, teal-black pullover tunic, riverweed sash, wave tattoos"
+        },
+        {
+          "file": "look/location.png",
+          "role": "Văn Lang delta place and dusk split-light (ochre left, teal right)"
+        }
+      ],
+      "camera_axis": "behind-thrower-to-terrace-close",
+      "credits": 10,
+      "status": "planned"
+    },
+    {
+      "id": "T7",
+      "order": 8,
+      "role": "fight",
+      "pilot": false,
+      "exchange": "x6",
+      "move": "crane-dive-sky-to-ground",
+      "move_text": "camera starts high in the storm sky over the valley, dives steeply down to ground level just behind Sơn Tinh's shoulder on the summit as the peaks surge forward",
+      "title": "Thủy Tinh's last sky-high wall and water serpent head; Sơn Tinh's mountain range surges like a fist and breaks it",
+      "characters": [
+        "son-tinh",
+        "thuy-tinh"
+      ],
+      "screen_direction": "L→R",
+      "energy": 5,
+      "cuts": [
+        "c21",
+        "c22",
+        "c23"
+      ],
+      "planned_usable_seconds": 7.5,
+      "usable_ranges": [
+        [
+          0.0,
+          7.95
+        ]
+      ],
+      "src_inset": 0.0,
+      "start_frame": "film/frames/T7.png",
+      "end_frame": "film/frames/T7-end.png",
+      "frame_prompt_file": "film/prompts/frame-T7.txt",
+      "frame_end_prompt_file": "film/prompts/frame-T7-end.txt",
+      "prompt_file": "film/prompts/T7.txt",
+      "source_video": "film/takes/T7.mp4",
+      "refs": [
+        {
+          "file": "look/style.png",
+          "role": "style only (manhua ink, airbrushed ochre/teal, halftone grain)"
+        },
+        {
+          "file": "look/son-tinh.png",
+          "role": "Sơn Tinh face, topknot with two feathers, ochre pullover tunic, bronze clasp, staff"
+        },
+        {
+          "file": "look/thuy-tinh.png",
+          "role": "Thủy Tinh face, wet loose hair, teal-black pullover tunic, riverweed sash, wave tattoos"
+        },
+        {
+          "file": "look/location.png",
+          "role": "Văn Lang delta place and dusk split-light (ochre left, teal right)"
+        }
+      ],
+      "camera_axis": "aerial-wide-to-summit-low",
+      "credits": 10,
+      "status": "planned"
+    },
+    {
+      "id": "T8",
+      "order": 9,
+      "role": "closer",
+      "pilot": false,
+      "exchange": "close",
+      "move": "glide-crane",
+      "move_text": "camera glides low past a wet stilt roof over the rising paddies, then cranes smoothly up across the valley to the cliff foot looking up at Sơn Tinh on the summit shelf",
+      "title": "The waters return — the river rises again toward Tản Viên, the far wave breaks on the same cliffs, Sơn Tinh unmoved",
+      "characters": [
+        "son-tinh"
+      ],
+      "screen_direction": "R→L",
+      "energy": 1,
+      "cuts": [
+        "c24",
+        "c25",
+        "c26"
+      ],
+      "planned_usable_seconds": 7.083,
+      "usable_ranges": [
+        [
+          0.0,
+          7.95
+        ]
+      ],
+      "src_inset": 0.0,
+      "start_frame": "film/frames/T8.png",
+      "end_frame": "film/frames/T8-end.png",
+      "frame_prompt_file": "film/prompts/frame-T8.txt",
+      "frame_end_prompt_file": "film/prompts/frame-T8-end.txt",
+      "prompt_file": "film/prompts/T8.txt",
+      "source_video": "film/takes/T8.mp4",
+      "refs": [
+        {
+          "file": "look/style.png",
+          "role": "style only (manhua ink, airbrushed ochre/teal, halftone grain)"
+        },
+        {
+          "file": "look/son-tinh.png",
+          "role": "Sơn Tinh face, topknot with two feathers, ochre pullover tunic, bronze clasp, staff"
+        },
+        {
+          "file": "look/location.png",
+          "role": "Văn Lang delta place and dusk split-light (ochre left, teal right)"
+        }
+      ],
+      "camera_axis": "low-glide-to-cliff-foot",
+      "credits": 10,
+      "status": "planned"
+    }
+  ]
+}

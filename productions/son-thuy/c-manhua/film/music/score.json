@@ -1,0 +1,17 @@
+{
+  "chosen": "candB — Bamboo Shadow (music-B prompt, 84 BPM sáo-led; measured arc correlation +0.948)",
+  "file": "score.wav",
+  "source_take": "film/music/candB-Bamboo-Shadow.wav (66.13 s; 2.60 s leading silence trimmed during preparation)",
+  "offset_s": 0.0,
+  "lead_trimmed_s": 2.60,
+  "music_seconds": 63.54,
+  "lufs": -13.9,
+  "lra": 10.6,
+  "true_peak_dbtp": 0.7,
+  "rejected": {
+    "candA": "Mountain Flood (film/music/candA-Mountain-Flood.wav), 67.69 s, 1.80 s lead, arc corr +0.665; final surge dips to -15.4 dBFS",
+    "keep_as_backup": true
+  },
+  "section_rms_dbfs": {"opening_T1": -18.8, "pilot_P": -20.9, "rising_T2_T4": -13.0, "peak_T5_T6": -12.3, "surge_T7": -11.9, "release_T8": -24.5},
+  "note": "assemble.py reads this file: score aligned by skipping offset_s; master normalised to -14 LUFS and limited to <= -1 dBTP there."
+}

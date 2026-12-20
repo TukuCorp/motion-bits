@@ -7,7 +7,9 @@ import argparse, json, re, shutil, subprocess, sys, tempfile, time
 import os
 from datetime import datetime
 from pathlib import Path
-WORK_EMAIL = (os.environ.get("TG_WORK_EMAIL") or open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".work_email"), encoding="utf-8").read()).strip();  # kept out of Git (public repo) MAX_BYTES = 50 * 1024 * 1024; PHOTOS = "https://photos.google.com"
+WORK_EMAIL = (os.environ.get("TG_WORK_EMAIL") or open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".work_email"), encoding="utf-8").read()).strip()  # kept out of Git (public repo)
+MAX_BYTES = 50 * 1024 * 1024
+PHOTOS = "https://photos.google.com"
 def run(args, timeout=120):
     p = subprocess.run(["browse", *args], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
     if p.returncode != 0: raise RuntimeError(f"browse {' '.join(args[:3])} failed: {(p.stderr or p.stdout).strip()[:400]}")

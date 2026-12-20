@@ -423,10 +423,30 @@ Why: teardowns are hand-rolled (scene-threshold trials in `teardown/shots.md`), 
 Why: the user wants three style options (anime, elemental adventure, Hong Kong manhua) to review in Google Photos. Claude weekly quota: 29% left at start, stop line 26%.
 
 - [x] Phase 1, 0 credits (done 2026-12-19, reported by the lanes; not all checked by Claude): lanes sta / stb / stc make story, shot list, look, sheets, hero frames, free motion test (`productions/son-thuy/brief-*.md`)
-- [ ] Claude checks the three boards and tests, uploads to album "son-thuy review"
+- [x] Boards and tests checked and uploaded to album "son-thuy review". User 2026-12-19: visuals good, but the drawn pose tests look like a slideshow; wants fluid animation
+- [x] Pilot: one Veo take per film from a hero frame (`productions/son-thuy/pilot/`), 30 of 330 credits; real body motion, usable about 7 s each
+- [ ] Rule for phase 2: no drawn pose sequences or moving stills in the fight; every fight shot is cut from Veo takes. Rewrite the three shots.json to match
 - [x] USER set the Veo budget 2026-12-19: 330 credits total (about 10 takes per film + 3 shared retakes), `--budget 330 --project son-thuy`
 - [x] Commit and push phase 1 text and code; user said push before the boards were reviewed (user request 2026-12-19; plain git, no PR; stage by name, scan for emails/balances first)
 - [ ] USER gate: approve the three looks in the album before any paid take
-- [ ] Phase 2: keyframes, Veo takes, sakuga sequences, per option
+- [x] USER 2026-12-19: go for phase 2 by necro, 5% more Claude quota (stop line 20%); all three films, at most 10 new takes per lane
+- [ ] Phase 2: lanes stfa / stfb / stfc (`brief2-common.md`): start frames, Claude GO, Veo takes
 - [ ] Phase 3: instrumental score, SFX, assembly, QA (ffprobe, strips, loudness)
 - [ ] Upload three finals to the album; log results here
+- [ ] 18:45 user rejected the fixed side-on camera. Cause: our own prompts locked it. All lanes redirected to `brief3-camera.md` (depth staging, moving camera, start + end frame). Gate: one camera test take per lane, caller views camtest.jpg, then GO. 70 of 330 credits logged.
+
+## 2026-12-20 son-thuy: finish film A only (anime), workflow from the transcripts
+
+Why: user 2026-12-20 picked the first, recommended clip option (film A, anime; its camtest rides the wave and turns over 90 degrees) as the basis and asked that the workflow follow the animation transcripts. Flow screenshot 09:27: 740 credits, 0 daily. B and C are paused, not deleted; their unspent take caps are not used for A without a new OK. NB3 image quota is out until about 17:40 ICT, so A uses only its existing frames.
+- [x] Read A, B, C camtests: A moved and turned over 90 degrees (flaw: 0.5 s white spray at impact), B good, C stepped with a star-burst
+- [ ] Lane `wfdist` (necro, DeepSeek V4.1 Flash high): `a-anime/film/WORKFLOW.md` from rRql8l-XNBI, qqX2U9uk4Pg, _m7oNOKvm_w; brief `wfdist-brief.md`
+- [ ] Claude: check WORKFLOW.md rules against the transcripts (3 spot checks), then write the stfa resume brief
+- [ ] Lane `stfa`: takes t05-t09 + 1-2 retakes (cap 10 new takes, 4 used; lane credits 50), 10 cr each, stop on any other price
+- [ ] Sound, assembly, QA (ffprobe, 6 fps strips, loudness), upload to album "son-thuy review"
+### Results (2026-12-20, film A)
+- [x] wfdist lane wrote `a-anime/film/WORKFLOW.md` (12 rules; 7 timecodes spot-checked); stfa lane (brief `stfa-brief4.md`) made t05-t09 + retake: 60 credits this run, 110 lane total
+- [x] `a-anime/film/final.mp4`: 60.208 s, 1920x1080 @ 24 fps, 48.4 MB, -14.35 LUFS, TP -1.51 dBTP, blackdetect none, freezedetect none (ffprobe/ffmpeg run by Claude); 6 fps strip `final-strip.jpg` opened
+- [x] Uploaded final.mp4 + final-strip.jpg to album "son-thuy review" (personal account, album verified at 20 items); fixed `gphotos_upload.py` line 10 (a scrub left MAX_BYTES and PHOTOS inside a comment)
+- Weakest seconds (lane, matches the strip): 3.3-4.3 s amber silk cloud (t01); 16.9-17.9 and 20.0-21.0 s water hoop (t04); 33.0-34.0 s splash legs (t06); 50.8-52.8 s white-out flash (t08). Camera travel is weak in t06. Not checked by ear: score and SFX mix.
+- [x] USER 2026-12-20: REJECTED film A ("disjointed scene, lack of fluidity, still lots of slop movement"). Lessons saved in `lessons.md`; B and C stay paused; no more paid takes. Committed and pushed as is.
+- Next time: animatic/previs before paid takes, chained takes, early play-through gate (see `lessons.md`).

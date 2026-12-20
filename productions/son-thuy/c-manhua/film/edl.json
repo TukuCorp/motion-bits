@@ -1,0 +1,621 @@
+{
+  "lane": "c-manhua",
+  "film": "Sơn Tinh – Thủy Tinh: Nước Dâng, Núi Lên",
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "target_seconds": [
+    60,
+    70
+  ],
+  "style": "1990s Hong Kong martial-arts manhua in motion — weight and fury, flying 3D action camera",
+  "fx_note": "Every cut plays Veo take footage inside a code-built panel. Panels may slam in (panel_slam) or shatter (panel_shatter) as code-built transitions; red-and-black impact frames are code-built 2-3 frame holds taken from the take's own contact frame (max four). No dissolves, no ripples, no heat-haze, no displacement warps, no frozen stills, no slow motion.",
+  "captions": [
+    {
+      "id": "cap1",
+      "cut": "c01",
+      "cuts": [
+        "c01",
+        "c02"
+      ],
+      "vi": "Đất Văn Lang, dưới triều Hùng Vương.",
+      "place": "lower third, code-set, held across the first two opener cuts (4.83 s)"
+    },
+    {
+      "id": "cap2",
+      "cut": "c14",
+      "vi": "Nước dâng bao nhiêu, núi lên bấy nhiêu.",
+      "place": "lower third, code-set serif"
+    },
+    {
+      "id": "cap3",
+      "cut": "c26",
+      "vi": "Hằng năm, nước lại dâng, núi Tản Viên lại cao hơn.",
+      "place": "lower third, code-set serif"
+    }
+  ],
+  "impact_frames": [
+    {
+      "id": "IF1",
+      "cut": "c13",
+      "at_frame": 18,
+      "frames": 3,
+      "look": "red-and-black ink-rendered frame of the wave slamming the rising stone wall: crimson field, black-ink wave and slabs, bone-white spray edges; code-built from the take's contact frame"
+    },
+    {
+      "id": "IF2",
+      "cut": "c16",
+      "at_frame": 0,
+      "frames": 3,
+      "look": "red-and-black ink-rendered frame of Sơn Tinh's fist locked on Thủy Tinh's heel at contact: crimson field, black-ink limbs, bone-white shock ring; code-built from the take's contact frame"
+    },
+    {
+      "id": "IF3",
+      "cut": "c19",
+      "at_frame": 6,
+      "frames": 2,
+      "look": "red-and-black ink-rendered frame of the water shaft bursting apart inside Sơn Tinh's fist: crimson field, black-ink fingers and spray, bone-white edges; code-built from the take's contact frame"
+    },
+    {
+      "id": "IF4",
+      "cut": "c22",
+      "at_frame": 8,
+      "frames": 3,
+      "look": "red-and-black ink-rendered frame of the water serpent head breaking on the karst ridge: crimson field, black-ink peaks and foam, bone-white spray; code-built from the take's contact frame"
+    }
+  ],
+  "cuts": [
+    {
+      "id": "c01",
+      "take": "T0",
+      "exchange": "setup",
+      "beat": "establish",
+      "size": "wide",
+      "scale": 1.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "src_in": 0.083,
+      "src_out": 2.417,
+      "frames": 56,
+      "sec": 2.3333,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "Opening crane: from under the palace roof eaves the camera drops into the courtyard where Sơn Tinh strides in with staff and mountain gifts, Mỵ Nương lifts the crimson sash on the steps and Thủy Tinh steps out of the flooded shallows at right.",
+      "fx": [
+        "panel_slam",
+        "ink_splash"
+      ],
+      "caption": "cap1"
+    },
+    {
+      "id": "c02",
+      "take": "T0",
+      "exchange": "setup",
+      "beat": "action",
+      "size": "medium",
+      "scale": 1.18,
+      "anchor": [
+        0.42,
+        0.45
+      ],
+      "src_in": 2.5,
+      "src_out": 5.0,
+      "frames": 60,
+      "sec": 2.5,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "The descending camera orbits to the steps as Mỵ Nương loops the crimson sash over Sơn Tinh's head and shoulder and knots it at his bronze clasp; he bows; attendants lower their cups; Thủy Tinh stands watching from the river's edge.",
+      "fx": [],
+      "caption": "cap1"
+    },
+    {
+      "id": "c03",
+      "take": "T0",
+      "exchange": "setup",
+      "beat": "reaction",
+      "size": "close",
+      "scale": 1.28,
+      "anchor": [
+        0.62,
+        0.48
+      ],
+      "src_in": 5.167,
+      "src_out": 7.5,
+      "frames": 56,
+      "sec": 2.3333,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "Camera settles beside Mỵ Nương's shoulder: Thủy Tinh deep at right clenches his fist as the flooded shallows behind him bulge upward into a standing hump of teal water; Mỵ Nương grips her drum.",
+      "fx": []
+    },
+    {
+      "id": "c04",
+      "take": "P",
+      "exchange": "x1",
+      "beat": "action",
+      "size": "wide",
+      "scale": 1.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "src_in": 0.0,
+      "src_out": 0.917,
+      "frames": 22,
+      "sec": 0.9167,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "Thủy Tinh's answer: the serpent-headed water whip rears and lashes down right-to-left; Sơn Tinh plants his feet and swings his staff up overhead to meet it.",
+      "fx": []
+    },
+    {
+      "id": "c05",
+      "take": "P",
+      "exchange": "x1",
+      "beat": "reaction",
+      "size": "close",
+      "scale": 1.22,
+      "anchor": [
+        0.55,
+        0.46
+      ],
+      "src_in": 5.417,
+      "src_out": 6.333,
+      "frames": 22,
+      "sec": 0.9167,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "Staff and heel collide in a white-orange burst at centre; the shock throws both men apart and Thủy Tinh tumbles back toward the flood at right.",
+      "fx": [
+        "speedlines"
+      ]
+    },
+    {
+      "id": "c06",
+      "take": "T2",
+      "exchange": "x2",
+      "beat": "action",
+      "size": "medium",
+      "scale": 1.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "src_in": 0.083,
+      "src_out": 2.667,
+      "frames": 62,
+      "sec": 2.5833,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "Over Sơn Tinh's shoulder: hips twisted on the ridge edge, he hurls the torn karst pinnacle right like a spear, foreshortened fist huge as the camera launches over it and chases the spinning rock across the flooded valley.",
+      "fx": [
+        "panel_slam"
+      ]
+    },
+    {
+      "id": "c07",
+      "take": "T2",
+      "exchange": "x2",
+      "beat": "reaction",
+      "size": "wide",
+      "scale": 1.12,
+      "anchor": [
+        0.6,
+        0.45
+      ],
+      "src_in": 2.75,
+      "src_out": 5.333,
+      "frames": 62,
+      "sec": 2.5833,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "Riding beside the rock: Thủy Tinh spins on the flood and sweeps both arms up; a spiralling spout rises and the flying pinnacle slams into its rim and splits with a hard crack, shards spinning past the lens.",
+      "fx": []
+    },
+    {
+      "id": "c08",
+      "take": "T2",
+      "exchange": "x2",
+      "beat": "reaction",
+      "size": "close",
+      "scale": 1.28,
+      "anchor": [
+        0.52,
+        0.42
+      ],
+      "src_in": 5.5,
+      "src_out": 7.917,
+      "frames": 58,
+      "sec": 2.4167,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "The camera arcs around Thủy Tinh on the churning spout as Lạc birds pour out of the hollow split stone and stream right across the rain; far left Sơn Tinh drops into a braced crouch.",
+      "fx": []
+    },
+    {
+      "id": "c09",
+      "take": "T3",
+      "exchange": "x3",
+      "beat": "action",
+      "size": "wide",
+      "scale": 1.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "src_in": 0.083,
+      "src_out": 3.167,
+      "frames": 74,
+      "sec": 3.0833,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "From behind a flooded stilt roof: Thủy Tinh sweeps both arms up and back; the whole river peels into a cliff-high wall whose crest curls toward camera-left into a water-only serpent-dragon head, turtles and fish tumbling in the foam.",
+      "fx": [
+        "panel_slam"
+      ]
+    },
+    {
+      "id": "c10",
+      "take": "T3",
+      "exchange": "x3",
+      "beat": "reaction",
+      "size": "close",
+      "scale": 1.28,
+      "anchor": [
+        0.6,
+        0.42
+      ],
+      "src_in": 3.333,
+      "src_out": 5.667,
+      "frames": 56,
+      "sec": 2.3333,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "He throws both arms forward; the camera sweeps up onto the lifting wave face and rides the crest as the water serpent head lunges down toward the flooded paddies, stilt roofs sliding past below.",
+      "fx": []
+    },
+    {
+      "id": "c11",
+      "take": "T3",
+      "exchange": "x3",
+      "beat": "reaction",
+      "size": "medium",
+      "scale": 1.1,
+      "anchor": [
+        0.4,
+        0.45
+      ],
+      "src_in": 5.75,
+      "src_out": 7.917,
+      "frames": 52,
+      "sec": 2.1667,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "High on the crest: the water serpent head rushes in over the dike and stilt houses, foam jaws wide, while villagers scatter and a bronze drum tips off a porch; Thủy Tinh small behind with arms wide.",
+      "fx": []
+    },
+    {
+      "id": "c12",
+      "take": "T4",
+      "exchange": "x3",
+      "beat": "action",
+      "size": "wide",
+      "scale": 1.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "src_in": 0.083,
+      "src_out": 2.667,
+      "frames": 62,
+      "sec": 2.5833,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "Sơn Tinh drops to one knee and drives his staff across; the ridge splits along its seams and lifts in echelon shelves left-to-right, dust bursting; tiny villagers hammer bamboo stakes and beat a bronze drum on a ledge.",
+      "fx": []
+    },
+    {
+      "id": "c13",
+      "take": "T4",
+      "exchange": "x3",
+      "beat": "reaction",
+      "size": "medium",
+      "scale": 1.18,
+      "anchor": [
+        0.42,
+        0.5
+      ],
+      "src_in": 2.833,
+      "src_out": 5.417,
+      "frames": 62,
+      "sec": 2.5833,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "The cliff-high wave slams into the rising stone wall from the right; its crest bursts upward in white sheets and climbs both flanks while the camera starts to snap back; impact frame at 0.750 s.",
+      "fx": [
+        "impact_frame"
+      ]
+    },
+    {
+      "id": "c14",
+      "take": "T4",
+      "exchange": "x3",
+      "beat": "reaction",
+      "size": "close",
+      "scale": 1.32,
+      "anchor": [
+        0.35,
+        0.52
+      ],
+      "src_in": 5.5,
+      "src_out": 7.917,
+      "frames": 58,
+      "sec": 2.4167,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "Fast accelerating pull-back: Sơn Tinh slides back on his knee, blood threading from his fingers down the staff, as the whole lifted ridge in echelon and the wave splitting on its flank shrink into a wide high view.",
+      "fx": [],
+      "caption": "cap2"
+    },
+    {
+      "id": "c15",
+      "take": "T5",
+      "exchange": "x4",
+      "beat": "action",
+      "size": "wide",
+      "scale": 1.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "src_in": 0.083,
+      "src_out": 2.75,
+      "frames": 64,
+      "sec": 2.6667,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "Camera opens low behind Sơn Tinh's foreshortened fist and arcs around the clash: he streaks in from the left, Thủy Tinh dives from upper right heel-first trailing a spiral of water, the gap between knuckles and heel closing fast.",
+      "fx": [
+        "panel_slam",
+        "speedlines"
+      ]
+    },
+    {
+      "id": "c16",
+      "take": "T5",
+      "exchange": "x4",
+      "beat": "reaction",
+      "size": "close",
+      "scale": 1.28,
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "src_in": 2.833,
+      "src_out": 4.667,
+      "frames": 44,
+      "sec": 1.8333,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "Fist and heel meet at centre: a white shock ring snaps outward, rain and spray blast flat, the panel border shatters into flying shards as the camera sweeps around the contact through the burst; impact frame at 0.000 s.",
+      "fx": [
+        "impact_frame",
+        "panel_shatter"
+      ]
+    },
+    {
+      "id": "c17",
+      "take": "T5",
+      "exchange": "x4",
+      "beat": "reaction",
+      "size": "medium",
+      "scale": 1.12,
+      "anchor": [
+        0.5,
+        0.52
+      ],
+      "src_in": 4.833,
+      "src_out": 7.917,
+      "frames": 74,
+      "sec": 3.0833,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "Both men are hurled apart: Sơn Tinh flips back toward the left and catches a cliff edge one-handed, gravel skidding; Thủy Tinh spins down toward the flood as the camera climbs to end high behind his shoulder plunging after him.",
+      "fx": []
+    },
+    {
+      "id": "c18",
+      "take": "T6",
+      "exchange": "x5",
+      "beat": "action",
+      "size": "medium",
+      "scale": 1.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "src_in": 0.0,
+      "src_out": 2.583,
+      "frames": 62,
+      "sec": 2.5833,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "From behind Thủy Tinh's throwing arm on the wave crest: he hurls the sky-long teal water spear left and the camera whips across the river beside it as Sơn Tinh leaps into its path in front of Mỵ Nương and takes it through the left shoulder.",
+      "fx": [
+        "speedlines"
+      ]
+    },
+    {
+      "id": "c19",
+      "take": "T6",
+      "exchange": "x5",
+      "beat": "reaction",
+      "size": "close",
+      "scale": 1.25,
+      "anchor": [
+        0.42,
+        0.5
+      ],
+      "src_in": 2.667,
+      "src_out": 4.833,
+      "frames": 52,
+      "sec": 2.1667,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "Close on Sơn Tinh on the terrace: he clamps his right hand on the water shaft and squeezes; it buckles and bursts apart between his fingers in thick white water, thin red blood threading down the wet ochre cloth; impact frame at 0.250 s.",
+      "fx": [
+        "impact_frame"
+      ]
+    },
+    {
+      "id": "c20",
+      "take": "T6",
+      "exchange": "x5",
+      "beat": "reaction",
+      "size": "wide",
+      "scale": 1.08,
+      "anchor": [
+        0.45,
+        0.45
+      ],
+      "src_in": 4.917,
+      "src_out": 7.917,
+      "frames": 72,
+      "sec": 3.0,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "Sơn Tinh straightens, the shaft crumbling from his fist; Mỵ Nương strikes the bronze drum behind him as lightning opens the sky and the Tản Viên ridge lifts in tiers; Thủy Tinh recoils on the far wave crest at right.",
+      "fx": []
+    },
+    {
+      "id": "c21",
+      "take": "T7",
+      "exchange": "x6",
+      "beat": "action",
+      "size": "wide",
+      "scale": 1.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "src_in": 0.083,
+      "src_out": 2.75,
+      "frames": 64,
+      "sec": 2.6667,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "Camera dives from high in the storm sky toward the summit ridge: Thủy Tinh flings both arms forward and the sky-high wall with its water serpent head heaves left; Sơn Tinh drives both palms into the rock on the summit.",
+      "fx": []
+    },
+    {
+      "id": "c22",
+      "take": "T7",
+      "exchange": "x6",
+      "beat": "reaction",
+      "size": "close",
+      "scale": 1.32,
+      "anchor": [
+        0.5,
+        0.46
+      ],
+      "src_in": 2.917,
+      "src_out": 4.75,
+      "frames": 44,
+      "sec": 1.8333,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "Peak after peak surges like a stone fist into the water wall and the water serpent head shatters on the cliffs into falling white sheets, foam and fish bursting past the lens as the dive drops to ground level; impact frame at 0.333 s.",
+      "fx": [
+        "impact_frame",
+        "panel_shatter"
+      ]
+    },
+    {
+      "id": "c23",
+      "take": "T7",
+      "exchange": "x6",
+      "beat": "reaction",
+      "size": "medium",
+      "scale": 1.1,
+      "anchor": [
+        0.58,
+        0.5
+      ],
+      "src_in": 4.917,
+      "src_out": 7.917,
+      "frames": 72,
+      "sec": 3.0,
+      "direction": "L→R",
+      "speed": 1.0,
+      "what": "The flood is driven back down the valley toward the right, Thủy Tinh flung backward and swallowed in foam; drowned stilt rooftops emerge dripping; Sơn Tinh leans on his summit, palms on rock, small against the descending range.",
+      "fx": []
+    },
+    {
+      "id": "c24",
+      "take": "T8",
+      "exchange": "close",
+      "beat": "reaction",
+      "size": "wide",
+      "scale": 1.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "src_in": 0.083,
+      "src_out": 2.417,
+      "frames": 56,
+      "sec": 2.3333,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "Camera glides low past a wet stilt roof and reeds over the flooded paddies: the river swells again from the right and pushes left; a far wave lifts its crest behind the flooded stilt houses; Sơn Tinh small on the Tản Viên summit shelf, staff planted.",
+      "fx": [
+        "ink_splash"
+      ]
+    },
+    {
+      "id": "c25",
+      "take": "T8",
+      "exchange": "close",
+      "beat": "reaction",
+      "size": "close",
+      "scale": 1.3,
+      "anchor": [
+        0.45,
+        0.45
+      ],
+      "src_in": 2.583,
+      "src_out": 4.75,
+      "frames": 52,
+      "sec": 2.1667,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "The far wave rears, curls and breaks against the foot of the Tản Viên cliff in a long climbing sheet of white spray and falling foam while the camera glides upward past the wet rock face.",
+      "fx": []
+    },
+    {
+      "id": "c26",
+      "take": "T8",
+      "exchange": "close",
+      "beat": "resolve",
+      "size": "wide",
+      "scale": 1.08,
+      "anchor": [
+        0.32,
+        0.48
+      ],
+      "src_in": 4.917,
+      "src_out": 7.5,
+      "frames": 62,
+      "sec": 2.5833,
+      "direction": "R→L",
+      "speed": 1.0,
+      "what": "The water slides back from the rock; on the summit shelf above, Sơn Tinh stands small and unmoved on the higher notch, staff planted, tunic and feathers stirring; a line of Lạc birds crosses the amber sky.",
+      "fx": [],
+      "caption": "cap3"
+    }
+  ]
+}
