@@ -450,3 +450,31 @@ Why: user 2026-12-20 picked the first, recommended clip option (film A, anime; i
 - Weakest seconds (lane, matches the strip): 3.3-4.3 s amber silk cloud (t01); 16.9-17.9 and 20.0-21.0 s water hoop (t04); 33.0-34.0 s splash legs (t06); 50.8-52.8 s white-out flash (t08). Camera travel is weak in t06. Not checked by ear: score and SFX mix.
 - [x] USER 2026-12-20: REJECTED film A ("disjointed scene, lack of fluidity, still lots of slop movement"). Lessons saved in `lessons.md`; B and C stay paused; no more paid takes. Committed and pushed as is.
 - Next time: animatic/previs before paid takes, chained takes, early play-through gate (see `lessons.md`).
+
+## 2026-12-23 son-thuy: fight scene rebuilt as film D (graphic), unattended
+
+Why: user called film A's fight "funky movement, slop motion, ai inconsistencies" and asked for the quality of the Higgsfield Animation tutorials, made with the Google image and video access, no questions while asleep.
+
+- [x] Design sheets and one location still (Nano Banana 3, free): `productions/son-thuy/d-graphic/look/`
+- [x] Own three.js previs: keyed mannequins, designed camera and cuts (`d-graphic/previs/`)
+- [x] Omni 1.2 Flash video-to-video over the previs with the sheets as references: 8 takes, 54 credits (project total 214 of 330)
+- [x] Score (Flow Music, free), effects on the contact frames, edit, mix (`d-graphic/src/edit.py`, `mix.py`)
+- [x] USER 2026-12-23 on film D: "better than previous attempts in terms of consistency and motion", but "very bland, boring and barren for such an epic elemental fight", and the wrong look: wanted a mix of ink wash manhua and Vietnamese comic. Credit limit lifted
+### Results (2026-12-23)
+- `final.mp4`: 41.54 s, 1920x1080 @ 24 fps (takes are 720p, upscaled), -14.0 LUFS, peak -1.3 dBFS. 2 fps strip of the whole film and the frames around all 11 cuts opened: no ghost frames at the cuts, faces and costumes hold.
+- Known weak spots: small white impact flashes on contacts; the sun changes size and place between shots; Flow's sparkle mark is visible; the last splash is slowed three times. Sound was measured, not heard.
+- `banana` skill (global) changed because Flow's page moved: `lib.js` (new project click, video references), `balance.js` and `photos_upload.js`; its 13 tests pass.
+- [ ] Not in the Google Photos album: `banana.py review` failed four times (the add dialog now opens, but the file never shows up; album still 20 items). Review copy: `film/son-thuy-D-review.mp4` (29.5 MB).
+
+## 2026-12-23 son-thuy: film E, the epic version in ink and comic
+
+Why: film D's method (own 3D previs, then Omni video-to-video) works, but the staging was an empty lagoon and the look was flat graphic. The user wants an epic elemental war in a mix of ink-wash manhua and Vietnamese comic. No credit limit; every take is still logged.
+
+- [x] Look: one moment painted at three ink-to-comic ratios, `e-ink/look/K1..K3.png` (free), from the approved ink anchor and film C's sheets
+- [x] Motion test in K2 (`e-ink/test/t1.mp4`, 6 credits, project total 220), viewed as frames: figures, costume and world hold and the wave turns into the dragon in one move. Weak: camera nearly locked (the previs camera moved), Thuy Tinh turned his back to us, the stamp got lost, brush cleaner and more digital than the still
+- [x] USER 2026-12-23: K3 (comic leads, burning sky against storm). No My Nuong. Small civilians hit by the disaster in the backdrop, to give the gods scale
+- [ ] Previs, filled world: karst range, delta with stilt houses, rice terraces, boats, storm sky; foreground, middle and far layers in every shot
+- [ ] Previs, story from `c-manhua/STORY.md`: water dragon, thrown karst peak and Lac birds, great wave against rising mountains with villagers on the ledge, mid-air clash, water spear, the range closing like a fist, flood drains and rooftops come up
+- [ ] USER gate: previs played through before the full set of takes
+- [ ] Takes: one shot each, 3-5 s, large readable figures; first two checked as a joined clip before the rest
+- [ ] Score, effects, mix, QA, delivery
