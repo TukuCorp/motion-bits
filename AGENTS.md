@@ -14,7 +14,7 @@ Skills are copies in `.claude/skills`, `.opencode/skills` and `.agents/skills` (
 
 ## Transcript library (`source/<id>-transcript/`)
 
-Raw EN transcripts of reference/workflow videos live here, one `.txt` per video: 3‑line header (`# title` / `# watch URL` / `# duration=… · source=manual|auto … built from JSON3 caption events`), then `[MM:SS]` lines rebuilt from caption events (no rolling‑caption duplication). **Check on disk before fetching:** `source/` is git‑ignored, so grep/glob skip it and falsely report a transcript missing — use `Get-ChildItem source -Directory` or `rg --no-ignore <id> .`. Reuse an existing file as‑is (raw is the default; make `-plain`/`-cleaned` variants only when asked). When fetching a new one, add a row below. Builder example: `_mb/build_zak_transcript.py` (adapt VID/TITLE/DUR/src).
+Raw EN transcripts of reference/workflow videos live here, one `.txt` per video: 3‑line header (`# title` / `# watch URL` / `# duration=… · source=manual|auto … built from JSON3 caption events`), then `[MM:SS]` lines rebuilt from caption events (no rolling‑caption duplication). **Check on disk before fetching:** `source/` is git‑ignored, so grep/glob skip it and falsely report a transcript missing — use `Get-ChildItem source -Directory` or `rg --no-ignore <id> .`. Reuse an existing file as‑is (raw is the default; make `-plain`/`-cleaned` variants only when asked). When fetching a new one, add a row below. Builder: `python -X utf8 scripts/fetch_transcript.py <id> ...`.
 
 | Video | Duration | Captions | File (`source/…`) |
 |---|---|---|---|
@@ -27,6 +27,12 @@ Raw EN transcripts of reference/workflow videos live here, one `.txt` per video:
 | `JOYoetswdQY` — How to Make 2D AI Animation with Seedance (Without Wasting Credits) | 811s | auto en‑orig | `PLDdUVGwLJW7I-transcripts/03-JOYoetswdQY-how-to-make-2d-ai-animation-with-seedance-without-wasting-cr.txt` |
 | `rtTasuhY1qg` — How to Edit Music in Trailers Like HBO (Story Slice) | 1324s | auto en‑orig | `rtTasuhY1qg-transcript/rtTasuhY1qg-how-to-edit-music-in-trailers-like-hbo.txt` (134 lines, ~2,318 words; + `-cleaned.txt`) |
 | `rRql8l-XNBI` — How To Save Credits Making AI Animation (Full Scene Breakdown) (Higgsfield Animation) | 1746s | manual en | `rRql8l-XNBI-transcript/rRql8l-XNBI-how-to-save-credits-making-ai-animation-full-scene-breakdown.txt` (554 lines, ~5,275 words) |
+| `Bp54xQIiUFY` — The Only Al Animation Tutorial You Need for Action Scenes | 1276s | manual en | `Bp54xQIiUFY-transcript/Bp54xQIiUFY-the-only-al-animation-tutorial-you-need-for-action-scenes.txt` (407 lines, ~4,032 words) |
+| `s-eeHOkkLss` — Hell Grind: Rebuilding Our Biggest Fight Scene from Scratch (Higgsfield AI) | 1119s | manual en | `s-eeHOkkLss-transcript/s-eeHOkkLss-hell-grind-rebuilding-our-biggest-fight-scene-from-scratch.txt` (296 lines, ~2,942 words) |
+| `_pCSCiFnKPg` — ITOKIRI Breakdown: How To Make Insane AI Anime Using Kling 4.5 (Higgsfield) | 1845s | manual en | `_pCSCiFnKPg-transcript/_pCSCiFnKPg-itokiri-breakdown-how-to-make-insane-ai-anime-using-kling-4-5.txt` (581 lines, ~5,244 words) |
+| `reFzEtCG_m8` — How To Animate a Short Film with Blender + Higgsfield (Breakdown) | 1685s | manual en | `reFzEtCG_m8-transcript/reFzEtCG_m8-how-to-animate-a-short-film-with-blender-higgsfield-breakdown.txt` (481 lines, ~5,154 words) |
+| `CfXDb4IO4FY` — Is Kling 4.5 The Best Model For AI Animation? (Higgsfield Animation) | 1433s | manual en | `CfXDb4IO4FY-transcript/CfXDb4IO4FY-is-kling-4-5-the-best-model-for-ai-animation.txt` (389 lines, ~3,635 words) |
+| `LFxKd0FbuQ4` — How To Make Epic Anime Using AI (Full Tutorial) (Higgsfield Animation) | 1403s | manual en | `LFxKd0FbuQ4-transcript/LFxKd0FbuQ4-how-to-make-epic-anime-using-ai-full-tutorial.txt` (413 lines, ~4,138 words) |
 
 Playlist `PLDdUVGwLJW7I` has its own index: `source/PLDdUVGwLJW7I-transcripts/INDEX.md`.
 

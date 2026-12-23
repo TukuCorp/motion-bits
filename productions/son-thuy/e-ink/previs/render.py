@@ -8,8 +8,8 @@ HERE = Path(__file__).resolve().parent
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 
-def main(seg):
-    out = HERE / "out"; out.mkdir(exist_ok=True)
+def main(seg, folder=HERE):  # folder: any productions/son-thuy/<film>/previs with its own index.html
+    out = folder / "out"; out.mkdir(exist_ok=True)
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(HERE.parents[1])))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     with sync_playwright() as p:
@@ -17,7 +17,7 @@ def main(seg):
         pg = b.new_page(viewport={"width": 1280, "height": 720}); errs = []
         pg.on("pageerror", lambda e: errs.append(str(e)))
         pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
-        pg.goto(f"http://127.0.0.1:{srv.server_address[1]}/e-ink/previs/index.html?seg={seg}")
+        pg.goto(f"http://127.0.0.1:{srv.server_address[1]}/{folder.parent.name}/previs/index.html?seg={seg}")
         try: pg.wait_for_function("window.previs", timeout=30000)
         except Exception: sys.exit("page failed: " + " | ".join(errs)[:1500])
         dur, cuts = pg.evaluate("[previs.dur, previs.cuts]"); n = round(dur * 24); frames = []

@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#222}canvas{width:1280px;height:720px;display:block}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}</script><canvas id="c"></canvas>
+<script type="module">
+import { Stage } from '../../e-ink/previs/world.js';
+import p from './pilot.js';
+import f from './film.js';
+const a = { ...p, ...f };
+const seg = a[new URLSearchParams(location.search).get('seg')], S = new Stage(document.getElementById('c')); S.load(seg);
+window.previs = { dur: seg.dur, cuts: [], frame(t) { S.seek(t * (seg.rate || 1)); return S.r.domElement.toDataURL('image/jpeg', 0.93); } };
+</script>

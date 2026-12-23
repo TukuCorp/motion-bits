@@ -484,3 +484,37 @@ Why: film D's method (own 3D previs, then Omni video-to-video) works, but the st
 Unlisted on YouTube: https://youtu.be/iME76JvKr-0 (AI use declared). Workflow page updated, earlier rounds collapsed: https://claude.ai/artifact/J8xDX4wNbbMN6SGNNzAytF (private; its source `e-ink/workflow-site/` is git-ignored).
 `e-ink/film/son-tinh-thuy-tinh-epic.mp4`: 72.0 s, 1080p24, h264+aac, -14.0 LUFS, -1.2 dBTP. 110 credits on film E: 14 on look tests, 96 on the shots. Checked as frames, frame-difference scan (no frozen frames or hidden cuts) and loudness; not listened to.
 Known flaws: Flow's visible mark stays; the dragon's eyes are white and its colour shifts from blue-grey to green; short smears at 9 s, 15 s and 50 s; shot 13b is upscaled from 360p by us because Flow's 720p upscale never arrived; score is an MP3 for the same reason.
+
+## 2026-12-23 son-thuy: film F, a fight at the level of the Higgsfield action videos
+
+Why: user on film E and before: "alright but nothing on the level of vidgen action scenes shown by recent youtube videos under higgsfield animation"; get as close as possible.
+
+Measured against (frames and transcripts read 2026-12-23): Hell Grind fight (s-eeHOkkLss 78-188 s), Santa (Bp54xQIiUFY 1154-1193 s), ITOKIRI (_pCSCiFnKPg).
+What film E lacks: close-ups (almost none), cut pace (3.8 s a shot; the Hell Grind clash cuts about every second), camera height and travel (nearly all eye-level wides), darkness and fog (every frame evenly lit and fully detailed), resolution (takes were 360p, upscaled).
+
+- [x] Free look test, `f-cinema/look/`: close-ups work. Clash wides fell back to a side-on comic poster, and the comic sheets override any other look, so the look lives in the sheets and the staging in the previs
+- [x] USER gate 1 (2026-12-23): look A, Google Flow only, pilot capped at 60 credits
+- [x] Dark ink sheets of the two fighters (free), `f-cinema/look/sheet-*.png`; Son Tinh's enraged face came out as the wrong man and is cropped off
+- [ ] After the pilot: sheets for the dragon, soldier classes of water and stone, location front and back views
+- [ ] Shot list: about 60 s, 35 to 40 shots in 5 sequences of 15 s or less. Each shot has lens, camera height, distance in metres, timing, contact point. Rules: no two neighbouring shots at the same size; a face or hand insert at least every 4 shots; contact is always seen, then a reaction; one bullet-time shot; one long travelling shot
+- [ ] Previs only for shots whose camera or contact is hard to say in words; simple shots go straight to video from a still
+- [x] PILOT, 13.7 s, `f-cinema/film/pilot.mp4`, 12 shots in 4 takes (c1 3 s, c2 3 s, c3 4 s, c4 3 s), Flow Omni 720p at 3 credits a second = 39 credits, cap 60 (ledger project `son-thuy-f`)
+  - [x] Previs `f-cinema/previs/pilot.js` (render.py, board.py), 13 painted stills `f-cinema/keys/` (src/keys.py + keys.json), 4 take prompts `f-cinema/prompts/`
+  - [x] Take c1 (9 credits), seen as frames only: face and foot-stamp shots hold the look and cut on time. Shot 3 ignored its still and previs: centred, near-static, Thuy Tinh sits on top of Son Tinh's head, wave too small
+  - [x] Stills c13, c21, c33, c43 fixed by free edits; takes c2, c3, c4, c1 again, and c34 (bullet time alone). 57 of 60 credits spent
+  - [x] Lesson: give Omni only the painted stills, one per shot, no character sheets, and open with "repaint the source video shot for shot"; with the sheets attached it ignored the staging. A shot whose camera matters gets its own 3 s take with start, middle and end stills
+  - [x] Joined with sound by `src/pilot_edit.py` + `src/pilot_shots.json`; checked as frames, cuts and levels
+  - [ ] Deleting old film A / scratch / film E working files: user said yes, the permission check refused the command; still on disk (7.7 GB free now)
+  - Command: `omni.py --video f-cinema/previs/out/cN.mp4 --ref <its stills in order> sheet-son-crop.png sheet-thuy.png --prompt @f-cinema/prompts/cN.txt --seconds N --res 720p --project son-thuy-f --cap 60 --out f-cinema/takes/cNa.mp4` (from d-graphic/src)
+- [x] USER gate 2 (2026-12-23): "good direction, maybe less manhua style and a bit more Vietnam historical comic, then all good"
+- [ ] Look shift, free test in `f-cinema/look/vn/` (V1 pen hatching and matte washes; V2 same plus Dong Son age costume). Recommended: V2, with the wave foam changed because it reads as a Japanese print, and longer loincloths instead of kung-fu trousers. Waiting on: user's pick, credit budget for the full film (asked: up to 300), Helium open again (browser went offline 23:45 ICT; V2 close-up not made)
+- [x] USER 2026-12-24: look V2, no credit limit. Go for the full film (still log every take)
+- [ ] Look master `look/v2/anchor.png`: V2 with Ly / Nguyen dynasty wave bands, true loincloths, blade without hilt, pilot darkness; then sheets (two fighters, water soldiers, stone soldiers, dragon, location)
+- [x] Full shot list `f-cinema/SHOTS.md`; previs of all 45 shots (`previs/film.js`), animatic `film/animatic.mp4` 68 s, sent to the user 2026-12-24
+- [ ] 51 stills: `src/stills.py` writes the jobs, `src/paint.py stills.json` paints them into `keys2/`; needs the sheets first and Helium open
+- [ ] First finished sequence shown to the user, then the rest
+- [ ] Remaining sequences, batches rather than single takes; pick best parts of each
+- [ ] Edit on action, score and impact sound, grade, QA, unlisted upload
+
+Check: side-by-side sheet of film F and the Hell Grind clash at 2 fps, cuts per 10 s, share of close-ups, and the user watching the joined pilot.
+Risk: C: has 2 GB free; needs about 10 GB before takes and renders.

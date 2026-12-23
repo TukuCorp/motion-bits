@@ -1,0 +1,70 @@
+{
+ "head": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real painted things. Image 2 is Son Tinh, the mountain god. Image 3 is Thuy Tinh, the water god. Image 4 is the look to match.",
+ "look": "LOOK: Vietnamese brush-and-ink comic lit like a night film, the rendering of image 4. Two thirds of the frame falls into solid black ink and deep indigo; one hard amber light low on the left models the bodies; cold teal in the water; rain and mist swallow the background so only silhouettes remain there. Dry-brush streaks follow the direction of motion, wet skin and wet cloth, contours break and dissolve in the shadows, rough and hand-made. Strong depth: something dark and out of focus close to the lens, the action in the middle, huge shapes far behind. 16:9 film frame, painted past all four edges, no border, no text, no letters, no signature, no star-shaped flashes.",
+ "shots": {
+  "c11": {
+   "t": 0.9,
+   "pic": "Extreme close-up on an 85 mm lens, tilted: Thuy Tinh's face fills most of the frame in three-quarter view, looking to screen left with a cold half smile, eyes locked on his enemy, wet hair across his cheek, rain drops hanging in the air. Behind him, out of focus, a wall of dark water taller than the frame."
+  },
+  "c12": {
+   "t": 0.5,
+   "pic": "Ground-level insert on a 24 mm lens, 15 cm above the rock: Son Tinh's bare foot has just stamped down. The rock plate splits in a web of cracks and lifts, broken slabs and gravel jump up toward the lens, his bent knee and rust sash above."
+  },
+  "c13": {
+   "t": 0.95,
+   "pic": "Very low wide shot on a 20 mm lens from behind Son Tinh: he stands small and braced on a karst summit, seen from the back, staff across his body. In front of him a tidal wave 100 metres high fills the sky and curls over him, its foam crest torn by wind, and on the crest far away the small dark figure of Thuy Tinh with open arms. Tiny lights of a flooded village far below."
+  },
+  "c21": {
+   "t": 0.55,
+   "pic": "Low tracking shot on a 28 mm lens, camera 30 cm above the ground beside him: Son Tinh sprints to screen right along a rocky ridge, body thrown forward, teeth clenched, dragging the staff behind him, stones exploding under each foot. Blurred black rocks and grass close to the lens."
+  },
+  "c22": {
+   "t": 0.72,
+   "pic": "High shot looking straight down past Son Tinh's back on a 24 mm lens: he falls through the rain with both hands on the staff above his head; boulders fly in from all sides and lock together on the end of the staff into one giant stone hammer with glowing seams. Far below, the drowned delta: tiny roofs, tree tops, boats with lanterns."
+  },
+  "c23": {
+   "t": 0.55,
+   "pic": "Extreme low angle on a 20 mm lens from just under Thuy Tinh: he shoots upward on a twisting column of sea water, seen from below and behind on the right of the frame, left hand reaching up, a long curved blade of clear hard water growing out of his right fist. High above on the left, small against the storm sky, Son Tinh falls toward him with the giant stone hammer raised."
+  },
+  "c31": {
+   "t": 0.7,
+   "pic": "Tilted wide shot on a 20 mm lens from below, one instant before the hit: Son Tinh dives in from the upper left with the giant stone hammer swung back over his shoulder, Thuy Tinh rises from the lower right on his column of water with the curved water blade drawn back. Three metres of empty air between them. Karst cliffs left, the curling wave right."
+  },
+  "c32a": {
+   "t": 1.12,
+   "pic": "Frozen time, 35 mm lens, slightly below them: the giant stone hammer of Son Tinh, left, meets the curved water blade of Thuy Tinh, right, in the exact middle of the frame. The blade bends and starts to split along the stone, the stone cracks open with amber light in the cracks. Hundreds of water beads and stone chips hang motionless in the air. Both faces visible, muscles strained."
+  },
+  "c32b": {
+   "t": 1.95,
+   "pic": "Frozen time, 40 mm lens, over the right shoulder of Thuy Tinh, whose dark back and wet hair fill the right side of the frame: past his bursting water blade we see Son Tinh's roaring face lit amber behind the broken stone hammer. Hanging water beads and stone chips between them, tiny village roofs far below."
+  },
+  "c33": {
+   "t": 0.5,
+   "pic": "Wide shot on a 20 mm lens from above: the shock of the blow. A thin ring of white water spray bursts outward from the centre, the stone hammer is shattered into hundreds of flying boulders, some rushing past the lens, and the two fighters are thrown apart, Son Tinh to the left edge, Thuy Tinh to the right edge, limbs loose. The drowned village below bends under the blast, the wave is dented."
+  },
+  "c41": {
+   "t": 0.5,
+   "pic": "Low side shot on a 35 mm lens just above the water: Son Tinh slides backward to screen left on bare feet across a flooded village lane, low in a three-point crouch, one hand cutting the water, staff held out behind him, two fans of spray from his heels. Stilt house and villagers in a boat as dark silhouettes behind, lantern light on the water."
+  },
+  "c42": {
+   "t": 0.6,
+   "pic": "Extreme close-up on an 85 mm lens, tilted: Son Tinh's face fills most of the frame in three-quarter view, looking to screen right and slowly up, breathing hard, blood and water on his brow, topknot half undone with one feather broken; his eyes widen. A faint teal glow moves over his wet skin."
+  },
+  "c43": {
+   "t": 1.2,
+   "pic": "Low wide shot on a 20 mm lens from behind Son Tinh, small and crouched at the lower left with his staff: out of the wave in front of him rises a colossal water dragon, Vietnamese Ly dynasty style, long serpentine body, flame-like crest, 30 metres tall, jaws open above him and lit amber from below, sheets of water falling from its neck. Tiny Thuy Tinh stands on a water column at its side."
+  },
+  "c34a": {
+   "t": 0.15,
+   "pic": "Frozen time, 24 mm lens, camera high behind Son Tinh, tilted: his broad back in ochre and his raised arms fill the left half of the frame, the giant stone hammer looms over the upper left corner, very close to the lens, amber light in its cracks. Past his shoulder and below him, two metres away, Thuy Tinh in dark teal faces us, eyes blazing, drawing back his long curved blade of clear hard water, riding a twisting column of sea. Behind them the wall of the wave, tiny flooded roofs far below. Rain hangs in the air as single beads."
+  },
+  "c34b": {
+   "t": 1.6,
+   "pic": "Frozen time, 35 mm lens, from the side and close: the instant of contact. Son Tinh on the left drives the giant stone hammer, wider than his chest, into the curved blade of clear hard water that Thuy Tinh on the right holds up in both fists. At the contact point the water blade bends and splits into two sheets around the stone, the stone cracks open with amber light. Water beads and stone chips hang in the air around them. Both faces strained and readable, wet hair and sash flying. Drowned village far below."
+  },
+  "c34c": {
+   "t": 2.6,
+   "pic": "Frozen time, 28 mm lens, low behind Thuy Tinh: his dark wet back, streaming hair and the glowing water blade fill the right half of the frame, very close to the lens. Past him, facing us, Son Tinh roars, face lit amber, driving the cracking stone hammer against the blade; stone chips and water beads hang between them and the lens. Karst cliffs and storm cloud behind."
+  }
+ }
+}
