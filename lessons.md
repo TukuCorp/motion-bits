@@ -29,3 +29,13 @@ Route (1) from the film A list, now tested: 41.5 s for 54 credits. Files in `pro
 - **Frame whole bodies and say "ankle deep, whole legs visible",** or the figures sink to the waist. Keep previs water drops small; near the camera they become solid blobs.
 - **Check frame by frame at the model's own internal cuts:** it can blend one frame there. Cut that frame out in the edit list.
 - **Place the score by its hits:** cut it into sections so the big drum lands on the stamp and the clash, and drop to silence for the joke.
+
+## Son Thuy film E: a painted still per shot, then video-to-video (2026-12-23, user: "pretty good")
+72 s, 19 shots, 110 credits. Files in `productions/son-thuy/e-ink/`; `src/run.py` runs stills and takes in a queue.
+- **Paint one free still per shot from the previs frame, look at it, then buy the take with that still as image 1.** It fixes ink, colour and composition before any money is spent; 15 of 19 shots needed only one take (4, 13, 15 and 16 were redone).
+- **Tell the painter the previs people are "only wooden dummies"**, name what pale previs shapes are ("collapsing teal wave, not snow"), and give a good earlier painting of a creature as reference when it comes out like a puppet.
+- **"Rice paper" in the prompt paints a torn paper border.** Say "full-bleed film frame" and crop 7% off the still.
+- **One take holds about two or three beats.** Shot 13 with six beats lost its setting and became two men on a beach; split into two 3 s takes with a PLACE line it worked. If something must be gone by the end (the spear), say the image shows only the first moment.
+- **Send whole seconds, counted in frames** (3 s = 72). A 71-frame source was refused as "invalid argument", at no charge.
+- **Flow files the result as version 2 of the upload**, so a download can hand back the upload. Compare it with the source, and read the page before assuming a take is paid.
+- **Shift a score only by whole bars** and move the picture a few frames to meet the hit.

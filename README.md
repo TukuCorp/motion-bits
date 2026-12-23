@@ -2,6 +2,10 @@
 
 Short animated videos and visual designs, made by agents with free/local tools. One folder per production: script, shots, renders and QA evidence together, so any agent can pick a film up cold.
 
+[![Sơn Tinh vs Thủy Tinh — watch on YouTube](https://img.youtube.com/vi/iME76JvKr-0/maxresdefault.jpg)](https://youtu.be/iME76JvKr-0)
+
+**▶ [Sơn Tinh – Thủy Tinh: Đại chiến](https://youtu.be/iME76JvKr-0)** — ink wash and Vietnamese comic, Unlisted, 72 s, 1080p. Code and prompts: `productions/son-thuy/e-ink/`.
+
 [![Tưởng Giới v11 teaser — watch on YouTube](https://img.youtube.com/vi/FIrWKs8Srvg/maxresdefault.jpg)](https://youtu.be/FIrWKs8Srvg)
 
 **▶ [Tưởng Giới · teaser v11 (fan-made)](https://youtu.be/FIrWKs8Srvg)** — ink + limited colour, Unlisted review cut, 90.0 s, 1080p.

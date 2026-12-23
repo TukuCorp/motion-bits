@@ -1,0 +1,35 @@
+{
+  "task": "son-thuy film E",
+  "claims": [
+    {
+      "id": "scripts-compile",
+      "claim": "the film E Python scripts are valid",
+      "run": "python -m py_compile productions/son-thuy/e-ink/src/*.py productions/son-thuy/e-ink/previs/*.py && echo compiled",
+      "expect_output": "^compiled"
+    },
+    {
+      "id": "film-ok",
+      "claim": "the film is 72 s, 1080p with sound",
+      "run": "ffprobe -v error -show_entries stream=codec_name,height:format=duration -of csv=p=0 productions/son-thuy/e-ink/film/son-tinh-thuy-tinh-epic.mp4 | tr -d '\\r' | tr '\\n' ' '",
+      "expect_output": "h264,1080 aac.* 72\\.0"
+    },
+    {
+      "id": "log-ignored",
+      "claim": "the run log stays out of git",
+      "run": "git check-ignore -q productions/son-thuy/e-ink/src/run.log && ! git ls-files --error-unmatch productions/son-thuy/e-ink/src/run.log 2>/dev/null && echo ignored",
+      "expect_output": "^ignored"
+    },
+    {
+      "id": "no-private",
+      "claim": "no Flow project links or account emails in the staged files",
+      "run": "python -X utf8 .verify/checks/check_staged_private.py",
+      "expect_output": "^clean \\d+ files"
+    },
+    {
+      "id": "live",
+      "claim": "the YouTube link opens the film",
+      "run": "curl -sf 'https://www.youtube.com/oembed?format=json&url=https://youtu.be/iME76JvKr-0'",
+      "expect_output": "72 gi"
+    }
+  ]
+}

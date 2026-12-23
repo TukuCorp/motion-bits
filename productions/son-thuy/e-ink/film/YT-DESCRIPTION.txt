@@ -1,0 +1,21 @@
+Thần núi và thần nước giao tranh. Sóng dữ nuốt làng, rồng nước trồi lên, núi mọc chặn lũ, và người dân bé nhỏ chỉ còn biết bám lấy mái nhà.
+
+Phim hoạt hình ngắn 72 giây, lấy cảm hứng từ truyền thuyết Sơn Tinh – Thủy Tinh, vẽ theo lối thủy mặc pha truyện tranh Việt Nam. Hình ảnh, chuyển động và nhạc được tạo với sự hỗ trợ của AI.
+
+EN: A 72-second animated short of the Vietnamese legend of Sơn Tinh, god of the mountain, and Thủy Tinh, god of the water, in a mix of ink wash and Vietnamese comic art. Made with AI tools.
+
+---
+GHI CÔNG / CREDITS
+- Dàn cảnh và chuyển động gốc / staging and motion: 3D previs (three.js)
+- Hình ảnh và video / images and video: Google Flow (Nano Banana, Omni Flash)
+- Nhạc / music: Google Flow Music (không lời / instrumental)
+- Hiệu ứng âm thanh / sound effects (Freesound, đã chỉnh sửa / modified):
+  • Gong Pagoda – kevp888 (Kevin Luce), www.freesound.org, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) – https://freesound.org/people/kevp888/sounds/578506/
+  • Asian Drums – kevp888 (Kevin Luce), www.freesound.org, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) – https://freesound.org/people/kevp888/sounds/578508/
+  • Drum Hit – robertmcdonald, CC0 – https://freesound.org/people/robertmcdonald/sounds/139507/
+  • Stick clacks – worthahep88, CC0 – https://freesound.org/people/worthahep88/sounds/319217/
+  • Cinematic Boom – Qvantor, CC0 – https://freesound.org/people/Qvantor/sounds/879258/
+  • Reverse Swell 2.5s – Qvantor, CC0 – https://freesound.org/people/Qvantor/sounds/877966/
+  • Large Bird Wing Flutter – anebulafont, CC0 – https://freesound.org/people/anebulafont/sounds/651753/
+
+#SonTinhThuyTinh #HuyenThoaiViet #ThuyMac #HoatHinh #VietnameseFolklore

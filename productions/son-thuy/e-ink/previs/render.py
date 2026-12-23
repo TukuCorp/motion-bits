@@ -1,4 +1,4 @@
-"""Render one previs segment: python render.py b  ->  out/b.mp4 (1280x720, 24 fps) and out/b.strip.jpg (6 fps, timed)."""
+"""Render previs shots: python render.py s01 s02  ->  out/s01.mp4 (1280x720, 24 fps) and out/s01.strip.jpg (6 fps, timed)."""
 import base64, functools, http.server, io, math, subprocess, sys, threading
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -10,14 +10,14 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
 
 def main(seg):
     out = HERE / "out"; out.mkdir(exist_ok=True)
-    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(HERE)))
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(HERE.parents[1])))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     with sync_playwright() as p:
         b = p.chromium.launch(channel="chrome", args=["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"])
         pg = b.new_page(viewport={"width": 1280, "height": 720}); errs = []
         pg.on("pageerror", lambda e: errs.append(str(e)))
         pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
-        pg.goto(f"http://127.0.0.1:{srv.server_address[1]}/index.html?seg={seg}")
+        pg.goto(f"http://127.0.0.1:{srv.server_address[1]}/e-ink/previs/index.html?seg={seg}")
         try: pg.wait_for_function("window.previs", timeout=30000)
         except Exception: sys.exit("page failed: " + " | ".join(errs)[:1500])
         dur, cuts = pg.evaluate("[previs.dur, previs.cuts]"); n = round(dur * 24); frames = []

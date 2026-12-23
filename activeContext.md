@@ -473,8 +473,14 @@ Why: film D's method (own 3D previs, then Omni video-to-video) works, but the st
 - [x] Look: one moment painted at three ink-to-comic ratios, `e-ink/look/K1..K3.png` (free), from the approved ink anchor and film C's sheets
 - [x] Motion test in K2 (`e-ink/test/t1.mp4`, 6 credits, project total 220), viewed as frames: figures, costume and world hold and the wave turns into the dragon in one move. Weak: camera nearly locked (the previs camera moved), Thuy Tinh turned his back to us, the stamp got lost, brush cleaner and more digital than the still
 - [x] USER 2026-12-23: K3 (comic leads, burning sky against storm). No My Nuong. Small civilians hit by the disaster in the backdrop, to give the gods scale
-- [ ] Previs, filled world: karst range, delta with stilt houses, rice terraces, boats, storm sky; foreground, middle and far layers in every shot
-- [ ] Previs, story from `c-manhua/STORY.md`: water dragon, thrown karst peak and Lac birds, great wave against rising mountains with villagers on the ledge, mid-air clash, water spear, the range closing like a fist, flood drains and rooftops come up
-- [ ] USER gate: previs played through before the full set of takes
-- [ ] Takes: one shot each, 3-5 s, large readable figures; first two checked as a joined clip before the rest
-- [ ] Score, effects, mix, QA, delivery
+- [x] Previs, filled world: karst range, delta with stilt houses, rice terraces, boats, storm sky; foreground, middle and far layers in every shot
+  - 2026-12-23: 19 shots, 75 s, `e-ink/previs/out/previs.mp4` (scratch music). K3 look tests of shots 4 and 15: 8 credits (14 on film E). Shot 4 good. Shot 15: camera and wave nearly frozen, landing smeared, needs a retake
+- [x] Previs, story from `c-manhua/STORY.md`: water dragon, thrown karst peak and Lac birds, great wave against rising mountains with villagers on the ledge, mid-air clash, water spear, the range closing like a fist, flood drains and rooftops come up
+- [x] USER gate 2026-12-23: previs approved as cut; look must be INKIER than the shot 4 test
+- [x] Takes: 19 shots, one take each (13 split in two); 4, 13, 15 and 16 redone
+- [x] Score, effects, mix, QA, delivery
+
+### Results (2026-12-23, user: "pretty good")
+Unlisted on YouTube: https://youtu.be/iME76JvKr-0 (AI use declared). Workflow page updated, earlier rounds collapsed: https://claude.ai/artifact/J8xDX4wNbbMN6SGNNzAytF (private; its source `e-ink/workflow-site/` is git-ignored).
+`e-ink/film/son-tinh-thuy-tinh-epic.mp4`: 72.0 s, 1080p24, h264+aac, -14.0 LUFS, -1.2 dBTP. 110 credits on film E: 14 on look tests, 96 on the shots. Checked as frames, frame-difference scan (no frozen frames or hidden cuts) and loudness; not listened to.
+Known flaws: Flow's visible mark stays; the dragon's eyes are white and its colour shifts from blue-grey to green; short smears at 9 s, 15 s and 50 s; shot 13b is upscaled from 360p by us because Flow's 720p upscale never arrived; score is an MP3 for the same reason.

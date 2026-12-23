@@ -32,6 +32,9 @@ productions/**/lanes/**/*.jsonl
 productions/**/lanes/**/*.json
 productions/**/lanes/**/last_*.txt
 productions/**/lanes/**/*.txt
+productions/**/src/*.log
+# Workflow page source shows account and credit details; the artifact is private
+productions/**/workflow-site/
 productions/tuong-gioi-storyboard/review/.work_email
 
 # Small README posters are tracked on purpose

@@ -44,6 +44,7 @@ export class Fighter {
     const nose = new THREE.Mesh(new THREE.ConeGeometry(0.03, 0.09, 8), sk); nose.rotation.x = Math.PI / 2; nose.position.set(0, 0.08 + o.headR, o.headR + 0.03); this.head.add(nose);
     if (o.beard) { const b = new THREE.Mesh(new THREE.SphereGeometry(o.headR * 0.8, 14, 10), ha); b.position.set(0, 0.02 + o.headR * 0.6, o.headR * 0.38); this.head.add(b); }
     this.bun = new THREE.Mesh(new THREE.SphereGeometry(0.075, 12, 10), ha); this.bun.position.set(0, 0.16 + o.headR * 2.1, -0.06); this.head.add(this.bun);
+    if (o.loose) { this.bun.visible = false; this.bun.position.set(0, 0.08 + o.headR, -0.1); }
     if (o.feather) { const f = new THREE.Mesh(new THREE.ConeGeometry(0.045, 0.42, 6), mat('#ffffff')); f.scale.z = 0.3; f.position.set(0, 0.42 + o.headR * 2.1, -0.09); f.rotation.x = -0.25; this.head.add(f); }
     const L = {};
     for (const s of ['l', 'r']) {
@@ -58,7 +59,7 @@ export class Fighter {
       const c = new THREE.Mesh(new THREE.CylinderGeometry(o.shW * 0.505, o.shW * 0.43, o.torso * 0.62, 18, 1, false, Math.PI * 1.02, Math.PI * 0.96), sk); c.scale.z = o.dep / o.hipW * 1.02; c.position.y = o.torso * 0.7; this.che.add(c);
       const d = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 12), sk); d.scale.set(0.2, 0.15, o.dep * 0.52); d.position.set(-o.shW * 0.33, o.torso + 0.01, 0); this.che.add(d);
     }
-    if (o.tail) { this.tail = []; this.tailM = []; for (let i = 0; i <= o.tail; i++) { this.tail.push({ p: V(), q: V() }); if (i) { const r = 0.062 * (1 - i / (o.tail + 3)); this.tailM.push(limb(this.root, ha, r, r * 0.9)); } } }
+    if (o.tail) { this.tail = []; this.tailM = []; for (let i = 0; i <= o.tail; i++) { this.tail.push({ p: V(), q: V() }); if (i) { const r = (o.tailR || 0.062) * (1 - i / (o.tail + 3)); this.tailM.push(limb(this.root, ha, r, r * 0.9)); } } }
     this.last = null;
   }
   frame(k) { // pelvis and chest transforms from one set of channel values

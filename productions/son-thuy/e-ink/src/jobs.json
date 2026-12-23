@@ -1,0 +1,169 @@
+[
+ {
+  "s": "s01",
+  "kt": 2.6,
+  "sheets": [],
+  "sec": 4
+ },
+ {
+  "s": "s02",
+  "kt": 1.7,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png"
+  ],
+  "sec": 4
+ },
+ {
+  "s": "s03",
+  "kt": 2.9,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/thuy-tinh.png"
+  ],
+  "sec": 4
+ },
+ {
+  "s": "s04",
+  "kt": 1.9,
+  "sheets": [],
+  "sec": 4
+ },
+ {
+  "s": "s05",
+  "kt": 2.4,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png",
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/e-ink/keys/dragon.ref.png"
+  ],
+  "sec": 4
+ },
+ {
+  "s": "s06",
+  "kt": 2.2,
+  "sheets": [],
+  "sec": 4
+ },
+ {
+  "s": "s07",
+  "kt": 3,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png"
+  ],
+  "sec": 4
+ },
+ {
+  "s": "s08",
+  "kt": 1.7,
+  "sheets": [],
+  "sec": 4
+ },
+ {
+  "s": "s09",
+  "kt": 2.7,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/thuy-tinh.png"
+  ],
+  "sec": 5
+ },
+ {
+  "s": "s10",
+  "kt": 2.9,
+  "sheets": [],
+  "sec": 5
+ },
+ {
+  "s": "s11",
+  "kt": 1.6,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png"
+  ],
+  "sec": 3
+ },
+ {
+  "s": "s12",
+  "kt": 2.7,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png",
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/thuy-tinh.png"
+  ],
+  "sec": 4
+ },
+ {
+  "s": "s13",
+  "kt": 1.6,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png",
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/thuy-tinh.png"
+  ],
+  "sec": 5
+ },
+ {
+  "s": "s14",
+  "kt": 1.15,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png",
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/thuy-tinh.png"
+  ],
+  "sec": 4
+ },
+ {
+  "s": "s15",
+  "kt": 2.6,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png"
+  ],
+  "sec": 3,
+  "ss": 1.3
+ },
+ {
+  "s": "s16",
+  "kt": 0.7,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png"
+  ],
+  "sec": 3
+ },
+ {
+  "s": "s17",
+  "kt": 2.8,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png"
+  ],
+  "sec": 5
+ },
+ {
+  "s": "s18",
+  "kt": 1,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/thuy-tinh.png"
+  ],
+  "sec": 4
+ },
+ {
+  "s": "s19",
+  "kt": 3.6,
+  "sheets": [],
+  "sec": 6
+ },
+ {
+  "s": "s13a",
+  "prev": "s13",
+  "kt": 1.6,
+  "ss": 0,
+  "sec": 3,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png",
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/thuy-tinh.png"
+  ]
+ },
+ {
+  "s": "s13b",
+  "prev": "s13",
+  "kt": 3.4,
+  "ss": 2.2,
+  "sec": 3,
+  "sheets": [
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/son-tinh.png",
+   "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/c-manhua/look/thuy-tinh.png"
+  ]
+ }
+]
