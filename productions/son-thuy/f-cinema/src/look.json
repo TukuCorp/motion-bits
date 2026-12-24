@@ -25,34 +25,71 @@
    ],
    "pic": "Character reference sheet of one man, the man on the left of image 1, in the drawing style of image 1. Image 2 shows only his build and pose on an older sheet; do not copy its clothes or its painting style.\nWHO: Son Tinh, the mountain god, about 40: heavy, thick neck, broad shoulders; short beard, hair tied in a high bun with two tall lac-bird feathers; bare chest with a small square bronze plate of concentric rings; a short cape of brown bark cloth; heavy bronze arm rings and ankle rings; a plain knee-length ochre and brick-red woven LOINCLOTH with a long front flap banded in Dong Son geometric patterns, bare thighs, bare calves, NO TROUSERS, barefoot.\nLAYOUT, left to right: full-body front view; full-body back view; big three-quarter close-up of his face, calm and heavy; big three-quarter close-up of the same face roaring in the rain. The same man four times, nothing overlapping. In the front view he holds a wooden staff whose top end is lashed with rattan into one raw boulder of cracked karst. Plain near-black indigo background. No paper border, no cream background."
   },
-  "thuy": {
-   "out": "look/v2/thuy.png",
+  "thuy1": {
+   "out": "look/v2/thuy1.png",
    "refs": [
     "look/v2/anchor.png",
     "look/sheet-thuy.png"
    ],
    "pic": "Character reference sheet of one man, the man on the right of image 1, in the drawing style of image 1. Image 2 shows only his build and pose on an older sheet; do not copy its clothes or its painting style.\nWHO: Thuy Tinh, the water god, about 30: lean, long muscles; long loose wet black hair with a strip of cloth round the brow, thin moustache, round bronze ear rings, a collar of shells and bronze rings; bare chest and back covered in blue-black tattoos of scales and dragon spirals; a dark teal LOINCLOTH with a long front flap, bare thighs, bare calves, NO TROUSERS, barefoot.\nLAYOUT, left to right: full-body front view; full-body back view; big three-quarter close-up of his face with a cold half smile; big three-quarter close-up of the same face shouting in fury. The same man four times, nothing overlapping. In the front view a long curved blade made only of clear water grows straight out of his closed fist: no hilt, no metal. Plain near-black indigo background. No paper border, no cream background."
   },
-  "armies": {
-   "out": "look/v2/armies.png",
+  "thuy": {
+   "out": "look/v2/thuy.png",
+   "refs": [
+    "look/v2/thuy1.png"
+   ],
+   "pic": "Edit image 1, a character sheet of Thuy Tinh. Keep the layout, the four figures, the poses, the tattoos, the loincloth, the necklace, the colours and the pen drawing. Change only three things. 1: the blade in the front figure's hand is one simple curved blade of clear running water that grows straight out of his closed fist, wide in the middle and pointed at the far end; no guard, no handle, no pommel, nothing behind the fist, no metal. 2: in the front view and in both heads he wears the same narrow brown cloth brow band across his forehead that is tied at the back of his head. 3: his face is older and rougher, a sturdy sunburnt Vietnamese fisherman of forty with broad cheekbones, a broad nose and creases beside the mouth, not a fashion model."
+  },
+  "armies1": {
+   "out": "look/v2/armies1.png",
    "refs": [
     "look/v2/anchor.png"
    ],
    "pic": "Creature reference sheet in the drawing style of image 1. LEFT HALF, the army of the mountain: three stone giants, 4 metres tall, stacked from raw karst boulders and roots, moss on the shoulders, faces like worn village guardian statues, warm ochre light deep in the cracks; one stands, one charges, one swings a tree trunk; a small villager beside them for scale. RIGHT HALF, the army of the water: three soldiers of dark sea water, man-sized, with crocodile, carp and turtle heads, scale and shell armour, bronze Dong Son spears and axes, their legs dissolving into the wave; one stands, one lunges, one breaks apart into spray. Nothing overlapping. Plain near-black indigo background. No paper border, no cream background."
   },
-  "dragon": {
-   "out": "look/v2/dragon.png",
+  "armies": {
+   "out": "look/v2/armies.png",
+   "refs": [
+    "look/v2/armies1.png"
+   ],
+   "pic": "Edit image 1, a sheet of stone giants on the left and water soldiers on the right. Keep the layout, the poses, the giants, the small man with the torch, the animal heads, the colours and the pen drawing. Change only two things. 1: the water soldiers wear no skirts of metal plates, no shoulder plates and no breastplates; they are bare scaled and shelled bodies with a short dark cloth loincloth, one small square bronze plate with rings on the chest hung on cords, bronze arm rings, and tattooed wave bands; their weapons are a long wooden spear with a leaf-shaped bronze head and a small bronze axe shaped like a boot. 2: the water they rise from is made of rows of low rounded ridges like carved stone wave bands with ragged spray, no curling foam."
+  },
+  "dragon1": {
+   "out": "look/v2/dragon1.png",
    "refs": [
     "look/v2/anchor.png"
    ],
    "pic": "Creature reference sheet in the drawing style of image 1: the water dragon of Thuy Tinh, a Vietnamese dragon of the Ly dynasty: very long smooth serpent body in even S-curves, no wings, a long flame-shaped crest rising from the nose, a long mane swept back, fine whiskers, small legs, dark amber eyes with pupils, its body made of dark teal sea water with carved ribs and scales, spray falling from the belly. LAYOUT: the whole dragon in profile across the top; below left, the head in three-quarter view with jaws shut; below right, the head from the front with jaws wide open. Nothing overlapping. Plain near-black indigo background. No paper border, no cream background."
   },
-  "place": {
-   "out": "look/v2/place.png",
+  "dragon": {
+   "out": "look/v2/dragon.png",
+   "refs": [
+    "look/v2/dragon1.png"
+   ],
+   "pic": "Edit image 1, a sheet of a water dragon. Keep the layout, the three views, the eyes, the teeth, the whiskers, the teal and bone colours and the pen drawing. Change only two things. 1: there is no fire anywhere: the crest on the snout is a tall leaf-shaped crest of dark teal water and bone-white spray that curls up and back from the tip of the upper lip, as on the stone dragons of the Ly dynasty in Vietnam. 2: the body is that of a Ly dynasty dragon: long, smooth and slender like a snake, in many even, round, regular bends that get smaller toward the tail, a low even row of fins along the back, thin legs, a long mane streaming backward in parallel strands, short swept-back horns; parts of the body turn into dark running water."
+  },
+  "place1": {
+   "out": "look/v2/place1.png",
    "refs": [
     "look/v2/anchor.png"
    ],
    "pic": "Establishing film frame in the drawing style of image 1, wide shot on a 24 mm lens from 60 metres up, night storm: on the left, steep karst mountains with jungle on their ledges, stone steps and one summit lit by fires; in the middle a flooded delta village, about forty stilt houses with boat-shaped roofs curving up at both ends, areca palms, bamboo, lanterns, villagers in dugout boats; on the right the sea, rising into a dark wall of water taller than the hills, lightning far behind it. Dense and full, no empty ground, nobody in the foreground."
+  },
+  "place": {
+   "out": "look/v2/place.png",
+   "refs": [
+    "look/v2/place1.png"
+   ],
+   "pic": "Edit image 1, a wide view of a flooded village. Keep the camera, the mountain, the fires, the paths, the trees, the boats, the lanterns, the rain, the night colours and the pen drawing. Change only two things. 1: every house has the roof of the houses on ancient Vietnamese bronze drums: a long thatched saddle roof like an upturned boat, its ridge sagging in the middle and both ends sweeping up high and far out past the walls, on tall wooden stilts. 2: the sea on the right is not a curling breaker any more: it is one upright wall of dark water, taller than the hill, with a nearly level top edge, built of row above row of low rounded ridges like the wave bands carved in stone on old Vietnamese pagodas, with torn mist and ragged rain spray along the top; no curl, no hooks, no fingers of foam, no white crests."
+  },
+  "weapons": {
+   "out": "look/v2/weapons.png",
+   "refs": [
+    "look/v2/son.png",
+    "look/v2/thuy.png",
+    "look/v2/swatch.png"
+   ],
+   "pic": "A prop reference sheet of two weapons on plain bone-white paper, evenly lit, nothing else on the page, no words, no labels, no numbers. Images 1 and 2 are the sheets of the two men, image 3 is a swatch of the drawing style.\nLEFT HALF, the stone hammer, drawn twice at the same size: once from the side and once turned to three-quarter view. Its head is one single rough egg-shaped karst boulder, dark blue-grey limestone, as tall as a man from foot to chest, about 1.5 metres; not a squared block, not a cluster of stones. Two thick ropes of plaited brown rattan cross over it in an X and tie it to the end of a straight dark brown wooden staff 2.6 metres long. Exactly three thin cracks glow dull ochre. Beside it stands the man of image 1, small, holding nothing, to show the scale: the boulder is wider than his shoulders and reaches from the ground to his chest.\nRIGHT HALF, the water blade, drawn twice at the same size: once from the side and once held by the fist and forearm of the man of image 2. It is one long single-edged curved blade, shaped like a slender crescent sabre, 1.9 metres long, widest a little past the middle, ending in one sharp point. It is made only of clear pale teal running water with a few lines of flow along its length and small drops leaving its back edge. It grows straight out of the closed fist: no handle, no guard, no metal, no second point, no whip, no splash shape."
   }
  }
 }

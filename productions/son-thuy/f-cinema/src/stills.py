@@ -58,17 +58,86 @@ SHOTS = {
  "e9": (2.0, "SP", "Dawn, wide shot on a 28 mm lens from behind on the highest summit: Son Tinh kneels on one knee, seen from the back, tired, leaning on his wooden staff, cape torn, blood on the shoulder. A few villagers stand quietly behind him on the left. Far below, the river shines between rice fields and the sea lies flat and small on the right. Lac birds in the sky."),
  "e10": (2.6, "T", "Underwater, almost black: Thuy Tinh's face on an 85 mm lens drifts in deep indigo water, hair floating upward, small bubbles, a bruise on his jaw; his eyes have just opened and look straight at us. One faint shaft of light from above."),
 }
+# look/v2/place.png as a reference makes the model copy that whole view and lose the shot's camera, so it only gets this cut-out of water and roofs
+SWATCH = "look/v2/swatch.png"
 DAWN = {"e8", "e9"}
+WATER = " WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image {n}. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
+HAMMER = "Son Tinh's hammer is exactly the one on the weapon sheet, the same in every picture: one egg-shaped dark blue-grey karst boulder 1.5 metres tall, wider than his shoulders, two plaited rattan ropes crossed over it in an X, three thin ochre cracks, straight dark brown staff."
+BLADE = "Thuy Tinh's blade is exactly the one on the weapon sheet, the same in every picture: one slender crescent sabre of clear pale teal water, 1.9 metres long, one point, growing straight out of his closed right fist; no handle, no guard, no metal, no second blade; his left hand is empty."
+ARMS = "look/v2/weapons.png"
+ROCK = "The cliffs are natural weathered karst with vertical cracks, moss and hatching; no flat triangles, no facets."
+# stills with faults of their own: id -> (sheets, what to change)
+EDIT = {
+ "c34a": ("ST", [BLADE + " He holds it up in his right fist, on our left; the other hand is empty and open. Remove the second blade and the thin line of water at his left hand."]),
+ "c34b": ("ST", ["Son Tinh's arms are drawn right: both hands hold the wooden staff, a plain bronze ring on each forearm; the square bronze plate hangs on his chest, clear of the staff."]),
+ "c34c": ("ST", [HAMMER + " There is only this one stone, no second block behind Thuy Tinh.", BLADE + " It bends and splits round the stone.", ROCK, "Son Tinh wears his bark-cloth cape and his feathers.", "The hollow round barrel of the wave on the left is gone."]),
+ "c33": ("ST", ["The hammer is destroyed: Son Tinh, at the left edge, holds only the bare broken wooden staff, no stone on it.", "Remove the white rays and the bright centre; in the middle there is a dark cloud of stone dust, spray and tumbling boulders, with one thin flat ring of spray running outward."]),
+ "c43": ("SD", ["The dragon's head is as on its sheet: narrow glowing amber eyes under heavy brows, no round white eyes, long jaws open wide, mane streaming; it is colossal, its head alone bigger than a house, and it leans over the man.", "Son Tinh wears his torn bark-cloth cape and crouches low.", "Remove the small curling wave and the tiny man beside the dragon."]),
+}
+# stills that only need their water and roofs corrected: id -> what to keep
+FIX = {"c41": "the man, his pose, the staff, the splashes at his feet and hand, the boat, the people, the lantern", "c22": "the man, his pose, the staff, the flying boulders, the rain, the boats, the trees"}
 look = json.loads((F / "src/look.json").read_text(encoding="utf-8")); jobs = {}
 for k, (t, who, pic) in SHOTS.items():
     if isinstance(t, str): base = t
     else:
         base = f"keys2/{k}.src.png"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(F / f"previs/out/{k if k[0] == 'c' else k.rstrip('bc')}.mp4"), "-frames:v", "1", str(F / base)], check=True)
         assert (F / base).exists(), k
-    refs = [base] + [SHEET[c][0] for c in who] + ["look/v2/anchor.png"]; n = len(refs)
+    refs = [base] + [SHEET[c][0] for c in who if c != "P"] + [SWATCH]; n = len(refs); who = who.replace("P", "")
     first = "Image 1 gives the composition: redraw it in the look of the last image and dress the men as on their sheets; both men wear only loincloths, no trousers, no tunics." if isinstance(t, str) else "Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things."
-    head = "Paint one finished film frame. " + first + " " + " ".join(f"Image {i + 2} is the reference sheet of {SHEET[c][1]}." for i, c in enumerate(who)) + f" Image {n} is the look to match: pen drawing, matte colours, the way water is drawn" + ("; but here it is dawn, not night." if k in DAWN else ", darkness.")
-    jobs[k] = {"out": f"keys2/{k}.png", "refs": refs, "pic": head + "\nPICTURE: " + pic}
+    head = "Paint one finished film frame. " + first + " " + " ".join(f"Image {i + 2} is the reference sheet of {SHEET[c][1]}." for i, c in enumerate(who)) + f" Image {n} is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs" + ("; but here it is dawn, not night." if k in DAWN else ", darkness.")
+    jobs[k] = {"out": f"keys2/{k}.png", "refs": refs, "pic": head + "\nPICTURE: " + pic + (WATER.format(n=n) if k not in DAWN | {"e10"} else "")}
     if k in DAWN: jobs[k].update(style=False, pic=jobs[k]["pic"] + "\n" + look["style"].replace(", lit like a night film", "").replace("Two thirds of the picture is solid black and deep indigo; one warm low light from the left.", "First warm light from the low left, long soft shadows, clear air."))
+jobs["c23"]["pic"] += f" {HAMMER} {ROCK} The camera looks steeply up from below his feet: almost only storm sky behind him, the tops of a few karst needles and a strip of sea along the bottom edge, one near cliff at the right edge; no village."
+jobs["c31"]["pic"] += f" {HAMMER} {BLADE} {ROCK} The camera is low and looks up, tilted: big cliffs left, black storm sky in the middle, the wall of water right; at most two roofs at the bottom edge. Both men are large, as in image 1, and fly free in the air."
+for k, keep in FIX.items():
+    old = K / f"{k}.v1.png"
+    if not old.exists(): (K / f"{k}.png").rename(old)
+    jobs[k].update(refs=[f"keys2/{k}.v1.png", SWATCH], pic=f"Edit image 1. Keep the camera, {keep}, the night colours and the pen drawing exactly as they are. Change only the sea and the roofs." + WATER.format(n=2))
+for k, (who, todo) in EDIT.items():
+    old = K / f"{k}.v1.png"
+    if not old.exists(): (K / f"{k}.png").rename(old)
+    refs = [f"keys2/{k}.v1.png"] + [SHEET[c][0] for c in who] + [SWATCH]; n = len(refs)
+    names = " ".join(f"Image {i + 2} is the reference sheet of {SHEET[c][1]}." for i, c in enumerate(who))
+    lst = " ".join(f"{i + 1}: {x}" for i, x in enumerate(todo))
+    jobs[k].update(refs=refs, pic=f"Edit image 1, a finished film frame. {names} Image {n} is a swatch: a sample of how water and roofs are drawn. Keep the camera, the composition, the place, size and pose of both men, the night colours and the pen drawing of image 1. Change only these things. {lst} " + (WATER.format(n=n) if k != "c34a" else ""))
+# weapons: finished stills are edited to match the weapon sheet, stills still to come get the sheet as a reference
+REARM = {"c22": [HAMMER + " The loose stones that fly in are the same dark blue-grey limestone and are melting into this one boulder at the end of the staff; no cluster of pale balls."],
+ "c23": [HAMMER + " It is far away, so small in the frame, but the same stone.", BLADE + " Remove the jet of water at his left hand."], "c31": [HAMMER + " It is as big as his whole upper body, drawn back over his shoulder.", BLADE],
+ "c34a": [HAMMER + " Repaint the whole boulder in the upper left corner: smooth dark blue-grey limestone, cold colour, no brown, no black glass facets, no glowing underside, only one thin ochre crack on this side, and the rattan X crossing it.", BLADE], "c34b": [HAMMER + " It is much larger than now, filling the space between the two men, hit square on by the blade.", BLADE + " It meets the stone with its edge and bends, spray leaves the contact point.", "Remove the bonfire on the cliff."],
+ "c34c": [HAMMER + " It is much larger than now, filling the space between the two men.", BLADE + " It presses against the stone, spray leaves the contact point.", "Remove the bonfire on the cliff."],
+ "c33": ["All the flying boulders are fragments of the same dark blue-grey limestone, a few with a glowing ochre crack, some torn ends of plaited rattan rope between them; no pale and no brown stones."]}
+for k, j in jobs.items():
+    if k in REARM:
+        old = K / f"{k}.v5.png"
+        if not old.exists(): (K / f"{k}.png").rename(old)
+        lst = " ".join(f"{i + 1}: {x}" for i, x in enumerate(REARM[k]))
+        j.update(refs=[f"keys2/{k}.v5.png", ARMS], pic="Edit image 1, a finished film frame. Image 2 is the weapon sheet: the stone hammer and the water blade. Keep the camera, the composition, the place, the size, pose and clothes of both men, the water, the night colours and the pen drawing of image 1. Change only the weapons: " + lst)
+    elif any(w in j["pic"] for w in ("hammer", "water blade", "blade of")):
+        n = len(j["refs"]); j["refs"].append(ARMS); j["pic"] += f" Image {n + 1} is the weapon sheet. " + (HAMMER + " " if "hammer" in j["pic"] else "") + (BLADE if "blade" in j["pic"] else "")
+# repair: finished stills where the rough 3D layout or a wrong costume shows through; image 1 is the still itself
+SKY = "The sky is one mass of dark blue-black storm cloud with brushed rain, no orange, no flat oval or polygon cloud shapes."
+DOTS = "Remove every round white dot and blob; spray is drawn as fine torn splashes and small dark-edged drops."
+ROCK = "All rock is weathered karst limestone with vertical grooves, ledges, moss and small trees in the cracks; no flat polygon facets, no smooth green balls."
+STAFF = "He holds only a bare dark wooden staff: no hammer head, no stone at its end."
+BLOBS = " The white blobs and white lines in image 1 are only dummies for spray and rain: paint none of them as round dots or blobs; "
+for k, t in {"e4": "torn sheets of dark water and fine mist.", "e5": "torn sheets and strings of dark water with thin pale edges, his face and both stone fists clear of water. He is much nearer than in image 1: the fist fills a quarter of the frame.",
+             "e6": "only a thin arc of small dark-edged drops off the wet hair. The stone-wrapped fist is on the jaw, not on the chest, and the camera is nearer than in image 1: heads and shoulders fill the frame.",
+             "e7": "a long ragged tail of dark water behind the falling man.", "e8": "brown water running down the poles in thin streams.", "e10": "a few tiny clear air bubbles with thin outlines."}.items(): jobs[k]["pic"] += BLOBS + t
+REPAIR = {"e1": ([DOTS, "The column of water under his feet is a ragged rising waterspout of dark twisting sea, not a smooth pillar with a flat top."], "T"), "c13": ([STAFF], "S"), "b8": ([STAFF], "S"), "d2": ([STAFF, SKY, DOTS], "S"), "d3": ([STAFF], "S"),
+ "b1": ([DOTS], None), "b1c": ([SKY, DOTS, "The giants whose heads look like human heads with hair get rough stone heads like the giant on the far left. Remove the pale shape in the upper right corner."], None),
+ "b2": ([SKY, "The giant's head is rough stone with moss, no hair, no hair knot."], None), "b4": ([SKY, "Remove the pale shape in the upper right corner."], None),
+ "d9": ([ROCK, DOTS], None), "d10": ([SKY, ROCK, STAFF], "S"), "d5": ([ROCK, "The dragon's back under his feet has the same jade teal scales as in the other shots, not black."], None),
+ "c12": (["The flying stones are irregular broken limestone lumps of many sizes with rough edges, none of them a regular polyhedron."], None),
+ "a4": (["The three soldiers on the left get the heads of a crocodile, a carp and a turtle like the soldiers on the right, no box-shaped heads."], None),
+ "a7": (["The man standing on the ground is Son Tinh, seen from behind: topknot with two feathers, brown bark-cloth cape, ochre-red loincloth, bare legs, wooden staff."], "S"),
+ "a9": (["His clothes follow the reference sheet: brown bark-cloth cape tied at the collarbone, bare chest with the square bronze plate; no orange shirt, no collar. The giants behind him have rough cracked stone skin, no belts, no cloth, no trousers."], "S"),
+ "d4": (["His hair is loose and wild, no ponytail; a narrow brow band; bare shoulders and chest with tattoos, no cloth over the shoulder."], "T"),
+ "d8": (["The dragon's snout and chin are organic, scaled, with a ragged beard; no box shapes. The whiskers are thin and curved, not straight poles."], None)}
+for k, (todo, who) in REPAIR.items():
+    old = K / f"{k}.v7.png"
+    if not old.exists(): (K / f"{k}.png").rename(old)
+    refs = [f"keys2/{k}.v7.png"] + ([SHEET[who][0]] if who else [])
+    lst = " ".join(f"{i + 1}: {x}" for i, x in enumerate(todo))
+    jobs[k].update(refs=refs, pic="Edit image 1, a finished film frame." + (f" Image 2 is the reference sheet of {SHEET[who][1]}." if who else "") + " Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: " + lst)
 (F / "src/stills.json").write_text(json.dumps({"style": look["style"], "tail": look["tail"], "jobs": jobs}, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(jobs), "stills")

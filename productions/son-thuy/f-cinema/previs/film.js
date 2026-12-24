@@ -1,6 +1,7 @@
 // Film F: every shot that is not in pilot.js. Metres; Son Tinh comes from screen left (+x is right), the camera stays on the +z side.
 import * as THREE from 'three';
-import { V, Dragon, Wave, rnd, FOLK } from '../../e-ink/previs/world.js';
+import { V, Dragon, rnd, FOLK } from '../../e-ink/previs/world.js';
+import { Wave } from './dress.js';
 import { SON, THUY, E, P, air, folk } from '../../e-ink/previs/cast.js';
 import pilot, { lam, cam, mix, out, night, hammer, tube, blade, column, coast, summit } from './pilot.js';
 

@@ -509,10 +509,27 @@ What film E lacks: close-ups (almost none), cut pace (3.8 s a shot; the Hell Gri
 - [x] USER gate 2 (2026-12-23): "good direction, maybe less manhua style and a bit more Vietnam historical comic, then all good"
 - [ ] Look shift, free test in `f-cinema/look/vn/` (V1 pen hatching and matte washes; V2 same plus Dong Son age costume). Recommended: V2, with the wave foam changed because it reads as a Japanese print, and longer loincloths instead of kung-fu trousers. Waiting on: user's pick, credit budget for the full film (asked: up to 300), Helium open again (browser went offline 23:45 ICT; V2 close-up not made)
 - [x] USER 2026-12-24: look V2, no credit limit. Go for the full film (still log every take)
-- [ ] Look master `look/v2/anchor.png`: V2 with Ly / Nguyen dynasty wave bands, true loincloths, blade without hilt, pilot darkness; then sheets (two fighters, water soldiers, stone soldiers, dragon, location)
+- [x] Look master `look/v2/anchor.png`: V2 with Ly / Nguyen dynasty wave bands, true loincloths, blade without hilt, pilot darkness; then sheets (two fighters, water soldiers, stone soldiers, dragon, location)
 - [x] Full shot list `f-cinema/SHOTS.md`; previs of all 45 shots (`previs/film.js`), animatic `film/animatic.mp4` 68 s, sent to the user 2026-12-24
-- [ ] 51 stills: `src/stills.py` writes the jobs, `src/paint.py stills.json` paints them into `keys2/`; needs the sheets first and Helium open
-- [ ] First finished sequence shown to the user, then the rest
+- [ ] 51 stills: `src/stills.py` writes the jobs, `src/paint.py stills.json` paints them into `keys2/`; 10 duel stills done, 41 left
+- [x] Duel sequence (C0 C1 C2 C4) sent to the user 2026-12-24: `film/duel.mp4`, 11.5 s, built by `src/film_edit.py duel` from `src/cut_duel.json`
+- [x] USER gate 3 (2026-12-24): "still a bit stop motion and lacking fluid", "also weapon inconsistency", otherwise good to go
+- [x] Fluid motion test 2026-12-24 (`film/clash-abc.mp4`, sent): A Omni on the livelier 3D (C2x) still poses; B Omni from stills only (C2i) livelier, star flash, jumps to the last angle; C Veo first and last still (C2k, 8 s, 10 credits) played at 2x is a real fight and the smoothest. 148 credits so far
+- [x] USER gate 4 (2026-12-24): C. Fight shots = Veo first still (and last still where there is one), 8 s, sped up in the edit; Omni on 3D for camera shots
+- [x] Duel remade: `src/veo.py` V1-V5 (50 credits), `src/cut_duel2.json`, speed maps in `film_edit.py`, `film/duel2.mp4` 13.5 s, -14.0 LUFS; flashes and ring cut out; sent. Left: hilt visible in clash and push, Thuy Tinh gains a small cape in the clash
+- [ ] Stills: 31 of 41 painted 2026-12-24; Nano Banana 3 daily limit hit, resets about 01:30-02:00 on 25 Dec. Then `python -X utf8 paint.py stills.json` in `src/` paints e1-e10 and repairs 17 (`REPAIR` in stills.py, originals kept as `.v7.png`)
+- [x] Veo takes V6-V9 good (50 credits with V10a); preview `film/war.mp4` 10.4 s from `src/cut_war.json`, sent
+- [x] V10 retake `V10b`: no wings; use frames 40-70 and 95-160 (two heads at 72-93, stones after 160). Film F at 258 credits. Shared prompt no longer asks for stone chips everywhere
+- [ ] 02:08 on 25 Dec: session job paints e1-e10 and 17 repairs (needs this session open)
+- [x] USER gate 5 (2026-12-24): "new clip looking great", method and look approved
+- [x] Veo takes V11-V17 good, film F at 328 credits. Usable frames: V11 16-118 (then the wave breaks the village, too early), V12 16-100, V13 0-130 (then a curling Japanese-style wave), V14 all, V15 60-175, V16 64-130 (spear floats before), V17 40-85 and 125-185 (stone shoulders come and go between)
+- [x] USER 2026-12-24: generous with Flow credits, take what is needed; go straight to a full first cut, no scene checks
+- [x] Duel retakes V18-V21 a+b (film F 408 credits; 4 clips take 11 min instead of 16). Best: V18b 22-126, V19a 24-60, V19b 58-96 and 122-180, V20b 30-120, V21b 10-62. Star flash at V19a 110 and V21a 11, avoid
+- [x] `src/cut_part1.json` rendered (35 s, -14.0 LUFS): opening to dragon, score slam on the boulder burst; missing shots a4 a7 a9 c12 c13 b1 b2 b4 go in after the still repairs
+- [ ] Tonight, after the stills are checked: `veo.py V22 .. V41` (200 credits, prompts written), second version `--suffix b` for the ending and the dragon; then `cut_full.json` from `cut_part1.json` with the score slam on the burst at 31.5 s, about 75 s in all
+- [ ] Rest of the edit, sound, QA
+- [ ] Weapons: `look/v2/weapons.png` is the only design; same models in `pilot.js`, sheet is a reference in every still with a weapon
+- [x] Lesson: the video tool copies colours and shapes from the previs, so `previs/dress.js` dresses it like the painting first; prompts must describe the place and costumes
 - [ ] Remaining sequences, batches rather than single takes; pick best parts of each
 - [ ] Edit on action, score and impact sound, grade, QA, unlisted upload
 

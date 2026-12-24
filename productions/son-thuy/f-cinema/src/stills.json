@@ -6,147 +6,127 @@
    "out": "keys2/a1.png",
    "refs": [
     "keys2/a1.src.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the village and the land. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Flying shot on a 20 mm lens, 8 metres above a flooded lane between two rows of stilt houses with boat-shaped roofs, rushing toward the sea: behind the village a wall of dark water 90 metres high stands up and fills the sky, lightning behind it. Villagers with torches run and paddle dugout boats toward us. Lanterns reflect in the water. Dense, full of small life."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things.  Image 2 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Flying shot on a 20 mm lens, 8 metres above a flooded lane between two rows of stilt houses with boat-shaped roofs, rushing toward the sea: behind the village a wall of dark water 90 metres high stands up and fills the sky, lightning behind it. Villagers with torches run and paddle dugout boats toward us. Lanterns reflect in the water. Dense, full of small life. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 2. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "a1b": {
    "out": "keys2/a1b.png",
    "refs": [
     "keys2/a1b.src.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the village and the land. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: End of the same flight, camera tilted up: the wall of water towers over the last roofs and fills almost the whole frame, wave ridge over wave ridge, its torn top edge lost in cloud. The lit roofs along the bottom are tiny."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things.  Image 2 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: End of the same flight, camera tilted up: the wall of water towers over the last roofs and fills almost the whole frame, wave ridge over wave ridge, its torn top edge lost in cloud. The lit roofs along the bottom are tiny. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 2. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "a2": {
    "out": "keys2/a2.png",
    "refs": [
     "keys2/a2.src.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the village and the land. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Insert on a 50 mm lens: the hands of an old village drummer in a conical hat slam down on a large bronze Dong Son drum with a star and rings of Lac birds on its face; rain jumps off the bronze. Behind him two more villagers with torches, dark karst cliffs."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things.  Image 2 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Insert on a 50 mm lens: the hands of an old village drummer in a conical hat slam down on a large bronze Dong Son drum with a star and rings of Lac birds on its face; rain jumps off the bronze. Behind him two more villagers with torches, dark karst cliffs. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 2. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "c11": {
    "out": "keys2/c11.png",
    "refs": [
     "keys2/c11.src.png",
     "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Thuy Tinh, the water god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Extreme close-up on an 85 mm lens, tilted: Thuy Tinh's face fills most of the frame, three-quarter view, looking to screen left with a cold half smile, wet hair over his cheek, rain hanging in the air. Behind him, out of focus, a wall of dark water."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Thuy Tinh, the water god. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Extreme close-up on an 85 mm lens, tilted: Thuy Tinh's face fills most of the frame, three-quarter view, looking to screen left with a cold half smile, wet hair over his cheek, rain hanging in the air. Behind him, out of focus, a wall of dark water. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "a4": {
    "out": "keys2/a4.png",
    "refs": [
-    "keys2/a4.src.png",
-    "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "keys2/a4.v7.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low shot on a 28 mm lens at the water surface: a line of water soldiers with crocodile, carp and turtle heads rises out of the flood, bronze spears first, water pouring off their shell armour, eyes on something to screen left. The sea wall stands behind them."
+   "pic": "Edit image 1, a finished film frame. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: The three soldiers on the left get the heads of a crocodile, a carp and a turtle like the soldiers on the right, no box-shaped heads."
   },
   "a5": {
    "out": "keys2/a5.png",
    "refs": [
     "keys2/a5.src.png",
     "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low shot on a 20 mm lens, camera rushing backward down the flooded lane in front of them: a dozen water soldiers charge at us between the stilt houses, spears level, spray exploding round their legs; at the edges two villagers run for their lives toward the lens. Behind, the sea wall closes the end of the lane."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Low shot on a 20 mm lens, camera rushing backward down the flooded lane in front of them: a dozen water soldiers charge at us between the stilt houses, spears level, spray exploding round their legs; at the edges two villagers run for their lives toward the lens. Behind, the sea wall closes the end of the lane. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "c12": {
    "out": "keys2/c12.png",
    "refs": [
-    "keys2/c12.src.png",
-    "look/v2/son.png",
-    "look/v2/anchor.png"
+    "keys2/c12.v7.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Ground-level insert on a 24 mm lens: Son Tinh's bare foot with its bronze ankle ring has just stamped down, bare muscular calf and the hem of his loincloth above. The rock splits in a web of cracks, slabs and gravel jump toward the lens. No trousers."
+   "pic": "Edit image 1, a finished film frame. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: The flying stones are irregular broken limestone lumps of many sizes with rough edges, none of them a regular polyhedron."
   },
   "a7": {
    "out": "keys2/a7.png",
    "refs": [
-    "keys2/a7.src.png",
-    "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "keys2/a7.v7.png",
+    "look/v2/son.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low wide shot on a 20 mm lens: four stone giants, 4 metres tall, tear themselves out of a karst cliff and stride toward us, roots and moss ripping, boulders falling off their shoulders, ochre light deep in their cracks. A small villager in the right foreground, seen from behind, looks up at them."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Son Tinh, the mountain god. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: The man standing on the ground is Son Tinh, seen from behind: topknot with two feathers, brown bark-cloth cape, ochre-red loincloth, bare legs, wooden staff."
   },
   "a9": {
    "out": "keys2/a9.png",
    "refs": [
-    "keys2/a9.src.png",
-    "look/v2/son.png",
-    "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "keys2/a9.v7.png",
+    "look/v2/son.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the stone giants and the water soldiers. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Close-up on a 75 mm lens: Son Tinh in three-quarter view looking to screen right, calm and heavy, rain running down his lined face, two Lac feathers in his bun. Behind him, dark and out of focus, the chests and arms of three stone giants."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Son Tinh, the mountain god. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: His clothes follow the reference sheet: brown bark-cloth cape tied at the collarbone, bare chest with the square bronze plate; no orange shirt, no collar. The giants behind him have rough cracked stone skin, no belts, no cloth, no trousers."
   },
   "c13": {
    "out": "keys2/c13.png",
    "refs": [
-    "keys2/c13.src.png",
-    "look/v2/son.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "keys2/c13.v7.png",
+    "look/v2/son.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the village and the land. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Very low, very wide shot on a 20 mm lens from behind: Son Tinh stands small and braced on a karst summit, seen from the back, bark-cloth cape blowing, staff across his body. In front of him a wall of water 100 metres high fills the sky, made of rows of carved rounded ridges; on its top edge, tiny and dark, Thuy Tinh with open arms. A bent tree on the left. Only one other figure besides Son Tinh."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Son Tinh, the mountain god. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: He holds only a bare dark wooden staff: no hammer head, no stone at its end."
   },
   "b1": {
    "out": "keys2/b1.png",
    "refs": [
-    "keys2/b1.src.png",
-    "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "keys2/b1.v7.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Travelling shot on a 20 mm lens, camera at knee height running beside them: stone giants seen from behind charge to screen right through shallow flood water, each step a fountain; far ahead a line of water soldiers with spears comes at them, and behind these the sea wall. Stilt houses left and right."
+   "pic": "Edit image 1, a finished film frame. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: Remove every round white dot and blob; spray is drawn as fine torn splashes and small dark-edged drops."
   },
   "b1b": {
    "out": "keys2/b1b.png",
    "refs": [
     "keys2/b1b.src.png",
     "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Same travelling shot one instant before the crash: the nearest giant's huge stone leg and fist fill the left edge close to the lens, and in front of him, face to face, the line of water soldiers leaps with spears raised. Spray everywhere at knee height."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Same travelling shot one instant before the crash: the nearest giant's huge stone leg and fist fill the left edge close to the lens, and in front of him, face to face, the line of water soldiers leaps with spears raised. Spray everywhere at knee height. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "b1c": {
    "out": "keys2/b1c.png",
    "refs": [
-    "keys2/b1c.src.png",
-    "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "keys2/b1c.v7.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Same shot after the crash, camera now looking back from the other side: stone giants and water soldiers in one heaving melee in the middle of the flooded village; fists come down, soldiers burst into sheets of water, a spear breaks on a stone shoulder, spray and stones in the air."
+   "pic": "Edit image 1, a finished film frame. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: The sky is one mass of dark blue-black storm cloud with brushed rain, no orange, no flat oval or polygon cloud shapes. 2: Remove every round white dot and blob; spray is drawn as fine torn splashes and small dark-edged drops. 3: The giants whose heads look like human heads with hair get rough stone heads like the giant on the far left. Remove the pale shape in the upper right corner."
   },
   "b2": {
    "out": "keys2/b2.png",
    "refs": [
-    "keys2/b2.src.png",
-    "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "keys2/b2.v7.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Medium shot on a 35 mm lens, tilted: a stone giant's fist as big as a barrel drives through the chest of a crocodile-headed water soldier, whose body bursts into sheets and drops of dark water behind the fist, bronze spear spinning away. More soldiers behind, stilt houses."
+   "pic": "Edit image 1, a finished film frame. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: The sky is one mass of dark blue-black storm cloud with brushed rain, no orange, no flat oval or polygon cloud shapes. 2: The giant's head is rough stone with moss, no hair, no hair knot."
   },
   "b3": {
    "out": "keys2/b3.png",
    "refs": [
     "keys2/b3.src.png",
     "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Insert on a 50 mm lens: a crocodile-headed water soldier in mid-leap from the right has rammed a bronze spear deep into a stone giant's chest; the stone splits in a star of cracks round the blade with ochre light inside, chips fly."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Insert on a 50 mm lens: a crocodile-headed water soldier in mid-leap from the right has rammed a bronze spear deep into a stone giant's chest; the stone splits in a star of cracks round the blade with ochre light inside, chips fly. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "b4": {
    "out": "keys2/b4.png",
    "refs": [
-    "keys2/b4.src.png",
-    "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "keys2/b4.v7.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the stone giants and the water soldiers. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low wide shot on a 24 mm lens: a stone giant topples backward to screen left with five water soldiers hanging on his arms, neck and chest, about to crash down on a stilt house with a boat-shaped roof. More soldiers run in from the right through the flood."
+   "pic": "Edit image 1, a finished film frame. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: The sky is one mass of dark blue-black storm cloud with brushed rain, no orange, no flat oval or polygon cloud shapes. 2: Remove the pale shape in the upper right corner."
   },
   "b5": {
    "out": "keys2/b5.png",
@@ -154,9 +134,9 @@
     "keys2/b5.src.png",
     "look/v2/son.png",
     "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the stone giants and the water soldiers. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Extreme close-up on an 85 mm lens: Son Tinh turns his face to screen right, jaw clenched, eyes hard, blood and rain on his cheek. Behind him, out of focus, a stone giant fights."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the stone giants and the water soldiers. Image 4 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Extreme close-up on an 85 mm lens: Son Tinh turns his face to screen right, jaw clenched, eyes hard, blood and rain on his cheek. Behind him, out of focus, a stone giant fights. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 4. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "b6": {
    "out": "keys2/b6.png",
@@ -164,127 +144,110 @@
     "keys2/b6.src.png",
     "look/v2/son.png",
     "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png",
+    "look/v2/weapons.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the stone giants and the water soldiers. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Tracking shot on a 24 mm lens, tilted: Son Tinh sprints to screen right across the shoulders and heads of a row of stone giants, body thrown far forward, bare foot on a stone skull, the long wooden staff in his hands, cape and loincloth flying, chips jumping from his heels. The sea wall fills the background. He holds only the staff, no hammer."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the stone giants and the water soldiers. Image 4 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Tracking shot on a 24 mm lens, tilted: Son Tinh sprints to screen right across the shoulders and heads of a row of stone giants, body thrown far forward, bare foot on a stone skull, the long wooden staff in his hands, cape and loincloth flying, chips jumping from his heels. The sea wall fills the background. He holds only the staff, no hammer. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 4. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high. Image 5 is the weapon sheet. Son Tinh's hammer is exactly the one on the weapon sheet, the same in every picture: one egg-shaped dark blue-grey karst boulder 1.5 metres tall, wider than his shoulders, two plaited rattan ropes crossed over it in an X, three thin ochre cracks, straight dark brown staff. "
   },
   "b7": {
    "out": "keys2/b7.png",
    "refs": [
     "keys2/b7.src.png",
     "look/v2/son.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Insert on a 35 mm lens, very low: Son Tinh's bare foot plants on a round mossy boulder and the stone cracks under the push; bent bare knee and bronze ankle ring above, chips flying to screen left. No trousers."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Insert on a 35 mm lens, very low: Son Tinh's bare foot plants on a round mossy boulder and the stone cracks under the push; bent bare knee and bronze ankle ring above, chips flying to screen left. No trousers. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "b8": {
    "out": "keys2/b8.png",
    "refs": [
-    "keys2/b8.src.png",
-    "look/v2/son.png",
-    "look/v2/armies.png",
-    "look/v2/anchor.png"
+    "keys2/b8.v7.png",
+    "look/v2/son.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the stone giants and the water soldiers. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Wide shot on a 24 mm lens from behind and below: Son Tinh in mid-leap, seen from the back, arms with the staff over his head, cape spread, a stone giant's shoulder dropping away at the bottom. In front of him nothing but the wall of the sea, wave ridge over wave ridge, and on it, small, the dark figure of Thuy Tinh waiting."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Son Tinh, the mountain god. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: He holds only a bare dark wooden staff: no hammer head, no stone at its end."
   },
   "c22": {
    "out": "keys2/c22.png",
    "refs": [
-    "keys2/c22.src.png",
-    "look/v2/son.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "keys2/c22.v5.png",
+    "look/v2/weapons.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the village and the land. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Shot looking straight down past Son Tinh's back on a 24 mm lens: he falls through the rain with both hands on the staff above his head; karst boulders fly in from all sides and lock together on the end of the staff into one giant raw stone hammer. Far below, the drowned village with its boat-shaped roofs and boats with lanterns."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the weapon sheet: the stone hammer and the water blade. Keep the camera, the composition, the place, the size, pose and clothes of both men, the water, the night colours and the pen drawing of image 1. Change only the weapons: 1: Son Tinh's hammer is exactly the one on the weapon sheet, the same in every picture: one egg-shaped dark blue-grey karst boulder 1.5 metres tall, wider than his shoulders, two plaited rattan ropes crossed over it in an X, three thin ochre cracks, straight dark brown staff. The loose stones that fly in are the same dark blue-grey limestone and are melting into this one boulder at the end of the staff; no cluster of pale balls."
   },
   "c23": {
    "out": "keys2/c23.png",
    "refs": [
-    "keys2/c23.src.png",
-    "look/v2/son.png",
-    "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "keys2/c23.v5.png",
+    "look/v2/weapons.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Extreme low angle on a 20 mm lens from just under Thuy Tinh: he shoots up on a twisting column of sea water, tattooed bare back and streaming hair to the right of the frame, left hand reaching up, a long curved blade of clear water growing out of his right fist, no hilt. High on the left, small against the storm, Son Tinh falls toward him with the giant raw stone hammer over his head."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the weapon sheet: the stone hammer and the water blade. Keep the camera, the composition, the place, the size, pose and clothes of both men, the water, the night colours and the pen drawing of image 1. Change only the weapons: 1: Son Tinh's hammer is exactly the one on the weapon sheet, the same in every picture: one egg-shaped dark blue-grey karst boulder 1.5 metres tall, wider than his shoulders, two plaited rattan ropes crossed over it in an X, three thin ochre cracks, straight dark brown staff. It is far away, so small in the frame, but the same stone. 2: Thuy Tinh's blade is exactly the one on the weapon sheet, the same in every picture: one slender crescent sabre of clear pale teal water, 1.9 metres long, one point, growing straight out of his closed right fist; no handle, no guard, no metal, no second blade; his left hand is empty. Remove the jet of water at his left hand."
   },
   "c31": {
    "out": "keys2/c31.png",
    "refs": [
-    "keys2/c31.src.png",
-    "look/v2/son.png",
-    "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "keys2/c31.v5.png",
+    "look/v2/weapons.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Tilted wide shot on a 20 mm lens from below, one instant before the hit: Son Tinh dives in from the upper left with the giant raw stone hammer swung back, Thuy Tinh rises from the lower right on his water column with the curved water blade drawn back. Three metres of empty air between them. Karst cliff left, wall of ridged water right."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the weapon sheet: the stone hammer and the water blade. Keep the camera, the composition, the place, the size, pose and clothes of both men, the water, the night colours and the pen drawing of image 1. Change only the weapons: 1: Son Tinh's hammer is exactly the one on the weapon sheet, the same in every picture: one egg-shaped dark blue-grey karst boulder 1.5 metres tall, wider than his shoulders, two plaited rattan ropes crossed over it in an X, three thin ochre cracks, straight dark brown staff. It is as big as his whole upper body, drawn back over his shoulder. 2: Thuy Tinh's blade is exactly the one on the weapon sheet, the same in every picture: one slender crescent sabre of clear pale teal water, 1.9 metres long, one point, growing straight out of his closed right fist; no handle, no guard, no metal, no second blade; his left hand is empty."
   },
   "c34a": {
    "out": "keys2/c34a.png",
    "refs": [
-    "keys/c34a.png",
-    "look/v2/son.png",
-    "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "keys2/c34a.v5.png",
+    "look/v2/weapons.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 gives the composition: redraw it in the look of the last image and dress the men as on their sheets; both men wear only loincloths, no trousers, no tunics. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Keep the composition of image 1 exactly: camera high behind Son Tinh, his broad back on the left, bark-cloth cape, the giant raw stone hammer over the upper left corner; past his shoulder Thuy Tinh faces us with the curved water blade."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the weapon sheet: the stone hammer and the water blade. Keep the camera, the composition, the place, the size, pose and clothes of both men, the water, the night colours and the pen drawing of image 1. Change only the weapons: 1: Son Tinh's hammer is exactly the one on the weapon sheet, the same in every picture: one egg-shaped dark blue-grey karst boulder 1.5 metres tall, wider than his shoulders, two plaited rattan ropes crossed over it in an X, three thin ochre cracks, straight dark brown staff. Repaint the whole boulder in the upper left corner: smooth dark blue-grey limestone, cold colour, no brown, no black glass facets, no glowing underside, only one thin ochre crack on this side, and the rattan X crossing it. 2: Thuy Tinh's blade is exactly the one on the weapon sheet, the same in every picture: one slender crescent sabre of clear pale teal water, 1.9 metres long, one point, growing straight out of his closed right fist; no handle, no guard, no metal, no second blade; his left hand is empty."
   },
   "c34b": {
    "out": "keys2/c34b.png",
    "refs": [
-    "look/v2/anchor.png",
-    "look/v2/son.png",
-    "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "keys2/c34b.v5.png",
+    "look/v2/weapons.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 gives the composition: redraw it in the look of the last image and dress the men as on their sheets; both men wear only loincloths, no trousers, no tunics. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Keep image 1 exactly as it is, only sharpen the drawing: the instant of contact between the stone hammer and the water blade, water beads and stone chips hanging in the air."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the weapon sheet: the stone hammer and the water blade. Keep the camera, the composition, the place, the size, pose and clothes of both men, the water, the night colours and the pen drawing of image 1. Change only the weapons: 1: Son Tinh's hammer is exactly the one on the weapon sheet, the same in every picture: one egg-shaped dark blue-grey karst boulder 1.5 metres tall, wider than his shoulders, two plaited rattan ropes crossed over it in an X, three thin ochre cracks, straight dark brown staff. It is much larger than now, filling the space between the two men, hit square on by the blade. 2: Thuy Tinh's blade is exactly the one on the weapon sheet, the same in every picture: one slender crescent sabre of clear pale teal water, 1.9 metres long, one point, growing straight out of his closed right fist; no handle, no guard, no metal, no second blade; his left hand is empty. It meets the stone with its edge and bends, spray leaves the contact point. 3: Remove the bonfire on the cliff."
   },
   "c34c": {
    "out": "keys2/c34c.png",
    "refs": [
-    "keys/c34c.png",
-    "look/v2/son.png",
-    "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "keys2/c34c.v5.png",
+    "look/v2/weapons.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 gives the composition: redraw it in the look of the last image and dress the men as on their sheets; both men wear only loincloths, no trousers, no tunics. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Keep the composition of image 1 exactly: low behind Thuy Tinh, his dark tattooed wet back, streaming hair and the water blade on the right half, close to the lens; past him Son Tinh roars and drives the cracking raw stone hammer against the blade."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the weapon sheet: the stone hammer and the water blade. Keep the camera, the composition, the place, the size, pose and clothes of both men, the water, the night colours and the pen drawing of image 1. Change only the weapons: 1: Son Tinh's hammer is exactly the one on the weapon sheet, the same in every picture: one egg-shaped dark blue-grey karst boulder 1.5 metres tall, wider than his shoulders, two plaited rattan ropes crossed over it in an X, three thin ochre cracks, straight dark brown staff. It is much larger than now, filling the space between the two men. 2: Thuy Tinh's blade is exactly the one on the weapon sheet, the same in every picture: one slender crescent sabre of clear pale teal water, 1.9 metres long, one point, growing straight out of his closed right fist; no handle, no guard, no metal, no second blade; his left hand is empty. It presses against the stone, spray leaves the contact point. 3: Remove the bonfire on the cliff."
   },
   "c33": {
    "out": "keys2/c33.png",
    "refs": [
-    "keys/c33.png",
-    "look/v2/son.png",
-    "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "keys2/c33.v5.png",
+    "look/v2/weapons.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 gives the composition: redraw it in the look of the last image and dress the men as on their sheets; both men wear only loincloths, no trousers, no tunics. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Keep the composition of image 1: the shock of the blow seen wide, the stone hammer shattered into hundreds of flying boulders, a thin ring of spray bursting outward, Son Tinh thrown to the left edge, Thuy Tinh to the right edge, limbs loose, the drowned village bending below. No star-shaped flash in the centre, only stone, water and dust."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the weapon sheet: the stone hammer and the water blade. Keep the camera, the composition, the place, the size, pose and clothes of both men, the water, the night colours and the pen drawing of image 1. Change only the weapons: 1: All the flying boulders are fragments of the same dark blue-grey limestone, a few with a glowing ochre crack, some torn ends of plaited rattan rope between them; no pale and no brown stones."
   },
   "c41": {
    "out": "keys2/c41.png",
    "refs": [
-    "keys2/c41.src.png",
-    "look/v2/son.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "keys2/c41.v1.png",
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the village and the land. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low side shot on a 35 mm lens just above the water: Son Tinh slides backward to screen left on bare feet across a flooded village lane in a deep three-point crouch, one hand cutting the water, wooden staff held out behind him, two fans of spray from his heels. Stilt house and villagers in a dugout boat as dark shapes behind, one lantern."
+   "pic": "Edit image 1. Keep the camera, the man, his pose, the staff, the splashes at his feet and hand, the boat, the people, the lantern, the night colours and the pen drawing exactly as they are. Change only the sea and the roofs. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 2. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "c42": {
    "out": "keys2/c42.png",
    "refs": [
     "keys2/c42.src.png",
     "look/v2/son.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Extreme close-up on an 85 mm lens, tilted: Son Tinh's face fills most of the frame, three-quarter view, looking to screen right and slowly up, breathing hard, blood and water on his brow, bun half undone, one feather broken, eyes widening."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Extreme close-up on an 85 mm lens, tilted: Son Tinh's face fills most of the frame, three-quarter view, looking to screen right and slowly up, breathing hard, blood and water on his brow, bun half undone, one feather broken, eyes widening. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "c43": {
    "out": "keys2/c43.png",
    "refs": [
-    "keys/c43.png",
+    "keys2/c43.v1.png",
     "look/v2/son.png",
     "look/v2/dragon.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 gives the composition: redraw it in the look of the last image and dress the men as on their sheets; both men wear only loincloths, no trousers, no tunics. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Keep the composition of image 1: low wide shot from behind Son Tinh, small and crouched at the lower left with his staff; out of the wall of ridged water rises the colossal water dragon, jaws open above him."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is a swatch: a sample of how water and roofs are drawn. Keep the camera, the composition, the place, size and pose of both men, the night colours and the pen drawing of image 1. Change only these things. 1: The dragon's head is as on its sheet: narrow glowing amber eyes under heavy brows, no round white eyes, long jaws open wide, mane streaming; it is colossal, its head alone bigger than a house, and it leans over the man. 2: Son Tinh wears his torn bark-cloth cape and crouches low. 3: Remove the small curling wave and the tiny man beside the dragon.  WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 4. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "d1": {
    "out": "keys2/d1.png",
@@ -292,29 +255,25 @@
     "keys2/d1.src.png",
     "look/v2/son.png",
     "look/v2/dragon.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low shot on a 20 mm lens from close behind Son Tinh, whose back and staff are at the lower left: the water dragon's head, bigger than a house, dives straight at him and at the lens, jaws open, whiskers swept back, body trailing up into the dark. Stilt house on the left."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Low shot on a 20 mm lens from close behind Son Tinh, whose back and staff are at the lower left: the water dragon's head, bigger than a house, dives straight at him and at the lens, jaws open, whiskers swept back, body trailing up into the dark. Stilt house on the left. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 4. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "d2": {
    "out": "keys2/d2.png",
    "refs": [
-    "keys2/d2.src.png",
-    "look/v2/son.png",
-    "look/v2/dragon.png",
-    "look/v2/anchor.png"
+    "keys2/d2.v7.png",
+    "look/v2/son.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low wide side shot on a 24 mm lens: the dragon's head and long body smash from right to left through a stilt house, beams, thatch and water exploding; in the foreground right of centre Son Tinh comes out of a roll, low, one hand on the ground, staff in the other."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Son Tinh, the mountain god. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: He holds only a bare dark wooden staff: no hammer head, no stone at its end. 2: The sky is one mass of dark blue-black storm cloud with brushed rain, no orange, no flat oval or polygon cloud shapes. 3: Remove every round white dot and blob; spray is drawn as fine torn splashes and small dark-edged drops."
   },
   "d3": {
    "out": "keys2/d3.png",
    "refs": [
-    "keys2/d3.src.png",
-    "look/v2/son.png",
-    "look/v2/dragon.png",
-    "look/v2/anchor.png"
+    "keys2/d3.v7.png",
+    "look/v2/son.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Chase shot on a 18 mm lens, camera flying just behind and above him: Son Tinh, seen from the back, runs up the arched back of the dragon like up a steep road between its crest fins, bare feet throwing spray, staff in hand. The body climbs away in front of him to the far head. Drowned village far below, sea wall ahead."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Son Tinh, the mountain god. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: He holds only a bare dark wooden staff: no hammer head, no stone at its end."
   },
   "d3b": {
    "out": "keys2/d3b.png",
@@ -322,119 +281,106 @@
     "keys2/d3b.src.png",
     "look/v2/son.png",
     "look/v2/dragon.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Same chase, near the top: Son Tinh from behind, almost at the dragon's neck, which rolls to the side; the horned, maned head just ahead turns back toward him with open jaws. Cloud and lightning close above."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Same chase, near the top: Son Tinh from behind, almost at the dragon's neck, which rolls to the side; the horned, maned head just ahead turns back toward him with open jaws. Cloud and lightning close above. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 4. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "d4": {
    "out": "keys2/d4.png",
    "refs": [
-    "keys2/d4.src.png",
-    "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "keys2/d4.v7.png",
+    "look/v2/thuy.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Thuy Tinh, the water god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Extreme close-up on an 85 mm lens, tilted: Thuy Tinh shouts in fury toward screen left, teeth bared, brow band soaked, tattoos on neck and chest, wet hair whipping."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Thuy Tinh, the water god. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: His hair is loose and wild, no ponytail; a narrow brow band; bare shoulders and chest with tattoos, no cloth over the shoulder."
   },
   "d5": {
    "out": "keys2/d5.png",
    "refs": [
-    "keys2/d5.src.png",
-    "look/v2/son.png",
-    "look/v2/anchor.png"
+    "keys2/d5.v7.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Medium shot on a 28 mm lens, low: Son Tinh on the dragon's scaled back is hit; a long spear of hard clear water, coming from the upper right, has gone into his left shoulder and throws his body back. A dozen more water spears rain down round him and burst on the scales."
+   "pic": "Edit image 1, a finished film frame. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: All rock is weathered karst limestone with vertical grooves, ledges, moss and small trees in the cracks; no flat polygon facets, no smooth green balls. 2: The dragon's back under his feet has the same jade teal scales as in the other shots, not black."
   },
   "d6": {
    "out": "keys2/d6.png",
    "refs": [
     "keys2/d6.src.png",
     "look/v2/son.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Insert on an 85 mm lens: Son Tinh's right hand closes round the shaft of clear hard water that sticks in his left shoulder, knuckles white, bronze arm ring, blood thinning in the rain; the shaft begins to crack in his grip. Only chest, shoulder and hand, chin at the top edge."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Insert on an 85 mm lens: Son Tinh's right hand closes round the shaft of clear hard water that sticks in his left shoulder, knuckles white, bronze arm ring, blood thinning in the rain; the shaft begins to crack in his grip. Only chest, shoulder and hand, chin at the top edge. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "d7": {
    "out": "keys2/d7.png",
    "refs": [
     "keys2/d7.src.png",
     "look/v2/son.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Close-up on a 60 mm lens, low angle, tilted: Son Tinh throws his head back a little and roars to screen right, mouth wide, veins on the neck, rain and blood on his face."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Close-up on a 60 mm lens, low angle, tilted: Son Tinh throws his head back a little and roars to screen right, mouth wide, veins on the neck, rain and blood on his face. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "d8": {
    "out": "keys2/d8.png",
    "refs": [
-    "keys2/d8.src.png",
-    "look/v2/son.png",
-    "look/v2/dragon.png",
-    "look/v2/anchor.png"
+    "keys2/d8.v7.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: High wide shot on a 24 mm lens: Son Tinh comes down out of the sky with both fists wrapped in raw karst boulders and drives them into the top of the dragon's skull; the skull caves in as water, a crown of heavy drops and stone chips jumps up, the jaws slam shut. The drowned village far below."
+   "pic": "Edit image 1, a finished film frame. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: The dragon's snout and chin are organic, scaled, with a ragged beard; no box shapes. The whiskers are thin and curved, not straight poles."
   },
   "d9": {
    "out": "keys2/d9.png",
    "refs": [
-    "keys2/d9.src.png",
-    "look/v2/dragon.png",
-    "look/v2/anchor.png"
+    "keys2/d9.v7.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the water dragon. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low wide shot on a 20 mm lens: a needle of karst rock, 25 metres tall, has burst up out of the flood straight through the dragon's neck; the head is torn upward with open jaws, the neck breaks into sheets of dark water, boulders fly."
+   "pic": "Edit image 1, a finished film frame. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: All rock is weathered karst limestone with vertical grooves, ledges, moss and small trees in the cracks; no flat polygon facets, no smooth green balls. 2: Remove every round white dot and blob; spray is drawn as fine torn splashes and small dark-edged drops."
   },
   "d10": {
    "out": "keys2/d10.png",
    "refs": [
-    "keys2/d10.src.png",
-    "look/v2/son.png",
-    "look/v2/dragon.png",
-    "look/v2/anchor.png"
+    "keys2/d10.v7.png",
+    "look/v2/son.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the water dragon. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low wide shot on a 28 mm lens: the dragon's long body has turned into falling rain that still keeps its S-shape in the sky for a moment; under it Son Tinh has just landed in a deep crouch in the flooded lane, one fist on the ground, head down. The new karst needle stands behind him."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Son Tinh, the mountain god. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: The sky is one mass of dark blue-black storm cloud with brushed rain, no orange, no flat oval or polygon cloud shapes. 2: All rock is weathered karst limestone with vertical grooves, ledges, moss and small trees in the cracks; no flat polygon facets, no smooth green balls. 3: He holds only a bare dark wooden staff: no hammer head, no stone at its end."
   },
   "e1": {
    "out": "keys2/e1.png",
    "refs": [
-    "keys2/e1.src.png",
-    "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "keys2/e1.v7.png",
+    "look/v2/thuy.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Thuy Tinh, the water god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low shot on a 24 mm lens: Thuy Tinh on top of a column of water throws both arms up to the sky, head back, seen from the front left; behind him the whole sea rises into a wall 150 metres high that shuts out the sky, wave ridge over wave ridge."
+   "pic": "Edit image 1, a finished film frame. Image 2 is the reference sheet of Thuy Tinh, the water god. Keep the camera, the composition, the place, size and pose of everyone, the night colours and the pen drawing exactly as they are. Change only this: 1: Remove every round white dot and blob; spray is drawn as fine torn splashes and small dark-edged drops. 2: The column of water under his feet is a ragged rising waterspout of dark twisting sea, not a smooth pillar with a flat top."
   },
   "e2": {
    "out": "keys2/e2.png",
    "refs": [
     "keys2/e2.src.png",
     "look/v2/son.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Low insert on a 28 mm lens: Son Tinh on his knees slams both palms flat onto the summit rock, back bent, muscles hard, teeth clenched; cracks run out from his hands and small stone spikes push up toward the lens."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Low insert on a 28 mm lens: Son Tinh on his knees slams both palms flat onto the summit rock, back bent, muscles hard, teeth clenched; cracks run out from his hands and small stone spikes push up toward the lens. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "e3": {
    "out": "keys2/e3.png",
    "refs": [
     "keys2/e3.src.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the village and the land. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Aerial wide shot on a 28 mm lens: a row of karst peaks shoots up out of the flooded plain one after the other like teeth, water and soil pouring off them, between the village and the sea wall on the right. In the middle a shelf of rock lifts a cluster of stilt houses with tiny villagers above the flood."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things.  Image 2 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Aerial wide shot on a 28 mm lens: a row of karst peaks shoots up out of the flooded plain one after the other like teeth, water and soil pouring off them, between the village and the sea wall on the right. In the middle a shelf of rock lifts a cluster of stilt houses with tiny villagers above the flood. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 2. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high."
   },
   "e4": {
    "out": "keys2/e4.png",
    "refs": [
     "keys2/e4.src.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the village and the land. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Extreme wide shot on a 28 mm lens along the new wall of karst peaks: the sea wall breaks against it, water climbs the cliffs and bursts over the tops as torn sheets and mist, higher than the peaks. The village lies small and dry in the shadow on the left."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things.  Image 2 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Extreme wide shot on a 28 mm lens along the new wall of karst peaks: the sea wall breaks against it, water climbs the cliffs and bursts over the tops as torn sheets and mist, higher than the peaks. The village lies small and dry in the shadow on the left. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 2. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high. The white blobs and white lines in image 1 are only dummies for spray and rain: paint none of them as round dots or blobs; torn sheets of dark water and fine mist."
   },
   "e5": {
    "out": "keys2/e5.png",
    "refs": [
     "keys2/e5.src.png",
     "look/v2/son.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Front shot on a 24 mm lens, tilted: Son Tinh bursts out of a wall of water straight at us, right fist wrapped in raw stone thrust forward and huge near the lens, face behind it roaring, water torn back in sheets round his shoulders."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Front shot on a 24 mm lens, tilted: Son Tinh bursts out of a wall of water straight at us, right fist wrapped in raw stone thrust forward and huge near the lens, face behind it roaring, water torn back in sheets round his shoulders. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 3. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high. The white blobs and white lines in image 1 are only dummies for spray and rain: paint none of them as round dots or blobs; torn sheets and strings of dark water with thin pale edges, his face and both stone fists clear of water. He is much nearer than in image 1: the fist fills a quarter of the frame."
   },
   "e6": {
    "out": "keys2/e6.png",
@@ -442,9 +388,9 @@
     "keys2/e6.src.png",
     "look/v2/son.png",
     "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Close two-shot on a 50 mm lens in profile: Son Tinh from the left has driven his stone-wrapped fist into the jaw of Thuy Tinh on the right; the face is pushed aside, wet hair whips, water drops and stone chips stand in the air. Both heads and shoulders fill the frame."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Close two-shot on a 50 mm lens in profile: Son Tinh from the left has driven his stone-wrapped fist into the jaw of Thuy Tinh on the right; the face is pushed aside, wet hair whips, water drops and stone chips stand in the air. Both heads and shoulders fill the frame. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 4. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high. The white blobs and white lines in image 1 are only dummies for spray and rain: paint none of them as round dots or blobs; only a thin arc of small dark-edged drops off the wet hair. The stone-wrapped fist is on the jaw, not on the chest, and the camera is nearer than in image 1: heads and shoulders fill the frame."
   },
   "e7": {
    "out": "keys2/e7.png",
@@ -452,18 +398,17 @@
     "keys2/e7.src.png",
     "look/v2/son.png",
     "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Wide shot on a 24 mm lens over Son Tinh's shoulder at the left edge, arm still stretched: Thuy Tinh is thrown away from us, spinning, limbs loose, down toward the dark sea; the wall of water behind him sinks and tears apart."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of Thuy Tinh, the water god. Image 4 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Wide shot on a 24 mm lens over Son Tinh's shoulder at the left edge, arm still stretched: Thuy Tinh is thrown away from us, spinning, limbs loose, down toward the dark sea; the wall of water behind him sinks and tears apart. WATER AND HOUSES, only where image 1 has them, are drawn as in the swatch, image 4. The swatch is a sample of drawing, not a place: do not copy its view. The camera height, the tilt, the horizon and the amount of sky stay as in image 1. Any overhanging pale lip or curling breaker in image 1 is only a dummy. Where the sea stands up it is an upright wall of dark water with a nearly level top edge, its whole face covered in rows of low rounded overlapping ridges like carved stone wave bands; along the top only torn mist and fine spray; no curl, no barrel, no hooks, no white foam crests. Every house has the long thatched saddle roof like an upturned boat, sagging in the middle, both ends sweeping up high. The white blobs and white lines in image 1 are only dummies for spray and rain: paint none of them as round dots or blobs; a long ragged tail of dark water behind the falling man."
   },
   "e8": {
    "out": "keys2/e8.png",
    "refs": [
     "keys2/e8.src.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of the village and the land. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn; but here it is dawn, not night.\nPICTURE: Dawn, the storm is over. Wide crane shot on a 28 mm lens: brown flood water runs off the boat-shaped roofs and between the poles of a row of stilt houses; villagers climb down ladders and stand on the platforms, a dugout boat floats in the lane, Lac birds cross a pale ochre sky. Tall karst mountains behind, wet and shining. Soft low light, calm.\nLOOK: a Vietnamese historical picture-book comic of a national legend. Drawn in black with a dip pen and a small brush: plain contours of slightly uneven weight, form built with patient parallel hatching and cross-hatching and large flat solid blacks. Coloured with thin matte washes of gouache on rough do paper, visible grain, a small earthy palette: ochre, brick red, moss, deep indigo, dull teal, bone white. Skin is matte and sunburnt with no gloss. First warm light from the low left, long soft shadows, clear air. Faces are sturdy, weathered Vietnamese farmers and fighters: broad cheekbones, wide flat nose, full lips, heavy brow; not pretty, not thin, no manga or manhua features.\nWATER is drawn like the carved wave bands of Ly and Nguyen dynasty stone: stacked rows of rounded overlapping ridges and steep ribbed crests, long parallel pen lines following the flow. Where it breaks, the edge goes to plain ragged spray, dots and mist. Never curling claws or hooks of foam, never a Japanese print wave.",
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things.  Image 2 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs; but here it is dawn, not night.\nPICTURE: Dawn, the storm is over. Wide crane shot on a 28 mm lens: brown flood water runs off the boat-shaped roofs and between the poles of a row of stilt houses; villagers climb down ladders and stand on the platforms, a dugout boat floats in the lane, Lac birds cross a pale ochre sky. Tall karst mountains behind, wet and shining. Soft low light, calm.\nLOOK: a Vietnamese historical picture-book comic of a national legend. Drawn in black with a dip pen and a small brush: plain contours of slightly uneven weight, form built with patient parallel hatching and cross-hatching and large flat solid blacks. Coloured with thin matte washes of gouache on rough do paper, visible grain, a small earthy palette: ochre, brick red, moss, deep indigo, dull teal, bone white. Skin is matte and sunburnt with no gloss. First warm light from the low left, long soft shadows, clear air. Faces are sturdy, weathered Vietnamese farmers and fighters: broad cheekbones, wide flat nose, full lips, heavy brow; not pretty, not thin, no manga or manhua features.\nWATER is drawn like the carved wave bands of Ly and Nguyen dynasty stone: stacked rows of rounded overlapping ridges and steep ribbed crests, long parallel pen lines following the flow. Where it breaks, the edge goes to plain ragged spray, dots and mist. Never curling claws or hooks of foam, never a Japanese print wave. The white blobs and white lines in image 1 are only dummies for spray and rain: paint none of them as round dots or blobs; brown water running down the poles in thin streams.",
    "style": false
   },
   "e9": {
@@ -471,10 +416,9 @@
    "refs": [
     "keys2/e9.src.png",
     "look/v2/son.png",
-    "look/v2/place.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is the reference sheet of the village and the land. Image 4 is the look to match: pen drawing, matte colours, the way water is drawn; but here it is dawn, not night.\nPICTURE: Dawn, wide shot on a 28 mm lens from behind on the highest summit: Son Tinh kneels on one knee, seen from the back, tired, leaning on his wooden staff, cape torn, blood on the shoulder. A few villagers stand quietly behind him on the left. Far below, the river shines between rice fields and the sea lies flat and small on the right. Lac birds in the sky.\nLOOK: a Vietnamese historical picture-book comic of a national legend. Drawn in black with a dip pen and a small brush: plain contours of slightly uneven weight, form built with patient parallel hatching and cross-hatching and large flat solid blacks. Coloured with thin matte washes of gouache on rough do paper, visible grain, a small earthy palette: ochre, brick red, moss, deep indigo, dull teal, bone white. Skin is matte and sunburnt with no gloss. First warm light from the low left, long soft shadows, clear air. Faces are sturdy, weathered Vietnamese farmers and fighters: broad cheekbones, wide flat nose, full lips, heavy brow; not pretty, not thin, no manga or manhua features.\nWATER is drawn like the carved wave bands of Ly and Nguyen dynasty stone: stacked rows of rounded overlapping ridges and steep ribbed crests, long parallel pen lines following the flow. Where it breaks, the edge goes to plain ragged spray, dots and mist. Never curling claws or hooks of foam, never a Japanese print wave.",
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Son Tinh, the mountain god. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs; but here it is dawn, not night.\nPICTURE: Dawn, wide shot on a 28 mm lens from behind on the highest summit: Son Tinh kneels on one knee, seen from the back, tired, leaning on his wooden staff, cape torn, blood on the shoulder. A few villagers stand quietly behind him on the left. Far below, the river shines between rice fields and the sea lies flat and small on the right. Lac birds in the sky.\nLOOK: a Vietnamese historical picture-book comic of a national legend. Drawn in black with a dip pen and a small brush: plain contours of slightly uneven weight, form built with patient parallel hatching and cross-hatching and large flat solid blacks. Coloured with thin matte washes of gouache on rough do paper, visible grain, a small earthy palette: ochre, brick red, moss, deep indigo, dull teal, bone white. Skin is matte and sunburnt with no gloss. First warm light from the low left, long soft shadows, clear air. Faces are sturdy, weathered Vietnamese farmers and fighters: broad cheekbones, wide flat nose, full lips, heavy brow; not pretty, not thin, no manga or manhua features.\nWATER is drawn like the carved wave bands of Ly and Nguyen dynasty stone: stacked rows of rounded overlapping ridges and steep ribbed crests, long parallel pen lines following the flow. Where it breaks, the edge goes to plain ragged spray, dots and mist. Never curling claws or hooks of foam, never a Japanese print wave.",
    "style": false
   },
   "e10": {
@@ -482,9 +426,9 @@
    "refs": [
     "keys2/e10.src.png",
     "look/v2/thuy.png",
-    "look/v2/anchor.png"
+    "look/v2/swatch.png"
    ],
-   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Thuy Tinh, the water god. Image 3 is the look to match: pen drawing, matte colours, the way water is drawn, darkness.\nPICTURE: Underwater, almost black: Thuy Tinh's face on an 85 mm lens drifts in deep indigo water, hair floating upward, small bubbles, a bruise on his jaw; his eyes have just opened and look straight at us. One faint shaft of light from above."
+   "pic": "Paint one finished film frame. Image 1 is only a rough 3D layout with wooden dummies: keep its camera position, lens, tilt, the place and size of every body and object, and which way each one faces and moves; replace every surface, dummy, ball and cone in it with real drawn things. Image 2 is the reference sheet of Thuy Tinh, the water god. Image 3 is a swatch: a sample of the pen drawing, the matte colours, the water and the roofs, darkness.\nPICTURE: Underwater, almost black: Thuy Tinh's face on an 85 mm lens drifts in deep indigo water, hair floating upward, small bubbles, a bruise on his jaw; his eyes have just opened and look straight at us. One faint shaft of light from above. The white blobs and white lines in image 1 are only dummies for spray and rain: paint none of them as round dots or blobs; a few tiny clear air bubbles with thin outlines."
   }
  }
 }
