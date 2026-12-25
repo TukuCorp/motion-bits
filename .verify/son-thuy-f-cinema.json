@@ -1,0 +1,23 @@
+{
+  "task": "son-thuy film F",
+  "claims": [
+    {
+      "id": "code-valid",
+      "claim": "the film F scripts compile, the JSON parses and no script shadows the standard library",
+      "run": "python -X utf8 .verify/checks/check_film_f.py code",
+      "expect_output": "^code_ok"
+    },
+    {
+      "id": "film-matches-cut",
+      "claim": "film/full2.mp4 is 1080p with sound and as long as its 33-shot cut file",
+      "run": "python -X utf8 .verify/checks/check_film_f.py film",
+      "expect_output": "^film_ok shots=33 frames=1952 seconds=81\\.33"
+    },
+    {
+      "id": "no-private",
+      "claim": "no Flow project links or account emails in the staged files",
+      "run": "python -X utf8 .verify/checks/check_staged_private.py",
+      "expect_output": "^clean \\d+ files"
+    }
+  ]
+}

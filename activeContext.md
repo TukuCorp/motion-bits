@@ -511,27 +511,35 @@ What film E lacks: close-ups (almost none), cut pace (3.8 s a shot; the Hell Gri
 - [x] USER 2026-12-24: look V2, no credit limit. Go for the full film (still log every take)
 - [x] Look master `look/v2/anchor.png`: V2 with Ly / Nguyen dynasty wave bands, true loincloths, blade without hilt, pilot darkness; then sheets (two fighters, water soldiers, stone soldiers, dragon, location)
 - [x] Full shot list `f-cinema/SHOTS.md`; previs of all 45 shots (`previs/film.js`), animatic `film/animatic.mp4` 68 s, sent to the user 2026-12-24
-- [ ] 51 stills: `src/stills.py` writes the jobs, `src/paint.py stills.json` paints them into `keys2/`; 10 duel stills done, 41 left
+- [x] 51 stills: `src/stills.py` writes the jobs, `src/paint.py stills.json` paints them into `keys2/`; 10 duel stills done, 41 left
 - [x] Duel sequence (C0 C1 C2 C4) sent to the user 2026-12-24: `film/duel.mp4`, 11.5 s, built by `src/film_edit.py duel` from `src/cut_duel.json`
 - [x] USER gate 3 (2026-12-24): "still a bit stop motion and lacking fluid", "also weapon inconsistency", otherwise good to go
 - [x] Fluid motion test 2026-12-24 (`film/clash-abc.mp4`, sent): A Omni on the livelier 3D (C2x) still poses; B Omni from stills only (C2i) livelier, star flash, jumps to the last angle; C Veo first and last still (C2k, 8 s, 10 credits) played at 2x is a real fight and the smoothest. 148 credits so far
 - [x] USER gate 4 (2026-12-24): C. Fight shots = Veo first still (and last still where there is one), 8 s, sped up in the edit; Omni on 3D for camera shots
 - [x] Duel remade: `src/veo.py` V1-V5 (50 credits), `src/cut_duel2.json`, speed maps in `film_edit.py`, `film/duel2.mp4` 13.5 s, -14.0 LUFS; flashes and ring cut out; sent. Left: hilt visible in clash and push, Thuy Tinh gains a small cape in the clash
-- [ ] Stills: 31 of 41 painted 2026-12-24; Nano Banana 3 daily limit hit, resets about 01:30-02:00 on 25 Dec. Then `python -X utf8 paint.py stills.json` in `src/` paints e1-e10 and repairs 17 (`REPAIR` in stills.py, originals kept as `.v7.png`)
+- [x] Stills: 31 of 41 painted 2026-12-24; Nano Banana 3 daily limit hit, resets about 01:30-02:00 on 25 Dec. Then `python -X utf8 paint.py stills.json` in `src/` paints e1-e10 and repairs 17 (`REPAIR` in stills.py, originals kept as `.v7.png`)
 - [x] Veo takes V6-V9 good (50 credits with V10a); preview `film/war.mp4` 10.4 s from `src/cut_war.json`, sent
 - [x] V10 retake `V10b`: no wings; use frames 40-70 and 95-160 (two heads at 72-93, stones after 160). Film F at 258 credits. Shared prompt no longer asks for stone chips everywhere
-- [ ] 02:08 on 25 Dec: session job paints e1-e10 and 17 repairs (needs this session open)
+- [x] 02:08 on 25 Dec: session job paints e1-e10 and 17 repairs (needs this session open)
 - [x] USER gate 5 (2026-12-24): "new clip looking great", method and look approved
 - [x] Veo takes V11-V17 good, film F at 328 credits. Usable frames: V11 16-118 (then the wave breaks the village, too early), V12 16-100, V13 0-130 (then a curling Japanese-style wave), V14 all, V15 60-175, V16 64-130 (spear floats before), V17 40-85 and 125-185 (stone shoulders come and go between)
 - [x] USER 2026-12-24: generous with Flow credits, take what is needed; go straight to a full first cut, no scene checks
 - [x] Duel retakes V18-V21 a+b (film F 408 credits; 4 clips take 11 min instead of 16). Best: V18b 22-126, V19a 24-60, V19b 58-96 and 122-180, V20b 30-120, V21b 10-62. Star flash at V19a 110 and V21a 11, avoid
 - [x] `src/cut_part1.json` rendered (35 s, -14.0 LUFS): opening to dragon, score slam on the boulder burst; missing shots a4 a7 a9 c12 c13 b1 b2 b4 go in after the still repairs
-- [ ] Tonight, after the stills are checked: `veo.py V22 .. V41` (200 credits, prompts written), second version `--suffix b` for the ending and the dragon; then `cut_full.json` from `cut_part1.json` with the score slam on the burst at 31.5 s, about 75 s in all
-- [ ] Rest of the edit, sound, QA
+- [x] Tonight, after the stills are checked: `veo.py V22 .. V41` (200 credits, prompts written), second version `--suffix b` for the ending and the dragon; then `cut_full.json` from `cut_part1.json` with the score slam on the burst at 31.5 s, about 75 s in all
+- [x] Rest of the edit, sound, QA
+- [x] 2026-12-25 first full cut `film/full.mp4` (77.3 s, 51 shots, `src/cut_full.json`, -14.0 LUFS, 7 held frames) sent to the user. Film F at 608 credits. Checked on frame sheets, not watched at speed or heard
+- [x] User's verdict 2026-12-25 on `full.mp4`: first 25-30 s ok but looks sped up; 30-55 s horrible, too many chaotic cuts and scene changes, cannot follow; 55 s on much better in fluidity
+- [x] Second cut `film/full2.mp4` (`src/cut_full2.json`): 81.3 s, 33 shots instead of 51 (2.5 s average, was 1.5 s), about 1.5x speed instead of 2x and over, in-between frames drawn by optical flow in `film_edit.py`, 2 held frames, -14.0 LUFS. Middle is one chain: burst, thrown and up (V21b), Thuy Tinh calls the dragon (V42a 12-99, wings after 100), house (V9a in one run), vault, skull (V29b 8-84), peak, rain. Film F at 638 credits
+- [x] User's verdict 2026-12-25 on `full2.mp4`: "Still slop", wrap up for now. Film F is parked, not approved
+- 2026-12-25 cleanup: 275 rebuildable or duplicate files (1.8 GB) deleted for good at the user's request; the earlier film F joins can be rebuilt with `film_edit.py duel|duel2|war|part1`
+- Clips that Flow will not download (player stuck loading): `src/direct.py V28a` collects them from the clip's own link, no second purchase. If every page hangs, close our stuck tabs and `browse restart`
 - [ ] Weapons: `look/v2/weapons.png` is the only design; same models in `pilot.js`, sheet is a reference in every still with a weapon
 - [x] Lesson: the video tool copies colours and shapes from the previs, so `previs/dress.js` dresses it like the painting first; prompts must describe the place and costumes
-- [ ] Remaining sequences, batches rather than single takes; pick best parts of each
-- [ ] Edit on action, score and impact sound, grade, QA, unlisted upload
+- [x] Remaining sequences, batches rather than single takes; pick best parts of each
+- [x] Edit on action, score and impact sound, loudness QA (no unlisted upload: the film was not approved)
+
+Result (2026-12-25): parked at the second cut, below the Higgsfield bar. 638 credits, two full cuts. Longer shots and a clearer chain did not fix it, so another re-edit of the same takes is unlikely to. The user did not say which parts read as slop: ask that first if this is picked up again. Known faults: the dragon's head changes between shots, giants look alike, weapon details drift, and the agent did not watch the cut at speed before sending it.
 
 Check: side-by-side sheet of film F and the Hell Grind clash at 2 fps, cuts per 10 s, share of close-ups, and the user watching the joined pilot.
 Risk: C: has 2 GB free; needs about 10 GB before takes and renders.
