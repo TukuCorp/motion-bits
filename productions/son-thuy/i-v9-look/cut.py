@@ -11,13 +11,13 @@ TAIL = 0.6  # each take's sound rings on this long under the next shot, so the r
 
 
 def main():
-    cuts = json.loads((H / "cut.json").read_text(encoding="utf-8"))  # [{"take", "from", "to", "gain", "crop"}], times in seconds of the take, crop = w:h:x:y of its 1280x720
+    cuts = json.loads((H / "cut.json").read_text(encoding="utf-8"))  # [{"take", "from", "to", "gain"}], times in seconds of the take
     n, at = len(cuts), 0.0
     cmd, graph = ["ffmpeg", "-y", "-loglevel", "error"], []
     for i, c in enumerate(cuts):
         cmd += ["-i", str(H / "takes" / f"{c['take']}.mp4")]
         d, tail = c["to"] - c["from"], min(TAIL, TAKE - c["to"])
-        graph.append(f"[{i}:v]trim={c['from']}:{c['to']},setpts=PTS-STARTPTS,fps={FPS},crop={c.get('crop', 'iw:ih')},scale=1920:1080:flags=lanczos,setsar=1[v{i}]")
+        graph.append(f"[{i}:v]trim={c['from']}:{c['to']},setpts=PTS-STARTPTS,fps={FPS},scale=1920:1080:flags=lanczos,setsar=1[v{i}]")
         ring = f",afade=t=out:st={d:.3f}:d={tail:.3f}" if tail > 0 else ""
         graph.append(f"[{i}:a]atrim={c['from']}:{c['to'] + tail:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,"
                      f"volume={c.get('gain', 1)},afade=t=in:d=0.04{ring},adelay={round(at * 1000)}:all=1[a{i}]")
@@ -27,7 +27,7 @@ def main():
     graph.append(f"[vc]fade=t=in:d=0.4,fade=t=out:st={end:.3f}:d=0.8,format=yuv420p[v]")
     graph.append(f"anoisesrc=c=brown:r=48000:d={at:.3f}:a=0.5,lowpass=f=90,tremolo=f=0.2:d=0.5,volume=0.35,aformat=channel_layouts=stereo[r]")
     graph.append("".join(f"[a{i}]" for i in range(n)) + f"[r]amix=inputs={n + 1}:normalize=0:duration=longest,"
-                 f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={end:.3f}:d=0.8[a]")
+                 f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.75:level=0,afade=t=out:st={end:.3f}:d=0.8[a]")
     out = H / "film.mp4"
     subprocess.run(cmd + ["-filter_complex", ";".join(graph), "-map", "[v]", "-map", "[a]", "-t", f"{at:.3f}", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
                           "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], check=True)
