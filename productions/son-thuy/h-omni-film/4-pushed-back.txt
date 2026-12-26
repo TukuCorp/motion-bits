@@ -1,0 +1,18 @@
+project: son-thuy-omni-test
+cap: 150
+refs: ../g-omni-test/stills/action.png, ../f-cinema/look/v2/son.png
+STILL
+Paint one finished film frame, 16:9. Image 1 gives the drawing style, the rock and the dusk light, but leave out its boulder. Image 2 is the character sheet of SON TINH, for the bronze ankle bands and the cloth only.
+PICTURE: a low close shot, camera on the ground, side view. Only two strong bare legs from just above the knees down to the feet, in a wide braced stance, seen exactly from the side: the man faces RIGHT, so the toes of BOTH feet point to the right edge of the frame and both heels are towards the left edge, bronze double bands on both ankles, the hem of ochre shorts and the end of a brick-red patterned cloth at the top edge. Both feet stand flat on bare brown rock covered by a thin film of teal water. The legs are in the right half of the frame; the left half is empty wet rock with one low ridge of stone near the left edge. No waterfall, no pools. Far hills low behind.
+Exactly two legs and two feet, five toes each. No second person, no hands, no weapon, no boulder.
+LOOK: hand-drawn 2D animation film frame, Vietnamese historical legend, clean ink contours, flat two-tone colour, dusk sky. NO hatching, NO texture lines. Water is a few large flat shapes in two tones of teal with a bone-white edge, never curling claws of foam. Sturdy weathered Vietnamese faces, broad cheekbones; not manga, not manhua.
+Full-bleed picture painted past all four edges, no border, no text, no signature, no star-shaped flashes.
+TAKE
+Image 1 is the first frame of the video: start exactly on it and keep its drawing style, the costume, the colours and the place the whole time.
+One continuous shot, no cut, natural speed, locked camera that never moves. Hand-drawn 2D animation, clean ink contours, flat matte colour.
+0-1 s: the legs stand braced, thin water running past the feet from right to left.
+1-5 s: one steady push from the right shoves the man backwards. Both feet stay flat on the rock and slide together to the left, slowly at first, then faster, pushing up small flat waves of water behind the heels and leaving two long scraped lines in the rock.
+5-6 s: the back heel hits the low stone ridge at the left and stops dead. In the same instant the knees bend deep and small stones jump up.
+6-10 s: the legs stand still and strong, the thigh muscles tight, water runs past the ankles, the red cloth swings and settles.
+The feet never lift and never step, they only slide. Always exactly two legs. No white flash, no star, no sparks, no glow, no heat haze, no curling claws of foam.
+Sound: rushing water, bare feet scraping over stone, one dull knock, then water running. No music, no voice, no text.

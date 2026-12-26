@@ -577,3 +577,12 @@ Why: the plain Omni method works per shot, but each take needed five hand-run st
 - [x] `tests/test_omni_shot.py`: real ffmpeg clips; other prices, the cap and a second purchase are refused without a browser
 - [x] Reviewed and verified by a fresh Claude: r1 found a way to buy twice while waiting for the browser, an unlogged purchase after a crash, and mixed-up files for names with a dot; all fixed with tests, r2 PASS 9/10
 - Not run for real yet: `--pay` and `--fetch` against Flow through this tool. Every caller of `omni.py` now needs a new output name to buy a second version of a take
+
+## 2026-12-26 short film plan with a free animatic (coop/film-plan)
+
+Goal: Tung can say yes or no to a 30-45 s film in one look. No credits, no uploads.
+
+- [x] Six shots, one action each, 38 s; shot files run with `scripts/omni_shot.py` (`productions/son-thuy/h-omni-film/`)
+- [ ] Free first and last pictures for shots 2 to 6
+- [ ] `animatic.py` builds `animatic.mp4` with scratch sound and `board.jpg`; both opened and looked at
+- [ ] Reviewed and verified by a fresh Claude, then merged

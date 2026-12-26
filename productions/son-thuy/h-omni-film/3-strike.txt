@@ -1,0 +1,20 @@
+project: son-thuy-omni-test
+cap: 150
+refs: ../g-omni-test/stills/clash.png, ../f-cinema/look/v2/son.png
+STILL
+Paint one finished film frame, 16:9. Image 1 is the style, the place, both men and the water: keep all of it. Image 2 is the character sheet of SON TINH, for his costume only, not its dark background or weapon. Change only these things:
+ON THE LEFT Son Tinh faces right. His two forearms are crossed in an X higher up, in front of his chin and throat, fists closed, so that the square bronze chest plate below them is fully visible and nothing covers it. His eyes look over his forearms.
+ON THE RIGHT Thuy Tinh is as in image 1, the arm nearer to us swung up and back with the rope of teal water behind him, and his other arm is stretched forward and low towards Son Tinh, open hand clearly visible against the sky.
+Son Tinh: topknot with two feathers, brown cape, square bronze chest plate on a strap, bronze bands on upper arms, wrists and ankles, red sash, brick-red patterned front cloth over ochre shorts, bare feet. The chest plate is fully visible.
+Exactly two people, two arms and two legs each, bodies well apart. No boulder, no weapons, no splash yet.
+LOOK: hand-drawn 2D animation film frame, Vietnamese historical legend, clean ink contours, flat two-tone colour, dusk sky. NO hatching, NO texture lines. Water is a few large flat shapes in two tones of teal with a bone-white edge, never curling claws of foam. Sturdy weathered Vietnamese faces, broad cheekbones; not manga, not manhua.
+Full-bleed picture painted past all four edges, no border, no text, no signature, no star-shaped flashes.
+TAKE
+Image 1 is the first frame of the video: start exactly on it and keep its drawing style, the costume, the colours and the place the whole time.
+One continuous shot, no cut, natural speed, locked camera that never moves. Hand-drawn 2D animation, clean ink contours, flat matte colour.
+0-1.5 s: the man on the right leans back and draws his raised arm a little further back. The man on the left bends his knees.
+1.5-3 s: the man on the right swings that same raised arm forward once, and the rope of water whips across the gap and hits the crossed forearms of the man on the left. In the same instant the water breaks on his forearms and bursts outwards in flat sheets.
+3-6 s: all the water falls down onto the rock between them and runs off. The man on the right lets his striking arm sink slowly to his side. The man on the left slowly lowers his forearms.
+6-10 s: both men breathe hard and look at each other, cape and hair moving in the wind.
+Both arms and both hands stay in view the whole time, never behind the back. The other arm of the man on the right stays stretched forward the whole time. Only one strike. Only the water touches him. The square chest plate stays exactly the same. No white flash, no star, no sparks, no glow, no heat haze, no curling claws of foam.
+Sound: one rush of water, one heavy wet slap, water running off stone, breathing. No music, no voice, no text.

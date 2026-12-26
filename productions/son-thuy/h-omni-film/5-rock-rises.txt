@@ -1,0 +1,19 @@
+project: son-thuy-omni-test
+cap: 150
+refs: ../g-omni-test/stills/action.png, ../f-cinema/look/v2/son.png
+STILL
+Paint one finished film frame, 16:9. Image 1 gives the drawing style, the man and the dusk light, but leave out its boulder. Image 2 is the character sheet of SON TINH: take face, hair and costume, not its dark background, drawing style or weapon.
+PICTURE: a wide shot. One man alone, whole body, small: about one third of the frame height, standing in the lower middle of the frame on a low flat slab of brown rock that is just above the water. All around the slab wide flat teal flood water reaches to far hills. The upper half of the frame is only sky. He faces right, turned a little towards us, upright, feet apart, both fists low at his sides.
+Son Tinh: topknot with two feathers, brown cape, square bronze chest plate on a strap, bronze bands on upper arms, wrists and ankles, red sash, brick-red patterned front cloth over ochre shorts, bare feet. The chest plate is fully visible.
+Exactly one person, two arms, two legs. No boulder, no weapon, no house, no rain.
+LOOK: hand-drawn 2D animation film frame, Vietnamese historical legend, clean ink contours, flat two-tone colour, dusk sky. NO hatching, NO texture lines. Water is a few large flat shapes in two tones of teal with a bone-white edge, never curling claws of foam. Sturdy weathered Vietnamese faces, broad cheekbones; not manga, not manhua.
+Full-bleed picture painted past all four edges, no border, no text, no signature, no star-shaped flashes.
+TAKE
+Image 1 is the first frame of the video: start exactly on it and keep its drawing style, the costume, the colours and the place the whole time.
+One continuous shot, no cut, natural speed, locked camera that never moves. Hand-drawn 2D animation, clean ink contours, flat matte colour.
+0-1.5 s: the man breathes in and lifts the foot nearer the right side of the picture to knee height.
+1.5-2.5 s: he stamps that foot down once, flat on the slab. In the same instant the foot lands, the slab under him jerks upward out of the water and water pours off its sides.
+2.5-8 s: the rock keeps rising slowly and steadily the whole time and carries him up with it, becoming a tall steep brown cliff, until his feet are at the middle of the frame and his feathers are just below its top edge. He keeps his balance with bent knees, feet flat on the top. Water and small stones run down the sides.
+8-10 s: the rock stops. He straightens up on the top, cape moving in the wind.
+Both arms and both hands stay in view the whole time, never behind the back. Only one stamp. The rock is one solid piece and only grows upward. The chest plate stays exactly the same. No white flash, no star, no sparks, no glow, no heat haze, no curling claws of foam.
+Sound: one deep stamp, one heavy crack of stone in the same instant, long low grinding of rock, falling water, wind. No music, no voice, no text.
