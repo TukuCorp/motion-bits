@@ -575,4 +575,5 @@ Why: the plain Omni method works per shot, but each take needed five hand-run st
 - [x] `scripts/omni_shot.py`: one shot file, one command; the still is free, `--pay 30` is a separate step, `--check` and `--fetch` never spend
 - [x] `check.py` from g-omni-test is now `scripts/motion_check.py`
 - [x] `tests/test_omni_shot.py`: real ffmpeg clips; other prices, the cap and a second purchase are refused without a browser
-- [ ] Review and Verify by a fresh reviewer, then merge
+- [x] Reviewed and verified by a fresh Claude: r1 found a way to buy twice while waiting for the browser, an unlogged purchase after a crash, and mixed-up files for names with a dot; all fixed with tests, r2 PASS 9/10
+- Not run for real yet: `--pay` and `--fetch` against Flow through this tool. Every caller of `omni.py` now needs a new output name to buy a second version of a take
