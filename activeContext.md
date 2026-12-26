@@ -597,7 +597,7 @@ Tung: the flat water and earth of the Omni plan look abysmal; use the v9 pilot a
 - [x] Veo 3.1 Lite takes, first picture to last picture; pilot = stamp and wave
 - [x] 30 s cut with sound, checked in still frames (1 to 3 per second)
 - [x] Reviewed by a fresh Claude, three rounds: 6, 6.5, 6 out of 10
-- [ ] Merged: no, the last verdict was ISSUES
+- [x] Merged on 27 Dec at Tung's word; the last review verdict was ISSUES, its three shot faults stay open
 
 ### Results (27 Dec 2026)
 - `film.mp4` (git-ignored): 30.000 s of picture and sound, 720 frames, 1080p, -14.0 LUFS, peak -3.4 dBFS, no black or frozen stretch. `pytest tests`: 16 passed. Nobody has heard it or watched it at speed.
