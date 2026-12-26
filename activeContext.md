@@ -543,3 +543,12 @@ Result (2026-12-25): parked at the second cut, below the Higgsfield bar. 638 cre
 
 Check: side-by-side sheet of film F and the Hell Grind clash at 2 fps, cuts per 10 s, share of close-ups, and the user watching the joined pilot.
 Risk: C: has 2 GB free; needs about 10 GB before takes and renders.
+
+## 2026-12-26 son-thuy: Omni Flash plain test (g-omni-test)
+
+Why: user called film F "frankly terrible" and pointed to https://youtu.be/JiNEHqDYla4. Test of that method: one simplified still, one simple action, one 10 s native 720p Omni take, no 3D guide, no speed-up, no cuts.
+
+- [x] Two free stills in a simpler look (no hatching, two tones, plain background): `g-omni-test/stills/`
+- [x] Two Omni 1.2 Flash takes, 30 credits each, 60 of 60: `takes/calm.mp4` (Flow's 1080p upscale), `takes/action.mp4` (720p original)
+- [x] Checked as frames, not watched at speed or heard. Both hold face, costume and place for 10 s. Calm: the flood barely rises. Action: a left punch before the asked-for right one; the stone cracks about half a second after contact
+- [ ] USER verdict on both clips; if yes, next test is two fighters in one shot
