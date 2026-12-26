@@ -552,3 +552,17 @@ Why: user called film F "frankly terrible" and pointed to https://youtu.be/JiNEH
 - [x] Two Omni 1.2 Flash takes, 30 credits each, 60 of 60: `takes/calm.mp4` (Flow's 1080p upscale), `takes/action.mp4` (720p original)
 - [x] Checked as frames, not watched at speed or heard. Both hold face, costume and place for 10 s. Calm: the flood barely rises. Action: a left punch before the asked-for right one; the stone cracks about half a second after contact
 - [ ] USER verdict on both clips; if yes, next test is two fighters in one shot
+
+## 2026-12-26 son-thuy: three more plain Omni tests (coop/omni-three-tests)
+
+Why: the first two plain Omni takes held up. Untested: two fighters in one shot, water that really rises, and a cut between two takes. Limit 90 credits, three takes.
+
+- [x] Free stills first, each passed on the first try: `stills/clash.png`, `stills/flood.png`; `stills/chain.png` is frame 239 of the clash
+- [x] `check.py`: freezes, jumps, camera drift, labelled frame sheets, and a measured join
+- [x] `takes/clash.mp4`: the water touches at frame 57, splashes at 58, one strike. No push-back, both men hold still from about 3 to 6.75 s, water runs from dry forearms, one arm hidden behind the back from 2.1 to 7 s
+- [x] `takes/flood.mp4`: the level climbs from about 6% to 48% of the frame height, camera still. Waterfall out of the door 5.9 to 7.5 s, a new gable grows at 8.9 s; clean until about 5.8 s
+- [x] `takes/chain.mp4`: starts on the clash's last frame. Foot lands and slab rises on the same frame (61), limbs and costumes right on every checked frame
+- [x] `takes/clash-chain.mp4`: the two joined, 20 s. Step over the join 3.32 grey levels (limit 4.5), camera 0.1 px, colour shift at most 2.2
+- [ ] USER verdict on the clips
+
+Spent 90 of 90 credits (project 150 of 150). Every live price was 30. Checked as frames, not watched at speed or heard. Lessons are in `lessons.md`.
