@@ -126,3 +126,37 @@ def test_motion_check_finds_a_freeze_and_a_jump(tmp_path):
     assert len(still) == 1 and still[0]["from"] == pytest.approx(1, abs=0.1) and still[0]["to"] > 1.8
     ffmpeg("-f", "lavfi", "-i", "color=c=gray:s=1280x720:r=24:d=1", "-f", "lavfi", "-i", "color=c=white:s=1280x720:r=24:d=1", "-filter_complex", "concat=n=2", "-pix_fmt", "yuv420p", tmp_path / "jump.mp4")
     assert [j["at"] for j in motion_check.motion(motion_check.frames(tmp_path / "jump.mp4"))["jumps"]] == [1.0]
+
+
+def test_a_second_buyer_waiting_for_the_browser_is_refused(tmp_path, desk, capsys, monkeypatch):
+    def tab(url, *a):  # the first run buys the shot while this one waits for the lock
+        flow.log(kind="video", project="t", out=str(tmp_path / "walk.mp4"), credits=30, chat="chat")
+        return contextlib.nullcontext("tab")
+    monkeypatch.setattr(flow, "one_tab", tab)
+    code, out = run(capsys, shot(tmp_path), "--pay", 30)
+    assert code == 2 and "already bought" in out["stopped"] and desk["pressed"] == [] and flow.spent("t") == 30
+
+
+def test_a_crash_right_after_approve_is_still_on_record(tmp_path, desk, capsys, monkeypatch):
+    real = flow.step
+
+    def step(tab, name, *a, **k):
+        out = real(tab, name, *a, **k)
+        if k.get("decision") == "Approve":
+            raise flow.Stop("the browser stopped answering")
+        return out
+    monkeypatch.setattr(flow, "step", step)
+    s = shot(tmp_path)
+    assert run(capsys, s, "--pay", 30)[0] == 2 and flow.spent("t") == 30
+    code, out = run(capsys, s, "--pay", 30)
+    assert code == 2 and "already bought" in out["stopped"] and desk["pressed"] == ["Approve"]
+
+
+def test_a_dot_in_the_name_does_not_borrow_another_shots_files(tmp_path):
+    s = omni_shot.read(shot(tmp_path).rename(tmp_path / "walk.v2.txt"))
+    assert [p.name for p in (s.png, s.mp4, s.sheet, s.joined)] == ["walk.v2.png", "walk.v2.mp4", "walk.v2.sheet.jpg", "walk.v2.joined.mp4"]
+
+
+def test_a_start_too_early_to_measure_is_refused_before_paying(tmp_path, desk, capsys):
+    code, out = run(capsys, shot(tmp_path, head="start: first.mp4 11\n", still=""), "--pay", 30)
+    assert code == 2 and "12" in out["stopped"] and desk["pressed"] == []

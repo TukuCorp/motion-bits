@@ -55,10 +55,14 @@ def read(path):
     shot["refs"] = [str((path.parent / r.strip()).resolve()) for r in shot.get("refs", "").split(",") if r.strip()]
     if shot.get("start"):
         clip, frame = shot["start"].rsplit(None, 1)
+        if int(frame) < 12:
+            raise Stop("start needs frame 12 or later: the join is measured against the 12 steps before it")
         shot["start"] = ((path.parent / clip).resolve(), int(frame))
-    out = path.with_suffix("")
+
+    def beside(ending):
+        return path.parent / (path.stem + ending)
     return SimpleNamespace(**{k.lower(): v for k, v in {"start": None, **shot}.items()}, name=path.stem,
-                           png=out.with_suffix(".png"), mp4=out.with_suffix(".mp4"), sheet=out.with_suffix(".sheet.jpg"), report=out.with_suffix(".check.json"), joined=out.with_suffix(".joined.mp4"))
+                           png=beside(".png"), mp4=beside(".mp4"), sheet=beside(".sheet.jpg"), report=beside(".check.json"), joined=beside(".joined.mp4"))
 
 
 def still(s):
@@ -73,17 +77,13 @@ def still(s):
         raise Stop(json.loads(r.stdout)["stopped"])
 
 
-def bought(s):
-    return next((r for r in reversed(omni.flow.rows()) if r["kind"] == "video" and Path(r["out"]).resolve() == s.mp4), None)
-
-
 def pay(s, price):
     """omni.py refuses any live price but 30, and anything that would take the project over its cap."""
     if price != 3 * SECONDS:
         raise Stop(f"a {SECONDS} s 720p take costs {3 * SECONDS} credits; --pay {price} does not match")
     if not s.png.exists():
         raise Stop("no still yet: run without --pay first, and look at it")
-    if s.mp4.exists() or bought(s):
+    if s.mp4.exists() or omni.bought(s.mp4):
         raise Stop(f"{s.name} was already bought; use --check or --fetch, or copy the shot file to a new name for a second take")
     omni.LABELS = ["720p Original size", "720p Upscaled", "1080p Upscaled"]  # the original keeps the true last frame for a join
     return omni.run(SimpleNamespace(video=None, ref=[str(s.png)], prompt=s.take, seconds=SECONDS, res="720p", project=s.project, cap=s.cap, out=str(s.mp4), dry_run=False))
@@ -99,7 +99,7 @@ return { src: await page.evaluate(() => { const v = document.querySelector("vide
 
 def fetch(s):
     """Collect a take that is in the ledger as paid but not on disk. Never presses Approve, so it cannot spend."""
-    row = bought(s)
+    row = omni.bought(s.mp4)
     if not row or s.mp4.exists():
         raise Stop(f"{s.mp4.name} is already on disk" if row else f"{s.name} was never bought; use --pay")
     with tempfile.TemporaryDirectory() as t:
@@ -110,7 +110,7 @@ def fetch(s):
             _, text = omni.flow.browse("execute", "--tab", tab, "--file", js, "--timeoutMs", 60000, timeout=80)
         link = re.search(r'https://flow-content\.google/video/[^"\s]+', text)
         if not link:
-            raise Stop("no clip on the chat page yet; wait a few minutes and run --fetch again")
+            raise Stop("no clip on the chat page yet; wait a few minutes and run --fetch again. If the chat shows it was never approved, nothing was spent: copy the shot file to a new name")
         part = Path(t) / "clip.mp4"
         subprocess.run(["curl", "-sS", "-L", "--fail", "--max-time", "60", "-o", str(part), link[0]], check=True)
         shutil.move(str(part), s.mp4)
