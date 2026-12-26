@@ -25,7 +25,7 @@ def main():
     graph.append(f"anoisesrc=c=brown:r=48000:d={total}:a=0.5,lowpass=f=90,tremolo=f=0.2:d=0.5,volume=0.35,aformat=channel_layouts=stereo[r]")
     graph.append(f"[ac][r]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={total - 0.8}:d=0.8[a]")
     out = H / "film.mp4"
-    subprocess.run(cmd + ["-filter_complex", ";".join(graph), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
+    subprocess.run(cmd + ["-filter_complex", ";".join(graph), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
                           "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], check=True)
     print(out, f"{total:.2f} s")
 

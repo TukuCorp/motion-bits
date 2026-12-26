@@ -1,0 +1,8 @@
+[
+  {"take": "1-flood", "from": 1.1, "to": 5.8, "gain": 1.4},
+  {"take": "2-thuy-calls", "from": 0.6, "to": 5.6},
+  {"take": "3-torrent_2", "from": 0.5, "to": 5.0},
+  {"take": "4-stamp", "from": 0.9, "to": 5.4},
+  {"take": "5-clash", "from": 2.0, "to": 6.2},
+  {"take": "6-house", "from": 0.9, "to": 8.0}
+]
