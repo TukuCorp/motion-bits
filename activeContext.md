@@ -567,3 +567,12 @@ Why: the first two plain Omni takes held up. Untested: two fighters in one shot,
 - [ ] USER verdict on the clips
 
 Spent 90 of 90 credits (project 150 of 150). Every live price was 30. Checked as frames, not watched at speed or heard. Lessons are in `lessons.md`.
+
+## 2026-12-26 one-command Omni shot (coop/omni-tool)
+
+Why: the plain Omni method works per shot, but each take needed five hand-run steps.
+
+- [x] `scripts/omni_shot.py`: one shot file, one command; the still is free, `--pay 30` is a separate step, `--check` and `--fetch` never spend
+- [x] `check.py` from g-omni-test is now `scripts/motion_check.py`
+- [x] `tests/test_omni_shot.py`: real ffmpeg clips; other prices, the cap and a second purchase are refused without a browser
+- [ ] Review and Verify by a fresh reviewer, then merge
