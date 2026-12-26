@@ -1,0 +1,18 @@
+project: son-thuy-omni-test
+cap: 150
+refs: ../g-omni-test/stills/calm.png, 3-strike.png
+STILL
+Paint one finished film frame, 16:9. Image 1 gives the drawing style and the dusk light only. Image 2 shows THUY TINH, the man on the RIGHT: copy his face, hair, headband, loincloth and all his tattoos exactly, the patterned bands on shoulders, upper arms and forearms, the same on both arms. Leave out the other man, the rope of water and the rock.
+PICTURE: one man alone, whole body from head to bare feet, standing ankle deep in a wide flat lake, whole legs visible down to the ankles, the feet hidden under opaque teal water, a little right of the middle, turned three-quarters to the left, SMALL in a very wide shot: from head to feet he is about half the frame height, standing in the lower half, the horizon behind his chest, and the upper third of the frame is empty sky. Both arms hang low and a little away from his body, palms open to the front. Behind him flat calm teal water to a low far shore with hills.
+Thuy Tinh: long black hair with a cloth headband, one small earring, bare chest with no necklace, the same patterned tattoo bands on shoulder, upper arm and forearm of both arms, dark teal loincloth, bare feet, empty hands.
+Exactly one person, two arms, two legs. No wave yet, no boat, no rain, no weapon.
+LOOK: hand-drawn 2D animation film frame, Vietnamese historical legend, clean ink contours, flat two-tone colour, dusk sky. NO hatching, NO texture lines. Water is a few large flat shapes in two tones of teal with a bone-white edge, never curling claws of foam. Sturdy weathered Vietnamese faces, broad cheekbones; not manga, not manhua.
+Full-bleed picture painted past all four edges, no border, no text, no signature, no star-shaped flashes.
+TAKE
+Image 1 is the first frame of the video: start exactly on it and keep its drawing style, the costume, the colours and the place the whole time.
+One continuous shot, no cut, natural speed, locked camera that never moves. Hand-drawn 2D animation, clean ink contours, flat matte colour. All water is one opaque teal, never see-through.
+0-2 s: the man looks to the left and slowly breathes in. His arms begin to lift out to both sides.
+2-6 s: both arms keep rising slowly and evenly until they are stretched high above his head. In the same instant and at the same speed as his arms, one smooth wall of teal water rises straight up out of the lake behind him, from one edge of the frame to the other, until its top edge stands well above his raised hands, near the top of the frame. The higher his hands, the higher the water.
+6-10 s: he holds his hands high, the wall of water stands behind him and flows slowly upward.
+Both arms and both hands stay in view the whole time, never behind the back. Only one wall of water, it stays behind him and does not fall. No white flash, no star, no sparks, no glow, no heat haze, no curling claws of foam.
+Sound: deep rushing water growing louder, low rumble. No music, no voice, no text.

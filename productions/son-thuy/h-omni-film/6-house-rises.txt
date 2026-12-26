@@ -1,0 +1,17 @@
+project: son-thuy-omni-test
+cap: 150
+refs: ../g-omni-test/stills/flood.png
+STILL
+Paint one finished film frame, 16:9. Image 1 gives the house, the palm, the valley, the light and the drawing style.
+PICTURE: a very wide shot of the same valley from much further away. The same single stilt house with the same long thatched roof, woven walls, dark doorway and ladder, SMALL: the house with its posts is only one quarter of the frame height, in the lower middle of the frame, with the palm close beside it. A wide muddy teal flood fills the whole valley from edge to edge and reaches halfway up the posts. The water is opaque: nothing can be seen under its surface. Limestone hills far left and right. The upper half of the frame is only dusk sky.
+Exactly one house and one palm. No people, no boats, no rain, no waterfall.
+LOOK: hand-drawn 2D animation film frame, Vietnamese historical legend, clean ink contours, flat two-tone colour, dusk sky. NO hatching, NO texture lines. Water is a few large flat shapes in two tones of teal with a bone-white edge, never curling claws of foam. Sturdy weathered Vietnamese faces, broad cheekbones; not manga, not manhua.
+Full-bleed picture painted past all four edges, no border, no text, no signature, no star-shaped flashes.
+TAKE
+Image 1 is the first frame of the video: start exactly on it and keep its drawing style, the costume, the colours and the place the whole time.
+One continuous shot, no cut, natural speed, locked camera that never moves. Hand-drawn 2D animation, clean ink contours, flat matte colour. All water is one opaque teal, never see-through.
+0-1 s: the flood stands high on the posts of the stilt house, slow flat waves.
+1-8 s: the ground under the house rises slowly and steadily the whole time. One broad brown rock hill pushes straight up out of the water under all the posts and lifts the whole house with it. The house stays in one piece and upright, water pours off the rock on all sides, and the flood drops away below, until the house stands on top of a high rock hill far above the water.
+8-10 s: the hill stops. The house stands safe on top, the water below is calm, the palm moves in the wind.
+The house keeps exactly the same shape and the same long roof the whole time. The flood water is muddy teal and hides everything under it. No people, no boats, no rain, no water from the doorway. No white flash, no star, no sparks, no glow, no heat haze, no curling claws of foam.
+Sound: long low grinding of rock, water pouring down, then quiet water and wind. No music, no voice, no text.
