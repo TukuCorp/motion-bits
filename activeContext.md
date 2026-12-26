@@ -587,3 +587,13 @@ Goal: Tung can say yes or no to a 30-45 s film in one look. No credits, no uploa
 - [x] `animatic.py` builds `animatic.mp4` with scratch sound and `board.jpg`; both opened and looked at
 - [x] Reviewed and verified by a fresh Claude: r1 7/10 found different tattoos in shots 2 and 3 and take texts that did not match their pictures; all fixed, r2 PASS 9/10
 - Not checked by ear or at speed. No credits spent. Next step is a yes or no from Tung (`PLAN.md`)
+
+## 2026-12-27 — 30 s Sơn Tinh, Thủy Tinh film in the Tưởng Giới v9 look (coop/v9-look)
+
+Tung: the flat water and earth of the Omni plan look abysmal; use the v9 pilot as reference; earth gets magma like v9's fire. At most 150 credits.
+
+- [x] Look test beside v9 frames: painted water and magma hold up (`productions/son-thuy/i-v9-look/`)
+- [ ] First and last pictures for six shots (free)
+- [ ] Veo 3.1 Lite takes, first picture to last picture; pilot = stamp and wave
+- [ ] 30 s cut with sound, looked at frame by frame
+- [ ] Reviewed by a fresh Claude, then merged
