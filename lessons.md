@@ -39,3 +39,15 @@ Route (1) from the film A list, now tested: 41.5 s for 54 credits. Files in `pro
 - **Send whole seconds, counted in frames** (3 s = 72). A 71-frame source was refused as "invalid argument", at no charge.
 - **Flow files the result as version 2 of the upload**, so a download can hand back the upload. Compare it with the source, and read the page before assuming a take is paid.
 - **Shift a score only by whole bars** and move the picture a few frames to meet the hit.
+
+## Son Thuy plain Omni: one still, one action, one 10 s take (2026-12-26)
+Five takes, 150 credits, in `productions/son-thuy/g-omni-test/`. Judged from frames; not watched at speed or heard.
+- **Write "in the same instant" for cause and effect.** When the effect had its own time slot, the stone cracked half a second after the punch. In one sentence with the contact, the water splashed 1 frame after touching and the slab rose on the same frame as the foot landed.
+- **Give the action something that keeps growing.** The clash was over at 3 s and both men then stood frozen for almost 4 s. The rising slab, then its falling stones, kept the next shot alive to about 7 s; the rising flood lasted to 9 s.
+- **Ask for both arms and hands in view, "never behind their backs".** Without it the attacker's free arm slid behind his body for 5 s.
+- **Name limbs by the side of the picture** ("the foot nearer the middle"), not left or right. The model mixes those up.
+- **The model does what the words say.** "Pours in through the doorway" gave a waterfall out of the door. Name the water's colour and say it hides what is under it, or it is drawn as clear glass.
+- **A push-back was asked for and did not happen.** Bodies lean and step when that is the main action, not when it is a side effect.
+- **A new shot can start on the last frame of a good take.** Use the 720p original, not an upscale; pick a last frame with calm, complete bodies; drop frame 0 of the new take. The step over the join was 3.3 grey levels, the camera moved 0.1 px and no colour shifted more than 2.2 levels.
+- **Shapes redraw late in a take.** At 8.9 s a new gable grew out of the roof and the flood began to sink. Plan to use about the first 6 to 8 s.
+- **Impacts still lack weight.** Blind reviewers gave weight 2 of 5 for both fighter clips and would not keep any clip untrimmed. Cut the waiting out in the edit and put the reaction in its own shot.

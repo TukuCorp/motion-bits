@@ -1,0 +1,4 @@
+python -X utf8 "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/d-graphic/src/omni.py" --ref "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/g-omni-test/stills/calm.png" --prompt "@C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/g-omni-test/prompts/calm.txt" --seconds 10 --res 720p --project son-thuy-omni-test --cap 60 --out "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/g-omni-test/takes/calm.mp4"
+echo "calm exit $?"
+python -X utf8 "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/d-graphic/src/omni.py" --ref "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/g-omni-test/stills/action.png" --prompt "@C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/g-omni-test/prompts/action.txt" --seconds 10 --res 720p --project son-thuy-omni-test --cap 60 --out "C:/Users/tukum/Downloads/motion-bits/productions/son-thuy/g-omni-test/takes/action.mp4"
+echo "action exit $?"
