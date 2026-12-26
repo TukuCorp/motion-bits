@@ -1,8 +1,8 @@
 """Motion check for a take, from frames only (nobody hears or watches it here).
 
-  python -X utf8 check.py motion clip.mp4                                 -> held frames, still stretches, jumps, camera drift, where to look
-  python -X utf8 check.py sheet clip.mp4 out.jpg START END FPS [x,y,w,h]  -> labelled frames; the crop is in fractions of the frame
-  python -X utf8 check.py join a.mp4 A_LAST b.mp4 B_FIRST out.mp4         -> a.mp4 up to frame A_LAST, then b.mp4 from frame B_FIRST
+  python -X utf8 motion_check.py motion clip.mp4                                 -> held frames, still stretches, jumps, camera drift, where to look
+  python -X utf8 motion_check.py sheet clip.mp4 out.jpg START END FPS [x,y,w,h]  -> labelled frames; the crop is in fractions of the frame
+  python -X utf8 motion_check.py join a.mp4 A_LAST b.mp4 B_FIRST out.mp4         -> a.mp4 up to frame A_LAST, then b.mp4 from frame B_FIRST
 """
 import json, math, subprocess, sys
 import cv2

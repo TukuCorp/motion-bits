@@ -8,6 +8,7 @@ Short animated videos and visual designs, made by agents with free/local tools.
 - **Style skills (added 2026-12-09):** `huashu-art-motion` (ink and 36 art styles, film gate), `anidoodle` (32 hand-drawn code styles), `line-art-animation` (SVG ink figures).
 - **Design:** `impeccable` and the emilkowalski skills (`animate`, `choreograph`, `review-animations`, ...).
 - **Generated assets:** `/banana` (global skill): Nano Banana 3 stills, Veo clips and Flow Music through Flow, with a credit budget and ledger. Use it instead of the per-production Flow scripts.
+- **One Omni shot:** `python -X utf8 scripts/omni_shot.py <shot>.txt` paints the free still; look at it, then `--pay 30` buys one 10 s 720p take and checks its motion. Paid, so ask first. `scripts/motion_check.py` checks any clip. Tests: `python -X utf8 -m pytest -p no:cacheprovider tests`.
 - **CLIs already on PATH:** ffmpeg 8, yt-dlp, Node 24, browse (Helium), hex.
 
 Skills are copies in `.claude/skills`, `.opencode/skills` and `.agents/skills` (Claude Code, OpenCode, agy). Re-sync from `_mb/src` clones with `python -X utf8 scripts/install_skills.py`; edit the list there, not the copies.
