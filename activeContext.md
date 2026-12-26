@@ -583,6 +583,6 @@ Why: the plain Omni method works per shot, but each take needed five hand-run st
 Goal: Tung can say yes or no to a 30-45 s film in one look. No credits, no uploads.
 
 - [x] Six shots, one action each, 38 s; shot files run with `scripts/omni_shot.py` (`productions/son-thuy/h-omni-film/`)
-- [ ] Free first and last pictures for shots 2 to 6
-- [ ] `animatic.py` builds `animatic.mp4` with scratch sound and `board.jpg`; both opened and looked at
+- [x] Free first and last pictures for shots 2 to 6; shot 4 became a whole-body shot because two tries at legs only came out facing the wrong way
+- [x] `animatic.py` builds `animatic.mp4` with scratch sound and `board.jpg`; both opened and looked at
 - [ ] Reviewed and verified by a fresh Claude, then merged

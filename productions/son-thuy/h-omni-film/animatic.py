@@ -60,7 +60,7 @@ def film(out):
     for clip, *_ in SOUND:
         cmd += ["-i", str(TAKES / f"{clip}.mp4")]
     g = [f"[{n + 1}:a]atrim={at0}:{at0 + d},asetpts=PTS-STARTPTS,afade=t=in:d=0.15,afade=t=out:st={d - 0.4}:d=0.4,volume={v},adelay={round(at * 1000)}:all=1[s{n}]" for n, (_, at0, d, at, v) in enumerate(SOUND)]
-    g.append("".join(f"[s{n}]" for n in range(len(SOUND))) + f"amix=inputs={len(SOUND)}:normalize=0:duration=longest,apad,atrim=0:{total},alimiter=limit=0.8[a]")
+    g.append("".join(f"[s{n}]" for n in range(len(SOUND))) + f"amix=inputs={len(SOUND)}:normalize=0:duration=longest,apad,atrim=0:{total},alimiter=limit=0.8:level=disabled[a]")
     p = subprocess.Popen(cmd + ["-filter_complex", ";".join(g), "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
     for f in frames():
         p.stdin.write(np.asarray(f).tobytes())

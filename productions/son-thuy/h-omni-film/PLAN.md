@@ -18,7 +18,7 @@ Look at `board.jpg`, then play `animatic.mp4` (both are made on this machine and
 - One action in each shot.
 - A take is 10 s long; the film uses at most the first 8 s, because the later seconds drift.
 - A strike did not push the other man back when both were asked for in one shot. The push is shot 4, on its own.
-- Sơn Tinh's chest plate appeared partway through a test. Here it is visible in the first picture of shots 3 and 5, and shot 4 shows only his legs.
+- Sơn Tinh's chest plate appeared partway through a test. Here it is in the first picture of every shot he is in (3, 4 and 5).
 - Both arms stay in view. Shots 2 to 6 ask for water of one colour that is not see-through; in the paid shot 1 it is see-through.
 - Shot 6 has its own wide picture, because in the flood take the house fills the frame and a rising hill would push it out of the top.
 
