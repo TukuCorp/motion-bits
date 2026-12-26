@@ -1,8 +1,8 @@
 [
-  {"take": "1-flood", "from": 0.6, "to": 5.8, "gain": 1.4},
-  {"take": "2-thuy-calls", "from": 0.4, "to": 5.6},
-  {"take": "3-torrent_3", "from": 0.5, "to": 6.2},
-  {"take": "4-stamp_2", "from": 0.65, "to": 4.35},
-  {"take": "5-clash", "from": 0.5, "to": 5.0},
+  {"take": "1-flood", "from": 0.8, "to": 5.6, "gain": 1.4},
+  {"take": "2-thuy-calls", "from": 0.4, "to": 5.4},
+  {"take": "3-torrent_4", "from": 0.4, "to": 5.4},
+  {"take": "4-stamp_3", "from": 0.6, "to": 6.0},
+  {"take": "5-clash", "from": 0.9, "to": 5.0},
   {"take": "6-house_3", "from": 0.3, "to": 6.0}
 ]
