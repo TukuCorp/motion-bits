@@ -587,3 +587,21 @@ Goal: Tung can say yes or no to a 30-45 s film in one look. No credits, no uploa
 - [x] `animatic.py` builds `animatic.mp4` with scratch sound and `board.jpg`; both opened and looked at
 - [x] Reviewed and verified by a fresh Claude: r1 7/10 found different tattoos in shots 2 and 3 and take texts that did not match their pictures; all fixed, r2 PASS 9/10
 - Not checked by ear or at speed. No credits spent. Next step is a yes or no from Tung (`PLAN.md`)
+
+## 2026-12-27 — 30 s Sơn Tinh, Thủy Tinh film in the Tưởng Giới v9 look (coop/v9-look)
+
+Tung: the flat water and earth of the Omni plan look abysmal; use the v9 pilot as reference; earth gets magma like v9's fire. The credit cap was lifted on 27 Dec; 120 credits were spent.
+
+- [x] Look test beside v9 frames: painted water and magma hold up (`productions/son-thuy/i-v9-look/`)
+- [x] First and last pictures for six shots (free)
+- [x] Veo 3.1 Lite takes, first picture to last picture; pilot = stamp and wave
+- [x] 30 s cut with sound, checked in still frames (1 to 3 per second)
+- [x] Reviewed by a fresh Claude, three rounds: 6, 6.5, 6 out of 10
+- [x] Merged on 27 Dec at Tung's word; the last review verdict was ISSUES, its three shot faults stay open
+
+### Results (27 Dec 2026)
+- `film.mp4` (git-ignored): 30.000 s of picture and sound, 720 frames, 1080p, -14.0 LUFS, peak -3.4 dBFS, no black or frozen stretch. `pytest tests`: 16 passed. Nobody has heard it or watched it at speed.
+- Open from round 3, each needs a new take: green lace in the spray (11.5-14.8 s), mushroom-shaped eruption (17.3-20.2 s), clash that ends in a round fireball (22.5-24.3 s).
+- The review's two technical faults (peak level, picture 2 frames short) were fixed in `cut.py` after that review and measured, not reviewed again.
+- What worked: paint the hero from behind with the style picture only, no comic reference; use the same object in the first and last picture of a rise.
+- Next: `5-clash` first. Its rewritten motion text has not been tried; no take of it was bought.
