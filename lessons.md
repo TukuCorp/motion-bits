@@ -49,4 +49,5 @@ Five takes, 150 credits, in `productions/son-thuy/g-omni-test/`. Judged from fra
 - **The model does what the words say.** "Pours in through the doorway" gave a waterfall out of the door. Name the water's colour and say it hides what is under it, or it is drawn as clear glass.
 - **A push-back was asked for and did not happen.** Bodies lean and step when that is the main action, not when it is a side effect.
 - **A new shot can start on the last frame of a good take.** Use the 720p original, not an upscale; pick a last frame with calm, complete bodies; drop frame 0 of the new take. The step over the join was 3.3 grey levels, the camera moved 0.1 px and no colour shifted more than 2.2 levels.
-- **Shapes redraw late in a take.** A new gable grew out of the roof at 8.9 s. Plan to use about the first 6 to 8 s.
+- **Shapes redraw late in a take.** At 8.9 s a new gable grew out of the roof and the flood began to sink. Plan to use about the first 6 to 8 s.
+- **Impacts still lack weight.** Blind reviewers gave weight 2 of 5 for both fighter clips and would not keep any clip untrimmed. Cut the waiting out in the edit and put the reaction in its own shot.
