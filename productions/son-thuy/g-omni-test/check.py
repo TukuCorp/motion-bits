@@ -59,7 +59,8 @@ def drift(a, b):
 
 
 def motion(f):
-    """Step i is the mean change from frame i to i+1 in grey levels. A calm 720p take shimmers at 0.15 to 0.6, so 'still' is under 0.5 for a quarter second."""
+    """Step i is the mean change from frame i to i+1 in grey levels. A calm 720p take shimmers at 0.15 to 0.6, so 'still' is under 0.5 for a quarter second.
+    It averages the whole picture: people who freeze while water or a cape moves do not show up here, so look at the sheet too."""
     d = np.array([step(f[i], f[i + 1]) for i in range(len(f) - 1)])
     jumps = []
     for i, x in enumerate(d):

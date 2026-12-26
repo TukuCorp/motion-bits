@@ -43,7 +43,7 @@ Route (1) from the film A list, now tested: 41.5 s for 54 credits. Files in `pro
 ## Son Thuy plain Omni: one still, one action, one 10 s take (2026-12-26)
 Five takes, 150 credits, in `productions/son-thuy/g-omni-test/`. Judged from frames; not watched at speed or heard.
 - **Write "in the same instant" for cause and effect.** When the effect had its own time slot, the stone cracked half a second after the punch. In one sentence with the contact, the water splashed 1 frame after touching and the slab rose on the same frame as the foot landed.
-- **Give the action something that keeps growing.** The clash was over at 3 s and both men then stood frozen for almost 4 s. The rising slab and the rising flood kept the shot alive until about 7 to 8 s.
+- **Give the action something that keeps growing.** The clash was over at 3 s and both men then stood frozen for almost 4 s. The rising slab, then its falling stones, kept the next shot alive to about 7 s; the rising flood lasted to 9 s.
 - **Ask for both arms and hands in view, "never behind their backs".** Without it the attacker's free arm slid behind his body for 5 s.
 - **Name limbs by the side of the picture** ("the foot nearer the middle"), not left or right. The model mixes those up.
 - **The model does what the words say.** "Pours in through the doorway" gave a waterfall out of the door. Name the water's colour and say it hides what is under it, or it is drawn as clear glass.
