@@ -1,0 +1,14 @@
+project: son-thuy-90s
+cap: 330
+refs: ../armour/pair.png, ../pilot/p4-clash-retake.png, ../../../../source/tg-v9-pilot/anchor-fire.png
+STILL
+Reuses approved n5-last-clash.png (copied to n5-last-clash-v2.png).
+TAKE
+Image 1 is the first frame of the video: start exactly on it and keep its EXACT wide framing, painterly semi-realistic brushwork, dark stormy chiaroscuro, both small armoured gods on their far left peak and far right wave crest, and storm sea the whole time.
+One continuous shot, STRICTLY LOCKED WIDE CAMERA that NEVER cuts, NEVER jumps, NEVER zooms suddenly, and NEVER adds or duplicates any person. Fast snapping anime epic momentum with the main action completely finished in the first 5 to 6 seconds.
+0-1.8 s: staying in the exact same wide frame, armoured Son Tinh on the far left magma peak drives both fists down; in the same instant three jagged ridges of black limestone and blazing ropes of orange-red magma surge rapidly forward from the left across the sea. On the far right wave crest, armoured Thuy Tinh whips both arms forward; in the same instant the towering dark storm-teal ocean wall curls steeper and races forward from the right across the narrowing gap.
+1.8-4.8 s: the surging magma mountains from the left and the towering dark storm-teal ocean wall from the right slam together at full speed right in the center of the frame. In the same instant they collide, the wave shatters violently against the glowing black rock into a colossal, jagged, uneven curtain of blinding white steam, torn dark water sheets, whipping ropes of liquid orange lava, flying glowing black rock splinters and towering columns of orange-lit black smoke, lightning cracking through the storm clouds above. Both small armoured gods remain in their exact positions on the far left peak and far right wave crest, never duplicated, never moving to the center.
+4.8-6.5 s: the ragged curtain of white steam, torn spray, ropes of lava and lit black smoke surges even higher across the whole sky as both gods hold their opposite peaks, neither yielding.
+6.5-10.0 s: steam, smoke, embers and crashing surf keep boiling violently across the center of the storm sea as storm lightning flickers in the dark clouds.
+STRICTLY LOCKED CAMERA, NO CUT, NO CAMERA JUMP, EXACTLY TWO FIGURES ONLY (one left peak, one right crest). NO round fireball, NO spherical explosion, NO mushroom cloud, NO fire cloud on a stem, NO lacy green spray, NO white screen flash, NO text.
+Sound: earth-shattering volcanic crack, colossal ocean wall slam, deafening sustained steam roar, close thunderclap. No music, no voice.

@@ -605,3 +605,15 @@ Tung: the flat water and earth of the Omni plan look abysmal; use the v9 pilot a
 - The review's two technical faults (peak level, picture 2 frames short) were fixed in `cut.py` after that review and measured, not reviewed again.
 - What worked: paint the hero from behind with the style picture only, no comic reference; use the same object in the first and last picture of a rise.
 - Next: `5-clash` first. Its rewritten motion text has not been tried; no take of it was bought.
+
+## 2026-12-27 — son-thuy-90s: 15 s Omni pilot + 60 s outline + Linh cameo still (coop-agy)
+- [x] Slice 1: `productions/son-thuy/j-90s/OUTLINE.md` (90.0 s, 34 shots, every shot names cause, kept `i-v9-look` timecodes + 3 retakes + 15 s pilot window).
+- [x] Slice 2: `productions/son-thuy/j-90s/pilot/{p1-magma-strike,p2-water-whip,p3-brace-pushback,p4-clash-retake}.txt` (`omni_shot.py` format, `project: son-thuy-90s`, `cap: 240`, all 3 refs/file verified).
+- [x] Slice 3: 4 free stills painted by `st90-flow` (0 cr, personal `/u/1`), all 4 inspected against v9 frames and approved on first paint (`j-90s/pilot/NOTES.md`).
+- [x] Slice 4: 4 Omni 1.2 Flash 10 s 720p takes bought by `st90-flow` (120/240 cr, personal `/u/1`; `p3` recovered cleanly via `--fetch`), hardest first (`p1`), all 4 checked by `motion_check` and frame sheets (`0` repeated frames, `0` stills, `0` jumps).
+- [x] Slice 5: `productions/son-thuy/j-90s/cut.py`, `cut.json`, `check_pilot.py` -> `productions/son-thuy/j-90s/pilot.mp4` (`15.000 s`, `1920x1080`, `24 fps`, stereo 48 kHz AAC, `-14.0 LUFS`, `-0.9 dBFS` peak, `0` black >= 0.4 s, `0` freeze >= 0.4 s; 90 frames inspected at 6 fps in `pilot-6fps-a.jpg` / `pilot-6fps-b.jpg`).
+- [x] Slice 7: `productions/son-thuy/j-90s/OUTLINE-60.md` (60.0 s, 23 shots: 14.2 s kept `i-v9-look`, 15.0 s pilot, 30.8 s from 7 remaining Omni takes = 210 cr; includes Linh 1.2 s cutaway at 24.8–26.0 s).
+- [x] Slice 6: `productions/son-thuy/j-90s/cameo/linh.txt` -> free still `linh.png` + zoomed crop `linh-crop.png` (0 cr; small in crowd, nobody looking/pointing; black bob, white top, `#841A1C` crimson cardigan, faintly glowing turtle shell).
+### Results
+- Deliverable: `productions/son-thuy/j-90s/pilot.mp4` (15.00 s, -14.0 LUFS, 120 Flow credits spent on `/u/1`, 0 retakes needed). All 3 known `i-v9-look` faults absent; water, smoke/steam and magma drive every beat. Waiting on Tung's review before buying the 7 remaining 60 s takes (210 cr).
+- [x] Fix r1 + Slice 8–10 (2026-12-27): built `pilot-fast-a.mp4` (`10.33 s`), `pilot-fast-b.mp4` (`10.13 s`, approved), `OUTLINE-48.md`, 3 free Đông Sơn armour stills (`j-90s/armour/{son-tinh,thuy-tinh,pair}.png`), 5 film takes + 1 retake (`180 cr`, total `300/330 cr`), and assembled `productions/son-thuy/j-90s/film-48.mp4` (`48.29 s`, 1080p24, `-12.9 LUFS`, `-1.3 dBFS` peak, `0` black/freeze `>= 0.3 s`, verified across 4 quarters at 6 fps).
