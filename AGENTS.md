@@ -35,6 +35,7 @@ Raw EN transcripts of reference/workflow videos live here, one `.txt` per video:
 | `CfXDb4IO4FY` — Is Kling 4.5 The Best Model For AI Animation? (Higgsfield Animation) | 1433s | manual en | `CfXDb4IO4FY-transcript/CfXDb4IO4FY-is-kling-4-5-the-best-model-for-ai-animation.txt` (389 lines, ~3,635 words) |
 | `LFxKd0FbuQ4` — How To Make Epic Anime Using AI (Full Tutorial) (Higgsfield Animation) | 1403s | manual en | `LFxKd0FbuQ4-transcript/LFxKd0FbuQ4-how-to-make-epic-anime-using-ai-full-tutorial.txt` (413 lines, ~4,138 words) |
 | `JiNEHqDYla4` — Omni Flash + Nano Banana = CRAZY Animations (Joseph Martin) | 482s | auto en‑orig | `JiNEHqDYla4-transcript/JiNEHqDYla4-omni-flash-nano-banana-crazy-animations.txt` (165 lines, ~1,110 words) |
+| `-M_xe0qRhhA` — How to Make a Horror Anime with Claude Opus 5.6 (Full Workflow) (Higgsfield Animation) | 1508s | manual en | `-M_xe0qRhhA-transcript/-M_xe0qRhhA-how-to-make-a-horror-anime-with-claude-opus-5-6-full-workflow.txt` (399 lines, ~3,658 words) |
 
 Playlist `PLDdUVGwLJW7I` has its own index: `source/PLDdUVGwLJW7I-transcripts/INDEX.md`.
 
