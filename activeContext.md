@@ -629,3 +629,9 @@ Goal: one shared cutter and one shared paid-shot client, a verdict per film, the
 - [ ] 5. Privacy check on every push (GitHub workflow)
 - [ ] 6. Old open boxes closed with evidence, one short list left
 - [ ] 7. Motion gate before credits (only after 1 to 6)
+
+### Results (stopped early at the weekly quota limit)
+- Merged: task 1 (`ef3f048`). Ledger file identical before and after: 595 rows, 1,532 credits.
+- Parked: task 2 on branch `afk/shared-cutter` (`9be019d`). `scripts/cut.py` passes its 13 tests on made-up clips. Not reviewed, and no film has been moved onto it.
+- Not started: tasks 3 to 7.
+- Found while measuring: the sound track is shorter than the picture in three j-90s files. `pilot.mp4` 5.1 of 15.0 s, `pilot-fast-a.mp4` 3.5 of 10.3 s, `pilot-fast-b.mp4` 3.3 of 10.1 s. Likely cause: `amix` with `duration=first` in `cut.py` and `cut_fast.py` ends the mix with the first take. `film-48.mp4` is not affected.
