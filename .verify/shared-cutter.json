@@ -1,0 +1,11 @@
+{
+ "task": "one cutter for every film (parked, not reviewed)",
+ "claims": [
+  {
+   "id": "cutter",
+   "claim": "cut.py joins made-up clips with the right frames, loudness and gaps, and refuses broken lists",
+   "run": "python -X utf8 -m pytest -p no:cacheprovider tests/test_cut.py -q",
+   "expect_output": "13 passed"
+  }
+ ]
+}
