@@ -24,7 +24,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "productions/son-thuy/d-graphic/src")]
+sys.path.insert(0, str(ROOT / "scripts"))
 import motion_check  # noqa: E402
 import omni  # noqa: E402
 from flow import Stop  # noqa: E402

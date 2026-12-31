@@ -1,8 +1,8 @@
 """Previs to film: Omni 1.2 Flash in Flow restyles a previs clip with reference sheets (video-to-video), 360p draft plus Flow's free upscale; --res 720p renders at full size for 3 credits a second.
 
-  python -X utf8 omni.py --video previs.mp4 --ref son.png thuy.png place.png --prompt @p.txt --seconds 10 --out takes/b1.mp4 [--dry-run]
+  python -X utf8 scripts/omni.py --video previs.mp4 --ref son.png thuy.png place.png --prompt @p.txt --seconds 10 --out takes/b1.mp4 [--dry-run]
 
-Uses the banana skill's browser steps, lock and ledger. The user lifted the 330 credit cap on 2026-12-23; every take is still logged and the live price is checked.
+Uses the banana skill's browser steps, lock and ledger (~/.banana/ledger.jsonl, one for every project on this machine; it holds private chat links, so it stays out of this public repo). The user lifted the 330 credit cap on 2026-12-23; every take is still logged and the live price is checked.
 """
 import argparse, json, shutil, sys
 from pathlib import Path

@@ -617,3 +617,15 @@ Tung: the flat water and earth of the Omni plan look abysmal; use the v9 pilot a
 ### Results
 - Deliverable: `productions/son-thuy/j-90s/pilot.mp4` (15.00 s, -14.0 LUFS, 120 Flow credits spent on `/u/1`, 0 retakes needed). All 3 known `i-v9-look` faults absent; water, smoke/steam and magma drive every beat. Waiting on Tung's review before buying the 7 remaining 60 s takes (210 cr).
 - [x] Fix r1 + Slice 8–10 (2026-12-27): built `pilot-fast-a.mp4` (`10.33 s`), `pilot-fast-b.mp4` (`10.13 s`, approved), `OUTLINE-48.md`, 3 free Đông Sơn armour stills (`j-90s/armour/{son-tinh,thuy-tinh,pair}.png`), 5 film takes + 1 retake (`180 cr`, total `300/330 cr`), and assembled `productions/son-thuy/j-90s/film-48.mp4` (`48.29 s`, 1080p24, `-12.9 LUFS`, `-1.3 dBFS` peak, `0` black/freeze `>= 0.3 s`, verified across 4 quarters at 6 fps).
+
+## 2026-12-31 — the next film reuses tools instead of copying a folder (unattended run)
+
+Goal: one shared cutter and one shared paid-shot client, a verdict per film, the privacy check on every push, one short list of open work. No credits, no uploads. Films are accepted by the owner only.
+
+- [x] 1. Paid client `omni.py` lives in `scripts/`; a test stops `scripts/` from using film code. The ledger was already one file outside the repo (`~/.banana/ledger.jsonl`) and stays there, unchanged, because it holds private chat links
+- [ ] 2. `scripts/cut.py`: one cutter that reads a cut list
+- [ ] 3. `i-v9-look`, then `j-90s`, moved onto it and compared with the accepted files
+- [ ] 4. A status file per film folder
+- [ ] 5. Privacy check on every push (GitHub workflow)
+- [ ] 6. Old open boxes closed with evidence, one short list left
+- [ ] 7. Motion gate before credits (only after 1 to 6)

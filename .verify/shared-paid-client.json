@@ -1,0 +1,30 @@
+{
+ "task": "paid client moved into scripts/",
+ "claims": [
+  {
+   "id": "no-film-import",
+   "claim": "no file in scripts/ uses code from productions/, and a test says so",
+   "run": "python -X utf8 -m pytest -p no:cacheprovider tests/test_repo_rules.py -q",
+   "expect_output": "2 passed",
+   "fails_on_base": true,
+   "base_fail_pattern": "scripts/ must not depend on one film"
+  },
+  {
+   "id": "shot-tool",
+   "claim": "the shot tool still refuses wrong prices, the cap and a second purchase",
+   "run": "python -X utf8 -m pytest -p no:cacheprovider tests/test_omni_shot.py -q",
+   "expect_output": "16 passed"
+  },
+  {
+   "id": "callers",
+   "claim": "no tracked script still points at the old place, and the new one starts",
+   "run": "! git grep -n 'd-graphic/src/omni.py' -- '*.py' '*.sh' && python -X utf8 scripts/omni.py --help",
+   "expect_output": "--dry-run"
+  },
+  {
+   "id": "old-gone",
+   "claim": "the film folder holds no second copy",
+   "run": "test ! -e productions/son-thuy/d-graphic/src/omni.py"
+  }
+ ]
+}

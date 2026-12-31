@@ -18,7 +18,7 @@ for step in sys.argv[1:]:
             print(step, "failed", o, flush=True)
     else:
         sec, suf = x
-        code, o = sh(F.parent / "d-graphic/src/omni.py", "--video", F / f"previs/out/{k}.mp4", "--ref", *[F / f"keys/{s}.png" for s in STILLS[k]], "--prompt", f"@{F / f'prompts/{k}.txt'}", "--seconds", sec, "--res", "720p", "--project", "son-thuy-f", "--cap", "60", "--out", F / f"takes/{k}{suf}.mp4")
+        code, o = sh(F.parents[2] / "scripts/omni.py", "--video", F / f"previs/out/{k}.mp4", "--ref", *[F / f"keys/{s}.png" for s in STILLS[k]], "--prompt", f"@{F / f'prompts/{k}.txt'}", "--seconds", sec, "--res", "720p", "--project", "son-thuy-f", "--cap", "60", "--out", F / f"takes/{k}{suf}.mp4")
         print(step, "exit", code, o, flush=True)
         if code:
             sys.exit(1)

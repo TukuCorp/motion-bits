@@ -56,7 +56,7 @@ def run(ids, suf):
         if out.exists(): print(k, "exists", flush=True); continue
         miss = [r.name for r in refs if not r.exists()]
         if miss: sys.exit(f"{k}: stills missing {miss}")
-        r = subprocess.run([sys.executable, "-X", "utf8", str(F.parent / "d-graphic/src/omni.py"), "--video", str(P / f"take-{k}.mp4"), "--ref", *map(str, refs), "--prompt", f"@{F / f'prompts2/{k}.txt'}", "--seconds", str(sec), "--res", "720p", "--project", "son-thuy-f", "--cap", str(CAP), "--out", str(out)], capture_output=True, text=True, encoding="utf-8")
+        r = subprocess.run([sys.executable, "-X", "utf8", str(F.parents[2] / "scripts/omni.py"), "--video", str(P / f"take-{k}.mp4"), "--ref", *map(str, refs), "--prompt", f"@{F / f'prompts2/{k}.txt'}", "--seconds", str(sec), "--res", "720p", "--project", "son-thuy-f", "--cap", str(CAP), "--out", str(out)], capture_output=True, text=True, encoding="utf-8")
         print(k, "exit", r.returncode, (r.stdout + r.stderr)[-500:], flush=True)
         if r.returncode: sys.exit(1)
 a = sys.argv[1:]

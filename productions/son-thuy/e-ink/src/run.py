@@ -29,7 +29,7 @@ for s in ids:
         if out.exists(): continue
         pad = E / f"takes/{s}.src.mp4"; ff("-ss", j.get("ss", 0), "-i", prev, "-vf", "tpad=stop_mode=clone:stop_duration=2", "-r", 24, "-frames:v", j["sec"] * 24, "-c:v", "libx264", "-crf", 14, "-pix_fmt", "yuv420p", pad)
         ref = E / f"keys/{s}.crop.png"; ff("-i", key, "-vf", "crop=iw*0.93:ih*0.93,scale=1920:1080", ref)  # drop any paper margin
-        cmd = [ST / "d-graphic/src/omni.py", "--video", pad, "--ref", ref, *j["sheets"], "--prompt", f"@{E}/prompts/{s}.txt", "--seconds", j["sec"], "--out", out]; c, o = go(cmd); log(f"take {s} exit {c} {o if c else ''}")
+        cmd = [E.parents[2] / "scripts/omni.py", "--video", pad, "--ref", ref, *j["sheets"], "--prompt", f"@{E}/prompts/{s}.txt", "--seconds", j["sec"], "--out", out]; c, o = go(cmd); log(f"take {s} exit {c} {o if c else ''}")
         for n in range(2):  # Flow never asked for the price, so nothing was approved or spent: safe to send again
             if c == 0 or "waiting for the price question" not in o or "[decide]" in o: break
             c, o = go(cmd); log(f"take {s} again exit {c} {o if c else ''}")
